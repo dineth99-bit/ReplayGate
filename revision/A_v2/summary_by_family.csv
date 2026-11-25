@@ -1,0 +1,37 @@
+family,mode,metric,gate,policy,language,rate,ci_low,ci_high,n_pairs,n_configs,n_datasets
+qwen3-8b,t,disagreement_any_language,G2_fresh_replay,replay_fixed,-,0.30615384615384617,0.10534,0.5376923076923077,26,6,5
+qwen3-8b,t,disagreement_any_language,G3_representative,-,-,0.3934615384615385,0.12142857142857141,0.695,26,6,5
+qwen3-8b,t,disagreement_any_language,G4_stratified,-,-,0.14423076923076922,0.027142857142857142,0.2824230769230763,26,6,5
+qwen3-8b,t,power,G2_fresh_replay,replay_fixed,-,0.8415384615384615,0.7000000000000001,0.9800000000000001,13,4,5
+qwen3-8b,t,power,G3_representative,-,-,0.8892307692307693,0.712,1.0,13,4,5
+qwen3-8b,t,power,G4_stratified,-,-,0.9484615384615385,0.8325,1.0,13,4,5
+qwen3-8b,t,language_blind_miss,G2_fresh_replay,replay_fixed,non-English mean,0.2157554112554112,0.060208333333333336,0.5088615056818176,22,6,5
+qwen3-8b,t,language_blind_miss,G3_representative,-,non-English mean,0.4077056277056277,0.053125,0.6749642857142857,22,6,5
+qwen3-8b,t,language_blind_miss,G4_stratified,-,non-English mean,0.06417748917748918,0.011299342105263158,0.19144999999999845,22,6,5
+gemma3-12b,t,disagreement_any_language,G2_fresh_replay,replay_fixed,-,0.1723076923076923,0.047142857142857146,0.3116,26,6,5
+gemma3-12b,t,disagreement_any_language,G3_representative,-,-,0.3226923076923077,0.08560000000000001,0.5792307692307692,26,6,5
+gemma3-12b,t,disagreement_any_language,G4_stratified,-,-,0.10769230769230773,0.012000000000000002,0.25461538461538463,26,6,5
+gemma3-12b,t,power,G2_fresh_replay,replay_fixed,-,0.9159999999999998,0.7838095238095238,0.9959113636363638,20,6,5
+gemma3-12b,t,power,G3_representative,-,-,0.845,0.6772833333333332,0.9528571428571427,20,6,5
+gemma3-12b,t,power,G4_stratified,-,-,0.958,0.8870588235294119,1.0,20,6,5
+gemma3-12b,t,language_blind_miss,G2_fresh_replay,replay_fixed,non-English mean,0.1001078431372549,0.018168449197860963,0.23807692307692307,26,6,5
+gemma3-12b,t,language_blind_miss,G3_representative,-,non-English mean,0.224578431372549,0.05622218406593407,0.43152768065268066,26,6,5
+gemma3-12b,t,language_blind_miss,G4_stratified,-,non-English mean,0.0815686274509804,0.008475935828877006,0.22357800532800473,26,6,5
+llama31-8b,t,disagreement_any_language,G2_fresh_replay,replay_fixed,-,0.48,0.22525582298136645,0.7385499999999988,25,6,5
+llama31-8b,t,disagreement_any_language,G3_representative,-,-,0.4332000000000001,0.20400000000000001,0.6433333333333334,25,6,5
+llama31-8b,t,disagreement_any_language,G4_stratified,-,-,0.316,0.10999999999999999,0.5430434782608695,25,6,5
+llama31-8b,t,power,G2_fresh_replay,replay_fixed,-,0.5442857142857143,0.1577777777777778,0.8496139705882342,14,5,5
+llama31-8b,t,power,G3_representative,-,-,0.7142857142857143,0.38996153846153847,0.9966666666666666,14,5,5
+llama31-8b,t,power,G4_stratified,-,-,0.7300000000000001,0.43725480769230773,0.9920000000000001,14,5,5
+llama31-8b,t,language_blind_miss,G2_fresh_replay,replay_fixed,non-English mean,0.268435606060606,0.0778381096028155,0.8687499999999999,17,6,5
+llama31-8b,t,language_blind_miss,G3_representative,-,non-English mean,0.3345359848484848,0.13160714285714287,0.9235416666666667,17,6,5
+llama31-8b,t,language_blind_miss,G4_stratified,-,non-English mean,0.1828219696969697,0.03247435897435898,0.768395833333333,17,6,5
+qwen3-30b-a3b,t,disagreement_any_language,G2_fresh_replay,replay_fixed,-,0.2588888888888889,0.0,0.5825,9,2,5
+qwen3-30b-a3b,t,disagreement_any_language,G3_representative,-,-,0.14444444444444446,0.004,0.31999999999999995,9,2,5
+qwen3-30b-a3b,t,disagreement_any_language,G4_stratified,-,-,0.16333333333333333,0.0,0.3675,9,2,5
+qwen3-30b-a3b,t,power,G2_fresh_replay,replay_fixed,-,0.8262499999999999,0.5366666666666667,1.0,8,2,5
+qwen3-30b-a3b,t,power,G3_representative,-,-,0.95875,0.8966666666666666,0.9960000000000001,8,2,5
+qwen3-30b-a3b,t,power,G4_stratified,-,-,0.92125,0.79,1.0,8,2,5
+qwen3-30b-a3b,t,language_blind_miss,G2_fresh_replay,replay_fixed,non-English mean,0.19979166666666665,0.0,0.52875,8,2,5
+qwen3-30b-a3b,t,language_blind_miss,G3_representative,-,non-English mean,0.068125,0.004583333333333333,0.16125,8,2,5
+qwen3-30b-a3b,t,language_blind_miss,G4_stratified,-,non-English mean,0.07629166666666666,0.0,0.19,8,2,5

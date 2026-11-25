@@ -1,0 +1,6 @@
+dataset,decisions,mean_calls,share_recurrence_ran,mean_fixed_suite_size_when_ran,min_suite,max_suite,share_block_by_recurrence,aa_mean_calls,real_mean_calls
+ours,4300,4187.3,0.67,139.8,25,300,0.0028,4257.1,4126.6
+belebele,4200,4129.3,0.716,90.3,15,220,0.0343,4177.6,4085.4
+mgsm,3900,4117.3,0.679,86.4,11,241,0.0008,4163.6,4068.5
+global_mmlu,3900,4176.7,0.758,116.6,37,243,0.0585,4225.6,4125.2
+xquad,4200,4102.1,0.675,75.6,22,130,0.0131,4141.7,4066.1

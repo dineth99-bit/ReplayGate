@@ -1,0 +1,15 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+# large or local files
+*.sqlite
+*.gguf
+*.safetensors
+/models/
+/logs/
+data/external/
+# per-replicate tables written by the analyses
+results*/**/raw/
+revision/logs_v2/
+phase11/logs/

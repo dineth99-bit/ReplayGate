@@ -1,0 +1,4 @@
+schedule,sequences,detected_by_20,delay_0,median_delay_if_detected,mean_delay_if_detected,false_block_before_regression
+basel,3074,0.768,0.671,0.0,0.37,0.0195
+fixed20,3099,0.851,0.705,0.0,0.68,0.0077
+kk1,3075,0.759,0.669,0.0,0.39,0.0185

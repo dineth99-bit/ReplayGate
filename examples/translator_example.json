@@ -1,0 +1,1 @@
+{"base_url": "http://localhost:11434", "model": "qwen2.5:7b-instruct-fp16", "max_tokens": 2048, "timeout": 600}

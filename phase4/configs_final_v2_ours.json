@@ -1,0 +1,450 @@
+{
+ "_comment": "Revision V2 final configs (ANALYSIS_PLAN_V2.md): existing entries unchanged + configs built in Phase 2.",
+ "defaults": {
+  "max_tokens": 384,
+  "prompt": "v1",
+  "timeout": 600,
+  "extra_body": {
+   "top_p": 1.0,
+   "top_k": 0,
+   "min_p": 0.0,
+   "repeat_penalty": 1.0
+  }
+ },
+ "configs": [
+  {
+   "name": "qwen3-8b-bf16",
+   "family": "qwen3",
+   "size": "8B",
+   "quant": "BF16",
+   "base_url": "http://localhost:8001",
+   "model": "qwen3-8b-bf16",
+   "artifact": "qwen3-8b-bf16.gguf sha256=a9a3a158a6bd5372d4965f785d6c64d8c394687e8fb2e4abe4745302fd6f7fb5; hf:Qwen/Qwen3-8B@b968826d9c46dd6066d109eabc6255188de91218 -> convert_hf_to_gguf.py --outtype bf16",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1, CUDA_VISIBLE_DEVICES=1), driver 580.178.04 (kernel 6.8.0-146) from 2026-10-10 08:00; Phase 1 used 580.173.02",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   }
+  },
+  {
+   "name": "qwen3-8b-q8",
+   "family": "qwen3",
+   "size": "8B",
+   "quant": "Q8_0",
+   "base_url": "http://localhost:8002",
+   "model": "qwen3-8b-q8",
+   "mechanism": "quantization",
+   "artifact": "qwen3-8b-q8_0.gguf sha256=839b7ee09e0f32c15db987d005a12afc719130e95d54c79971a2dde33928f175; llama-quantize Q8_0 of qwen3-8b-bf16.gguf (no imatrix)",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1, CUDA_VISIBLE_DEVICES=1), driver 580.178.04 (kernel 6.8.0-146) from 2026-10-10 08:00; Phase 1 used 580.173.02",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   }
+  },
+  {
+   "name": "qwen3-8b-q4",
+   "family": "qwen3",
+   "size": "8B",
+   "quant": "Q4_K_M",
+   "base_url": "http://localhost:8003",
+   "model": "qwen3-8b-q4",
+   "mechanism": "quantization",
+   "artifact": "qwen3-8b-q4_k_m.gguf sha256=20a7f2ff9e2aeb290703c74da6c50e4a92900aebb54b2b4feb03afa1d278fe50; llama-quantize Q4_K_M of qwen3-8b-bf16.gguf (no imatrix)",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1, CUDA_VISIBLE_DEVICES=1), driver 580.178.04 (kernel 6.8.0-146) from 2026-10-10 08:00; Phase 1 used 580.173.02",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   }
+  },
+  {
+   "name": "qwen3-4b-bf16",
+   "family": "qwen3",
+   "size": "4B",
+   "quant": "BF16",
+   "base_url": "http://localhost:8004",
+   "model": "qwen3-4b-bf16",
+   "mechanism": "model_size",
+   "artifact": "qwen3-4b-bf16.gguf sha256=75b0e6b1170b30c673dc8bee70fca2fffd5c5b47ba38ce09afe8fabb5c7b246a; hf:Qwen/Qwen3-4B@1cfa9a7208912126459214e8b04321603b3df60c -> convert_hf_to_gguf.py --outtype bf16",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1, CUDA_VISIBLE_DEVICES=1), driver 580.178.04 (kernel 6.8.0-146) from 2026-10-10 08:00; Phase 1 used 580.173.02",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   }
+  },
+  {
+   "name": "qwen3-8b-k2",
+   "family": "qwen3",
+   "size": "8B",
+   "quant": "BF16",
+   "base_url": "http://localhost:8001",
+   "model": "qwen3-8b-bf16",
+   "mechanism": "retriever",
+   "retrieval_k": 2,
+   "artifact": "qwen3-8b-bf16.gguf sha256=a9a3a158a6bd5372d4965f785d6c64d8c394687e8fb2e4abe4745302fd6f7fb5; hf:Qwen/Qwen3-8B@b968826d9c46dd6066d109eabc6255188de91218 -> convert_hf_to_gguf.py --outtype bf16",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1, CUDA_VISIBLE_DEVICES=1), driver 580.178.04 (kernel 6.8.0-146) from 2026-10-10 08:00; Phase 1 used 580.173.02",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   }
+  },
+  {
+   "name": "gemma3-12b-bf16",
+   "family": "gemma3",
+   "size": "12B",
+   "quant": "BF16",
+   "base_url": "http://localhost:8011",
+   "model": "gemma3-12b-bf16",
+   "artifact": "gemma3-12b-bf16.gguf sha256=263942828adaea60e92c59087e709cfb17a1f6cfaf4f2fbfd7584a0f3675e4e9; hf:google/gemma-3-12b-it@96b6f1eccf38110c56df3a15bffe176da04bfd80 -> convert_hf_to_gguf.py --outtype bf16",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1, CUDA_VISIBLE_DEVICES=1), driver 580.178.04 (kernel 6.8.0-146) from 2026-10-10 08:00; Phase 1 used 580.173.02"
+  },
+  {
+   "name": "gemma3-12b-q8",
+   "family": "gemma3",
+   "size": "12B",
+   "quant": "Q8_0",
+   "base_url": "http://localhost:8012",
+   "model": "gemma3-12b-q8",
+   "mechanism": "quantization",
+   "artifact": "gemma3-12b-q8_0.gguf sha256=922d5a31b6a0040a05ed80a6d2bff52b1ac964a8ea5d5d9cf94cad2ec146310d; llama-quantize Q8_0 of gemma3-12b-bf16.gguf (no imatrix)",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1, CUDA_VISIBLE_DEVICES=1), driver 580.178.04 (kernel 6.8.0-146) from 2026-10-10 08:00; Phase 1 used 580.173.02"
+  },
+  {
+   "name": "gemma3-12b-q4",
+   "family": "gemma3",
+   "size": "12B",
+   "quant": "Q4_K_M",
+   "base_url": "http://localhost:8013",
+   "model": "gemma3-12b-q4",
+   "mechanism": "quantization",
+   "artifact": "gemma3-12b-q4_k_m.gguf sha256=794c02f9cbc586ca55926241ca670857b174757b42d588f850c80311e1c2afe8; llama-quantize Q4_K_M of gemma3-12b-bf16.gguf (no imatrix)",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1, CUDA_VISIBLE_DEVICES=1), driver 580.178.04 (kernel 6.8.0-146) from 2026-10-10 08:00; Phase 1 used 580.173.02"
+  },
+  {
+   "name": "gemma3-12b-qat",
+   "family": "gemma3",
+   "size": "12B",
+   "quant": "QAT Q4_0",
+   "base_url": "http://localhost:8014",
+   "model": "gemma3-12b-qat",
+   "mechanism": "quantization",
+   "artifact": "gemma-3-12b-it-q4_0.gguf sha256=dd53172ff3a7b1b16c8fb3d944b87f42a6228ff2de3825b8813ae90d988434cd; hf:google/gemma-3-12b-it-qat-q4_0-gguf@7929e34ac7c459bbfd1f38d7358e6839f204578b file gemma-3-12b-it-q4_0.gguf (Google's separately QAT-trained weights, used as published)",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1, CUDA_VISIBLE_DEVICES=1), driver 580.178.04 (kernel 6.8.0-146) from 2026-10-10 08:00; Phase 1 used 580.173.02"
+  },
+  {
+   "name": "gemma3-4b-bf16",
+   "family": "gemma3",
+   "size": "4B",
+   "quant": "BF16",
+   "base_url": "http://localhost:8015",
+   "model": "gemma3-4b-bf16",
+   "mechanism": "model_size",
+   "artifact": "gemma3-4b-bf16.gguf sha256=68f05fd8631bad2fa8698cb0683db22bf998fb6826d821d5bc44fffaf15fdb2b; hf:google/gemma-3-4b-it@093f9f388b31de276ce2de164bdc2081324b9767 -> convert_hf_to_gguf.py --outtype bf16",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1, CUDA_VISIBLE_DEVICES=1), driver 580.178.04 (kernel 6.8.0-146) from 2026-10-10 08:00; Phase 1 used 580.173.02"
+  },
+  {
+   "name": "gemma3-12b-k2",
+   "family": "gemma3",
+   "size": "12B",
+   "quant": "BF16",
+   "base_url": "http://localhost:8011",
+   "model": "gemma3-12b-bf16",
+   "mechanism": "retriever",
+   "retrieval_k": 2,
+   "artifact": "gemma3-12b-bf16.gguf sha256=263942828adaea60e92c59087e709cfb17a1f6cfaf4f2fbfd7584a0f3675e4e9; hf:google/gemma-3-12b-it@96b6f1eccf38110c56df3a15bffe176da04bfd80 -> convert_hf_to_gguf.py --outtype bf16",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1, CUDA_VISIBLE_DEVICES=1), driver 580.178.04 (kernel 6.8.0-146) from 2026-10-10 08:00; Phase 1 used 580.173.02"
+  },
+  {
+   "name": "llama31-8b-bf16",
+   "family": "llama3.1",
+   "size": "8B",
+   "quant": "BF16",
+   "base_url": "http://localhost:8021",
+   "model": "llama31-8b-bf16",
+   "artifact": "llama31-8b-bf16.gguf sha256=9998a6afac2656332be532e41e94b1095a598fdfba23f3ac1b780bb4c2affa79; hf:meta-llama/Llama-3.1-8B-Instruct@0e9e39f249a16976918f6564b8830bc894c89659 -> convert_hf_to_gguf.py --outtype bf16",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1 or GPU 0 via CUDA_VISIBLE_DEVICES), driver 580.178.04 (kernel 6.8.0-146)",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "date_string": "01 Jan 2027"
+    }
+   }
+  },
+  {
+   "name": "llama31-8b-q8",
+   "family": "llama3.1",
+   "size": "8B",
+   "quant": "Q8_0",
+   "base_url": "http://localhost:8035",
+   "model": "llama31-8b-q8",
+   "mechanism": "quantization",
+   "artifact": "llama31-8b-q8_0.gguf sha256=4315f311c694952b99e6b6f5eab88a76cb077cfc65c2ab2225899332bc5791d9; llama-quantize Q8_0 of llama31-8b-bf16.gguf (no imatrix)",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1 or GPU 0 via CUDA_VISIBLE_DEVICES), driver 580.178.04 (kernel 6.8.0-146)",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "date_string": "01 Jan 2027"
+    }
+   }
+  },
+  {
+   "name": "llama31-8b-q4",
+   "family": "llama3.1",
+   "size": "8B",
+   "quant": "Q4_K_M",
+   "base_url": "http://localhost:8023",
+   "model": "llama31-8b-q4",
+   "mechanism": "quantization",
+   "artifact": "llama31-8b-q4_k_m.gguf sha256=9aaa5218dfc501410e69b92fb3513f0ea9fc0fd304b6361bf9ffce2b2e9c0c0b; llama-quantize Q4_K_M of llama31-8b-bf16.gguf (no imatrix)",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1 or GPU 0 via CUDA_VISIBLE_DEVICES), driver 580.178.04 (kernel 6.8.0-146)",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "date_string": "01 Jan 2027"
+    }
+   }
+  },
+  {
+   "name": "llama32-3b-bf16",
+   "family": "llama3.1",
+   "size": "3B",
+   "quant": "BF16",
+   "base_url": "http://localhost:8024",
+   "model": "llama32-3b-bf16",
+   "mechanism": "model_size",
+   "artifact": "llama32-3b-bf16.gguf sha256=453e3a71a7ad726ca0d4fcbb3dd8f43c1ab5038694fbeddfcf794d6d33437ec7; hf:meta-llama/Llama-3.2-3B-Instruct@0cb88a4f764b7a12671c53f0838cd831a0843b95 -> convert_hf_to_gguf.py --outtype bf16 (Llama 3.2: changes version as well as size)",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1 or GPU 0 via CUDA_VISIBLE_DEVICES), driver 580.178.04 (kernel 6.8.0-146)",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "date_string": "01 Jan 2027"
+    }
+   }
+  },
+  {
+   "name": "llama31-8b-k2",
+   "family": "llama3.1",
+   "size": "8B",
+   "quant": "BF16",
+   "base_url": "http://localhost:8021",
+   "model": "llama31-8b-bf16",
+   "mechanism": "retriever",
+   "retrieval_k": 2,
+   "artifact": "llama31-8b-bf16.gguf sha256=9998a6afac2656332be532e41e94b1095a598fdfba23f3ac1b780bb4c2affa79; hf:meta-llama/Llama-3.1-8B-Instruct@0e9e39f249a16976918f6564b8830bc894c89659 -> convert_hf_to_gguf.py --outtype bf16",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1 or GPU 0 via CUDA_VISIBLE_DEVICES), driver 580.178.04 (kernel 6.8.0-146)",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "date_string": "01 Jan 2027"
+    }
+   }
+  },
+  {
+   "name": "qwen3-30b-a3b-q8",
+   "family": "qwen3",
+   "size": "30B-A3B",
+   "quant": "Q8_0",
+   "base_url": "http://localhost:8041",
+   "model": "qwen3-30b-a3b-q8",
+   "artifact": "qwen3-30b-a3b-q8_0.gguf sha256=ccf1b01a180a531b57ea6563201cef9cba02a17ecf796a97ac28b0c414e07350; llama-quantize Q8_0 of qwen3-30b-a3b-bf16.gguf (hf:Qwen/Qwen3-30B-A3B@ad44e777bcd18fa416d9da3bd8f70d33ebb85d39 -> convert_hf_to_gguf.py --outtype bf16; mixture of experts, 30.5B total / 3.3B active parameters)",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1 or GPU 0 via CUDA_VISIBLE_DEVICES), driver 580.178.04 (kernel 6.8.0-146)",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   }
+  },
+  {
+   "name": "qwen3-30b-a3b-q4",
+   "family": "qwen3",
+   "size": "30B-A3B",
+   "quant": "Q4_K_M",
+   "base_url": "http://localhost:8042",
+   "model": "qwen3-30b-a3b-q4",
+   "mechanism": "quantization",
+   "artifact": "qwen3-30b-a3b-q4_k_m.gguf sha256=b10e85edcef99a364cb2d416bf7e8dd805ce0903e541822bb61e3f20024f7bee; llama-quantize Q4_K_M of qwen3-30b-a3b-bf16.gguf (no imatrix)",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1 or GPU 0 via CUDA_VISIBLE_DEVICES), driver 580.178.04 (kernel 6.8.0-146)",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   }
+  },
+  {
+   "name": "qwen3-8b-bf16-fix",
+   "family": "qwen3",
+   "size": "8B",
+   "quant": "BF16",
+   "base_url": "http://localhost:8001",
+   "model": "qwen3-8b-bf16",
+   "mechanism": "prompt_patch",
+   "lookup_rule": true,
+   "artifact": "qwen3-8b-bf16.gguf sha256=a9a3a158a6bd5372d4965f785d6c64d8c394687e8fb2e4abe4745302fd6f7fb5; hf:Qwen/Qwen3-8B@b968826d9c46dd6066d109eabc6255188de91218 -> convert_hf_to_gguf.py --outtype bf16",
+   "server": "llama.cpp llama-server b11541 (commit f2918cabb), CUDA 12.8, sm_89",
+   "server_flags": "-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on",
+   "gpu": "NVIDIA RTX 6000 Ada Generation 48 GB (GPU 1 or GPU 0 via CUDA_VISIBLE_DEVICES), driver 580.178.04 (kernel 6.8.0-146)",
+   "extra_body": {
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   }
+  }
+ ],
+ "groups": [
+  {
+   "name": "qwen3-8b",
+   "baseline": "qwen3-8b-bf16",
+   "candidates": [
+    "qwen3-8b-q8",
+    "qwen3-8b-q4",
+    "qwen3-4b-bf16",
+    "qwen3-8b-k2",
+    "gemma3-12b-bf16",
+    "llama31-8b-bf16",
+    "qwen3-30b-a3b-q8",
+    "qwen3-8b-bf16-fix"
+   ],
+   "mechanisms": {
+    "gemma3-12b-bf16": "model_swap",
+    "llama31-8b-bf16": "model_swap",
+    "qwen3-30b-a3b-q8": "model_swap",
+    "qwen3-8b-bf16-fix": "prompt"
+   },
+   "predecessor": "qwen3-4b-bf16"
+  },
+  {
+   "name": "gemma3-12b",
+   "baseline": "gemma3-12b-bf16",
+   "candidates": [
+    "gemma3-12b-q8",
+    "gemma3-12b-q4",
+    "gemma3-12b-qat",
+    "gemma3-4b-bf16",
+    "gemma3-12b-k2",
+    "qwen3-8b-bf16",
+    "llama31-8b-bf16"
+   ],
+   "mechanisms": {
+    "qwen3-8b-bf16": "model_swap",
+    "llama31-8b-bf16": "model_swap"
+   },
+   "predecessor": "gemma3-4b-bf16"
+  },
+  {
+   "name": "llama31-8b",
+   "baseline": "llama31-8b-bf16",
+   "candidates": [
+    "llama31-8b-q8",
+    "llama31-8b-q4",
+    "llama32-3b-bf16",
+    "llama31-8b-k2",
+    "qwen3-8b-bf16",
+    "gemma3-12b-bf16"
+   ],
+   "mechanisms": {
+    "qwen3-8b-bf16": "model_swap",
+    "gemma3-12b-bf16": "model_swap"
+   },
+   "predecessor": "llama32-3b-bf16"
+  },
+  {
+   "name": "qwen3-30b-a3b",
+   "baseline": "qwen3-30b-a3b-q8",
+   "candidates": [
+    "qwen3-30b-a3b-q4",
+    "qwen3-8b-bf16"
+   ],
+   "mechanisms": {
+    "qwen3-8b-bf16": "model_size"
+   },
+   "predecessor": "qwen3-8b-bf16"
+  }
+ ]
+}

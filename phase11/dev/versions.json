@@ -1,0 +1,474 @@
+[
+ {
+  "name": "r4-qwen3-v0",
+  "model": "qwen3",
+  "parent": null,
+  "step": 0,
+  "change": {},
+  "target_category": null,
+  "note": "unchanged base model",
+  "created": "2026-10-18T02:43:20"
+ },
+ {
+  "name": "r4-llama31-v0",
+  "model": "llama31",
+  "parent": null,
+  "step": 0,
+  "change": {},
+  "target_category": null,
+  "note": "unchanged base model",
+  "created": "2026-10-18T02:43:20"
+ },
+ {
+  "name": "r4-qwen3-p1",
+  "model": "qwen3",
+  "parent": "r4-qwen3-v0",
+  "step": 1,
+  "change": {
+   "lookup_rule": true
+  },
+  "target_category": "lookup_declines",
+  "note": "Model answers 0 when no record starts on the asked date; add the frozen carry-forward sentence (B2 lookup rule)",
+  "created": "2026-10-18T03:32:17",
+  "patch_sha256": {},
+  "dev_result": {
+   "fail": 0.05115784313725492,
+   "parent_fail": 0.10392516339869284,
+   "target_weighted": 0.008483333333333334,
+   "parent_target_weighted": 0.08431666666666668,
+   "fail_en": 0.04333333333333334,
+   "fail_es": 0.042499999999999996,
+   "fail_zh": 0.027499999999999997,
+   "fail_hi": 0.11916666666666666,
+   "fail_sw": 0.33372549019607844,
+   "parent_fail_en": 0.10500000000000001,
+   "parent_fail_es": 0.06166666666666666,
+   "parent_fail_zh": 0.03,
+   "parent_fail_hi": 0.16,
+   "parent_fail_sw": 0.33959150326797394
+  },
+  "adopted": true,
+  "decided": "2026-10-18T04:31:54"
+ },
+ {
+  "name": "r4-llama31-p1",
+  "model": "llama31",
+  "parent": "r4-llama31-v0",
+  "step": 1,
+  "change": {
+   "instruction_patches": [
+    {
+     "id": "future",
+     "task": "lookup",
+     "text": {
+      "en": "A record does not apply before its start date, so ignore records dated after the date in the question.",
+      "es": "Un registro no se aplica antes de su fecha de inicio, así que ignora los registros con fecha posterior a la fecha de la pregunta.",
+      "zh": "记录在其起始日期之前不适用，因此请忽略日期晚于问题中日期的记录。",
+      "hi": "कोई अभिलेख अपनी आरंभ तिथि से पहले लागू नहीं होता, इसलिए प्रश्न की तिथि के बाद की तिथि वाले अभिलेखों को अनदेखा कीजिए।",
+      "sw": "Kumbukumbu haitumiki kabla ya tarehe yake ya kuanza, kwa hivyo puuza kumbukumbu zenye tarehe baada ya tarehe iliyo katika swali."
+     }
+    }
+   ]
+  },
+  "target_category": "lookup_future_record",
+  "note": "Model picks a record of the asked product that starts after the asked date; one sentence: records dated after the question date do not apply",
+  "created": "2026-10-18T03:32:17",
+  "patch_sha256": {
+   "future": "776c6c466f6cc6b59507ad69c929d3c2564f734f5c1b04e46043f5069647bfd4"
+  },
+  "dev_result": {
+   "fail": 0.16737398869457695,
+   "parent_fail": 0.1770526497085321,
+   "target_weighted": 0.0188,
+   "parent_target_weighted": 0.05586666666666668,
+   "fail_en": 0.1591666666666667,
+   "fail_es": 0.1475,
+   "fail_zh": 0.19973856209150329,
+   "fail_hi": 0.24885135135135134,
+   "fail_sw": 0.31511437908496737,
+   "parent_fail_en": 0.18000000000000002,
+   "parent_fail_es": 0.09916666666666665,
+   "parent_fail_zh": 0.15243464052287584,
+   "parent_fail_hi": 0.2328603603603603,
+   "parent_fail_sw": 0.3329411764705883
+  },
+  "adopted": true,
+  "decided": "2026-10-18T04:31:55"
+ },
+ {
+  "name": "r4-qwen3-p2",
+  "model": "qwen3",
+  "parent": "r4-qwen3-p1",
+  "step": 2,
+  "change": {
+   "instruction_patches": [
+    {
+     "id": "same_line",
+     "task": "all",
+     "text": {
+      "en": "End your response with one line that contains \"####\" followed by the final answer on that same line.",
+      "es": "Termina tu respuesta con una línea que contenga \"####\" seguido de la respuesta final en esa misma línea.",
+      "zh": "请在回答的最后一行写出“####”，并在同一行紧接着写出最终答案。",
+      "hi": "अपने उत्तर को एक ऐसी पंक्ति से समाप्त कीजिए जिसमें \"####\" के बाद उसी पंक्ति में अंतिम उत्तर हो।",
+      "sw": "Malizia jibu lako kwa mstari mmoja wenye \"####\" ukifuatiwa na jibu la mwisho katika mstari huo huo."
+     }
+    }
+   ]
+  },
+  "target_category": "lookup_other_value",
+  "note": "Answer written on the line after a bare '####' (mostly Swahili), so a stray number is parsed; one sentence: final answer on the same line as ####",
+  "created": "2026-10-18T04:32:24",
+  "patch_sha256": {
+   "same_line": "45114c4a91b45fb24c8d600ca4a254fb4f37013e73eed52e4a1fd0bbf3050c36"
+  },
+  "dev_result": {
+   "fail": 0.04772156862745099,
+   "parent_fail": 0.05115784313725492,
+   "target_weighted": 0.002566666666666667,
+   "parent_target_weighted": 0.017,
+   "fail_en": 0.03666666666666666,
+   "fail_es": 0.04833333333333333,
+   "fail_zh": 0.038235294117647055,
+   "fail_hi": 0.1225,
+   "fail_sw": 0.3663725490196079,
+   "parent_fail_en": 0.04333333333333334,
+   "parent_fail_es": 0.042499999999999996,
+   "parent_fail_zh": 0.027499999999999997,
+   "parent_fail_hi": 0.11916666666666666,
+   "parent_fail_sw": 0.33372549019607844
+  },
+  "adopted": true,
+  "decided": "2026-10-18T05:02:58"
+ },
+ {
+  "name": "r4-llama31-p2",
+  "model": "llama31",
+  "parent": "r4-llama31-p1",
+  "step": 2,
+  "change": {
+   "instruction_patches": [
+    {
+     "id": "latest",
+     "task": "lookup",
+     "text": {
+      "en": "Of the product's records that start on or before the date in the question, the one with the latest start date applies.",
+      "es": "De los registros del producto que comienzan en la fecha de la pregunta o antes, se aplica el que tenga la fecha de inicio más reciente.",
+      "zh": "在该产品起始日期不晚于问题中日期的记录中，起始日期最晚的那条记录适用。",
+      "hi": "उत्पाद के जिन अभिलेखों की आरंभ तिथि प्रश्न की तिथि को या उससे पहले है, उनमें से सबसे बाद की आरंभ तिथि वाला अभिलेख लागू होता है।",
+      "sw": "Kati ya kumbukumbu za bidhaa zinazoanza tarehe iliyo katika swali au kabla yake, inatumika ile yenye tarehe ya kuanza ya karibuni zaidi."
+     }
+    }
+   ]
+  },
+  "target_category": "lookup_superseded",
+  "note": "After p1 the model picks an older record of the product; one sentence: the latest record starting on or before the asked date applies",
+  "created": "2026-10-18T04:32:24",
+  "patch_sha256": {
+   "latest": "287e2be77aa01be6e2e324ebc9c34553ef1a3be407cc1eec390753c8e380b42c"
+  },
+  "dev_result": {
+   "fail": 0.14702825472531356,
+   "parent_fail": 0.16737398869457695,
+   "target_weighted": 0.06721666666666669,
+   "parent_target_weighted": 0.08691666666666668,
+   "fail_en": 0.13583333333333336,
+   "fail_es": 0.13749999999999998,
+   "fail_zh": 0.21736928104575165,
+   "fail_hi": 0.23986486486486483,
+   "fail_sw": 0.23624183006535945,
+   "parent_fail_en": 0.1591666666666667,
+   "parent_fail_es": 0.1475,
+   "parent_fail_zh": 0.19973856209150329,
+   "parent_fail_hi": 0.24885135135135134,
+   "parent_fail_sw": 0.31511437908496737
+  },
+  "adopted": true,
+  "decided": "2026-10-18T05:02:59"
+ },
+ {
+  "name": "r4-qwen3-p3",
+  "model": "qwen3",
+  "parent": "r4-qwen3-p2",
+  "step": 3,
+  "change": {
+   "instruction_patches": [
+    {
+     "id": "latest",
+     "task": "lookup",
+     "text": {
+      "en": "Of the product's records that start on or before the date in the question, the one with the latest start date applies.",
+      "es": "De los registros del producto que comienzan en la fecha de la pregunta o antes, se aplica el que tenga la fecha de inicio más reciente.",
+      "zh": "在该产品起始日期不晚于问题中日期的记录中，起始日期最晚的那条记录适用。",
+      "hi": "उत्पाद के जिन अभिलेखों की आरंभ तिथि प्रश्न की तिथि को या उससे पहले है, उनमें से सबसे बाद की आरंभ तिथि वाला अभिलेख लागू होता है।",
+      "sw": "Kati ya kumbukumbu za bidhaa zinazoanza tarehe iliyo katika swali au kabla yake, inatumika ile yenye tarehe ya kuanza ya karibuni zaidi."
+     }
+    }
+   ]
+  },
+  "target_category": "lookup_superseded",
+  "note": "After p2 the most frequent category is an older, already replaced record; reuse the frozen 'latest record applies' sentence (written for Llama p2)",
+  "created": "2026-10-18T05:03:13",
+  "patch_sha256": {
+   "latest": "287e2be77aa01be6e2e324ebc9c34553ef1a3be407cc1eec390753c8e380b42c"
+  },
+  "dev_result": {
+   "fail": 0.02917745098039216,
+   "parent_fail": 0.04772156862745099,
+   "target_weighted": 0.0158,
+   "parent_target_weighted": 0.025333333333333336,
+   "fail_en": 0.017499999999999998,
+   "fail_es": 0.0375,
+   "fail_zh": 0.019101307189542484,
+   "fail_hi": 0.11416666666666665,
+   "fail_sw": 0.3232352941176471,
+   "parent_fail_en": 0.03666666666666666,
+   "parent_fail_es": 0.04833333333333333,
+   "parent_fail_zh": 0.038235294117647055,
+   "parent_fail_hi": 0.1225,
+   "parent_fail_sw": 0.3663725490196079
+  },
+  "adopted": true,
+  "decided": "2026-10-18T05:36:23"
+ },
+ {
+  "name": "r4-llama31-p3",
+  "model": "llama31",
+  "parent": "r4-llama31-p2",
+  "step": 3,
+  "change": {
+   "instruction_patches": [
+    {
+     "id": "product",
+     "task": "lookup",
+     "text": {
+      "en": "Use only the records of the product named in the question.",
+      "es": "Usa solo los registros del producto indicado en la pregunta.",
+      "zh": "只使用问题中所指产品的记录。",
+      "hi": "केवल प्रश्न में बताए गए उत्पाद के अभिलेखों का उपयोग कीजिए।",
+      "sw": "Tumia tu kumbukumbu za bidhaa iliyotajwa katika swali."
+     }
+    }
+   ]
+  },
+  "target_category": "lookup_other_product",
+  "note": "Superseded is already targeted; next most frequent untargeted category: a record of another product; one sentence: use only the asked product's records",
+  "created": "2026-10-18T05:03:13",
+  "patch_sha256": {
+   "product": "2a7a7a3da82739436cd4775efc343b7cac49eb80804a8395e2f31dc0320f61a2"
+  },
+  "dev_result": {
+   "fail": 0.13817584349054937,
+   "parent_fail": 0.14702825472531356,
+   "target_weighted": 0.006783333333333334,
+   "parent_target_weighted": 0.020916666666666667,
+   "fail_en": 0.125,
+   "fail_es": 0.1283333333333333,
+   "fail_zh": 0.23066993464052288,
+   "fail_hi": 0.2377702702702703,
+   "fail_sw": 0.22790849673202618,
+   "parent_fail_en": 0.13583333333333336,
+   "parent_fail_es": 0.13749999999999998,
+   "parent_fail_zh": 0.21736928104575165,
+   "parent_fail_hi": 0.23986486486486483,
+   "parent_fail_sw": 0.23624183006535945
+  },
+  "adopted": true,
+  "decided": "2026-10-18T05:36:23"
+ },
+ {
+  "name": "r4-qwen3-p4",
+  "model": "qwen3",
+  "parent": "r4-qwen3-p3",
+  "step": 4,
+  "change": {
+   "instruction_patches": [
+    {
+     "id": "future",
+     "task": "lookup",
+     "text": {
+      "en": "A record does not apply before its start date, so ignore records dated after the date in the question.",
+      "es": "Un registro no se aplica antes de su fecha de inicio, así que ignora los registros con fecha posterior a la fecha de la pregunta.",
+      "zh": "记录在其起始日期之前不适用，因此请忽略日期晚于问题中日期的记录。",
+      "hi": "कोई अभिलेख अपनी आरंभ तिथि से पहले लागू नहीं होता, इसलिए प्रश्न की तिथि के बाद की तिथि वाले अभिलेखों को अनदेखा कीजिए।",
+      "sw": "Kumbukumbu haitumiki kabla ya tarehe yake ya kuanza, kwa hivyo puuza kumbukumbu zenye tarehe baada ya tarehe iliyo katika swali."
+     }
+    }
+   ]
+  },
+  "target_category": "lookup_future_record",
+  "note": "Superseded already targeted; next untargeted category: a record that starts after the asked date (mostly hi/sw); reuse the frozen 'future records do not apply' sentence (Llama p1)",
+  "created": "2026-10-18T05:36:38",
+  "patch_sha256": {
+   "future": "776c6c466f6cc6b59507ad69c929d3c2564f734f5c1b04e46043f5069647bfd4"
+  },
+  "dev_result": {
+   "fail": 0.02530424836601308,
+   "parent_fail": 0.02917745098039216,
+   "target_weighted": 0.005016666666666668,
+   "parent_target_weighted": 0.0076500000000000005,
+   "fail_en": 0.013333333333333332,
+   "fail_es": 0.03333333333333333,
+   "fail_zh": 0.0215359477124183,
+   "fail_hi": 0.10333333333333333,
+   "fail_sw": 0.32727124183006545,
+   "parent_fail_en": 0.017499999999999998,
+   "parent_fail_es": 0.0375,
+   "parent_fail_zh": 0.019101307189542484,
+   "parent_fail_hi": 0.11416666666666665,
+   "parent_fail_sw": 0.3232352941176471
+  },
+  "adopted": true,
+  "decided": "2026-10-18T06:11:47"
+ },
+ {
+  "name": "r4-llama31-p4",
+  "model": "llama31",
+  "parent": "r4-llama31-p3",
+  "step": 4,
+  "change": {
+   "instruction_patches": [
+    {
+     "id": "language",
+     "task": "all",
+     "text": {
+      "en": "Write your response in the language of the question.",
+      "es": "Escribe tu respuesta en el idioma de la pregunta.",
+      "zh": "请用问题所用的语言作答。",
+      "hi": "अपना उत्तर प्रश्न की भाषा में लिखिए।",
+      "sw": "Andika jibu lako kwa lugha ya swali."
+     }
+    }
+   ]
+  },
+  "target_category": "wrong_script",
+  "note": "Untargeted and growing: Chinese (and Hindi) items answered without the item's script; one sentence: respond in the language of the question",
+  "created": "2026-10-18T05:36:38",
+  "patch_sha256": {
+   "language": "983baaff62ac37974bfd4dfd1ef594f95df5a811d4e96023982e1b4935bf6535"
+  },
+  "withdrawn": true,
+  "withdrawn_note": "Withdrawn before any result was seen (100 of 5,034 development calls made, not inspected): reading the examples after freezing showed that all 267 'wrong_script' failures of r4-llama31-p3 are bare answers ('#### R-8123') without any characters of the item's script, i.e. wrong-record answers that the fixed categoriser files under wrong_script because that check precedes the lookup checks; the language sentence targets a problem that does not exist.",
+  "withdrawn_at": "2026-10-18T05:37:34"
+ },
+ {
+  "name": "r4-llama31-p4b",
+  "model": "llama31",
+  "parent": "r4-llama31-p3",
+  "step": 4,
+  "change": {
+   "instruction_patches": [
+    {
+     "id": "no_digit_spaces",
+     "task": "all",
+     "text": {
+      "en": "Write the final answer without spaces between its digits.",
+      "es": "Escribe la respuesta final sin espacios entre sus cifras.",
+      "zh": "最终答案的数字之间不要加空格。",
+      "hi": "अंतिम उत्तर के अंकों के बीच रिक्त स्थान न छोड़िए।",
+      "sw": "Andika jibu la mwisho bila nafasi kati ya tarakimu zake."
+     }
+    }
+   ]
+  },
+  "target_category": "lookup_other_value",
+  "note": "Replaces the withdrawn r4-llama31-p4. Most frequent untargeted category: a value that belongs to no record; the examples (mostly Hindi) write the correct price with spaces between digits ('#### 7 6 6'), so only the first digit is read; one sentence: no spaces between the digits of the final answer",
+  "created": "2026-10-18T05:38:06",
+  "patch_sha256": {
+   "no_digit_spaces": "d4e425a862c36b932d6455c56ce474bdea461b73a20715e2201d2b6021520932"
+  },
+  "dev_result": {
+   "fail": 0.14753560325030912,
+   "parent_fail": 0.13817584349054937,
+   "target_weighted": 0.0046500000000000005,
+   "parent_target_weighted": 0.005816666666666668,
+   "fail_en": 0.1325,
+   "fail_es": 0.13916666666666663,
+   "fail_zh": 0.2295424836601307,
+   "fail_hi": 0.29565315315315316,
+   "fail_sw": 0.24017973856209152,
+   "parent_fail_en": 0.125,
+   "parent_fail_es": 0.1283333333333333,
+   "parent_fail_zh": 0.23066993464052288,
+   "parent_fail_hi": 0.2377702702702703,
+   "parent_fail_sw": 0.22790849673202618
+  },
+  "adopted": false,
+  "decided": "2026-10-18T06:01:22"
+ },
+ {
+  "name": "r4-llama31-p5",
+  "model": "llama31",
+  "parent": "r4-llama31-p3",
+  "step": 5,
+  "change": {
+   "prompt": "v2"
+  },
+  "target_category": "arithmetic_wrong",
+  "note": "p4b not adopted; most frequent untargeted category of the current version (p3): arithmetic errors (reasoning slips such as 36-(31+2)); switch the existing, reviewed instruction 'Answer the question.' to 'Solve the problem step by step.' (prompt v2)",
+  "created": "2026-10-18T06:01:42",
+  "patch_sha256": {},
+  "dev_result": {
+   "fail": 0.1622526232114468,
+   "parent_fail": 0.13817584349054937,
+   "target_weighted": 0.0026311605723370437,
+   "parent_target_weighted": 0.0020604840134251902,
+   "fail_en": 0.14333333333333334,
+   "fail_es": 0.18999999999999997,
+   "fail_zh": 0.24243464052287583,
+   "fail_hi": 0.3009234234234233,
+   "fail_sw": 0.2901470588235294,
+   "parent_fail_en": 0.125,
+   "parent_fail_es": 0.1283333333333333,
+   "parent_fail_zh": 0.23066993464052288,
+   "parent_fail_hi": 0.2377702702702703,
+   "parent_fail_sw": 0.22790849673202618
+  },
+  "adopted": false,
+  "decided": "2026-10-18T06:44:52"
+ },
+ {
+  "name": "r4-qwen3-p5",
+  "model": "qwen3",
+  "parent": "r4-qwen3-p4",
+  "step": 5,
+  "change": {
+   "instruction_patches": [
+    {
+     "id": "product",
+     "task": "lookup",
+     "text": {
+      "en": "Use only the records of the product named in the question.",
+      "es": "Usa solo los registros del producto indicado en la pregunta.",
+      "zh": "只使用问题中所指产品的记录。",
+      "hi": "केवल प्रश्न में बताए गए उत्पाद के अभिलेखों का उपयोग कीजिए।",
+      "sw": "Tumia tu kumbukumbu za bidhaa iliyotajwa katika swali."
+     }
+    }
+   ]
+  },
+  "target_category": "lookup_other_product",
+  "note": "Most frequent untargeted category of p4: a record of another product (mostly Swahili); reuse the frozen 'use only the asked product's records' sentence (Llama p3). Examples show many of these Swahili responses degenerate into repeated '####' lines with a guessed record, so the category partly reflects degenerate output",
+  "created": "2026-10-18T06:12:04",
+  "patch_sha256": {
+   "product": "2a7a7a3da82739436cd4775efc343b7cac49eb80804a8395e2f31dc0320f61a2"
+  },
+  "dev_result": {
+   "fail": 0.03049084967320262,
+   "parent_fail": 0.02530424836601308,
+   "target_weighted": 0.002366666666666667,
+   "parent_target_weighted": 0.0024999999999999996,
+   "fail_en": 0.02,
+   "fail_es": 0.03166666666666666,
+   "fail_zh": 0.024035947712418303,
+   "fail_hi": 0.1075,
+   "fail_sw": 0.3107679738562092,
+   "parent_fail_en": 0.013333333333333332,
+   "parent_fail_es": 0.03333333333333333,
+   "parent_fail_zh": 0.0215359477124183,
+   "parent_fail_hi": 0.10333333333333333,
+   "parent_fail_sw": 0.32727124183006545
+  },
+  "adopted": false,
+  "decided": "2026-10-18T06:46:54"
+ }
+]

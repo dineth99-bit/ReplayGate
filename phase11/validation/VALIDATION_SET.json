@@ -1,0 +1,5135 @@
+{
+ "frozen": "2026-10-18T03:32:22",
+ "runs": [
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43
+ ],
+ "temperature": 0.7,
+ "labels": [
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.004864285714,
+   "flip_share": 0.212,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.002857142857,
+   "flip_share": 0.279,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.001071428571,
+   "flip_share": 0.407,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": -0.008214285714,
+   "flip_share": 0.102,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.0225,
+   "flip_share": 0.308,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": -0.003214285714,
+   "flip_share": 0.159,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-8b-k2",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": -0.004285714286,
+   "flip_share": 0.194,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->llama31-8b-bf16",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.012142857143,
+   "flip_share": 0.215,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-30b-a3b-q8",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": -0.003214285714,
+   "flip_share": 0.3,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-8b-bf16-fix",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.000714285714,
+   "flip_share": 0.464,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-8b-bf16-fix",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.0,
+   "flip_share": 0.464,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.003371855011,
+   "flip_share": 0.283,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.003571428571,
+   "flip_share": 0.265,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.000714285714,
+   "flip_share": 0.422,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.006785714286,
+   "flip_share": 0.104,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": -0.002489339019,
+   "flip_share": 0.352,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.001743710021,
+   "flip_share": 0.362,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.006428571429,
+   "flip_share": 0.108,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.019642857143,
+   "flip_share": 0.489,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.015714285714,
+   "flip_share": 0.209,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->gemma3-4b-bf16",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.01144989339,
+   "flip_share": 0.101,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->gemma3-12b-k2",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.020714285714,
+   "flip_share": 0.396,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->gemma3-12b-k2",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.023928571429,
+   "flip_share": 0.169,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->llama31-8b-bf16",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.013928571429,
+   "flip_share": 0.192,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "gemma3-12b-bf16->llama31-8b-bf16",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.017009594883,
+   "flip_share": 0.382,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.005621215352,
+   "flip_share": 0.412,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.006428571429,
+   "flip_share": 0.206,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.000714285714,
+   "flip_share": 0.495,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.013928571429,
+   "flip_share": 0.223,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": -0.006791044776,
+   "flip_share": 0.237,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": -0.007142857143,
+   "flip_share": 0.21,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.005710341151,
+   "flip_share": 0.385,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.002142857143,
+   "flip_share": 0.395,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.016428571429,
+   "flip_share": 0.295,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": -0.008848614072,
+   "flip_share": 0.186,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-k2",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.022142857143,
+   "flip_share": 0.345,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-k2",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.013571428571,
+   "flip_share": 0.179,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-k2",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.005804904051,
+   "flip_share": 0.345,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-30b-a3b-q8->qwen3-8b-bf16",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.026785714286,
+   "flip_share": 0.104,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-30b-a3b-q8->qwen3-8b-bf16",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.016071428571,
+   "flip_share": 0.144,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-30b-a3b-q8->qwen3-8b-bf16",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.003214285714,
+   "flip_share": 0.322,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": -0.0024,
+   "flip_share": 0.27,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": -0.004444444444,
+   "flip_share": 0.168,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.0,
+   "flip_share": 0.436,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.014444444444,
+   "flip_share": 0.283,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": -0.006666666667,
+   "flip_share": 0.265,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.004444444444,
+   "flip_share": 0.19,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.01,
+   "flip_share": 0.272,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": -0.014444444444,
+   "flip_share": 0.109,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "qwen3-8b-bf16->qwen3-4b-bf16",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.007266666667,
+   "flip_share": 0.268,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "qwen3-8b-bf16->qwen3-4b-bf16",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.002222222222,
+   "flip_share": 0.344,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "qwen3-8b-bf16->llama31-8b-bf16",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.001111111111,
+   "flip_share": 0.441,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": -0.002888888889,
+   "flip_share": 0.196,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": -0.003333333333,
+   "flip_share": 0.183,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.001111111111,
+   "flip_share": 0.351,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": -0.001111111111,
+   "flip_share": 0.287,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": -0.003333333333,
+   "flip_share": 0.151,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.003333333333,
+   "flip_share": 0.296,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.02,
+   "flip_share": 0.449,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.006666666667,
+   "flip_share": 0.13,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.025555555556,
+   "flip_share": 0.144,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.016666666667,
+   "flip_share": 0.119,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.015555555556,
+   "flip_share": 0.132,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": -0.000822222222,
+   "flip_share": 0.436,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": -0.001111111111,
+   "flip_share": 0.408,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.002222222222,
+   "flip_share": 0.441,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": -0.005555555556,
+   "flip_share": 0.253,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": -0.01,
+   "flip_share": 0.154,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.031111111111,
+   "flip_share": 0.203,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.016266666667,
+   "flip_share": 0.227,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.018888888889,
+   "flip_share": 0.462,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.005555555556,
+   "flip_share": 0.225,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.003333333333,
+   "flip_share": 0.431,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.02,
+   "flip_share": 0.542,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.03,
+   "flip_share": 0.243,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->qwen3-8b-bf16",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.001111111111,
+   "flip_share": 0.416,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->qwen3-8b-bf16",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.024444444444,
+   "flip_share": 0.395,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.006666666667,
+   "flip_share": 0.184,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": -0.004305555556,
+   "flip_share": 0.274,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": -0.005555555556,
+   "flip_share": 0.235,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.002222222222,
+   "flip_share": 0.437,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.0,
+   "flip_share": 0.517,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.006666666667,
+   "flip_share": 0.496,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": -0.007060185185,
+   "flip_share": 0.141,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.002222222222,
+   "flip_share": 0.364,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": -0.001111111111,
+   "flip_share": 0.428,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-8b-bf16->qwen3-4b-bf16",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.012268518519,
+   "flip_share": 0.368,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-8b-bf16->qwen3-4b-bf16",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.002222222222,
+   "flip_share": 0.421,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-8b-bf16->qwen3-4b-bf16",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.016666666667,
+   "flip_share": 0.335,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-8b-bf16->gemma3-12b-bf16",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.001111111111,
+   "flip_share": 0.514,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.002199074074,
+   "flip_share": 0.515,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.002222222222,
+   "flip_share": 0.427,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.004444444444,
+   "flip_share": 0.243,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.007777777778,
+   "flip_share": 0.257,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.011111111111,
+   "flip_share": 0.33,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.023333333333,
+   "flip_share": 0.37,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.005555555556,
+   "flip_share": 0.307,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.021111111111,
+   "flip_share": 0.478,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.022222222222,
+   "flip_share": 0.434,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": -0.004953703704,
+   "flip_share": 0.222,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": -0.008888888889,
+   "flip_share": 0.114,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.002222222222,
+   "flip_share": 0.347,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.032222222222,
+   "flip_share": 0.109,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.03,
+   "flip_share": 0.194,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "gemma3-12b-bf16->qwen3-8b-bf16",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.001111111111,
+   "flip_share": 0.416,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.017824074074,
+   "flip_share": 0.215,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.021111111111,
+   "flip_share": 0.494,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.011111111111,
+   "flip_share": 0.18,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.018888888889,
+   "flip_share": 0.564,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": -0.001111111111,
+   "flip_share": 0.451,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.012222222222,
+   "flip_share": 0.378,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.013333333333,
+   "flip_share": 0.459,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.0,
+   "flip_share": 0.496,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.002685185185,
+   "flip_share": 0.436,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.0,
+   "flip_share": 0.458,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.004444444444,
+   "flip_share": 0.171,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.013333333333,
+   "flip_share": 0.474,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-30b-a3b-q8->qwen3-8b-bf16",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.016666666667,
+   "flip_share": 0.319,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.006155555556,
+   "flip_share": 0.358,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.01,
+   "flip_share": 0.126,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": -0.004444444444,
+   "flip_share": 0.231,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": -0.001111111111,
+   "flip_share": 0.435,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": -0.006288888889,
+   "flip_share": 0.105,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": -0.006666666667,
+   "flip_share": 0.115,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.021111111111,
+   "flip_share": 0.481,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.006666666667,
+   "flip_share": 0.465,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-8b-bf16->qwen3-4b-bf16",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.018888888889,
+   "flip_share": 0.384,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-8b-bf16->qwen3-4b-bf16",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.023333333333,
+   "flip_share": 0.389,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-8b-bf16->gemma3-12b-bf16",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.003333333333,
+   "flip_share": 0.375,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-8b-bf16->qwen3-30b-a3b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": -0.004444444444,
+   "flip_share": 0.218,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": -0.001577777778,
+   "flip_share": 0.403,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": -0.003333333333,
+   "flip_share": 0.317,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.004444444444,
+   "flip_share": 0.318,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.0,
+   "flip_share": 0.427,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.016666666667,
+   "flip_share": 0.354,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.017377777778,
+   "flip_share": 0.124,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.015555555556,
+   "flip_share": 0.295,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.025555555556,
+   "flip_share": 0.169,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.032222222222,
+   "flip_share": 0.114,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.018888888889,
+   "flip_share": 0.408,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.024444444444,
+   "flip_share": 0.219,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.008888888889,
+   "flip_share": 0.311,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->qwen3-8b-bf16",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.012222222222,
+   "flip_share": 0.351,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "gemma3-12b-bf16->qwen3-8b-bf16",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": -0.003333333333,
+   "flip_share": 0.288,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.011755555556,
+   "flip_share": 0.398,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.014444444444,
+   "flip_share": 0.418,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.012222222222,
+   "flip_share": 0.372,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": -0.012222222222,
+   "flip_share": 0.169,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.006666666667,
+   "flip_share": 0.481,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": -0.015555555556,
+   "flip_share": 0.118,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.032222222222,
+   "flip_share": 0.168,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.01,
+   "flip_share": 0.374,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.003333333333,
+   "flip_share": 0.551,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": -0.012222222222,
+   "flip_share": 0.205,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": -0.005555555556,
+   "flip_share": 0.356,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->llama32-3b-bf16",
+   "quantity": "d_sw",
+   "why": "unstable",
+   "estimate": 0.034444444444,
+   "flip_share": 0.162,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.016622222222,
+   "flip_share": 0.149,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.021111111111,
+   "flip_share": 0.478,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.0,
+   "flip_share": 0.503,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": -0.002222222222,
+   "flip_share": 0.312,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.008888888889,
+   "flip_share": 0.179,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "qwen3-30b-a3b-q8->qwen3-8b-bf16",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.004444444444,
+   "flip_share": 0.29,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.006972789116,
+   "flip_share": 0.637,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.01,
+   "flip_share": 0.429,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.006666666667,
+   "flip_share": 0.198,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.001666666667,
+   "flip_share": 0.469,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.01,
+   "flip_share": 0.155,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.023333333333,
+   "flip_share": 0.369,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "qwen3-8b-bf16->qwen3-8b-k2",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.003333333333,
+   "flip_share": 0.463,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "qwen3-8b-bf16->llama31-8b-bf16",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": -0.005,
+   "flip_share": 0.28,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "qwen3-8b-bf16->qwen3-30b-a3b-q8",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": -0.006666666667,
+   "flip_share": 0.146,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q8",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.008333333333,
+   "flip_share": 0.235,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "gemma3-12b-bf16->gemma3-12b-q4",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.023333333333,
+   "flip_share": 0.434,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "gemma3-12b-bf16->gemma3-12b-qat",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.01,
+   "flip_share": 0.246,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "gemma3-12b-bf16->gemma3-4b-bf16",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.025,
+   "flip_share": 0.327,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "gemma3-12b-bf16->gemma3-4b-bf16",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": -0.001666666667,
+   "flip_share": 0.337,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "gemma3-12b-bf16->gemma3-12b-k2",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.018333333333,
+   "flip_share": 0.46,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "gemma3-12b-bf16->qwen3-8b-bf16",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.026666666667,
+   "flip_share": 0.262,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "gemma3-12b-bf16->llama31-8b-bf16",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": 0.005,
+   "flip_share": 0.551,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "gemma3-12b-bf16->llama31-8b-bf16",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.005,
+   "flip_share": 0.39,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.001734693878,
+   "flip_share": 0.723,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.003333333333,
+   "flip_share": 0.586,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.013333333333,
+   "flip_share": 0.209,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.008333333333,
+   "flip_share": 0.413,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->llama31-8b-q8",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": -0.01,
+   "flip_share": 0.276,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": 0.01806122449,
+   "flip_share": 0.271,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.025,
+   "flip_share": 0.378,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->llama31-8b-q4",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.025,
+   "flip_share": 0.383,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->llama32-3b-bf16",
+   "quantity": "d_pop",
+   "why": "unstable",
+   "estimate": -0.016054421769,
+   "flip_share": 0.167,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->llama31-8b-k2",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.015,
+   "flip_share": 0.156,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->llama31-8b-k2",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.016666666667,
+   "flip_share": 0.548,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->qwen3-8b-bf16",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.005,
+   "flip_share": 0.365,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->gemma3-12b-bf16",
+   "quantity": "d_es",
+   "why": "unstable",
+   "estimate": -0.005,
+   "flip_share": 0.35,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "llama31-8b-bf16->gemma3-12b-bf16",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": -0.005,
+   "flip_share": 0.301,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_en",
+   "why": "unstable",
+   "estimate": 0.031666666667,
+   "flip_share": 0.239,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_zh",
+   "why": "unstable",
+   "estimate": 0.015,
+   "flip_share": 0.282,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "xquad",
+   "pair": "qwen3-30b-a3b-q8->qwen3-8b-bf16",
+   "quantity": "d_hi",
+   "why": "unstable",
+   "estimate": 0.006666666667,
+   "flip_share": 0.26,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_sw",
+   "why": "prominent: Table 4 case",
+   "estimate": 0.1775,
+   "flip_share": 0.0,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-8b-q4",
+   "quantity": "d_pop",
+   "why": "prominent: Table 4 case",
+   "estimate": -0.038685714286,
+   "flip_share": 0.0,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->qwen3-8b-bf16",
+   "quantity": "d_sw",
+   "why": "prominent: Llama->Qwen3 Swahili",
+   "estimate": 0.024444444444,
+   "flip_share": 0.395,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "belebele",
+   "pair": "llama31-8b-bf16->qwen3-8b-bf16",
+   "quantity": "d_pop",
+   "why": "prominent: Llama->Qwen3 Swahili",
+   "estimate": -0.048555555556,
+   "flip_share": 0.0,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->qwen3-8b-bf16",
+   "quantity": "d_sw",
+   "why": "prominent: Llama->Qwen3 Swahili",
+   "estimate": 0.04,
+   "flip_share": 0.069,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "global_mmlu",
+   "pair": "llama31-8b-bf16->qwen3-8b-bf16",
+   "quantity": "d_pop",
+   "why": "prominent: Llama->Qwen3 Swahili",
+   "estimate": -0.141266666667,
+   "flip_share": 0.0,
+   "label": "not_worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_zh",
+   "why": "prominent: 30B MGSM pair",
+   "estimate": 0.044444444444,
+   "flip_share": 0.0,
+   "label": "worse",
+   "task": null
+  },
+  {
+   "dataset": "mgsm",
+   "pair": "qwen3-30b-a3b-q8->qwen3-30b-a3b-q4",
+   "quantity": "d_pop",
+   "why": "prominent: 30B MGSM pair",
+   "estimate": 0.002685185185,
+   "flip_share": 0.436,
+   "label": "gray",
+   "task": null
+  },
+  {
+   "dataset": "ours",
+   "pair": "qwen3-8b-bf16->qwen3-8b-bf16-fix",
+   "quantity": "d_pop",
+   "why": "placebo (arithmetic)",
+   "estimate": null,
+   "flip_share": null,
+   "label": null,
+   "task": "arithmetic"
+  },
+  {
+   "dataset": "ours",
+   "pair": "llama31-8b-bf16->llama31-8b-bf16-fix",
+   "quantity": "d_pop",
+   "why": "placebo (arithmetic)",
+   "estimate": null,
+   "flip_share": null,
+   "label": null,
+   "task": "arithmetic"
+  }
+ ],
+ "cells": [
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-bf16",
+   "language": "en",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-bf16",
+   "language": "es",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-bf16",
+   "language": "hi",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-bf16",
+   "language": "sw",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-bf16",
+   "language": "zh",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-q4",
+   "language": "es",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-q4",
+   "language": "sw",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-q8",
+   "language": "en",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-q8",
+   "language": "es",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-q8",
+   "language": "hi",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-q8",
+   "language": "sw",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-q8",
+   "language": "zh",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-qat",
+   "language": "es",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-qat",
+   "language": "hi",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-qat",
+   "language": "zh",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-bf16",
+   "language": "en",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-bf16",
+   "language": "es",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-bf16",
+   "language": "hi",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-bf16",
+   "language": "sw",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-bf16",
+   "language": "zh",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-q4",
+   "language": "en",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-q4",
+   "language": "es",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-q4",
+   "language": "hi",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-q4",
+   "language": "sw",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-q4",
+   "language": "zh",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-q8",
+   "language": "en",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-q8",
+   "language": "es",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-q8",
+   "language": "hi",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-q8",
+   "language": "sw",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-q8",
+   "language": "zh",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-30b-a3b-q4",
+   "language": "es",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "es",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-4b-bf16",
+   "language": "en",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-4b-bf16",
+   "language": "es",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-4b-bf16",
+   "language": "hi",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-4b-bf16",
+   "language": "sw",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-4b-bf16",
+   "language": "zh",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-bf16",
+   "language": "en",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-bf16",
+   "language": "es",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-bf16",
+   "language": "hi",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-bf16",
+   "language": "sw",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-bf16",
+   "language": "zh",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-q4",
+   "language": "hi",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-q4",
+   "language": "sw",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-q4",
+   "language": "zh",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-q8",
+   "language": "en",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-q8",
+   "language": "es",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-q8",
+   "language": "hi",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-q8",
+   "language": "sw",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-q8",
+   "language": "zh",
+   "task": "belebele",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-bf16",
+   "language": "en",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-bf16",
+   "language": "es",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-bf16",
+   "language": "hi",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-bf16",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-bf16",
+   "language": "zh",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-q4",
+   "language": "en",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-q4",
+   "language": "es",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-q4",
+   "language": "hi",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-q4",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-q4",
+   "language": "zh",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-q8",
+   "language": "en",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-q8",
+   "language": "es",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-q8",
+   "language": "hi",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-q8",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-q8",
+   "language": "zh",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-qat",
+   "language": "en",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-qat",
+   "language": "hi",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-qat",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-bf16",
+   "language": "en",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-bf16",
+   "language": "es",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-bf16",
+   "language": "hi",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-bf16",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-bf16",
+   "language": "zh",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-q4",
+   "language": "en",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-q4",
+   "language": "es",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-q4",
+   "language": "hi",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-q4",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-q4",
+   "language": "zh",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-q8",
+   "language": "en",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-q8",
+   "language": "es",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-q8",
+   "language": "hi",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-q8",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-q8",
+   "language": "zh",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama32-3b-bf16",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-30b-a3b-q4",
+   "language": "en",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-30b-a3b-q4",
+   "language": "es",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-30b-a3b-q4",
+   "language": "hi",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-30b-a3b-q4",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-30b-a3b-q4",
+   "language": "zh",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "en",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "es",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "hi",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "zh",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-4b-bf16",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-4b-bf16",
+   "language": "zh",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-bf16",
+   "language": "en",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-bf16",
+   "language": "es",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-bf16",
+   "language": "hi",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-bf16",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-bf16",
+   "language": "zh",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-q4",
+   "language": "en",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-q4",
+   "language": "es",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-q4",
+   "language": "hi",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-q4",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-q4",
+   "language": "zh",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-q8",
+   "language": "en",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-q8",
+   "language": "es",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-q8",
+   "language": "hi",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-q8",
+   "language": "sw",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-q8",
+   "language": "zh",
+   "task": "global_mmlu",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-bf16",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-bf16",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-bf16",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-bf16",
+   "language": "zh",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-q4",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-q4",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-q4",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-q4",
+   "language": "zh",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-q8",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-q8",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-q8",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-q8",
+   "language": "zh",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-qat",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-qat",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-qat",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-qat",
+   "language": "zh",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-bf16",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-bf16",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-bf16",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-bf16",
+   "language": "zh",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-q4",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-q4",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-q4",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-q8",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-q8",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-q8",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-q8",
+   "language": "zh",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-30b-a3b-q4",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-30b-a3b-q4",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-30b-a3b-q4",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-30b-a3b-q4",
+   "language": "zh",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "zh",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-4b-bf16",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-4b-bf16",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-4b-bf16",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-4b-bf16",
+   "language": "zh",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-bf16",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-bf16",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-bf16",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-bf16",
+   "language": "zh",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-q4",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-q4",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-q4",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-q4",
+   "language": "zh",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-q8",
+   "language": "en",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-q8",
+   "language": "es",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-q8",
+   "language": "sw",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-q8",
+   "language": "zh",
+   "task": "mgsm",
+   "n_items": 150,
+   "calls": 3600
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-bf16",
+   "language": "en",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-bf16",
+   "language": "en",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-bf16",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-bf16",
+   "language": "es",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-bf16",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-bf16",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-bf16",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-bf16",
+   "language": "sw",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-bf16",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-bf16",
+   "language": "zh",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-k2",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-k2",
+   "language": "es",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-k2",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-k2",
+   "language": "sw",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q4",
+   "language": "en",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q4",
+   "language": "en",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q4",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q4",
+   "language": "es",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q4",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q4",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q4",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q4",
+   "language": "sw",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q4",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q4",
+   "language": "zh",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q8",
+   "language": "en",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q8",
+   "language": "en",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q8",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q8",
+   "language": "es",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q8",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q8",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q8",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q8",
+   "language": "sw",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q8",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q8",
+   "language": "zh",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-qat",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-qat",
+   "language": "sw",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-qat",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-qat",
+   "language": "zh",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-4b-bf16",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-4b-bf16",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16",
+   "language": "en",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16",
+   "language": "en",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16",
+   "language": "es",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16",
+   "language": "sw",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16",
+   "language": "zh",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16-fix",
+   "language": "en",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16-fix",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16-fix",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16-fix",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16-fix",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-k2",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-k2",
+   "language": "es",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-k2",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-k2",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-k2",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-k2",
+   "language": "zh",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q4",
+   "language": "en",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q4",
+   "language": "en",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q4",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q4",
+   "language": "es",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q4",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q4",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q4",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q4",
+   "language": "sw",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q4",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q4",
+   "language": "zh",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q8",
+   "language": "en",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q8",
+   "language": "en",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q8",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q8",
+   "language": "es",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q8",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q8",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q8",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q8",
+   "language": "sw",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q8",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q8",
+   "language": "zh",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "en",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "en",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "es",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16",
+   "language": "en",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16",
+   "language": "en",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16",
+   "language": "es",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16",
+   "language": "sw",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16",
+   "language": "zh",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16-fix",
+   "language": "en",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16-fix",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16-fix",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16-fix",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16-fix",
+   "language": "sw",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16-fix",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16-fix",
+   "language": "zh",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-k2",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-k2",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q4",
+   "language": "en",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q4",
+   "language": "en",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q4",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q4",
+   "language": "es",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q4",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q4",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q4",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q4",
+   "language": "sw",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q4",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q4",
+   "language": "zh",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q8",
+   "language": "en",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q8",
+   "language": "en",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q8",
+   "language": "es",
+   "task": "arithmetic",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q8",
+   "language": "es",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q8",
+   "language": "hi",
+   "task": "arithmetic",
+   "n_items": 67,
+   "calls": 1608
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q8",
+   "language": "hi",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q8",
+   "language": "sw",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q8",
+   "language": "sw",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q8",
+   "language": "zh",
+   "task": "arithmetic",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q8",
+   "language": "zh",
+   "task": "lookup",
+   "n_items": 200,
+   "calls": 4800
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-bf16",
+   "language": "en",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-bf16",
+   "language": "es",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-bf16",
+   "language": "hi",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-bf16",
+   "language": "zh",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-k2",
+   "language": "es",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-q4",
+   "language": "es",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-q8",
+   "language": "hi",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-qat",
+   "language": "hi",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-4b-bf16",
+   "language": "en",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-4b-bf16",
+   "language": "zh",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-bf16",
+   "language": "en",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-bf16",
+   "language": "es",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-bf16",
+   "language": "hi",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-bf16",
+   "language": "zh",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-k2",
+   "language": "es",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-k2",
+   "language": "hi",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-q4",
+   "language": "en",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-q4",
+   "language": "es",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-q4",
+   "language": "hi",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-q4",
+   "language": "zh",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-q8",
+   "language": "en",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-q8",
+   "language": "es",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-q8",
+   "language": "hi",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-q8",
+   "language": "zh",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama32-3b-bf16",
+   "language": "en",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama32-3b-bf16",
+   "language": "es",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama32-3b-bf16",
+   "language": "hi",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama32-3b-bf16",
+   "language": "zh",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-30b-a3b-q4",
+   "language": "en",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-30b-a3b-q4",
+   "language": "zh",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "en",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "hi",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-30b-a3b-q8",
+   "language": "zh",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-bf16",
+   "language": "en",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-bf16",
+   "language": "es",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-bf16",
+   "language": "hi",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-bf16",
+   "language": "zh",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-k2",
+   "language": "es",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-q4",
+   "language": "es",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-q4",
+   "language": "hi",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-q8",
+   "language": "en",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-q8",
+   "language": "es",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-q8",
+   "language": "hi",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-q8",
+   "language": "zh",
+   "task": "xquad",
+   "n_items": 100,
+   "calls": 2400
+  }
+ ],
+ "n_labels": 207,
+ "n_cells": 332,
+ "calls": 1183320,
+ "calls_by_dataset_config": [
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-bf16",
+   "calls": 18000
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-q4",
+   "calls": 7200
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-q8",
+   "calls": 18000
+  },
+  {
+   "dataset": "belebele",
+   "config": "gemma3-12b-qat",
+   "calls": 10800
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-bf16",
+   "calls": 18000
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-q4",
+   "calls": 18000
+  },
+  {
+   "dataset": "belebele",
+   "config": "llama31-8b-q8",
+   "calls": 18000
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-30b-a3b-q4",
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-30b-a3b-q8",
+   "calls": 3600
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-4b-bf16",
+   "calls": 18000
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-bf16",
+   "calls": 18000
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-q4",
+   "calls": 10800
+  },
+  {
+   "dataset": "belebele",
+   "config": "qwen3-8b-q8",
+   "calls": 18000
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-bf16",
+   "calls": 18000
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-q4",
+   "calls": 18000
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-q8",
+   "calls": 18000
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "gemma3-12b-qat",
+   "calls": 10800
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-bf16",
+   "calls": 18000
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-q4",
+   "calls": 18000
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama31-8b-q8",
+   "calls": 18000
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "llama32-3b-bf16",
+   "calls": 3600
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-30b-a3b-q4",
+   "calls": 18000
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-30b-a3b-q8",
+   "calls": 18000
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-4b-bf16",
+   "calls": 7200
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-bf16",
+   "calls": 18000
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-q4",
+   "calls": 18000
+  },
+  {
+   "dataset": "global_mmlu",
+   "config": "qwen3-8b-q8",
+   "calls": 18000
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-bf16",
+   "calls": 14400
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-q4",
+   "calls": 14400
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-q8",
+   "calls": 14400
+  },
+  {
+   "dataset": "mgsm",
+   "config": "gemma3-12b-qat",
+   "calls": 14400
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-bf16",
+   "calls": 14400
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-q4",
+   "calls": 10800
+  },
+  {
+   "dataset": "mgsm",
+   "config": "llama31-8b-q8",
+   "calls": 14400
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-30b-a3b-q4",
+   "calls": 14400
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-30b-a3b-q8",
+   "calls": 14400
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-4b-bf16",
+   "calls": 14400
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-bf16",
+   "calls": 14400
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-q4",
+   "calls": 14400
+  },
+  {
+   "dataset": "mgsm",
+   "config": "qwen3-8b-q8",
+   "calls": 14400
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-bf16",
+   "calls": 40008
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-k2",
+   "calls": 16800
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q4",
+   "calls": 40008
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-q8",
+   "calls": 40008
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-12b-qat",
+   "calls": 14400
+  },
+  {
+   "dataset": "ours",
+   "config": "gemma3-4b-bf16",
+   "calls": 6408
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16",
+   "calls": 40008
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-bf16-fix",
+   "calls": 16008
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-k2",
+   "calls": 23208
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q4",
+   "calls": 40008
+  },
+  {
+   "dataset": "ours",
+   "config": "llama31-8b-q8",
+   "calls": 40008
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-30b-a3b-q8",
+   "calls": 25608
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16",
+   "calls": 40008
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-bf16-fix",
+   "calls": 25608
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-k2",
+   "calls": 6408
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q4",
+   "calls": 40008
+  },
+  {
+   "dataset": "ours",
+   "config": "qwen3-8b-q8",
+   "calls": 40008
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-bf16",
+   "calls": 9600
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-k2",
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-q4",
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-q8",
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-12b-qat",
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "gemma3-4b-bf16",
+   "calls": 4800
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-bf16",
+   "calls": 9600
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-k2",
+   "calls": 4800
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-q4",
+   "calls": 9600
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama31-8b-q8",
+   "calls": 9600
+  },
+  {
+   "dataset": "xquad",
+   "config": "llama32-3b-bf16",
+   "calls": 9600
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-30b-a3b-q4",
+   "calls": 4800
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-30b-a3b-q8",
+   "calls": 7200
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-bf16",
+   "calls": 9600
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-k2",
+   "calls": 2400
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-q4",
+   "calls": 4800
+  },
+  {
+   "dataset": "xquad",
+   "config": "qwen3-8b-q8",
+   "calls": 9600
+  }
+ ]
+}

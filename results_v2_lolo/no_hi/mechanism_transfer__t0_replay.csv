@@ -1,0 +1,6 @@
+source_mech,model_size,model_swap,quantization,retriever
+model_size,,1.0,1.0,1.0
+model_swap,1.0,1.0,1.0,1.0
+prompt,,1.0,,1.0
+quantization,1.0,0.8388888888888889,1.0,0.8611111111111112
+retriever,1.0,1.0,1.0,

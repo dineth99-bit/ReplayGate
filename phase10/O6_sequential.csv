@@ -1,0 +1,10 @@
+estimate,dataset,any_false_block,n_sequences,aa_steps,unchanged_steps_per_sequence,ci_low,ci_high
+"main sequences (30% unchanged steps, mixed with real releases)",ours,0.00375,800,4721.0,5.90125,,
+"main sequences (30% unchanged steps, mixed with real releases)",belebele,0.01,800,4857.0,6.07125,,
+"main sequences (30% unchanged steps, mixed with real releases)",mgsm,0.0037546933667083,799,4814.0,6.025031289111389,,
+"main sequences (30% unchanged steps, mixed with real releases)",global_mmlu,0.0025,800,4730.0,5.9125,,
+"main sequences (30% unchanged steps, mixed with real releases)",xquad,0.00875,800,4772.0,5.965,,
+"main sequences, pooled",all,0.005751437859464866,3999,23894.0,5.974993748437109,0.003835586641079317,0.00861596777466374
+"R3: 20 unchanged releases in a row, schedule basel",all,0.0177,4000,,20.0,0.0141,0.0223
+"R3: 20 unchanged releases in a row, schedule fixed20",all,0.0168,4000,,20.0,0.0132,0.0212
+"R3: 20 unchanged releases in a row, schedule kk1",all,0.0168,4000,,20.0,0.0132,0.0212

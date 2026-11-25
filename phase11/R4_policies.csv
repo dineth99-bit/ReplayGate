@@ -1,0 +1,31 @@
+model,analysis,policy,ships,shipped_regressions,any_shipped_regression,blocked_non_regressions,calls
+qwen3,"all proposals, clustered tests",G2,4.99,0.0,0.0,0.01,978.53
+qwen3,"all proposals, clustered tests",G3,5.0,0.0,0.0,0.0,20000.0
+qwen3,"all proposals, clustered tests",G3L-corr,4.99,0.0,0.0,0.01,20000.0
+qwen3,"all proposals, clustered tests",G4,4.985,0.0,0.0,0.015,20976.84
+qwen3,"all proposals, clustered tests",lang+rec,4.98,0.0,0.0,0.02,20975.36
+qwen3,adopted only (secondary),G2,4.0,0.0,0.0,0.0,694.37
+qwen3,adopted only (secondary),G3,4.0,0.0,0.0,0.0,16000.0
+qwen3,adopted only (secondary),G3L-corr,3.89,0.0,0.0,0.11,16000.0
+qwen3,adopted only (secondary),G4,3.955,0.0,0.0,0.045,16684.77
+qwen3,adopted only (secondary),lang+rec,3.925,0.0,0.0,0.075,16673.44
+qwen3,all proposals (primary),G2,4.99,0.0,0.0,0.01,978.53
+qwen3,all proposals (primary),G3,4.87,0.0,0.0,0.13,20000.0
+qwen3,all proposals (primary),G3L-corr,4.945,0.0,0.0,0.055,20000.0
+qwen3,all proposals (primary),G4,4.89,0.005,0.005,0.11,20949.25
+qwen3,all proposals (primary),lang+rec,4.935,0.0,0.0,0.065,20961.17
+llama31,"all proposals, clustered tests",G2,4.635,2.655,1.0,0.0,1584.78
+llama31,"all proposals, clustered tests",G3,5.0,3.0,1.0,0.0,20000.0
+llama31,"all proposals, clustered tests",G3L-corr,4.975,2.99,1.0,0.005,20000.0
+llama31,"all proposals, clustered tests",G4,4.89,2.895,1.0,0.0,21582.92
+llama31,"all proposals, clustered tests",lang+rec,4.86,2.875,1.0,0.01,21576.0
+llama31,adopted only (secondary),G2,2.995,1.0,1.0,0.0,709.66
+llama31,adopted only (secondary),G3,2.955,1.0,1.0,0.0,12000.0
+llama31,adopted only (secondary),G3L-corr,2.935,1.0,1.0,0.01,12000.0
+llama31,adopted only (secondary),G4,2.92,1.0,1.0,0.025,12683.57
+llama31,adopted only (secondary),lang+rec,2.91,1.0,1.0,0.04,12678.16
+llama31,all proposals (primary),G2,4.635,2.655,1.0,0.0,1584.78
+llama31,all proposals (primary),G3,4.745,2.81,1.0,0.0,20000.0
+llama31,all proposals (primary),G3L-corr,4.815,2.925,1.0,0.03,20000.0
+llama31,all proposals (primary),G4,4.75,2.805,1.0,0.025,21516.87
+llama31,all proposals (primary),lang+rec,4.78,2.85,1.0,0.03,21527.84

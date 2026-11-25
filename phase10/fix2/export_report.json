@@ -1,0 +1,16 @@
+{
+ "lenient": {
+  "missing_runs": 0,
+  "think_nonempty": 0,
+  "runs_t": 12,
+  "configs": 20,
+  "old_configs_identical": true
+ },
+ "strict": {
+  "missing_runs": 0,
+  "think_nonempty": 0,
+  "runs_t": 12,
+  "configs": 20,
+  "old_configs_identical": true
+ }
+}

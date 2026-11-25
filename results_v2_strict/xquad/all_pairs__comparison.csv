@@ -1,0 +1,1121 @@
+variant,subset,mode,metric,language,gate,policy,rate,ci_low,ci_high,ci,n_pairs,n_configs
+baseline_only,all,t,power,-,G0_raw_stale,amplified,0.93,0.8533125,0.9908333333333332,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G0_raw_stale,cross_rendered,0.3083333333333333,0.1099791666666666,0.5250416666666665,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G0_raw_stale,random,0.8775000000000001,0.7383124999999999,0.9750208333333332,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G0_raw_stale,replay,0.0,0.0,0.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G0_raw_stale,replay_fixed,1.0,1.0,1.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G1_stale_mcnemar,amplified,0.5749999999999998,0.3624791666666666,0.7766875,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G1_stale_mcnemar,cross_rendered,0.09,0.0,0.2566666666666666,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G1_stale_mcnemar,random,0.4975,0.2883124999999999,0.6950624999999998,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G1_stale_mcnemar,replay,0.0,0.0,0.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G1_stale_mcnemar,replay_fixed,1.0,1.0,1.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G2_fresh_replay,amplified,0.5075000000000001,0.2866458333333333,0.7325416666666664,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G2_fresh_replay,cross_rendered,0.3008333333333333,0.0991666666666666,0.5175208333333332,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G2_fresh_replay,random,0.4883333333333333,0.2666458333333333,0.6991875,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G2_fresh_replay,replay,0.0008333333333333,0.0,0.0025,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G2_fresh_replay,replay_fixed,0.7399999999999999,0.5174791666666666,0.9291666666666668,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G3L_per_language,-,0.9575,0.8833125,1.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G3_representative,-,0.9,0.7466666666666667,1.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G4_stratified,-,0.9208333333333334,0.7758333333333334,1.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G4_stratified_anytime,-,0.82,0.6366666666666667,0.9616875,cluster bootstrap over pairs,12,
+baseline_only,all,t,power,-,G4_stratified_fixed_alpha,-,0.9416666666666668,0.8291666666666666,1.0,cluster bootstrap over pairs,12,
+baseline_only,all,t0,power,-,G0_raw_stale,amplified,0.9081818181818182,0.7290909090909092,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G0_raw_stale,cross_rendered,0.3990909090909091,0.14,0.6763863636363634,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G0_raw_stale,random,0.9563636363636364,0.8999772727272728,0.9945454545454544,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G0_raw_stale,replay,0.0,0.0,0.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G0_raw_stale,replay_fixed,1.0,1.0,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G1_stale_mcnemar,amplified,0.3009090909090909,0.0563636363636363,0.5736363636363637,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G1_stale_mcnemar,cross_rendered,0.1818181818181818,0.0,0.4545454545454545,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G1_stale_mcnemar,random,0.5090909090909091,0.3063181818181818,0.7254545454545455,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G1_stale_mcnemar,replay,0.0,0.0,0.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G1_stale_mcnemar,replay_fixed,1.0,1.0,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G2_fresh_replay,amplified,0.3009090909090909,0.0563636363636363,0.5736363636363637,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G2_fresh_replay,cross_rendered,0.1818181818181818,0.0,0.4545454545454545,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G2_fresh_replay,random,0.5090909090909091,0.3063181818181818,0.7254545454545455,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G2_fresh_replay,replay,0.0,0.0,0.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G2_fresh_replay,replay_fixed,1.0,1.0,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G3L_per_language,-,1.0,1.0,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G3_representative,-,0.9845454545454544,0.9609090909090908,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G4_stratified,-,1.0,1.0,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G4_stratified_anytime,-,0.92,0.8481590909090909,0.979090909090909,cluster bootstrap over pairs,11,
+baseline_only,all,t0,power,-,G4_stratified_fixed_alpha,-,1.0,1.0,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t,disagreement_population,-,G0_raw_stale,amplified,0.149,0.0389999999999999,0.2790124999999999,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G0_raw_stale,cross_rendered,0.4204999999999999,0.2349874999999999,0.6094999999999999,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G0_raw_stale,random,0.127,0.032,0.2465124999999999,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G0_raw_stale,replay,0.6,0.4,0.8,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G0_raw_stale,replay_fixed,0.4,0.2,0.6,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G1_stale_mcnemar,amplified,0.2935,0.1374875,0.4645374999999997,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G1_stale_mcnemar,cross_rendered,0.546,0.346,0.746,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G1_stale_mcnemar,random,0.318,0.1709625,0.4860124999999999,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G1_stale_mcnemar,replay,0.6,0.4,0.8,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G1_stale_mcnemar,replay_fixed,0.3969999999999999,0.199925,0.6,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G2_fresh_replay,amplified,0.3199999999999999,0.167975,0.4840249999999998,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G2_fresh_replay,cross_rendered,0.4359999999999999,0.2514875,0.635,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G2_fresh_replay,random,0.3145,0.1624875,0.4875124999999999,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G2_fresh_replay,replay,0.6,0.3995,0.7995125,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G2_fresh_replay,replay_fixed,0.394,0.2189875,0.5730124999999999,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G3L_per_language,-,0.1915,0.0659875,0.3425124999999999,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G3_representative,-,0.06,0.0,0.1629999999999999,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G4_stratified,-,0.208,0.0675,0.3595,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G4_stratified_anytime,-,0.1655,0.0544874999999999,0.3050124999999999,cluster bootstrap over pairs,20,
+baseline_only,all,t,disagreement_population,-,G4_stratified_fixed_alpha,-,0.2175,0.0794875,0.3645,cluster bootstrap over pairs,20,
+baseline_only,all,t0,disagreement_population,-,G0_raw_stale,amplified,0.0961904761904761,0.0014285714285714,0.2376190476190476,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G0_raw_stale,cross_rendered,0.3147619047619048,0.1461785714285714,0.5095238095238095,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G0_raw_stale,random,0.0423809523809523,0.0076190476190476,0.0876190476190476,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G0_raw_stale,replay,0.5238095238095238,0.3333333333333333,0.715476190476184,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G0_raw_stale,replay_fixed,0.4742857142857143,0.278952380952381,0.6666666666666666,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G1_stale_mcnemar,amplified,0.3661904761904762,0.1904761904761904,0.5895238095238095,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G1_stale_mcnemar,cross_rendered,0.4285714285714285,0.238095238095238,0.6666666666666666,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G1_stale_mcnemar,random,0.2571428571428572,0.1138095238095238,0.4247738095238095,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G1_stale_mcnemar,replay,0.5238095238095238,0.3333333333333333,0.715476190476184,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G1_stale_mcnemar,replay_fixed,0.3809523809523809,0.1904761904761904,0.5714285714285714,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G2_fresh_replay,amplified,0.3661904761904762,0.1904761904761904,0.5895238095238095,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G2_fresh_replay,cross_rendered,0.4285714285714285,0.238095238095238,0.6666666666666666,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G2_fresh_replay,random,0.2571428571428572,0.1138095238095238,0.4247738095238095,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G2_fresh_replay,replay,0.5238095238095238,0.3333333333333333,0.715476190476184,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G2_fresh_replay,replay_fixed,0.3809523809523809,0.1904761904761904,0.5714285714285714,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G3L_per_language,-,0.1557142857142857,0.0423690476190476,0.2942857142857143,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G3_representative,-,0.0095238095238095,0.0009523809523809,0.0233333333333333,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G4_stratified,-,0.3566666666666667,0.1761904761904762,0.5504999999999999,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G4_stratified_anytime,-,0.1052380952380952,0.0290357142857142,0.2109523809523809,cluster bootstrap over pairs,21,
+baseline_only,all,t0,disagreement_population,-,G4_stratified_fixed_alpha,-,0.3761904761904762,0.1880833333333333,0.567642857142857,cluster bootstrap over pairs,21,
+baseline_only,all,t,disagreement_any_language,-,G0_raw_stale,amplified,0.1052631578947368,0.0273552631578947,0.2121578947368418,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G0_raw_stale,cross_rendered,0.5889473684210526,0.3957236842105263,0.771578947368421,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G0_raw_stale,random,0.18,0.0584210526315789,0.3242631578947366,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G0_raw_stale,replay,0.7894736842105263,0.5789473684210527,0.9473684210526316,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G0_raw_stale,replay_fixed,0.2105263157894736,0.0526315789473684,0.4210526315789473,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G1_stale_mcnemar,amplified,0.3857894736842105,0.2088684210526316,0.5637236842105261,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G1_stale_mcnemar,cross_rendered,0.7326315789473684,0.5263157894736842,0.8947368421052632,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G1_stale_mcnemar,random,0.4578947368421052,0.2852236842105263,0.6342236842105262,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G1_stale_mcnemar,replay,0.7894736842105263,0.5789473684210527,0.9473684210526316,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G1_stale_mcnemar,replay_fixed,0.2073684210526315,0.0526315789473684,0.411578947368421,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G2_fresh_replay,amplified,0.4442105263157895,0.2610263157894737,0.6231710526315789,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G2_fresh_replay,cross_rendered,0.5821052631578948,0.3863157894736842,0.7710657894736842,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G2_fresh_replay,random,0.4731578947368421,0.2931447368421052,0.6505657894736839,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G2_fresh_replay,replay,0.7894736842105263,0.5805131578947368,0.9473684210526316,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G2_fresh_replay,replay_fixed,0.2978947368421052,0.1320921052631578,0.4884736842105261,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G3L_per_language,-,0.0605263157894736,0.0147368421052631,0.1210657894736841,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G3_representative,-,0.2210526315789474,0.0626315789473684,0.4094736842105263,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G4_stratified,-,0.1284210526315789,0.0278947368421052,0.2552763157894736,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G4_stratified_anytime,-,0.2121052631578947,0.0810526315789473,0.3642236842105263,cluster bootstrap over pairs,19,
+baseline_only,all,t,disagreement_any_language,-,G4_stratified_fixed_alpha,-,0.1194736842105263,0.0310526315789473,0.2305394736842105,cluster bootstrap over pairs,19,
+baseline_only,all,t0,disagreement_any_language,-,G0_raw_stale,amplified,0.2222222222222222,0.0566666666666666,0.4405555555555555,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G0_raw_stale,cross_rendered,0.5894444444444444,0.3777638888888889,0.7978055555555553,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G0_raw_stale,random,0.2261111111111111,0.0705555555555555,0.4100138888888888,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G0_raw_stale,replay,0.8333333333333334,0.6666666666666666,0.9444444444444444,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G0_raw_stale,replay_fixed,0.1666666666666666,0.0555555555555555,0.3333333333333333,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G1_stale_mcnemar,amplified,0.6494444444444444,0.4444444444444444,0.8372222222222222,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G1_stale_mcnemar,cross_rendered,0.7222222222222222,0.5,0.8888888888888888,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G1_stale_mcnemar,random,0.5222222222222223,0.3282777777777778,0.7106111111111109,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G1_stale_mcnemar,replay,0.8333333333333334,0.6666666666666666,0.9444444444444444,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G1_stale_mcnemar,replay_fixed,0.1111111111111111,0.0,0.2777777777777778,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G2_fresh_replay,amplified,0.6494444444444444,0.4444444444444444,0.8372222222222222,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G2_fresh_replay,cross_rendered,0.7222222222222222,0.5,0.8888888888888888,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G2_fresh_replay,random,0.5222222222222223,0.3282777777777778,0.7106111111111109,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G2_fresh_replay,replay,0.8333333333333334,0.6666666666666666,0.9444444444444444,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G2_fresh_replay,replay_fixed,0.1111111111111111,0.0,0.2777777777777778,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G3L_per_language,-,0.0561111111111111,0.0033333333333333,0.1288888888888889,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G3_representative,-,0.2333333333333333,0.0627638888888888,0.4466666666666666,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G4_stratified,-,0.1061111111111111,0.0,0.251111111111111,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G4_stratified_anytime,-,0.1977777777777777,0.0627777777777777,0.353361111111111,cluster bootstrap over pairs,18,
+baseline_only,all,t0,disagreement_any_language,-,G4_stratified_fixed_alpha,-,0.1122222222222222,0.0011111111111111,0.2755555555555555,cluster bootstrap over pairs,18,
+baseline_only,all,t,language_blind_miss,en,G0_raw_stale,amplified,0.07,0.0091666666666666,0.1466874999999999,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G0_raw_stale,cross_rendered,0.6916666666666665,0.4749583333333332,0.8900208333333333,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G0_raw_stale,random,0.1225,0.0249791666666666,0.2616874999999998,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G0_raw_stale,replay,1.0,1.0,1.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G0_raw_stale,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G1_stale_mcnemar,amplified,0.425,0.2233124999999999,0.6375208333333332,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G1_stale_mcnemar,cross_rendered,0.91,0.7433333333333333,1.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G1_stale_mcnemar,random,0.5025000000000001,0.3049374999999999,0.7116874999999998,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G1_stale_mcnemar,replay,1.0,1.0,1.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G2_fresh_replay,amplified,0.4925,0.2674583333333333,0.7133541666666666,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G2_fresh_replay,cross_rendered,0.6991666666666667,0.4824791666666666,0.9008333333333332,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G2_fresh_replay,random,0.5116666666666667,0.3008125,0.7333541666666666,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G2_fresh_replay,replay,0.9991666666666666,0.9975,1.0,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G2_fresh_replay,replay_fixed,0.26,0.0708333333333333,0.4825208333333332,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G3L_per_language,-,0.0425,0.0,0.1166874999999999,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G3_representative,-,0.0999999999999999,0.0,0.2533333333333333,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G4_stratified,-,0.0791666666666666,0.0,0.2241666666666666,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G4_stratified_anytime,-,0.18,0.0383125,0.3633333333333333,cluster bootstrap over pairs,12,
+baseline_only,all,t,language_blind_miss,en,G4_stratified_fixed_alpha,-,0.0583333333333333,0.0,0.1708333333333333,cluster bootstrap over pairs,12,
+baseline_only,all,t0,language_blind_miss,en,G0_raw_stale,amplified,0.0918181818181818,0.0,0.2709090909090909,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G0_raw_stale,cross_rendered,0.600909090909091,0.3236136363636364,0.8600000000000001,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G0_raw_stale,random,0.0436363636363636,0.0054545454545454,0.1000227272727271,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G0_raw_stale,replay,1.0,1.0,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G0_raw_stale,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G1_stale_mcnemar,amplified,0.6990909090909091,0.4263636363636363,0.9436363636363636,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G1_stale_mcnemar,cross_rendered,0.8181818181818182,0.5454545454545454,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G1_stale_mcnemar,random,0.4909090909090908,0.2745454545454546,0.693681818181818,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G1_stale_mcnemar,replay,1.0,1.0,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G2_fresh_replay,amplified,0.6990909090909091,0.4263636363636363,0.9436363636363636,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G2_fresh_replay,cross_rendered,0.8181818181818182,0.5454545454545454,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G2_fresh_replay,random,0.4909090909090908,0.2745454545454546,0.693681818181818,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G2_fresh_replay,replay,1.0,1.0,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G2_fresh_replay,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G3L_per_language,-,0.0,0.0,0.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G3_representative,-,0.0154545454545454,0.0,0.039090909090909,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G4_stratified,-,0.0,0.0,0.0,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G4_stratified_anytime,-,0.0799999999999999,0.0209090909090909,0.1518409090909089,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,en,G4_stratified_fixed_alpha,-,0.0,0.0,0.0,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,es,G0_raw_stale,amplified,0.04625,0.0,0.12375,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G0_raw_stale,cross_rendered,0.78875,0.5399687499999999,0.96125,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G0_raw_stale,random,0.1325,0.01875,0.31875,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G0_raw_stale,replay,1.0,1.0,1.0,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G0_raw_stale,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G1_stale_mcnemar,amplified,0.42375,0.21246875,0.665,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G1_stale_mcnemar,cross_rendered,0.875,0.625,1.0,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G1_stale_mcnemar,random,0.48,0.2575,0.7150312499999999,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G1_stale_mcnemar,replay,1.0,1.0,1.0,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G2_fresh_replay,amplified,0.525,0.2925,0.74125,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G2_fresh_replay,cross_rendered,0.745,0.49621875,0.94375,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G2_fresh_replay,random,0.49,0.24621875,0.7487812499999998,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G2_fresh_replay,replay,1.0,1.0,1.0,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G2_fresh_replay,replay_fixed,0.0875,0.0025,0.1875624999999996,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G3L_per_language,-,0.0075,0.0,0.0225,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G3_representative,-,0.16625,0.0,0.41625,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G4_stratified,-,0.00375,0.0,0.01125,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G4_stratified_anytime,-,0.11375,0.0125,0.28125,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,es,G4_stratified_fixed_alpha,-,0.0,0.0,0.0,cluster bootstrap over pairs,8,
+baseline_only,all,t0,language_blind_miss,es,G0_raw_stale,amplified,0.0028571428571428,0.0,0.0085714285714285,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G0_raw_stale,cross_rendered,0.7142857142857143,0.4285714285714285,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G0_raw_stale,random,0.1457142857142857,0.0028571428571428,0.3372142857142853,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G0_raw_stale,replay,1.0,1.0,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G0_raw_stale,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G1_stale_mcnemar,amplified,0.7142857142857143,0.4285714285714285,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G1_stale_mcnemar,cross_rendered,0.7142857142857143,0.4285714285714285,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G1_stale_mcnemar,random,0.4842857142857142,0.2114285714285714,0.7857142857142857,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G1_stale_mcnemar,replay,1.0,1.0,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G2_fresh_replay,amplified,0.7142857142857143,0.4285714285714285,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G2_fresh_replay,cross_rendered,0.7142857142857143,0.4285714285714285,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G2_fresh_replay,random,0.4842857142857142,0.2114285714285714,0.7857142857142857,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G2_fresh_replay,replay,1.0,1.0,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G2_fresh_replay,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G3L_per_language,-,0.0,0.0,0.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G3_representative,-,0.1485714285714285,0.0014285714285714,0.4328571428571429,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G4_stratified,-,0.0,0.0,0.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G4_stratified_anytime,-,0.09,0.0057142857142857,0.2071428571428571,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,es,G4_stratified_fixed_alpha,-,0.0,0.0,0.0,cluster bootstrap over pairs,7,
+baseline_only,all,t,language_blind_miss,zh,G0_raw_stale,amplified,0.045,0.0,0.135,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G0_raw_stale,cross_rendered,0.5575,0.295,0.81,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G0_raw_stale,random,0.07875,0.01621875,0.16375,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G0_raw_stale,replay,1.0,1.0,1.0,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G0_raw_stale,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G1_stale_mcnemar,amplified,0.22875,0.06875,0.44125,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G1_stale_mcnemar,cross_rendered,0.865,0.615,1.0,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G1_stale_mcnemar,random,0.49375,0.25125,0.7362812499999999,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G1_stale_mcnemar,replay,1.0,1.0,1.0,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G2_fresh_replay,amplified,0.3525,0.1236875,0.6138124999999997,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G2_fresh_replay,cross_rendered,0.595,0.3236875,0.8525624999999997,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G2_fresh_replay,random,0.51375,0.25865625,0.76125,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G2_fresh_replay,replay,0.99875,0.99625,1.0,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G2_fresh_replay,replay_fixed,0.18,0.0025,0.4225,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G3L_per_language,-,0.0625,0.0,0.1725,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G3_representative,-,0.27375,0.04125,0.565,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G4_stratified,-,0.10625,0.0,0.31875,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G4_stratified_anytime,-,0.245,0.04625,0.4825,cluster bootstrap over pairs,8,
+baseline_only,all,t,language_blind_miss,zh,G4_stratified_fixed_alpha,-,0.08125,0.0,0.24375,cluster bootstrap over pairs,8,
+baseline_only,all,t0,language_blind_miss,zh,G0_raw_stale,amplified,0.0028571428571428,0.0,0.0085714285714285,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G0_raw_stale,cross_rendered,0.3728571428571428,0.0871428571428571,0.7185714285714286,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G0_raw_stale,random,0.1,0.0,0.2942857142857143,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G0_raw_stale,replay,1.0,1.0,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G0_raw_stale,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G1_stale_mcnemar,amplified,0.5271428571428571,0.1428571428571428,0.8671428571428569,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G1_stale_mcnemar,cross_rendered,0.7142857142857143,0.4285714285714285,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G1_stale_mcnemar,random,0.3842857142857143,0.1371428571428571,0.6386071428571428,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G1_stale_mcnemar,replay,1.0,1.0,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G2_fresh_replay,amplified,0.5271428571428571,0.1428571428571428,0.8671428571428569,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G2_fresh_replay,cross_rendered,0.7142857142857143,0.4285714285714285,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G2_fresh_replay,random,0.3842857142857143,0.1371428571428571,0.6386071428571428,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G2_fresh_replay,replay,1.0,1.0,1.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G2_fresh_replay,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G3L_per_language,-,0.0,0.0,0.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G3_representative,-,0.1614285714285714,0.0,0.4471428571428571,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G4_stratified,-,0.0,0.0,0.0,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G4_stratified_anytime,-,0.0271428571428571,0.0028571428571428,0.0699999999999999,cluster bootstrap over pairs,7,
+baseline_only,all,t0,language_blind_miss,zh,G4_stratified_fixed_alpha,-,0.0,0.0,0.0,cluster bootstrap over pairs,7,
+baseline_only,all,t,language_blind_miss,hi,G0_raw_stale,amplified,0.13,0.0109090909090909,0.2954545454545454,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G0_raw_stale,cross_rendered,0.6909090909090909,0.4562954545454545,0.8963636363636364,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G0_raw_stale,random,0.2190909090909091,0.0327272727272727,0.4282045454545453,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G0_raw_stale,replay,1.0,1.0,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G0_raw_stale,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G1_stale_mcnemar,amplified,0.46,0.2345454545454545,0.6836590909090908,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G1_stale_mcnemar,cross_rendered,0.901818181818182,0.72,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G1_stale_mcnemar,random,0.5318181818181819,0.3272499999999999,0.7391363636363635,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G1_stale_mcnemar,replay,1.0,1.0,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G2_fresh_replay,amplified,0.4972727272727272,0.2826590909090909,0.7164318181818179,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G2_fresh_replay,cross_rendered,0.71,0.4854545454545455,0.9027272727272728,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G2_fresh_replay,random,0.5318181818181819,0.3118181818181818,0.7582045454545453,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G2_fresh_replay,replay,1.0,1.0,1.0,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G2_fresh_replay,replay_fixed,0.1754545454545454,0.0036363636363636,0.3763863636363635,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G3L_per_language,-,0.0645454545454545,0.0,0.149090909090909,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G3_representative,-,0.3509090909090909,0.0909090909090909,0.6236363636363637,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G4_stratified,-,0.1363636363636363,0.0,0.3136363636363636,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G4_stratified_anytime,-,0.2754545454545454,0.0672727272727272,0.501840909090909,cluster bootstrap over pairs,11,
+baseline_only,all,t,language_blind_miss,hi,G4_stratified_fixed_alpha,-,0.1036363636363636,0.0,0.2372727272727273,cluster bootstrap over pairs,11,
+baseline_only,all,t0,language_blind_miss,hi,G0_raw_stale,amplified,0.299,0.0,0.5980000000000001,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G0_raw_stale,cross_rendered,0.649,0.355,0.9,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G0_raw_stale,random,0.363,0.102,0.6360499999999998,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G0_raw_stale,replay,1.0,1.0,1.0,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G0_raw_stale,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G1_stale_mcnemar,amplified,0.6689999999999999,0.369,0.9,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G1_stale_mcnemar,cross_rendered,0.8,0.5,1.0,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G1_stale_mcnemar,random,0.5900000000000001,0.322,0.8420999999999994,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G1_stale_mcnemar,replay,1.0,1.0,1.0,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G2_fresh_replay,amplified,0.6689999999999999,0.369,0.9,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G2_fresh_replay,cross_rendered,0.8,0.5,1.0,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G2_fresh_replay,random,0.5900000000000001,0.322,0.8420999999999994,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G2_fresh_replay,replay,1.0,1.0,1.0,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G2_fresh_replay,replay_fixed,0.0,0.0,0.0,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G3L_per_language,-,0.0979999999999999,0.0,0.2199999999999999,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G3_representative,-,0.414,0.126975,0.713,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G4_stratified,-,0.0209999999999999,0.0,0.063,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G4_stratified_anytime,-,0.301,0.0699999999999999,0.541025,cluster bootstrap over pairs,10,
+baseline_only,all,t0,language_blind_miss,hi,G4_stratified_fixed_alpha,-,0.006,0.0,0.018,cluster bootstrap over pairs,10,
+all_pairs,all,t,disagreement_any_language,-,G0_raw_stale,amplified,0.24295454545454545,0.1256842105263158,0.36151826596947423,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G0_raw_stale,cross_rendered,0.5746969696969697,0.3903474816072439,0.7706381123420459,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G0_raw_stale,random,0.27590909090909094,0.15046883423180596,0.4001845224823486,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G0_raw_stale,replay,0.75,0.6415094339622641,0.8558558558558559,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G0_raw_stale,replay_fixed,0.25,0.14414414414414414,0.3584905660377358,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G1_stale_mcnemar,amplified,0.48939393939393944,0.31248865698729583,0.6777554281345566,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G1_stale_mcnemar,cross_rendered,0.6846969696969697,0.5253229166666666,0.8438169571474256,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G1_stale_mcnemar,random,0.4753030303030304,0.31950198728139906,0.6440200787401574,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G1_stale_mcnemar,replay,0.75,0.6415094339622641,0.8558558558558559,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G1_stale_mcnemar,replay_fixed,0.24962121212121213,0.14413513513513512,0.3583026729559749,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G2_fresh_replay,amplified,0.4796212121212121,0.3125956646294882,0.662125,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G2_fresh_replay,cross_rendered,0.5677272727272727,0.39046060490311824,0.755894071146245,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G2_fresh_replay,random,0.45924242424242423,0.30146664068853346,0.6260331896551724,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G2_fresh_replay,replay,0.7481060606060606,0.640624298827129,0.854722972972973,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G2_fresh_replay,replay_fixed,0.2765151515151515,0.17920738662926602,0.400981969309463,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G3L_per_language,-,0.08272727272727275,0.03472864693446089,0.14336946902654868,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G3_representative,-,0.2668181818181818,0.14490498336358137,0.39112696309856443,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G4_stratified,-,0.1465151515151515,0.07129493500672344,0.24392942708333332,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G4_stratified_anytime,-,0.2274242424242424,0.13109388308168796,0.3337759978991597,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_any_language,-,G4_stratified_fixed_alpha,-,0.1433333333333333,0.06878900166852059,0.2405282269021739,bootstrap over configs,132,18.0
+all_pairs,all,t,disagreement_population,-,G0_raw_stale,amplified,0.1957142857142857,0.08980902646144515,0.31400129310344826,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G0_raw_stale,cross_rendered,0.3347142857142857,0.2419980533926585,0.4397626059322034,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G0_raw_stale,random,0.14907142857142855,0.06814915966386553,0.2487162902014767,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G0_raw_stale,replay,0.4785714285714286,0.4399913793103448,0.5126104287868993,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G0_raw_stale,replay_fixed,0.5214285714285715,0.4873895712131006,0.5600086206896552,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G1_stale_mcnemar,amplified,0.2826428571428572,0.1847765804597701,0.40060068751781136,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G1_stale_mcnemar,cross_rendered,0.4171428571428572,0.3357438765795396,0.49546249076127125,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G1_stale_mcnemar,random,0.2377142857142857,0.16141455304670585,0.324805,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G1_stale_mcnemar,replay,0.4785714285714286,0.4399913793103448,0.5126104287868993,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G1_stale_mcnemar,replay_fixed,0.5210714285714286,0.4872703962703963,0.5596422018348624,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G2_fresh_replay,amplified,0.28049999999999997,0.19024999999999997,0.3922772255243562,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G2_fresh_replay,cross_rendered,0.3309285714285714,0.23448180076628353,0.44194472727272727,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G2_fresh_replay,random,0.2270714285714286,0.15050805779383164,0.3164730956898888,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G2_fresh_replay,replay,0.47728571428571426,0.4408671743119266,0.5106657955865272,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G2_fresh_replay,replay_fixed,0.4139285714285714,0.30988718721391517,0.5164738470191226,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G3L_per_language,-,0.20564285714285716,0.11104473381033228,0.30713600427350424,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G3_representative,-,0.05828571428571429,0.017977685950413227,0.11718814036885244,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G4_stratified,-,0.26899999999999996,0.17299137168141596,0.36779413822980533,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G4_stratified_anytime,-,0.17357142857142854,0.08756288087754184,0.2813590709353421,bootstrap over configs,140,18.0
+all_pairs,all,t,disagreement_population,-,G4_stratified_fixed_alpha,-,0.28950000000000004,0.19610476190476192,0.388032169337479,bootstrap over configs,140,18.0
+all_pairs,all,t,language_blind_miss,en,G0_raw_stale,amplified,0.20859375,0.08964450187969926,0.346613679245283,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G0_raw_stale,cross_rendered,0.679375,0.49767717785843923,0.893514272970562,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G0_raw_stale,random,0.19515624999999998,0.08190368852459017,0.3361362994350282,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G1_stale_mcnemar,amplified,0.54015625,0.346275819265144,0.7644104878048782,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G1_stale_mcnemar,cross_rendered,0.8679687500000001,0.7067544596912522,0.9985185185185186,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G1_stale_mcnemar,random,0.47765625,0.3289208743842365,0.6556373205741628,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G1_stale_mcnemar,replay_fixed,0.000625,0.0,0.0030799999999999972,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G2_fresh_replay,amplified,0.52953125,0.3462711022840119,0.7388392857142857,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G2_fresh_replay,cross_rendered,0.6689062499999999,0.47943852080123267,0.8830069513406157,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G2_fresh_replay,random,0.45078124999999997,0.3001356209150327,0.634422149122807,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G2_fresh_replay,replay,0.99609375,0.9834470689655174,1.0,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G2_fresh_replay,replay_fixed,0.18828125,0.0631763468013468,0.3328829365079365,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G3L_per_language,-,0.05078125,0.007134097035040432,0.1236893274853801,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G3_representative,-,0.093125,0.019418269230769232,0.19643198970840478,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G4_stratified,-,0.07609375,0.016875000000000005,0.16523691860465112,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G4_stratified_anytime,-,0.16796875,0.0782294117647059,0.2847405660377358,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,en,G4_stratified_fixed_alpha,-,0.0671875,0.012205882352941178,0.1520916666666666,bootstrap over configs,64,18.0
+all_pairs,all,t,language_blind_miss,es,G0_raw_stale,amplified,0.20537037037037037,0.06871022727272727,0.3497486293859649,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G0_raw_stale,cross_rendered,0.6922222222222222,0.4806516148325359,0.9147962662337662,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G0_raw_stale,random,0.23685185185185187,0.0958352240499149,0.3910611995104039,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G1_stale_mcnemar,amplified,0.5411111111111112,0.34971416666666666,0.7588341265397535,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G1_stale_mcnemar,cross_rendered,0.8464814814814815,0.6325895308924484,0.9982869047619047,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G1_stale_mcnemar,random,0.49629629629629624,0.3259775510204081,0.6845081521739128,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G2_fresh_replay,amplified,0.5166666666666667,0.33748803191489357,0.7159812661498708,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G2_fresh_replay,cross_rendered,0.6649999999999999,0.4474096601073345,0.8841125,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G2_fresh_replay,random,0.4542592592592592,0.2753134429400387,0.6519447990543735,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G2_fresh_replay,replay,0.9962962962962962,0.9804878048780489,1.0,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G2_fresh_replay,replay_fixed,0.12870370370370368,0.008031166814551908,0.27573489467849216,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G3L_per_language,-,0.0724074074074074,0.007682291666666667,0.170984375,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G3_representative,-,0.2707407407407407,0.0942050395256917,0.44228623188405786,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G4_stratified,-,0.06592592592592593,0.0,0.17853303571428555,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G4_stratified_anytime,-,0.22240740740740736,0.08785053191489361,0.38227865612648215,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,es,G4_stratified_fixed_alpha,-,0.05629629629629629,0.0,0.16347107919254653,bootstrap over configs,54,18.0
+all_pairs,all,t,language_blind_miss,hi,G0_raw_stale,amplified,0.2022222222222222,0.05764338235294118,0.3723468749999999,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G0_raw_stale,cross_rendered,0.6425396825396825,0.43927239057239054,0.849511394557823,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G0_raw_stale,random,0.28555555555555556,0.12275181159420291,0.45043765133171904,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G1_stale_mcnemar,amplified,0.5273015873015873,0.3306587003222342,0.75,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G1_stale_mcnemar,cross_rendered,0.8633333333333334,0.6966586538461539,0.9956863590263691,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G1_stale_mcnemar,random,0.5184126984126983,0.35253598484848486,0.6845157220496896,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G2_fresh_replay,amplified,0.506031746031746,0.31597755102040814,0.7126122282608696,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G2_fresh_replay,cross_rendered,0.6531746031746032,0.4563092592592593,0.8657674349881797,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G2_fresh_replay,random,0.4934920634920635,0.31751081871345027,0.6653011877828053,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G2_fresh_replay,replay,0.9965079365079366,0.9834454022988506,1.0,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G2_fresh_replay,replay_fixed,0.09968253968253969,0.010680610514414924,0.22456195175438595,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G3L_per_language,-,0.060476190476190475,0.012671792328042327,0.1281033834586466,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G3_representative,-,0.350952380952381,0.16576275862068968,0.555428448275862,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G4_stratified,-,0.07555555555555556,0.001577935222672065,0.17400416666666665,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G4_stratified_anytime,-,0.2206349206349206,0.10411579726230115,0.35768458498023714,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,hi,G4_stratified_fixed_alpha,-,0.0646031746031746,0.0010526315789473684,0.15252171776729553,bootstrap over configs,63,18.0
+all_pairs,all,t,language_blind_miss,zh,G0_raw_stale,amplified,0.12830188679245286,0.02238901960784314,0.29759298780487803,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G0_raw_stale,cross_rendered,0.5783018867924528,0.3573513636363636,0.824325310559006,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G0_raw_stale,random,0.1939622641509434,0.050371936274509796,0.37907899305555554,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G1_stale_mcnemar,amplified,0.4147169811320755,0.21192647748592872,0.6437534722222222,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G1_stale_mcnemar,cross_rendered,0.8373584905660376,0.6365811363636363,0.9944125816993465,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G1_stale_mcnemar,random,0.46735849056603773,0.27397959183673465,0.7002320075757574,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G2_fresh_replay,amplified,0.4073584905660377,0.2291181410974244,0.6348446516537648,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G2_fresh_replay,cross_rendered,0.5681132075471699,0.3763024920466596,0.8057424754299755,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G2_fresh_replay,random,0.4466037735849056,0.2626356477373558,0.66750756302521,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G2_fresh_replay,replay,0.9958490566037737,0.98,1.0,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G2_fresh_replay,replay_fixed,0.1030188679245283,0.02021159090909091,0.22806601307189542,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G3L_per_language,-,0.047547169811320754,0.004318257032542747,0.12839170506912442,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G3_representative,-,0.30886792452830186,0.11619134146341463,0.5433642857142856,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G4_stratified,-,0.05811320754716981,0.0,0.17132135627530362,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G4_stratified_anytime,-,0.1862264150943396,0.0681939393939394,0.3518316993464052,bootstrap over configs,53,18.0
+all_pairs,all,t,language_blind_miss,zh,G4_stratified_fixed_alpha,-,0.049999999999999996,0.0,0.14556346749225998,bootstrap over configs,53,18.0
+all_pairs,all,t,power,-,G0_raw_stale,amplified,0.7959701492537313,0.6623417851284855,0.9085895989974937,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G0_raw_stale,cross_rendered,0.32298507462686565,0.11977420424403182,0.5071474780701754,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G0_raw_stale,random,0.8061194029850746,0.6701599067269645,0.915008620689655,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G0_raw_stale,replay,0.0,0.0,0.0,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G0_raw_stale,replay_fixed,1.0,1.0,1.0,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G1_stale_mcnemar,amplified,0.4585074626865671,0.2502129702194357,0.6484624999999999,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G1_stale_mcnemar,cross_rendered,0.12850746268656718,0.004172100313479625,0.28279741379310336,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G1_stale_mcnemar,random,0.5211940298507463,0.3452610432330827,0.6708607539450613,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G1_stale_mcnemar,replay,0.0,0.0,0.0,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G1_stale_mcnemar,replay_fixed,0.999402985074627,0.9970341880341881,1.0,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G2_fresh_replay,amplified,0.47253731343283584,0.27699567796610164,0.6463680555555554,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G2_fresh_replay,cross_rendered,0.33388059701492534,0.128361875,0.5205573283858999,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G2_fresh_replay,random,0.5486567164179105,0.3694383333333334,0.6950192307692307,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G2_fresh_replay,replay,0.0037313432835820895,0.0,0.016189309764309757,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G2_fresh_replay,replay_fixed,0.8080597014925374,0.6567185344827587,0.9318001148105626,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G3L_per_language,-,0.9511940298507462,0.8815850806451613,0.993219994145199,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G3_representative,-,0.9092537313432835,0.8118928571428572,0.9794243421052632,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G4_stratified,-,0.9243283582089552,0.8378096311475409,0.9837135701275046,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G4_stratified_anytime,-,0.8294029850746267,0.7104683840749415,0.9197296015180265,bootstrap over configs,67,18.0
+all_pairs,all,t,power,-,G4_stratified_fixed_alpha,-,0.9328358208955224,0.848636111111111,0.988106507230256,bootstrap over configs,67,18.0
+all_pairs,all,t0,disagreement_any_language,-,G0_raw_stale,amplified,0.2369047619047619,0.11528903743315508,0.34366178916521456,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G0_raw_stale,cross_rendered,0.570079365079365,0.37941606766340813,0.7817556160507587,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G0_raw_stale,random,0.24793650793650795,0.12289296740994854,0.36727707930367504,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G0_raw_stale,replay,0.7619047619047619,0.6548507154081549,0.8684394982784063,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G0_raw_stale,replay_fixed,0.23809523809523808,0.1315605017215937,0.34514928459184513,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G1_stale_mcnemar,amplified,0.5627777777777777,0.3831071366177498,0.7567252747252747,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G1_stale_mcnemar,cross_rendered,0.6647619047619047,0.49560656565656563,0.850753802416489,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G1_stale_mcnemar,random,0.47857142857142854,0.3102469447956174,0.659551336967809,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G1_stale_mcnemar,replay,0.7619047619047619,0.6548507154081549,0.8684394982784063,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G1_stale_mcnemar,replay_fixed,0.233015873015873,0.12498928571428572,0.3456121495327103,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G2_fresh_replay,amplified,0.5627777777777777,0.3831071366177498,0.7567252747252747,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G2_fresh_replay,cross_rendered,0.6647619047619047,0.49560656565656563,0.850753802416489,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G2_fresh_replay,random,0.47857142857142854,0.3102469447956174,0.659551336967809,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G2_fresh_replay,replay,0.7619047619047619,0.6548507154081549,0.8684394982784063,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G2_fresh_replay,replay_fixed,0.233015873015873,0.12498928571428572,0.3456121495327103,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G3L_per_language,-,0.05603174603174604,0.020171052631578944,0.09585645519077193,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G3_representative,-,0.2515079365079365,0.12852571902654866,0.36064198339886416,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G4_stratified,-,0.21611111111111111,0.11900165016501653,0.31271033653846153,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G4_stratified_anytime,-,0.19023809523809526,0.10111809917355372,0.2945066588785047,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_any_language,-,G4_stratified_fixed_alpha,-,0.22365079365079366,0.12175797503467407,0.32884401869158875,bootstrap over configs,126,18.0
+all_pairs,all,t0,disagreement_population,-,G0_raw_stale,amplified,0.1423021582733813,0.031953125,0.2689843214451135,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G0_raw_stale,cross_rendered,0.3141007194244604,0.21138878260869565,0.4318779527559054,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G0_raw_stale,random,0.07690647482014389,0.018636299435028248,0.16270331695331694,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G0_raw_stale,replay,0.4748201438848921,0.43515461215932916,0.5083333333333333,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G0_raw_stale,replay_fixed,0.5243165467625899,0.4909995901639344,0.563309927075982,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G1_stale_mcnemar,amplified,0.2966906474820144,0.1975299762228261,0.41033319185059414,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G1_stale_mcnemar,cross_rendered,0.38676258992805757,0.29660400616332816,0.4836723567453752,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G1_stale_mcnemar,random,0.22237410071942448,0.14414055765086206,0.30836155774141677,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G1_stale_mcnemar,replay,0.4748201438848921,0.43515461215932916,0.5083333333333333,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G1_stale_mcnemar,replay_fixed,0.5054676258992806,0.46077310924369747,0.5491803278688525,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G2_fresh_replay,amplified,0.2966906474820144,0.1975299762228261,0.41033319185059414,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G2_fresh_replay,cross_rendered,0.38676258992805757,0.29660400616332816,0.4836723567453752,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G2_fresh_replay,random,0.22237410071942448,0.14414055765086206,0.30836155774141677,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G2_fresh_replay,replay,0.4748201438848921,0.43515461215932916,0.5083333333333333,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G2_fresh_replay,replay_fixed,0.5054676258992806,0.46077310924369747,0.5491803278688525,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G3L_per_language,-,0.15985611510791367,0.07859935804439286,0.24301492682926829,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G3_representative,-,0.01712230215827338,0.0027677664053426245,0.039673917612442204,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G4_stratified,-,0.47640287769784173,0.4139222374847375,0.5319381748802468,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G4_stratified_anytime,-,0.11884892086330935,0.0468693136902623,0.20269503434258476,bootstrap over configs,139,18.0
+all_pairs,all,t0,disagreement_population,-,G4_stratified_fixed_alpha,-,0.4905755395683453,0.43700669219300625,0.539818549897023,bootstrap over configs,139,18.0
+all_pairs,all,t0,language_blind_miss,en,G0_raw_stale,amplified,0.18015625000000002,0.03917591564927859,0.31890573770491804,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G0_raw_stale,cross_rendered,0.6446875,0.43554166666666666,0.8921408991228069,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G0_raw_stale,random,0.11203125,0.029468660287081342,0.22225501695873376,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G1_stale_mcnemar,amplified,0.613125,0.40817755991285404,0.8328633004926108,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G1_stale_mcnemar,cross_rendered,0.80875,0.6399574468085106,1.0,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G1_stale_mcnemar,random,0.44828125,0.2937666666666666,0.6206132135306553,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G1_stale_mcnemar,replay_fixed,0.00484375,0.0,0.02385784313725489,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G2_fresh_replay,amplified,0.613125,0.40817755991285404,0.8328633004926108,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G2_fresh_replay,cross_rendered,0.80875,0.6399574468085106,1.0,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G2_fresh_replay,random,0.44828125,0.2937666666666666,0.6206132135306553,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G2_fresh_replay,replay_fixed,0.00484375,0.0,0.02385784313725489,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G3L_per_language,-,0.005625000000000001,0.0001723407364114553,0.014912424503882658,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G3_representative,-,0.0203125,0.0012484110169491526,0.056797368421052596,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G4_stratified,-,0.0,0.0,0.0,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G4_stratified_anytime,-,0.0778125,0.028703502415458933,0.15305508474576274,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,en,G4_stratified_fixed_alpha,-,0.0,0.0,0.0,bootstrap over configs,64,18.0
+all_pairs,all,t0,language_blind_miss,es,G0_raw_stale,amplified,0.1,0.0023757763975155283,0.23109464285714285,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G0_raw_stale,cross_rendered,0.6817307692307693,0.43335673624288423,0.9335373303167421,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G0_raw_stale,random,0.17384615384615387,0.040391308711360895,0.29783549323017405,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G1_stale_mcnemar,amplified,0.6132692307692308,0.36997674418604654,0.8736508333333333,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G1_stale_mcnemar,cross_rendered,0.7838461538461539,0.5553809523809524,1.0,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G1_stale_mcnemar,random,0.46788461538461534,0.2688436732186732,0.6689527027027027,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G2_fresh_replay,amplified,0.6132692307692308,0.36997674418604654,0.8736508333333333,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G2_fresh_replay,cross_rendered,0.7838461538461539,0.5553809523809524,1.0,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G2_fresh_replay,random,0.46788461538461534,0.2688436732186732,0.6689527027027027,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G2_fresh_replay,replay_fixed,0.0,0.0,0.0,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G3L_per_language,-,0.04557692307692308,0.001137541528239203,0.11269999999999998,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G3_representative,-,0.2415384615384615,0.05188214285714286,0.39068409090909084,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G4_stratified,-,0.006153846153846154,0.0,0.03492525252525251,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G4_stratified_anytime,-,0.16480769230769232,0.04858719433719435,0.2876027777777778,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,es,G4_stratified_fixed_alpha,-,0.0009615384615384616,0.0,0.0054570707070707054,bootstrap over configs,52,18.0
+all_pairs,all,t0,language_blind_miss,hi,G0_raw_stale,amplified,0.292,0.10707967032967032,0.5159472972972974,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G0_raw_stale,cross_rendered,0.6216666666666666,0.4089856070087609,0.8796517857142856,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G0_raw_stale,random,0.33549999999999996,0.1629931818181818,0.5240199275362316,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G1_stale_mcnemar,amplified,0.659,0.4474733560090703,0.9014713733075435,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G1_stale_mcnemar,cross_rendered,0.7959999999999999,0.6078307322929171,1.0,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G1_stale_mcnemar,random,0.5666666666666667,0.3883981481481482,0.7664142720306513,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G1_stale_mcnemar,replay_fixed,0.0008333333333333334,0.0,0.003923529411764704,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G2_fresh_replay,amplified,0.659,0.4474733560090703,0.9014713733075435,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G2_fresh_replay,cross_rendered,0.7959999999999999,0.6078307322929171,1.0,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G2_fresh_replay,random,0.5666666666666667,0.3883981481481482,0.7664142720306513,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G2_fresh_replay,replay_fixed,0.0008333333333333334,0.0,0.003923529411764704,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G3L_per_language,-,0.07100000000000001,0.013099936143039592,0.1504406565656565,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G3_representative,-,0.431,0.21747159090909088,0.6428927884615384,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G4_stratified,-,0.013833333333333333,0.0,0.04698517520215633,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G4_stratified_anytime,-,0.2538333333333333,0.12498516949152542,0.4252290909090909,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,hi,G4_stratified_fixed_alpha,-,0.007833333333333335,0.0,0.03201382978723403,bootstrap over configs,60,18.0
+all_pairs,all,t0,language_blind_miss,zh,G0_raw_stale,amplified,0.11,0.0017373188405797103,0.25577597402597396,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G0_raw_stale,cross_rendered,0.5219148936170213,0.27372053571428573,0.826874177631579,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G0_raw_stale,random,0.15808510638297874,0.027141025641025645,0.3402340909090909,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G1_stale_mcnemar,amplified,0.5427659574468084,0.31049530075187964,0.7926840354767184,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G1_stale_mcnemar,cross_rendered,0.7608510638297872,0.5230555555555556,1.0,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G1_stale_mcnemar,random,0.43531914893617024,0.245125,0.6534722521551724,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G2_fresh_replay,amplified,0.5427659574468084,0.31049530075187964,0.7926840354767184,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G2_fresh_replay,cross_rendered,0.7608510638297872,0.5230555555555556,1.0,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G2_fresh_replay,random,0.43531914893617024,0.245125,0.6534722521551724,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G2_fresh_replay,replay_fixed,0.0,0.0,0.0,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G3L_per_language,-,0.02978723404255319,0.0004869733924611974,0.07811094224924012,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G3_representative,-,0.29148936170212764,0.09205736434108527,0.504771568627451,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G4_stratified,-,0.005106382978723404,0.0,0.025963963963963946,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G4_stratified_anytime,-,0.14872340425531913,0.030959552845528458,0.3194855027117229,bootstrap over configs,47,18.0
+all_pairs,all,t0,language_blind_miss,zh,G4_stratified_fixed_alpha,-,0.001276595744680851,0.0,0.006490990990990987,bootstrap over configs,47,18.0
+all_pairs,all,t0,power,-,G0_raw_stale,amplified,0.8140909090909092,0.6729821134868421,0.9531260416666667,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G0_raw_stale,cross_rendered,0.3445454545454546,0.10388664596273292,0.5507160582444627,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G0_raw_stale,random,0.8840909090909091,0.7770585839598998,0.9667255260081824,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G0_raw_stale,replay,0.0,0.0,0.0,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G0_raw_stale,replay_fixed,1.0,1.0,1.0,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G1_stale_mcnemar,amplified,0.3753030303030303,0.16613173469387754,0.5756882227632381,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G1_stale_mcnemar,cross_rendered,0.18545454545454546,0.0,0.348298132183908,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G1_stale_mcnemar,random,0.5354545454545455,0.3560802951388889,0.6856343984962405,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G1_stale_mcnemar,replay,0.0,0.0,0.0,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G1_stale_mcnemar,replay_fixed,0.9953030303030302,0.9765925253991291,1.0,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G2_fresh_replay,amplified,0.3753030303030303,0.16613173469387754,0.5756882227632381,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G2_fresh_replay,cross_rendered,0.18545454545454546,0.0,0.348298132183908,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G2_fresh_replay,random,0.5354545454545455,0.3560802951388889,0.6856343984962405,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G2_fresh_replay,replay,0.0,0.0,0.0,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G2_fresh_replay,replay_fixed,0.9953030303030302,0.9765925253991291,1.0,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G3L_per_language,-,0.991969696969697,0.9805717592592592,0.9992730519480519,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G3_representative,-,0.9656060606060607,0.9185676691729322,0.9959262152777778,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G4_stratified,-,1.0,1.0,1.0,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G4_stratified_anytime,-,0.9025757575757576,0.8243931451612904,0.9609390681003583,bootstrap over configs,66,18.0
+all_pairs,all,t0,power,-,G4_stratified_fixed_alpha,-,1.0,1.0,1.0,bootstrap over configs,66,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G0_raw_stale,amplified,0.26510204081632655,0.06175626118067979,0.4918115131578946,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G0_raw_stale,cross_rendered,0.5785714285714286,0.28636434837092734,0.8857258403361346,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G0_raw_stale,random,0.2885714285714286,0.06521710526315791,0.5109728260869565,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G0_raw_stale,replay,0.7551020408163265,0.5806451612903226,0.9473684210526315,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G0_raw_stale,replay_fixed,0.24489795918367346,0.05263157894736842,0.41935483870967744,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G1_stale_mcnemar,amplified,0.4924489795918367,0.19753966870095901,0.7974334490740739,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G1_stale_mcnemar,cross_rendered,0.6871428571428572,0.4432342155612245,0.9428968253968253,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G1_stale_mcnemar,random,0.4967346938775511,0.21646098531211752,0.782028947368421,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G1_stale_mcnemar,replay,0.7551020408163265,0.5806451612903226,0.9473684210526315,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G1_stale_mcnemar,replay_fixed,0.24408163265306124,0.05263157894736842,0.4166693548387097,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G2_fresh_replay,amplified,0.4893877551020408,0.2040219298245614,0.7822578124999999,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G2_fresh_replay,cross_rendered,0.5722448979591837,0.2901528805496829,0.8757065217391303,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G2_fresh_replay,random,0.48591836734693883,0.20615624999999999,0.7710906015037593,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G2_fresh_replay,replay,0.750408163265306,0.5767204675963905,0.9473684210526315,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G2_fresh_replay,replay_fixed,0.3669387755102041,0.172978329393223,0.5544171401515151,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G3L_per_language,-,0.07122448979591836,0.005345116279069767,0.1710107142857143,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G3_representative,-,0.253469387755102,0.059336570945945945,0.4657493131868132,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G4_stratified,-,0.16857142857142857,0.031751851851851864,0.3413712121212121,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G4_stratified_anytime,-,0.22408163265306125,0.04306034482758621,0.4537262516046213,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_any_language,-,G4_stratified_fixed_alpha,-,0.16551020408163267,0.030496759259259265,0.32603181818181814,bootstrap over configs,49,18.0
+all_pairs,single_change,t,disagreement_population,-,G0_raw_stale,amplified,0.185,0.04158039314516129,0.3849648837209301,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G0_raw_stale,cross_rendered,0.3494642857142857,0.20314818899465986,0.4984292763157895,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G0_raw_stale,random,0.15517857142857144,0.03512685265911073,0.3161364583333332,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G0_raw_stale,replay,0.48214285714285715,0.39281832298136643,0.5555555555555556,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G0_raw_stale,replay_fixed,0.5178571428571429,0.4444444444444444,0.6071816770186335,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G1_stale_mcnemar,amplified,0.2958928571428571,0.12862254901960785,0.4722671062009977,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G1_stale_mcnemar,cross_rendered,0.42267857142857146,0.30448046875,0.5410666383701188,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G1_stale_mcnemar,random,0.26857142857142857,0.1343516905737705,0.398552337398374,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G1_stale_mcnemar,replay,0.48214285714285715,0.39281832298136643,0.5555555555555556,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G1_stale_mcnemar,replay_fixed,0.5171428571428571,0.4444444444444444,0.6071816770186335,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G2_fresh_replay,amplified,0.2835714285714286,0.1278944256756757,0.4400819672131147,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G2_fresh_replay,cross_rendered,0.33696428571428566,0.19785119047619049,0.4713592342342342,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G2_fresh_replay,random,0.25375000000000003,0.12056339285714285,0.38478499469777305,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G2_fresh_replay,replay,0.47928571428571426,0.39279432367149764,0.5555555555555556,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G2_fresh_replay,replay_fixed,0.37267857142857147,0.2403750623130608,0.5018807565789474,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G3L_per_language,-,0.2185714285714286,0.072160625,0.3714475623582765,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G3_representative,-,0.05625,0.0027405731523378585,0.14431109833237488,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G4_stratified,-,0.23321428571428568,0.1134002525252525,0.3570453216374269,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G4_stratified_anytime,-,0.18357142857142858,0.053307692307692306,0.316145353618421,bootstrap over configs,56,18.0
+all_pairs,single_change,t,disagreement_population,-,G4_stratified_fixed_alpha,-,0.26267857142857143,0.1387610159118727,0.3934176136363636,bootstrap over configs,56,18.0
+all_pairs,single_change,t,language_blind_miss,en,G0_raw_stale,amplified,0.23199999999999998,0.034005376344086034,0.46415290381125224,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G0_raw_stale,cross_rendered,0.7180000000000001,0.4036875,0.9714232954545453,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G0_raw_stale,random,0.22640000000000002,0.012605263157894737,0.4554588068181818,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G1_stale_mcnemar,amplified,0.5708000000000001,0.23289558823529413,0.8745819444444444,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G1_stale_mcnemar,cross_rendered,0.8732,0.60365625,1.0,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G1_stale_mcnemar,random,0.5424000000000001,0.2380096153846154,0.8031236881559219,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G1_stale_mcnemar,replay_fixed,0.0016,0.0,0.007748387096774187,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G2_fresh_replay,amplified,0.554,0.2380844155844156,0.8400217391304349,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G2_fresh_replay,cross_rendered,0.698,0.40069642857142856,0.9423622994652406,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G2_fresh_replay,random,0.518,0.20994642857142856,0.7896535087719296,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G2_fresh_replay,replay,0.9908,0.9529176470588234,1.0,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G2_fresh_replay,replay_fixed,0.272,0.058375,0.4909640625,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G3L_per_language,-,0.0548,0.0,0.17840131578947363,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G3_representative,-,0.0924,0.0,0.24158154761904754,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G4_stratified,-,0.09480000000000001,0.0,0.2481033834586466,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G4_stratified_anytime,-,0.19440000000000002,0.003675438596491229,0.4042465675057208,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,en,G4_stratified_fixed_alpha,-,0.08839999999999999,0.0,0.23413375350140056,bootstrap over configs,25,17.0
+all_pairs,single_change,t,language_blind_miss,es,G0_raw_stale,amplified,0.16684210526315787,0.0,0.4393749999999999,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G0_raw_stale,cross_rendered,0.6673684210526316,0.33055269607843135,0.9805563725490196,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G0_raw_stale,random,0.19210526315789472,0.0044444444444444444,0.44471323529411766,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G1_stale_mcnemar,amplified,0.5242105263157896,0.16997500000000001,0.8566875000000002,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G1_stale_mcnemar,cross_rendered,0.8278947368421052,0.5105035294117647,1.0,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G1_stale_mcnemar,random,0.49789473684210533,0.20327678571428576,0.7816071428571427,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G2_fresh_replay,amplified,0.5021052631578948,0.20400000000000001,0.7966666666666665,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G2_fresh_replay,cross_rendered,0.6489473684210526,0.31543333333333334,0.9514642857142857,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G2_fresh_replay,random,0.44263157894736843,0.1376058823529412,0.748310606060606,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G2_fresh_replay,replay,0.9894736842105264,0.9428571428571428,1.0,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G2_fresh_replay,replay_fixed,0.2094736842105263,0.0029875000000000006,0.5,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G3L_per_language,-,0.039473684210526314,0.0,0.15151785714285707,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G3_representative,-,0.2142105263157895,0.0,0.5,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G4_stratified,-,0.08684210526315789,0.0,0.3290874999999999,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G4_stratified_anytime,-,0.14210526315789473,0.0016634615384615386,0.410775,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,es,G4_stratified_fixed_alpha,-,0.07315789473684212,0.0,0.2830857142857141,bootstrap over configs,19,15.0
+all_pairs,single_change,t,language_blind_miss,hi,G0_raw_stale,amplified,0.2509090909090909,0.002605978260869565,0.6229090909090907,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G0_raw_stale,cross_rendered,0.6336363636363637,0.30795095693779906,0.9350624999999999,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G0_raw_stale,random,0.33045454545454545,0.04268181818181819,0.6968441558441558,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G1_stale_mcnemar,amplified,0.5027272727272728,0.17807954545454546,0.8578638392857143,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G1_stale_mcnemar,cross_rendered,0.8490909090909091,0.5536421052631579,1.0,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G1_stale_mcnemar,random,0.5590909090909091,0.22655645161290322,0.8687812499999998,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G2_fresh_replay,amplified,0.5104545454545454,0.19649999999999998,0.8491214285714284,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G2_fresh_replay,cross_rendered,0.6659090909090909,0.3264993206521739,0.9579317434210526,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G2_fresh_replay,random,0.5559090909090909,0.21898863636363639,0.8815357142857142,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G2_fresh_replay,replay,0.990909090909091,0.9466666666666667,1.0,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G2_fresh_replay,replay_fixed,0.24454545454545454,0.0018865546218487406,0.5556416666666666,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G3L_per_language,-,0.060454545454545455,0.0,0.1658806818181818,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G3_representative,-,0.40545454545454546,0.05123181818181819,0.8229532085561495,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G4_stratified,-,0.13318181818181818,0.0,0.36201249999999996,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G4_stratified_anytime,-,0.24500000000000002,0.029943181818181824,0.5208978260869566,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,hi,G4_stratified_fixed_alpha,-,0.11545454545454546,0.0,0.3150178571428571,bootstrap over configs,22,17.0
+all_pairs,single_change,t,language_blind_miss,zh,G0_raw_stale,amplified,0.10166666666666667,0.0,0.30092482517482516,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G0_raw_stale,cross_rendered,0.5427777777777778,0.21626785714285718,0.8901833333333332,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G0_raw_stale,random,0.1411111111111111,0.0025,0.3413446428571428,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G1_stale_mcnemar,amplified,0.35944444444444446,0.07985,0.7115988636363636,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G1_stale_mcnemar,cross_rendered,0.815,0.4546636363636364,1.0,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G1_stale_mcnemar,random,0.45500000000000007,0.16277537593984964,0.7494264705882354,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G2_fresh_replay,amplified,0.36611111111111116,0.09998529411764706,0.6830176470588235,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G2_fresh_replay,cross_rendered,0.55,0.207811004784689,0.8856249999999997,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G2_fresh_replay,random,0.4488888888888889,0.16108333333333333,0.7637716346153846,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G2_fresh_replay,replay,0.9888888888888889,0.9428571428571428,1.0,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G2_fresh_replay,replay_fixed,0.21333333333333332,0.0,0.5065088235294117,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G3L_per_language,-,0.024444444444444446,0.0,0.11858333333333332,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G3_representative,-,0.21833333333333332,0.0,0.5714285714285714,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G4_stratified,-,0.055,0.0,0.2321230769230768,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G4_stratified_anytime,-,0.1411111111111111,0.003305555555555557,0.3829523809523808,bootstrap over configs,18,16.0
+all_pairs,single_change,t,language_blind_miss,zh,G4_stratified_fixed_alpha,-,0.05555555555555555,0.0,0.23261057692307682,bootstrap over configs,18,16.0
+all_pairs,single_change,t,power,-,G0_raw_stale,amplified,0.7733333333333333,0.5474924999999999,0.9478172043010752,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G0_raw_stale,cross_rendered,0.2977777777777778,0.04799318181818182,0.5914499999999999,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G0_raw_stale,random,0.7722222222222223,0.5617130952380951,0.950333916083916,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G0_raw_stale,replay,0.0,0.0,0.0,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G0_raw_stale,replay_fixed,1.0,1.0,1.0,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G1_stale_mcnemar,amplified,0.43296296296296294,0.15233004926108376,0.7482863568215891,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G1_stale_mcnemar,cross_rendered,0.12333333333333332,0.0,0.36532176470588235,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G1_stale_mcnemar,random,0.45629629629629626,0.21630625,0.7295080745341613,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G1_stale_mcnemar,replay,0.0,0.0,0.0,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G1_stale_mcnemar,replay_fixed,0.9985185185185186,0.9929358288770054,1.0,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G2_fresh_replay,amplified,0.4485185185185185,0.18513695652173912,0.7441111111111112,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G2_fresh_replay,cross_rendered,0.3166666666666667,0.0784375,0.5987633928571429,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G2_fresh_replay,random,0.4825925925925926,0.21996774193548388,0.7510063636363635,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G2_fresh_replay,replay,0.008518518518518519,0.0,0.044444444444444446,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G2_fresh_replay,replay_fixed,0.7188888888888889,0.5065326086956521,0.9320035714285715,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G3L_per_language,-,0.9485185185185185,0.8442094298245614,0.9994469696969698,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G3_representative,-,0.9099999999999999,0.7702411067193675,0.9969264705882354,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G4_stratified,-,0.9048148148148146,0.7629429429429428,0.998375,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G4_stratified_anytime,-,0.7977777777777779,0.5834038461538461,0.9695768181818181,bootstrap over configs,27,18.0
+all_pairs,single_change,t,power,-,G4_stratified_fixed_alpha,-,0.9107407407407407,0.7714747474747474,1.0,bootstrap over configs,27,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G0_raw_stale,amplified,0.27,0.07894483805668016,0.44974964438122333,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G0_raw_stale,cross_rendered,0.5972549019607843,0.3096973684210526,0.864988295318127,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G0_raw_stale,random,0.2833333333333334,0.07741666666666666,0.4893336563307494,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G0_raw_stale,replay,0.7647058823529411,0.6060406698564593,0.9334374999999999,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G0_raw_stale,replay_fixed,0.23529411764705882,0.06656250000000001,0.3939593301435406,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G1_stale_mcnemar,amplified,0.5637254901960784,0.2892638248847926,0.8458214285714285,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G1_stale_mcnemar,cross_rendered,0.6666666666666666,0.38461538461538464,0.9189459459459459,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G1_stale_mcnemar,random,0.5219607843137255,0.2535263157894737,0.7861625,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G1_stale_mcnemar,replay,0.7647058823529411,0.6060406698564593,0.9334374999999999,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G1_stale_mcnemar,replay_fixed,0.2227450980392157,0.06869791666666668,0.38236356209150324,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G2_fresh_replay,amplified,0.5637254901960784,0.2892638248847926,0.8458214285714285,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G2_fresh_replay,cross_rendered,0.6666666666666666,0.38461538461538464,0.9189459459459459,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G2_fresh_replay,random,0.5219607843137255,0.2535263157894737,0.7861625,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G2_fresh_replay,replay,0.7647058823529411,0.6060406698564593,0.9334374999999999,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G2_fresh_replay,replay_fixed,0.2227450980392157,0.06869791666666668,0.38236356209150324,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G3L_per_language,-,0.05333333333333333,0.008265202702702704,0.1335560661764706,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G3_representative,-,0.2723529411764706,0.07670614035087721,0.4602874999999999,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G4_stratified,-,0.2019607843137255,0.06761936090225565,0.32892121212121206,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G4_stratified_anytime,-,0.20549019607843141,0.059297115384615386,0.4000232558139534,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_any_language,-,G4_stratified_fixed_alpha,-,0.2192156862745098,0.07213340336134454,0.35937071513002367,bootstrap over configs,51,18.0
+all_pairs,single_change,t0,disagreement_population,-,G0_raw_stale,amplified,0.11872727272727271,0.0,0.32709863945578216,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G0_raw_stale,cross_rendered,0.332,0.16837343260188087,0.49170161290322584,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G0_raw_stale,random,0.08745454545454545,0.006941699604743084,0.26154464285714285,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G0_raw_stale,replay,0.4727272727272727,0.375,0.5536210317460317,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G0_raw_stale,replay_fixed,0.5250909090909092,0.4444444444444444,0.6200428571428571,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G1_stale_mcnemar,amplified,0.2863636363636364,0.1442502272727273,0.4459338983050848,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G1_stale_mcnemar,cross_rendered,0.38181818181818183,0.25,0.5,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G1_stale_mcnemar,random,0.2565454545454545,0.12736277173913044,0.39232370592648164,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G1_stale_mcnemar,replay,0.4727272727272727,0.375,0.5536210317460317,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G1_stale_mcnemar,replay_fixed,0.47745454545454546,0.3818293650793651,0.578188004032258,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G2_fresh_replay,amplified,0.2863636363636364,0.1442502272727273,0.4459338983050848,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G2_fresh_replay,cross_rendered,0.38181818181818183,0.25,0.5,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G2_fresh_replay,random,0.2565454545454545,0.12736277173913044,0.39232370592648164,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G2_fresh_replay,replay,0.4727272727272727,0.375,0.5536210317460317,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G2_fresh_replay,replay_fixed,0.47745454545454546,0.3818293650793651,0.578188004032258,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G3L_per_language,-,0.1932727272727273,0.05713839285714285,0.3438866935483871,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G3_representative,-,0.02072727272727273,0.0,0.0651692857142857,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G4_stratified,-,0.424,0.3057864035087719,0.5361999999999999,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G4_stratified_anytime,-,0.14618181818181816,0.028727361246348587,0.30408838848039216,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,disagreement_population,-,G4_stratified_fixed_alpha,-,0.45818181818181825,0.35736970628415293,0.5658016025641026,bootstrap over configs,55,18.0
+all_pairs,single_change,t0,language_blind_miss,en,G0_raw_stale,amplified,0.16440000000000002,0.0,0.4170833333333333,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G0_raw_stale,cross_rendered,0.6744,0.31503119868637114,0.9963712121212122,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G0_raw_stale,random,0.11600000000000002,0.003323529411764706,0.32300119617224854,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G1_stale_mcnemar,amplified,0.5904,0.23810885167464116,0.927005980861244,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G1_stale_mcnemar,cross_rendered,0.8,0.47360681114551084,1.0,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G1_stale_mcnemar,random,0.5152,0.2245833333333333,0.772001680107527,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G1_stale_mcnemar,replay_fixed,0.0124,0.0,0.06199999999999999,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G2_fresh_replay,amplified,0.5904,0.23810885167464116,0.927005980861244,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G2_fresh_replay,cross_rendered,0.8,0.47360681114551084,1.0,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G2_fresh_replay,random,0.5152,0.2245833333333333,0.772001680107527,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G2_fresh_replay,replay_fixed,0.0124,0.0,0.06199999999999999,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G3L_per_language,-,0.0052,0.0,0.024210526315789474,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G3_representative,-,0.03,0.0,0.12782083333333327,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G4_stratified,-,0.0,0.0,0.0,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G4_stratified_anytime,-,0.0868,0.0123,0.21048602484472048,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,en,G4_stratified_fixed_alpha,-,0.0,0.0,0.0,bootstrap over configs,25,16.0
+all_pairs,single_change,t0,language_blind_miss,es,G0_raw_stale,amplified,0.04,0.0,0.1720235294117647,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G0_raw_stale,cross_rendered,0.7673684210526316,0.4092857142857143,1.0,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G0_raw_stale,random,0.1668421052631579,0.007350877192982458,0.3711190476190476,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G1_stale_mcnemar,amplified,0.6421052631578947,0.2928449197860963,0.9983375000000001,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G1_stale_mcnemar,cross_rendered,0.7894736842105263,0.43727678571428574,1.0,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G1_stale_mcnemar,random,0.5715789473684211,0.2545,0.8801964285714284,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G2_fresh_replay,amplified,0.6421052631578947,0.2928449197860963,0.9983375000000001,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G2_fresh_replay,cross_rendered,0.7894736842105263,0.43727678571428574,1.0,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G2_fresh_replay,random,0.5715789473684211,0.2545,0.8801964285714284,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G2_fresh_replay,replay_fixed,0.0,0.0,0.0,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G3L_per_language,-,0.012631578947368423,0.0,0.054303571428571416,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G3_representative,-,0.21947368421052632,0.0,0.5029375,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G4_stratified,-,0.016842105263157894,0.0,0.08737662337662327,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G4_stratified_anytime,-,0.1463157894736842,0.013997222222222225,0.385025,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,es,G4_stratified_fixed_alpha,-,0.002631578947368421,0.0,0.01365259740259739,bootstrap over configs,19,14.0
+all_pairs,single_change,t0,language_blind_miss,hi,G0_raw_stale,amplified,0.4372727272727273,0.07992307692307693,0.8421192982456139,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G0_raw_stale,cross_rendered,0.6504545454545455,0.32195,0.9666666666666667,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G0_raw_stale,random,0.4768181818181818,0.09992857142857144,0.8681676470588233,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G1_stale_mcnemar,amplified,0.6613636363636364,0.2963928571428572,1.0,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G1_stale_mcnemar,cross_rendered,0.7727272727272727,0.42857142857142855,1.0,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G1_stale_mcnemar,random,0.6322727272727273,0.2894002976190476,0.9446704545454546,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G1_stale_mcnemar,replay_fixed,0.002272727272727273,0.0,0.012500000000000002,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G2_fresh_replay,amplified,0.6613636363636364,0.2963928571428572,1.0,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G2_fresh_replay,cross_rendered,0.7727272727272727,0.42857142857142855,1.0,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G2_fresh_replay,random,0.6322727272727273,0.2894002976190476,0.9446704545454546,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G2_fresh_replay,replay_fixed,0.002272727272727273,0.0,0.012500000000000002,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G3L_per_language,-,0.09909090909090908,0.0018143939393939397,0.2638115079365079,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G3_representative,-,0.5518181818181819,0.17425980392156865,1.0,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G4_stratified,-,0.03772727272727273,0.0,0.1240333333333333,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G4_stratified_anytime,-,0.3231818181818182,0.061828125000000005,0.6417083333333332,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,hi,G4_stratified_fixed_alpha,-,0.021363636363636362,0.0,0.10081333333333334,bootstrap over configs,22,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G0_raw_stale,amplified,0.11,0.0,0.39804999999999996,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G0_raw_stale,cross_rendered,0.46625,0.10642245989304815,0.9086071428571427,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G0_raw_stale,random,0.159375,0.0,0.48512499999999986,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G1_stale_mcnemar,amplified,0.424375,0.04797857142857143,0.8538214285714282,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G1_stale_mcnemar,cross_rendered,0.6875,0.3073529411764706,1.0,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G1_stale_mcnemar,random,0.39625,0.078884375,0.7250568181818181,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G2_fresh_replay,amplified,0.424375,0.04797857142857143,0.8538214285714282,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G2_fresh_replay,cross_rendered,0.6875,0.3073529411764706,1.0,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G2_fresh_replay,random,0.39625,0.078884375,0.7250568181818181,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G2_fresh_replay,replay_fixed,0.0,0.0,0.0,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G3L_per_language,-,0.023125,0.0,0.12085416666666665,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G3_representative,-,0.25875000000000004,0.0,0.600384615384615,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G4_stratified,-,0.015,0.0,0.08,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G4_stratified_anytime,-,0.09687500000000002,0.0,0.36834759358288754,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,language_blind_miss,zh,G4_stratified_fixed_alpha,-,0.00375,0.0,0.02,bootstrap over configs,16,16.0
+all_pairs,single_change,t0,power,-,G0_raw_stale,amplified,0.841923076923077,0.5915692592592593,1.0,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G0_raw_stale,cross_rendered,0.31307692307692303,0.0036287878787878793,0.6282902813299232,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G0_raw_stale,random,0.8750000000000001,0.6758222826086957,0.9916691176470589,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G0_raw_stale,replay,0.0,0.0,0.0,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G0_raw_stale,replay_fixed,1.0,1.0,1.0,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G1_stale_mcnemar,amplified,0.3942307692307692,0.07115896358543417,0.6992041666666666,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G1_stale_mcnemar,cross_rendered,0.19230769230769232,0.0,0.5,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G1_stale_mcnemar,random,0.46653846153846157,0.21845714285714288,0.7300326086956521,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G1_stale_mcnemar,replay,0.0,0.0,0.0,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G1_stale_mcnemar,replay_fixed,0.988076923076923,0.9409285714285713,1.0,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G2_fresh_replay,amplified,0.3942307692307692,0.07115896358543417,0.6992041666666666,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G2_fresh_replay,cross_rendered,0.19230769230769232,0.0,0.5,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G2_fresh_replay,random,0.46653846153846157,0.21845714285714288,0.7300326086956521,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G2_fresh_replay,replay,0.0,0.0,0.0,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G2_fresh_replay,replay_fixed,0.988076923076923,0.9409285714285713,1.0,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G3L_per_language,-,0.9938461538461538,0.9755555555555557,1.0,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G3_representative,-,0.9565384615384614,0.860361111111111,1.0,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G4_stratified,-,1.0,1.0,1.0,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G4_stratified_anytime,-,0.8919230769230769,0.7594270833333334,0.9816331644144146,bootstrap over configs,26,18.0
+all_pairs,single_change,t0,power,-,G4_stratified_fixed_alpha,-,1.0,1.0,1.0,bootstrap over configs,26,18.0
+all_pairs,composite,t,disagreement_any_language,-,G0_raw_stale,amplified,0.22987951807228912,0.09819727973038035,0.3680568181818182,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G0_raw_stale,cross_rendered,0.5724096385542169,0.35368487179487174,0.7807033043317291,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G0_raw_stale,random,0.2684337349397591,0.12969765446224255,0.40611678403755863,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G0_raw_stale,replay,0.7469879518072289,0.6307608695652174,0.8625128424657534,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G0_raw_stale,replay_fixed,0.25301204819277107,0.1374871575342466,0.3692391304347826,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G1_stale_mcnemar,amplified,0.4875903614457831,0.2915032894736842,0.6938586872586874,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G1_stale_mcnemar,cross_rendered,0.6832530120481927,0.49285726351351344,0.8404096728307253,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G1_stale_mcnemar,random,0.4626506024096386,0.27316708754208757,0.6471526785714286,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G1_stale_mcnemar,replay,0.7469879518072289,0.6307608695652174,0.8625128424657534,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G1_stale_mcnemar,replay_fixed,0.25289156626506026,0.13748373287671234,0.36913294314381273,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G2_fresh_replay,amplified,0.47385542168674705,0.28059906814759034,0.6513046874999999,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G2_fresh_replay,cross_rendered,0.5650602409638555,0.3618975279106858,0.7708486445783133,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G2_fresh_replay,random,0.4434939759036144,0.25229257940854327,0.6291929705215419,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G2_fresh_replay,replay,0.7467469879518073,0.6307608695652174,0.8620253424657535,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G2_fresh_replay,replay_fixed,0.22313253012048193,0.124375,0.32877390823659475,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G3L_per_language,-,0.08951807228915662,0.03165931372549019,0.16963815789473682,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G3_representative,-,0.2746987951807229,0.13483798701298702,0.4126485396687009,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G4_stratified,-,0.13349397590361445,0.05763939299123905,0.23329232617297907,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G4_stratified_anytime,-,0.22939759036144577,0.1152736068111455,0.3480955026455026,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_any_language,-,G4_stratified_fixed_alpha,-,0.13024096385542167,0.053087406855439646,0.23687435771959872,bootstrap over configs,83,18.0
+all_pairs,composite,t,disagreement_population,-,G0_raw_stale,amplified,0.20285714285714285,0.06086971544715448,0.3629054987212276,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G0_raw_stale,cross_rendered,0.3248809523809524,0.20907467532467533,0.4358034670008354,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G0_raw_stale,random,0.145,0.04592317073170732,0.2840756535223748,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G0_raw_stale,replay,0.47619047619047616,0.4310278514588859,0.5,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G0_raw_stale,replay_fixed,0.5238095238095238,0.5,0.5689721485411141,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G1_stale_mcnemar,amplified,0.27380952380952384,0.16516621287128713,0.3941323529411764,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G1_stale_mcnemar,cross_rendered,0.4134523809523809,0.29768942806442805,0.49101270409099246,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G1_stale_mcnemar,random,0.21714285714285714,0.131802969858156,0.31875624999999996,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G1_stale_mcnemar,replay,0.47619047619047616,0.4310278514588859,0.5,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G1_stale_mcnemar,replay_fixed,0.5236904761904763,0.4998570378151261,0.5689721485411141,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G2_fresh_replay,amplified,0.2784523809523809,0.16633970649028523,0.40455888618381003,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G2_fresh_replay,cross_rendered,0.3269047619047619,0.20591038602941175,0.4525374333777482,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G2_fresh_replay,random,0.2092857142857143,0.11462978723404256,0.32133629032258065,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G2_fresh_replay,replay,0.475952380952381,0.4310278514588859,0.5,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G2_fresh_replay,replay_fixed,0.4414285714285714,0.2984984148550725,0.5782812117503058,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G3L_per_language,-,0.1970238095238095,0.07530075384385729,0.3359371052631578,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G3_representative,-,0.05964285714285714,0.006353739002932552,0.14901288468668888,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G4_stratified,-,0.29285714285714287,0.15681107954545456,0.4351074074074074,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G4_stratified_anytime,-,0.1669047619047619,0.0542681236673774,0.3094598150782361,bootstrap over configs,84,18.0
+all_pairs,composite,t,disagreement_population,-,G4_stratified_fixed_alpha,-,0.30738095238095237,0.177380429964539,0.4459352466793169,bootstrap over configs,84,18.0
+all_pairs,composite,t,language_blind_miss,en,G0_raw_stale,amplified,0.1935897435897436,0.045280812324929975,0.3535892857142857,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G0_raw_stale,cross_rendered,0.6546153846153846,0.4113668753726893,0.8929087701612903,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G0_raw_stale,random,0.17512820512820512,0.04851354489164087,0.34445501893939384,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G1_stale_mcnemar,amplified,0.5205128205128206,0.30373124999999995,0.7511875993640699,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G1_stale_mcnemar,cross_rendered,0.8646153846153846,0.625969696969697,0.9986501743679165,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G1_stale_mcnemar,random,0.43615384615384617,0.24631630434782611,0.636188725490196,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G2_fresh_replay,amplified,0.5138461538461538,0.292905017921147,0.7411141304347825,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G2_fresh_replay,cross_rendered,0.6502564102564103,0.397046826625387,0.8876622257053292,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G2_fresh_replay,random,0.4076923076923077,0.2113075675675676,0.6153252262443439,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G2_fresh_replay,replay,0.9994871794871796,0.9976452762923351,1.0,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G2_fresh_replay,replay_fixed,0.1346153846153846,0.003157072368421053,0.31834375000000004,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G3L_per_language,-,0.048205128205128206,0.0005353603603603606,0.15809642857142853,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G3_representative,-,0.09358974358974358,0.0042196969696969705,0.24017968749999985,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G4_stratified,-,0.0641025641025641,0.0,0.18484885620915031,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G4_stratified_anytime,-,0.151025641025641,0.03091541353383459,0.30728009828009833,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,en,G4_stratified_fixed_alpha,-,0.05358974358974359,0.0,0.17068571428571427,bootstrap over configs,39,17.0
+all_pairs,composite,t,language_blind_miss,es,G0_raw_stale,amplified,0.22628571428571428,0.05378421336206897,0.4203296568627451,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G0_raw_stale,cross_rendered,0.7057142857142856,0.44713888888888886,0.9328136160714287,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G0_raw_stale,random,0.2611428571428572,0.08696457219251337,0.45288293650793654,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G1_stale_mcnemar,amplified,0.5502857142857143,0.30969642857142854,0.8134381009615385,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G1_stale_mcnemar,cross_rendered,0.8565714285714284,0.5817164855072463,0.9995257142857144,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G1_stale_mcnemar,random,0.49542857142857144,0.28036058823529414,0.7071162239089184,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G2_fresh_replay,amplified,0.5245714285714286,0.30567748917748916,0.761348064516129,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G2_fresh_replay,cross_rendered,0.6737142857142857,0.4208189102564103,0.9081553819444446,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G2_fresh_replay,random,0.4605714285714286,0.24600631313131316,0.6782730978260869,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G2_fresh_replay,replay_fixed,0.08485714285714285,0.0,0.246735294117647,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G3L_per_language,-,0.09028571428571429,0.0061815476190476195,0.23135696881091614,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G3_representative,-,0.3014285714285714,0.09533218864468863,0.5276701680672268,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G4_stratified,-,0.054571428571428576,0.0,0.18881697054698446,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G4_stratified_anytime,-,0.266,0.09896428571428573,0.4540972222222222,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,es,G4_stratified_fixed_alpha,-,0.04714285714285714,0.0,0.17504166666666662,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,hi,G0_raw_stale,amplified,0.17609756097560972,0.03713981762917933,0.35175117260787986,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G0_raw_stale,cross_rendered,0.6473170731707317,0.41827014846235416,0.8703181818181818,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G0_raw_stale,random,0.2614634146341463,0.0915344827586207,0.4552830687830688,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G1_stale_mcnemar,amplified,0.5404878048780488,0.3302521498771498,0.7642499999999999,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G1_stale_mcnemar,cross_rendered,0.8709756097560976,0.6549583333333334,0.9985187908496733,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G1_stale_mcnemar,random,0.49658536585365853,0.3025277777777778,0.6820055555555555,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G2_fresh_replay,amplified,0.5036585365853659,0.28879618226600984,0.7110818713450292,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G2_fresh_replay,cross_rendered,0.6463414634146342,0.41565057544757034,0.8736193181818181,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G2_fresh_replay,random,0.45999999999999996,0.2669598214285714,0.646064263322884,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G2_fresh_replay,replay,0.9995121951219513,0.9978378378378379,1.0,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G2_fresh_replay,replay_fixed,0.021951219512195124,0.0,0.07448787715517241,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G3L_per_language,-,0.06048780487804878,0.00544976076555024,0.16217953667953666,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G3_representative,-,0.32170731707317074,0.10831944444444444,0.5429563567362429,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G4_stratified,-,0.04463414634146342,0.0,0.1435556173526139,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G4_stratified_anytime,-,0.2075609756097561,0.07549649784482759,0.36160483870967736,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,hi,G4_stratified_fixed_alpha,-,0.037317073170731706,0.0,0.1310489432703003,bootstrap over configs,41,18.0
+all_pairs,composite,t,language_blind_miss,zh,G0_raw_stale,amplified,0.14200000000000002,0.010750000000000003,0.3670979166666666,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G0_raw_stale,cross_rendered,0.5965714285714284,0.3313820662768031,0.8550333333333334,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G0_raw_stale,random,0.22114285714285714,0.043417351973684216,0.47431857142857137,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G1_stale_mcnemar,amplified,0.4431428571428571,0.22463333333333335,0.6909642857142856,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G1_stale_mcnemar,cross_rendered,0.848857142857143,0.5999230769230769,0.9980974025974026,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G1_stale_mcnemar,random,0.47371428571428564,0.2464153225806451,0.7483618421052632,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G2_fresh_replay,amplified,0.42857142857142855,0.2199318181818182,0.6622240601503758,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G2_fresh_replay,cross_rendered,0.5774285714285714,0.3292607142857143,0.8216527777777777,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G2_fresh_replay,random,0.44542857142857145,0.22021195652173914,0.7223941176470587,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G2_fresh_replay,replay,0.9994285714285716,0.9972719435736677,1.0,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G2_fresh_replay,replay_fixed,0.04628571428571429,0.0,0.1262544642857143,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G3L_per_language,-,0.05942857142857143,0.0,0.18195436507936505,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G3_representative,-,0.3554285714285715,0.12849918831168833,0.658590909090909,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G4_stratified,-,0.05971428571428572,0.0,0.21243142857142855,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G4_stratified_anytime,-,0.2094285714285714,0.05612353372434017,0.43102045454545457,bootstrap over configs,35,18.0
+all_pairs,composite,t,language_blind_miss,zh,G4_stratified_fixed_alpha,-,0.04714285714285714,0.0,0.16952529761904758,bootstrap over configs,35,18.0
+all_pairs,composite,t,power,-,G0_raw_stale,amplified,0.81125,0.6487615079365081,0.9552468487394958,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G0_raw_stale,cross_rendered,0.33999999999999997,0.10709122983870967,0.5832505656108596,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G0_raw_stale,random,0.829,0.6655406346749225,0.9535034355179705,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G0_raw_stale,replay,0.0,0.0,0.0,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G0_raw_stale,replay_fixed,1.0,1.0,1.0,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G1_stale_mcnemar,amplified,0.47575,0.25026604278074865,0.6941511494252873,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G1_stale_mcnemar,cross_rendered,0.13199999999999998,0.0012903225806451613,0.3615657578187649,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G1_stale_mcnemar,random,0.5650000000000001,0.36482286096256683,0.7452206774519716,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G1_stale_mcnemar,replay,0.0,0.0,0.0,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G1_stale_mcnemar,replay_fixed,1.0,1.0,1.0,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G2_fresh_replay,amplified,0.48875,0.2682730158730159,0.7057606951871657,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G2_fresh_replay,cross_rendered,0.34550000000000003,0.11400000000000002,0.5909068336162988,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G2_fresh_replay,random,0.5932499999999999,0.3851499051233397,0.7858874680306905,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G2_fresh_replay,replay,0.0005,0.0,0.0023529411764705885,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G2_fresh_replay,replay_fixed,0.86825,0.68165625,0.9966666666666666,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G3L_per_language,-,0.953,0.8452259012539185,0.9994651604729731,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G3_representative,-,0.9087500000000001,0.7626,0.995780303030303,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G4_stratified,-,0.9375,0.8151511437908496,1.0,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G4_stratified_anytime,-,0.85075,0.6935116131756758,0.9685136904761904,bootstrap over configs,40,17.0
+all_pairs,composite,t,power,-,G4_stratified_fixed_alpha,-,0.9477499999999999,0.8327558316430019,1.0,bootstrap over configs,40,17.0
+all_pairs,composite,t0,disagreement_any_language,-,G0_raw_stale,amplified,0.21440000000000003,0.09088636363636364,0.3334870689655172,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G0_raw_stale,cross_rendered,0.5516000000000001,0.33299122807017545,0.7753133720930231,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G0_raw_stale,random,0.2238666666666667,0.09166447368421052,0.3579310654008438,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G0_raw_stale,replay,0.76,0.639530118185284,0.8833653846153846,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G0_raw_stale,replay_fixed,0.24,0.11663461538461539,0.36046988181471595,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G1_stale_mcnemar,amplified,0.5621333333333334,0.361203667953668,0.7771695609891635,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G1_stale_mcnemar,cross_rendered,0.6634666666666666,0.44438738738738737,0.860051724137931,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G1_stale_mcnemar,random,0.44906666666666667,0.261206329113924,0.6552838930348258,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G1_stale_mcnemar,replay,0.76,0.639530118185284,0.8833653846153846,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G1_stale_mcnemar,replay_fixed,0.24,0.11663461538461539,0.36046988181471595,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G2_fresh_replay,amplified,0.5621333333333334,0.361203667953668,0.7771695609891635,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G2_fresh_replay,cross_rendered,0.6634666666666666,0.44438738738738737,0.860051724137931,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G2_fresh_replay,random,0.44906666666666667,0.261206329113924,0.6552838930348258,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G2_fresh_replay,replay,0.76,0.639530118185284,0.8833653846153846,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G2_fresh_replay,replay_fixed,0.24,0.11663461538461539,0.36046988181471595,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G3L_per_language,-,0.057866666666666663,0.012325134168157423,0.10358240740740739,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G3_representative,-,0.23733333333333334,0.10234899569583933,0.37957630272952847,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G4_stratified,-,0.22573333333333334,0.1080977130977131,0.3421241438356164,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G4_stratified_anytime,-,0.17986666666666665,0.07809498480243161,0.2917087517934002,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_any_language,-,G4_stratified_fixed_alpha,-,0.22666666666666666,0.1080977130977131,0.34335533869115953,bootstrap over configs,75,18.0
+all_pairs,composite,t0,disagreement_population,-,G0_raw_stale,amplified,0.15773809523809523,0.04300628019323672,0.3096989356884058,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G0_raw_stale,cross_rendered,0.30238095238095236,0.1785293650793651,0.42899752628324056,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G0_raw_stale,random,0.06999999999999999,0.013077738927738928,0.16522386128364389,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G0_raw_stale,replay,0.47619047619047616,0.43333333333333335,0.5,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G0_raw_stale,replay_fixed,0.5238095238095238,0.5,0.5666666666666667,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G1_stale_mcnemar,amplified,0.303452380952381,0.18964781626506025,0.42082314923619274,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G1_stale_mcnemar,cross_rendered,0.38999999999999996,0.261625,0.4880952380952381,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G1_stale_mcnemar,random,0.2,0.11673069498069498,0.2964417489290371,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G1_stale_mcnemar,replay,0.47619047619047616,0.43333333333333335,0.5,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G1_stale_mcnemar,replay_fixed,0.5238095238095238,0.5,0.5666666666666667,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G2_fresh_replay,amplified,0.303452380952381,0.18964781626506025,0.42082314923619274,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G2_fresh_replay,cross_rendered,0.38999999999999996,0.261625,0.4880952380952381,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G2_fresh_replay,random,0.2,0.11673069498069498,0.2964417489290371,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G2_fresh_replay,replay,0.47619047619047616,0.43333333333333335,0.5,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G2_fresh_replay,replay_fixed,0.5238095238095238,0.5,0.5666666666666667,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G3L_per_language,-,0.13797619047619047,0.059993506493506495,0.22529310344827574,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G3_representative,-,0.014761904761904764,0.001283874458874459,0.04393210132890365,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G4_stratified,-,0.5107142857142857,0.45588203324808185,0.5603198390151515,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G4_stratified_anytime,-,0.10095238095238096,0.03199824561403508,0.1896106048053024,bootstrap over configs,84,18.0
+all_pairs,composite,t0,disagreement_population,-,G4_stratified_fixed_alpha,-,0.5117857142857143,0.4562937979539642,0.560653409090909,bootstrap over configs,84,18.0
+all_pairs,composite,t0,language_blind_miss,en,G0_raw_stale,amplified,0.19025641025641024,0.044276132404181184,0.37405253623188395,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G0_raw_stale,cross_rendered,0.6256410256410256,0.3620718623481781,0.8889523809523808,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G0_raw_stale,random,0.10948717948717948,0.01908777429467085,0.24600624999999998,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G1_stale_mcnemar,amplified,0.6276923076923077,0.3882946428571429,0.8634316801619434,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G1_stale_mcnemar,cross_rendered,0.8143589743589743,0.5526890756302522,1.0,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G1_stale_mcnemar,random,0.4053846153846154,0.23415934065934066,0.6043296130952381,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G2_fresh_replay,amplified,0.6276923076923077,0.3882946428571429,0.8634316801619434,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G2_fresh_replay,cross_rendered,0.8143589743589743,0.5526890756302522,1.0,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G2_fresh_replay,random,0.4053846153846154,0.23415934065934066,0.6043296130952381,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G2_fresh_replay,replay_fixed,0.0,0.0,0.0,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G3L_per_language,-,0.005897435897435898,0.0,0.018186575052854117,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G3_representative,-,0.014102564102564101,0.0,0.0457172619047619,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G4_stratified,-,0.0,0.0,0.0,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G4_stratified_anytime,-,0.07205128205128206,0.011244391025641025,0.17153132678132677,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,en,G4_stratified_fixed_alpha,-,0.0,0.0,0.0,bootstrap over configs,39,17.0
+all_pairs,composite,t0,language_blind_miss,es,G0_raw_stale,amplified,0.13454545454545452,0.0,0.31818560606060603,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G0_raw_stale,cross_rendered,0.6324242424242423,0.3225806451612903,0.9166893939393939,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G0_raw_stale,random,0.1778787878787879,0.01062326388888889,0.3535606591865357,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G1_stale_mcnemar,amplified,0.5966666666666666,0.3359435483870968,0.8593619047619048,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G1_stale_mcnemar,cross_rendered,0.7806060606060605,0.464217032967033,1.0,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G1_stale_mcnemar,random,0.4081818181818182,0.1846827380952381,0.6137698863636364,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G2_fresh_replay,amplified,0.5966666666666666,0.3359435483870968,0.8593619047619048,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G2_fresh_replay,cross_rendered,0.7806060606060605,0.464217032967033,1.0,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G2_fresh_replay,random,0.4081818181818182,0.1846827380952381,0.6137698863636364,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G2_fresh_replay,replay_fixed,0.0,0.0,0.0,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G3L_per_language,-,0.06454545454545454,0.0,0.16809017595307915,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G3_representative,-,0.25424242424242427,0.039109375,0.45767428571428564,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G4_stratified,-,0.0,0.0,0.0,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G4_stratified_anytime,-,0.17545454545454547,0.018807486631016047,0.32934523809523797,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,es,G4_stratified_fixed_alpha,-,0.0,0.0,0.0,bootstrap over configs,33,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G0_raw_stale,amplified,0.20789473684210524,0.04811979166666667,0.3997374999999999,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G0_raw_stale,cross_rendered,0.605,0.3655775862068966,0.8618203463203463,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G0_raw_stale,random,0.25368421052631573,0.0821351902173913,0.44341347826086935,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G1_stale_mcnemar,amplified,0.6576315789473685,0.41885,0.8903481116584565,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G1_stale_mcnemar,cross_rendered,0.8094736842105262,0.5368787878787878,1.0,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G1_stale_mcnemar,random,0.5286842105263158,0.31637815789473683,0.7416194556451613,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G2_fresh_replay,amplified,0.6576315789473685,0.41885,0.8903481116584565,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G2_fresh_replay,cross_rendered,0.8094736842105262,0.5368787878787878,1.0,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G2_fresh_replay,random,0.5286842105263158,0.31637815789473683,0.7416194556451613,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G2_fresh_replay,replay_fixed,0.0,0.0,0.0,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G3L_per_language,-,0.05473684210526316,0.003675438596491229,0.12343156682027648,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G3_representative,-,0.36105263157894735,0.12833189655172414,0.6047848837209301,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G4_stratified,-,0.0,0.0,0.0,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G4_stratified_anytime,-,0.21368421052631578,0.07254186507936508,0.38215357142857137,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,hi,G4_stratified_fixed_alpha,-,0.0,0.0,0.0,bootstrap over configs,38,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G0_raw_stale,amplified,0.11,0.0,0.26541666666666663,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G0_raw_stale,cross_rendered,0.5506451612903226,0.2499537037037037,0.8518722222222223,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G0_raw_stale,random,0.15741935483870967,0.02642410714285715,0.38211842105263155,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G0_raw_stale,replay,1.0,1.0,1.0,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G0_raw_stale,replay_fixed,0.0,0.0,0.0,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G1_stale_mcnemar,amplified,0.6038709677419355,0.3310666666666667,0.8622452380952381,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G1_stale_mcnemar,cross_rendered,0.7987096774193547,0.4863828571428571,1.0,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G1_stale_mcnemar,random,0.45548387096774196,0.22077571428571427,0.7339479166666667,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G1_stale_mcnemar,replay,1.0,1.0,1.0,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G1_stale_mcnemar,replay_fixed,0.0,0.0,0.0,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G2_fresh_replay,amplified,0.6038709677419355,0.3310666666666667,0.8622452380952381,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G2_fresh_replay,cross_rendered,0.7987096774193547,0.4863828571428571,1.0,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G2_fresh_replay,random,0.45548387096774196,0.22077571428571427,0.7339479166666667,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G2_fresh_replay,replay,1.0,1.0,1.0,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G2_fresh_replay,replay_fixed,0.0,0.0,0.0,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G3L_per_language,-,0.0332258064516129,0.0003116319444444445,0.0876456766917293,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G3_representative,-,0.30838709677419357,0.09079470588235294,0.6060135869565215,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G4_stratified,-,0.0,0.0,0.0,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G4_stratified_anytime,-,0.17548387096774193,0.03290375,0.3922470982142856,bootstrap over configs,31,18.0
+all_pairs,composite,t0,language_blind_miss,zh,G4_stratified_fixed_alpha,-,0.0,0.0,0.0,bootstrap over configs,31,18.0
+all_pairs,composite,t0,power,-,G0_raw_stale,amplified,0.7959999999999999,0.609991935483871,0.9430594965675058,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G0_raw_stale,cross_rendered,0.365,0.10705378151260504,0.6275287162162162,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G0_raw_stale,random,0.89,0.7543804878048781,0.9772820855614973,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G0_raw_stale,replay,0.0,0.0,0.0,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G0_raw_stale,replay_fixed,1.0,1.0,1.0,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G1_stale_mcnemar,amplified,0.363,0.13208288770053478,0.6006349527665317,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G1_stale_mcnemar,cross_rendered,0.181,0.0,0.4413288770053475,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G1_stale_mcnemar,random,0.58025,0.384829584040747,0.754617864693446,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G1_stale_mcnemar,replay,0.0,0.0,0.0,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G1_stale_mcnemar,replay_fixed,1.0,1.0,1.0,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G2_fresh_replay,amplified,0.363,0.13208288770053478,0.6006349527665317,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G2_fresh_replay,cross_rendered,0.181,0.0,0.4413288770053475,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G2_fresh_replay,random,0.58025,0.384829584040747,0.754617864693446,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G2_fresh_replay,replay,0.0,0.0,0.0,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G2_fresh_replay,replay_fixed,1.0,1.0,1.0,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G3L_per_language,-,0.9907499999999999,0.9754285714285714,1.0,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G3_representative,-,0.9715,0.9092115384615386,0.9992874423963134,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G4_stratified,-,1.0,1.0,1.0,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G4_stratified_anytime,-,0.9094999999999999,0.8067974254742547,0.9817966751918159,bootstrap over configs,40,17.0
+all_pairs,composite,t0,power,-,G4_stratified_fixed_alpha,-,1.0,1.0,1.0,bootstrap over configs,40,17.0

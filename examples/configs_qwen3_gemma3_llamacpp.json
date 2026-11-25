@@ -1,0 +1,29 @@
+{
+  "_comment": "Recommended real-model setup. One llama-server process per weight file (port per config); prompt and retriever variants reuse the baseline server. All configs use the same engine, so the only difference is the intended change. The agent must replace every VERIFY/FILL field with the exact GGUF repo, file and sha256 it actually used.",
+  "defaults": {"max_tokens": 384, "prompt": "v1", "timeout": 600,
+               "extra_body": {"chat_template_kwargs": {"enable_thinking": false}}},
+  "configs": [
+    {"name": "qwen3-8b-bf16",  "family": "qwen3", "size": "8B", "quant": "BF16",   "base_url": "http://localhost:8001", "model": "qwen3-8b-bf16",  "artifact": "VERIFY: GGUF repo/file + sha256"},
+    {"name": "qwen3-8b-q8",    "family": "qwen3", "size": "8B", "quant": "Q8_0",   "base_url": "http://localhost:8002", "model": "qwen3-8b-q8",    "mechanism": "quantization", "artifact": "VERIFY"},
+    {"name": "qwen3-8b-q4",    "family": "qwen3", "size": "8B", "quant": "Q4_K_M", "base_url": "http://localhost:8003", "model": "qwen3-8b-q4",    "mechanism": "quantization", "artifact": "VERIFY"},
+    {"name": "qwen3-4b-bf16",  "family": "qwen3", "size": "4B", "quant": "BF16",   "base_url": "http://localhost:8004", "model": "qwen3-4b-bf16",  "mechanism": "model_size",   "artifact": "VERIFY"},
+    {"name": "qwen3-8b-cot",   "family": "qwen3", "size": "8B", "quant": "BF16",   "base_url": "http://localhost:8001", "model": "qwen3-8b-bf16",  "mechanism": "prompt", "prompt": "v2", "max_tokens": 768},
+    {"name": "qwen3-8b-k2",    "family": "qwen3", "size": "8B", "quant": "BF16",   "base_url": "http://localhost:8001", "model": "qwen3-8b-bf16",  "mechanism": "retriever", "retrieval_k": 2},
+
+    {"name": "gemma3-12b-bf16", "family": "gemma3", "size": "12B", "quant": "BF16",     "base_url": "http://localhost:8011", "model": "gemma3-12b-bf16", "extra_body": {}, "artifact": "VERIFY"},
+    {"name": "gemma3-12b-q8",   "family": "gemma3", "size": "12B", "quant": "Q8_0",     "base_url": "http://localhost:8012", "model": "gemma3-12b-q8",   "extra_body": {}, "mechanism": "quantization", "artifact": "VERIFY"},
+    {"name": "gemma3-12b-q4",   "family": "gemma3", "size": "12B", "quant": "Q4_K_M",   "base_url": "http://localhost:8013", "model": "gemma3-12b-q4",   "extra_body": {}, "mechanism": "quantization", "artifact": "VERIFY"},
+    {"name": "gemma3-12b-qat",  "family": "gemma3", "size": "12B", "quant": "QAT Q4_0", "base_url": "http://localhost:8014", "model": "gemma3-12b-qat",  "extra_body": {}, "mechanism": "quantization", "artifact": "VERIFY: Google's quantization-aware-trained Q4_0 GGUF"},
+    {"name": "gemma3-4b-bf16",  "family": "gemma3", "size": "4B",  "quant": "BF16",     "base_url": "http://localhost:8015", "model": "gemma3-4b-bf16",  "extra_body": {}, "mechanism": "model_size",   "artifact": "VERIFY"},
+    {"name": "gemma3-12b-cot",  "family": "gemma3", "size": "12B", "quant": "BF16",     "base_url": "http://localhost:8011", "model": "gemma3-12b-bf16", "extra_body": {}, "mechanism": "prompt", "prompt": "v2", "max_tokens": 768},
+    {"name": "gemma3-12b-k2",   "family": "gemma3", "size": "12B", "quant": "BF16",     "base_url": "http://localhost:8011", "model": "gemma3-12b-bf16", "extra_body": {}, "mechanism": "retriever", "retrieval_k": 2}
+  ],
+  "groups": [
+    {"name": "qwen3-8b", "baseline": "qwen3-8b-bf16",
+     "candidates": ["qwen3-8b-q8", "qwen3-8b-q4", "qwen3-4b-bf16", "qwen3-8b-cot", "qwen3-8b-k2", "gemma3-12b-bf16"],
+     "mechanisms": {"gemma3-12b-bf16": "model_swap"}},
+    {"name": "gemma3-12b", "baseline": "gemma3-12b-bf16",
+     "candidates": ["gemma3-12b-q8", "gemma3-12b-q4", "gemma3-12b-qat", "gemma3-4b-bf16", "gemma3-12b-cot", "gemma3-12b-k2", "qwen3-8b-bf16"],
+     "mechanisms": {"qwen3-8b-bf16": "model_swap"}}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+ "complete_configs": {
+  "qwen3-8b-bf16": true,
+  "qwen3-8b-q8": true,
+  "qwen3-8b-q4": true,
+  "qwen3-4b-bf16": true,
+  "qwen3-8b-k2": true,
+  "gemma3-12b-bf16": true,
+  "gemma3-12b-q8": true,
+  "gemma3-12b-q4": true,
+  "gemma3-12b-qat": true,
+  "gemma3-4b-bf16": true,
+  "gemma3-12b-k2": true,
+  "llama31-8b-bf16": true,
+  "llama31-8b-q8": true,
+  "llama31-8b-q4": true,
+  "llama32-3b-bf16": true,
+  "llama31-8b-k2": true,
+  "qwen3-30b-a3b-q8": true,
+  "qwen3-30b-a3b-q4": true,
+  "qwen3-8b-bf16-fix": true
+ },
+ "groups": [
+  "qwen3-8b",
+  "gemma3-12b",
+  "llama31-8b",
+  "qwen3-30b-a3b"
+ ],
+ "fresh_runs": [
+  12,
+  13,
+  14
+ ]
+}

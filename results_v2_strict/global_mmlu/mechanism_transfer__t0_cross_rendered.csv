@@ -1,0 +1,4 @@
+source_mech,model_size,model_swap,quantization
+model_size,,0.6944444444444444,0.72
+model_swap,1.0,1.0,0.4625
+quantization,0.9722222222222222,0.37222222222222223,0.4444444444444444

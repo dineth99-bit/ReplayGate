@@ -1,0 +1,30 @@
+{
+  "file": "belebele.jsonl",
+  "sha256": "c36b6c73fd9de93737986fdcb88ab87b8b988d7ee256652ae9f4e630431786df",
+  "n_items": 750,
+  "generator_version": "1.0",
+  "params": {
+    "dataset": "belebele",
+    "languages": [
+      "en",
+      "es",
+      "zh",
+      "hi",
+      "sw"
+    ],
+    "source": "data/external/belebele",
+    "n": 150,
+    "seed": 2026,
+    "revision": "rev2",
+    "subset": "CA",
+    "base_items": null,
+    "base_sha256": null
+  },
+  "counts": {
+    "belebele/en": 150,
+    "belebele/es": 150,
+    "belebele/zh": 150,
+    "belebele/hi": 150,
+    "belebele/sw": 150
+  }
+}

@@ -1,0 +1,7 @@
+mode,group,pair,mechanism,quantity,estimate,ci_low,ci_high,label,flip_share,stable,n_boot,truth_runs,resample
+t,qwen3-8b,qwen3-8b-bf16->qwen3-8b-bf16-fix,prompt,d_pop,-0.056371428571,-0.063337678570725,-0.0491212500005499,not_worse,0.0,True,1000,7,runs
+t,qwen3-8b,qwen3-8b-bf16->qwen3-8b-bf16-fix,prompt,d_en,-0.066428571429,-0.075714285714,-0.057491071428575,not_worse,0.0,True,1000,7,runs
+t,qwen3-8b,qwen3-8b-bf16->qwen3-8b-bf16-fix,prompt,d_es,-0.023214285714,-0.031071428571,-0.015348214285575,not_worse,0.0,True,1000,7,runs
+t,qwen3-8b,qwen3-8b-bf16->qwen3-8b-bf16-fix,prompt,d_zh,0.000714285714,-0.0060803571424499,0.007857142857,gray,0.464,False,1000,7,runs
+t,qwen3-8b,qwen3-8b-bf16->qwen3-8b-bf16-fix,prompt,d_hi,-0.035357142857,-0.047508928571425,-0.022142857143,not_worse,0.0,True,1000,7,runs
+t,qwen3-8b,qwen3-8b-bf16->qwen3-8b-bf16-fix,prompt,d_sw,0.0,-0.015714285714,0.0150089285714249,not_worse,0.464,False,1000,7,runs

@@ -1,0 +1,42 @@
+{
+  "file": "gmmlu.jsonl",
+  "sha256": "32ac8f4eaba84144f9e2e989a65fb30eb6270cd7868f239a82cecfe2c51847e4",
+  "n_items": 750,
+  "generator_version": "1.0",
+  "params": {
+    "dataset": "global_mmlu",
+    "languages": [
+      "en",
+      "es",
+      "zh",
+      "hi",
+      "sw"
+    ],
+    "source": "hf",
+    "n": 150,
+    "seed": 2026,
+    "revision": "rev2",
+    "subset": "CA",
+    "drop_misaligned": true,
+    "misaligned_report": {
+      "dropped_subjects": {
+        "high_school_world_history": {
+          "mismatched": 176,
+          "questions": 237
+        }
+      },
+      "dropped_questions": [],
+      "pool_after_drop": 2043,
+      "share_threshold": 0.05
+    },
+    "base_items": null,
+    "base_sha256": null
+  },
+  "counts": {
+    "global_mmlu/en": 150,
+    "global_mmlu/es": 150,
+    "global_mmlu/zh": 150,
+    "global_mmlu/hi": 150,
+    "global_mmlu/sw": 150
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "file": "ours.jsonl",
+  "sha256": "3841b32c21474a42d8f6f9752358b1c928914b29695611b8cef96fcf3ae92c8d",
+  "n_items": 2000,
+  "generator_version": "1.0",
+  "params": {
+    "tasks": [
+      "arithmetic",
+      "lookup"
+    ],
+    "languages": [
+      "en",
+      "es",
+      "zh",
+      "hi",
+      "sw"
+    ],
+    "cases_per_task": 200,
+    "paraphrases": 1,
+    "difficulty": "standard",
+    "seed": 2026
+  },
+  "counts": {
+    "arithmetic/en": 200,
+    "arithmetic/es": 200,
+    "arithmetic/zh": 200,
+    "arithmetic/hi": 200,
+    "arithmetic/sw": 200,
+    "lookup/en": 200,
+    "lookup/es": 200,
+    "lookup/zh": 200,
+    "lookup/hi": 200,
+    "lookup/sw": 200
+  }
+}

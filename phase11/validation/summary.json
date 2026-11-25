@@ -1,0 +1,83 @@
+{
+ "labels": 207,
+ "collected": 207,
+ "class_counts": [
+  {
+   "why": "placebo (arithmetic)",
+   "class": "supported absence",
+   "n": 2
+  },
+  {
+   "why": "prominent: 30B MGSM pair",
+   "class": "unresolved",
+   "n": 2
+  },
+  {
+   "why": "prominent: Llama->Qwen3 Swahili",
+   "class": "supported absence",
+   "n": 2
+  },
+  {
+   "why": "prominent: Llama->Qwen3 Swahili",
+   "class": "unresolved",
+   "n": 2
+  },
+  {
+   "why": "prominent: Table 4 case",
+   "class": "supported absence",
+   "n": 1
+  },
+  {
+   "why": "prominent: Table 4 case",
+   "class": "supported regression",
+   "n": 1
+  },
+  {
+   "why": "unstable",
+   "class": "supported absence",
+   "n": 62
+  },
+  {
+   "why": "unstable",
+   "class": "supported regression",
+   "n": 1
+  },
+  {
+   "why": "unstable",
+   "class": "unresolved",
+   "n": 134
+  }
+ ],
+ "label_changed": 31,
+ "old_ci_covers_new": 1.0,
+ "gate_diffs": [
+  {
+   "comparison": "nonen_G4-G3",
+   "mean": -0.16300958991762152,
+   "ci_low": -0.26158617066205225,
+   "ci_high": -0.08010161622039831,
+   "share_below_0": 1.0
+  },
+  {
+   "comparison": "nonen_G4-G2fixed",
+   "mean": -0.0745942036971745,
+   "ci_low": -0.131467063606394,
+   "ci_high": -0.03181264010091215,
+   "share_below_0": 1.0
+  },
+  {
+   "comparison": "disagreement_any_language_G4-G3",
+   "mean": -0.1672450666415125,
+   "ci_low": -0.272652027027027,
+   "ci_high": -0.07395698924731182,
+   "share_below_0": 1.0
+  },
+  {
+   "comparison": "disagreement_any_language_G4-G2fixed",
+   "mean": -0.11393068608300631,
+   "ci_low": -0.16994135802469135,
+   "ci_high": -0.0678018465909091,
+   "share_below_0": 1.0
+  }
+ ]
+}

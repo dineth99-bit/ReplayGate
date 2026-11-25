@@ -1,0 +1,161 @@
+dataset,mode,metric,value,ci_low,ci_high,n
+ours,t,"A/A false blocks: G1 stale, fixed suite",0.989,0.9834004298240134,0.9927246291626849,2000
+ours,t0,"A/A false blocks: G1 stale, fixed suite",0.0,0.0,0.0019171176005129348,2000
+ours,t,A/A false blocks: G2 fresh replay,0.0375,0.03002113393843095,0.04675219984204351,2000
+ours,t0,A/A false blocks: G2 fresh replay,0.0,0.0,0.0019171176005129348,2000
+ours,t,A/A false blocks: G3L per language (no correction),0.129,0.11501733032462974,0.14440517093495087,2000
+ours,t0,A/A false blocks: G3L per language (no correction),0.0,0.0,0.0019171176005129348,2000
+ours,t,A/A false blocks: G4 stratified,0.0125,0.008481021586816417,0.018388168073683698,2000
+ours,t0,A/A false blocks: G4 stratified,0.0,0.0,0.0019171176005129348,2000
+ours,t,Power: G2 replay (unfixed),0.24900000000000003,0.042850000000000006,0.49804999999999966,10
+ours,t0,Power: G2 replay (unfixed),0.0,0.0,0.0,9
+ours,t,Power: G2 replay (fixed),0.922,0.844,0.9780249999999999,10
+ours,t0,Power: G2 replay (fixed),1.0,1.0,1.0,9
+ours,t,Power: G3 representative,0.9129999999999999,0.739,1.0,10
+ours,t0,Power: G3 representative,0.8844444444444445,0.7211111111111111,1.0,9
+ours,t,Power: G4 stratified,0.9970000000000001,0.992,1.0,10
+ours,t0,Power: G4 stratified,1.0,1.0,1.0,9
+ours,t,Disagreement with population truth: G2 replay,0.41722222222222227,0.20494444444444443,0.6499999999999999,18
+ours,t0,Disagreement with population truth: G2 replay,0.47368421052631576,0.2631578947368421,0.6842105263157895,19
+ours,t,Disagreement with population truth: G3,0.04888888888888889,0.0,0.1461111111111111,18
+ours,t0,Disagreement with population truth: G3,0.05526315789473685,0.0,0.14157894736842105,19
+ours,t,Disagreement with population truth: G4,0.18388888888888888,0.03220833333333334,0.35112499999999996,18
+ours,t0,Disagreement with population truth: G4,0.46736842105263154,0.2557894736842105,0.6852894736842103,19
+ours,t,Language-blind miss (non-English mean): G2 replay,0.7797499999999999,,,36
+ours,t0,Language-blind miss (non-English mean): G2 replay,1.0,,,41
+ours,t,Language-blind miss (non-English mean): G3,0.30133333333333334,,,36
+ours,t0,Language-blind miss (non-English mean): G3,0.3947222222222222,,,41
+ours,t,Language-blind miss (non-English mean): G4,0.09525,,,36
+ours,t0,Language-blind miss (non-English mean): G4,0.00025,,,41
+ours,t,RTM predicted rerun fail rate (replay),0.6354449746854163,,,27
+ours,t,RTM observed rerun fail rate (replay),0.6342425219119616,,,27
+ours,t0,RTM predicted rerun fail rate (replay),1.0,,,27
+ours,t0,RTM observed rerun fail rate (replay),1.0,,,27
+belebele,t,"A/A false blocks: G1 stale, fixed suite",0.665,0.6440151987632389,0.685352152428592,2000
+belebele,t0,"A/A false blocks: G1 stale, fixed suite",0.0,0.0,0.0019171176005129348,2000
+belebele,t,A/A false blocks: G2 fresh replay,0.015,0.01052703012044565,0.0213325739520519,2000
+belebele,t0,A/A false blocks: G2 fresh replay,0.0,0.0,0.0019171176005129348,2000
+belebele,t,A/A false blocks: G3L per language (no correction),0.083,0.07169353704562158,0.09590533903320624,2000
+belebele,t0,A/A false blocks: G3L per language (no correction),0.0,0.0,0.0019171176005129348,2000
+belebele,t,A/A false blocks: G4 stratified,0.0095,0.006090191210478055,0.014790501155625134,2000
+belebele,t0,A/A false blocks: G4 stratified,0.0,0.0,0.0019171176005129348,2000
+belebele,t,Power: G2 replay (unfixed),0.0033333333333333335,0.0,0.008333333333333333,12
+belebele,t0,Power: G2 replay (unfixed),0.0,0.0,0.0,12
+belebele,t,Power: G2 replay (fixed),0.8758333333333334,0.7066249999999998,0.9866666666666667,12
+belebele,t0,Power: G2 replay (fixed),1.0,1.0,1.0,12
+belebele,t,Power: G3 representative,0.9241666666666667,0.7725,1.0,12
+belebele,t0,Power: G3 representative,0.9616666666666666,0.8875000000000001,1.0,12
+belebele,t,Power: G4 stratified,0.9308333333333333,0.7925,1.0,12
+belebele,t0,Power: G4 stratified,0.9974999999999999,0.9925,1.0,12
+belebele,t,Disagreement with population truth: G2 replay,0.5728571428571428,0.38095238095238093,0.7662023809523809,21
+belebele,t0,Disagreement with population truth: G2 replay,0.5714285714285714,0.3333333333333333,0.7619047619047619,21
+belebele,t,Disagreement with population truth: G3,0.05047619047619048,0.0,0.1442857142857143,21
+belebele,t0,Disagreement with population truth: G3,0.021904761904761903,0.0,0.06428571428571428,21
+belebele,t,Disagreement with population truth: G4,0.0880952380952381,0.021904761904761906,0.1781071428571428,21
+belebele,t0,Disagreement with population truth: G4,0.2547619047619048,0.0980952380952381,0.4323928571428571,21
+belebele,t,Language-blind miss (non-English mean): G2 replay,0.9966944444444445,,,39
+belebele,t0,Language-blind miss (non-English mean): G2 replay,1.0,,,38
+belebele,t,Language-blind miss (non-English mean): G3,0.0825,,,39
+belebele,t0,Language-blind miss (non-English mean): G3,0.036186868686868684,,,38
+belebele,t,Language-blind miss (non-English mean): G4,0.060909090909090906,,,39
+belebele,t0,Language-blind miss (non-English mean): G4,0.001515151515151515,,,38
+belebele,t,RTM predicted rerun fail rate (replay),0.8730840368940878,,,26
+belebele,t,RTM observed rerun fail rate (replay),0.8732520598299658,,,26
+belebele,t0,RTM predicted rerun fail rate (replay),1.0,,,26
+belebele,t0,RTM observed rerun fail rate (replay),1.0,,,26
+mgsm,t,"A/A false blocks: G1 stale, fixed suite",0.925,0.9126239148948881,0.935746535144676,2000
+mgsm,t0,"A/A false blocks: G1 stale, fixed suite",0.0,0.0,0.0019171176005129348,2000
+mgsm,t,A/A false blocks: G2 fresh replay,0.026,0.019881989983916163,0.0339354375013701,2000
+mgsm,t0,A/A false blocks: G2 fresh replay,0.0,0.0,0.0019171176005129348,2000
+mgsm,t,A/A false blocks: G3L per language (no correction),0.1105,0.0974993322300773,0.1249941023807223,2000
+mgsm,t0,A/A false blocks: G3L per language (no correction),0.0,0.0,0.0019171176005129348,2000
+mgsm,t,A/A false blocks: G4 stratified,0.013,0.00888683405424848,0.01898043848865112,2000
+mgsm,t0,A/A false blocks: G4 stratified,0.0,0.0,0.0019171176005129348,2000
+mgsm,t,Power: G2 replay (unfixed),0.30599999999999994,0.11400000000000002,0.5461249999999993,10
+mgsm,t0,Power: G2 replay (unfixed),0.0,0.0,0.0,12
+mgsm,t,Power: G2 replay (fixed),0.676,0.417975,0.9090249999999999,10
+mgsm,t0,Power: G2 replay (fixed),0.9991666666666666,0.9975,1.0,12
+mgsm,t,Power: G3 representative,0.72,0.4790000000000001,0.9349999999999999,10
+mgsm,t0,Power: G3 representative,0.9616666666666666,0.9308124999999998,0.9883333333333333,12
+mgsm,t,Power: G4 stratified,0.8539999999999999,0.653,0.998,10
+mgsm,t0,Power: G4 stratified,0.9991666666666666,0.9975,1.0,12
+mgsm,t,Disagreement with population truth: G2 replay,0.42058823529411765,0.23233823529411765,0.6235735294117645,17
+mgsm,t0,Disagreement with population truth: G2 replay,0.6666666666666666,0.4444444444444444,0.8888888888888888,18
+mgsm,t,Disagreement with population truth: G3,0.2088235294117647,0.06058823529411765,0.37883823529411753,17
+mgsm,t0,Disagreement with population truth: G3,0.02555555555555556,0.007222222222222223,0.0488888888888889,18
+mgsm,t,Disagreement with population truth: G4,0.29411764705882354,0.10997058823529413,0.4876764705882351,17
+mgsm,t0,Disagreement with population truth: G4,0.22388888888888892,0.05722222222222222,0.4088888888888889,18
+mgsm,t,Language-blind miss (non-English mean): G2 replay,0.6520606060606061,,,26
+mgsm,t0,Language-blind miss (non-English mean): G2 replay,1.0,,,26
+mgsm,t,Language-blind miss (non-English mean): G3,0.23039393939393937,,,26
+mgsm,t0,Language-blind miss (non-English mean): G3,0.18139682539682545,,,26
+mgsm,t,Language-blind miss (non-English mean): G4,0.0813939393939394,,,26
+mgsm,t0,Language-blind miss (non-English mean): G4,0.0,,,26
+mgsm,t,RTM predicted rerun fail rate (replay),0.6466234314360908,,,23
+mgsm,t,RTM observed rerun fail rate (replay),0.6454083295988167,,,23
+mgsm,t0,RTM predicted rerun fail rate (replay),0.9999999999999999,,,23
+mgsm,t0,RTM observed rerun fail rate (replay),1.0,,,23
+global_mmlu,t,"A/A false blocks: G1 stale, fixed suite",0.9425,0.931423506198168,0.9518798447253781,2000
+global_mmlu,t0,"A/A false blocks: G1 stale, fixed suite",0.0,0.0,0.0019171176005129348,2000
+global_mmlu,t,A/A false blocks: G2 fresh replay,0.0205,0.015147075079115231,0.02769144069977668,2000
+global_mmlu,t0,A/A false blocks: G2 fresh replay,0.0,0.0,0.0019171176005129348,2000
+global_mmlu,t,A/A false blocks: G3L per language (no correction),0.1015,0.089019332301267,0.11550861042634182,2000
+global_mmlu,t0,A/A false blocks: G3L per language (no correction),0.0,0.0,0.0019171176005129348,2000
+global_mmlu,t,A/A false blocks: G4 stratified,0.013,0.00888683405424848,0.01898043848865112,2000
+global_mmlu,t0,A/A false blocks: G4 stratified,0.0,0.0,0.0019171176005129348,2000
+global_mmlu,t,Power: G2 replay (unfixed),0.00818181818181818,0.0,0.022727272727272728,11
+global_mmlu,t0,Power: G2 replay (unfixed),0.0,0.0,0.0,11
+global_mmlu,t,Power: G2 replay (fixed),0.8045454545454546,0.5790909090909091,0.98,11
+global_mmlu,t0,Power: G2 replay (fixed),0.9818181818181819,0.9454545454545454,1.0,11
+global_mmlu,t,Power: G3 representative,0.7172727272727273,0.4918181818181818,0.9127272727272726,11
+global_mmlu,t0,Power: G3 representative,0.9527272727272728,0.8963409090909091,1.0,11
+global_mmlu,t,Power: G4 stratified,0.7918181818181818,0.6381818181818182,0.9254545454545454,11
+global_mmlu,t0,Power: G4 stratified,0.97,0.91,1.0,11
+global_mmlu,t,Disagreement with population truth: G2 replay,0.6061111111111112,0.3838888888888889,0.8277777777777778,18
+global_mmlu,t0,Disagreement with population truth: G2 replay,0.5789473684210527,0.3684210526315789,0.7894736842105263,19
+global_mmlu,t,Disagreement with population truth: G3,0.17722222222222223,0.04555555555555556,0.3367083333333331,18
+global_mmlu,t0,Disagreement with population truth: G3,0.02736842105263158,0.0,0.06526315789473684,19
+global_mmlu,t,Disagreement with population truth: G4,0.2783333333333333,0.1283194444444444,0.44115277777777756,18
+global_mmlu,t0,Disagreement with population truth: G4,0.3357894736842106,0.12894736842105264,0.5426447368421052,19
+global_mmlu,t,Language-blind miss (non-English mean): G2 replay,1.0,,,32
+global_mmlu,t0,Language-blind miss (non-English mean): G2 replay,1.0,,,34
+global_mmlu,t,Language-blind miss (non-English mean): G3,0.3646329365079365,,,32
+global_mmlu,t0,Language-blind miss (non-English mean): G3,0.2479156746031746,,,34
+global_mmlu,t,Language-blind miss (non-English mean): G4,0.14268849206349207,,,32
+global_mmlu,t0,Language-blind miss (non-English mean): G4,0.009090277777777779,,,34
+global_mmlu,t,RTM predicted rerun fail rate (replay),0.8693647750824676,,,23
+global_mmlu,t,RTM observed rerun fail rate (replay),0.869018013340493,,,23
+global_mmlu,t0,RTM predicted rerun fail rate (replay),1.0,,,23
+global_mmlu,t0,RTM observed rerun fail rate (replay),1.0,,,23
+xquad,t,"A/A false blocks: G1 stale, fixed suite",0.8355,0.8186117505381264,0.8511018635519295,2000
+xquad,t0,"A/A false blocks: G1 stale, fixed suite",0.0,0.0,0.0019171176005129348,2000
+xquad,t,A/A false blocks: G2 fresh replay,0.024,0.018149463882087075,0.031675632073601245,2000
+xquad,t0,A/A false blocks: G2 fresh replay,0.0,0.0,0.0019171176005129348,2000
+xquad,t,A/A false blocks: G3L per language (no correction),0.0995,0.08713910485733177,0.11339650634067912,2000
+xquad,t0,A/A false blocks: G3L per language (no correction),0.0,0.0,0.0019171176005129348,2000
+xquad,t,A/A false blocks: G4 stratified,0.0145,0.010114610999973123,0.020746910190124937,2000
+xquad,t0,A/A false blocks: G4 stratified,0.0,0.0,0.0019171176005129348,2000
+xquad,t,Power: G2 replay (unfixed),0.0,0.0,0.0,12
+xquad,t0,Power: G2 replay (unfixed),0.0,0.0,0.0,11
+xquad,t,Power: G2 replay (fixed),0.6791666666666667,0.4483333333333333,0.8816666666666667,12
+xquad,t0,Power: G2 replay (fixed),1.0,1.0,1.0,11
+xquad,t,Power: G3 representative,0.9016666666666667,0.7365833333333334,0.9958541666666665,12
+xquad,t0,Power: G3 representative,0.9527272727272728,0.8954318181818182,0.9972727272727273,11
+xquad,t,Power: G4 stratified,0.8908333333333333,0.7289791666666666,0.9918749999999988,12
+xquad,t0,Power: G4 stratified,0.9972727272727272,0.9918181818181818,1.0,11
+xquad,t,Disagreement with population truth: G2 replay,0.6,0.4,0.8,20
+xquad,t0,Disagreement with population truth: G2 replay,0.5238095238095238,0.3333333333333333,0.715476190476184,21
+xquad,t,Disagreement with population truth: G3,0.059,0.0005,0.1635,20
+xquad,t0,Disagreement with population truth: G3,0.02666666666666667,0.002857142857142857,0.061916666666666606,21
+xquad,t,Disagreement with population truth: G4,0.205,0.067,0.3640124999999999,20
+xquad,t0,Disagreement with population truth: G4,0.3623809523809524,0.18095238095238095,0.554869047619047,21
+xquad,t,Language-blind miss (non-English mean): G2 replay,1.0,,,25
+xquad,t0,Language-blind miss (non-English mean): G2 replay,1.0,,,21
+xquad,t,Language-blind miss (non-English mean): G3,0.30402597402597403,,,25
+xquad,t0,Language-blind miss (non-English mean): G3,0.27052910052910056,,,21
+xquad,t,Language-blind miss (non-English mean): G4,0.13277056277056276,,,25
+xquad,t0,Language-blind miss (non-English mean): G4,0.007777777777777777,,,21
+xquad,t,RTM predicted rerun fail rate (replay),0.8170538679120641,,,26
+xquad,t,RTM observed rerun fail rate (replay),0.8169050496392661,,,26
+xquad,t0,RTM predicted rerun fail rate (replay),1.0,,,26
+xquad,t0,RTM observed rerun fail rate (replay),1.0,,,26

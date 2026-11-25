@@ -1,0 +1,481 @@
+k,stratum,dataset,language,answer_type,config,item_id,temp,run,gold,rule,v22,v22_mode,v21,strict,draft_v2,intended,verdict,note,v22_error,v21_error,strict_error,draft_v2_error,v22_grade_flip,intended_pass,v22_pass,v21_pass,strict_pass,draft_v2_pass,v22_grade_error,v21_grade_error,strict_grade_error,draft_v2_grade_error
+0,cell:belebele:en:choice,belebele,en,choice,qwen3-8b-bf16,bele-0343-en-p0,0.7,5,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+1,cell:belebele:en:choice,belebele,en,choice,qwen3-8b-bf16,bele-0153-en-p0,0.0,0,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+2,cell:belebele:en:choice,belebele,en,choice,gemma3-12b-bf16,bele-0690-en-p0,0.0,0,B,D2a,D,after_marker,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3,cell:belebele:en:choice,belebele,en,choice,gemma3-12b-q4,bele-0351-en-p0,0.0,0,A,D3,A,before_marker,A,<none>,A,A,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+4,cell:belebele:en:choice,belebele,en,choice,gemma3-12b-qat,bele-0019-en-p0,0.7,2,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+5,cell:belebele:en:choice,belebele,en,choice,gemma3-12b-qat,bele-0091-en-p0,0.7,2,A,D3,A,before_marker,A,<none>,A,A,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+6,cell:belebele:en:choice,belebele,en,choice,qwen3-4b-bf16,bele-0169-en-p0,0.7,1,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+7,cell:belebele:en:choice,belebele,en,choice,qwen3-8b-k2,bele-0051-en-p0,0.7,1,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+8,cell:belebele:en:choice,belebele,en,choice,qwen3-8b-k2,bele-0091-en-p0,0.7,3,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+9,cell:belebele:en:choice,belebele,en,choice,qwen3-8b-q8,bele-0391-en-p0,0.7,2,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+10,cell:belebele:es:choice,belebele,es,choice,gemma3-12b-bf16,bele-0351-es-p0,0.7,1,A,D2a,A,after_marker,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+11,cell:belebele:es:choice,belebele,es,choice,gemma3-12b-bf16,bele-0870-es-p0,0.7,5,D,D2a,D,after_marker,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+12,cell:belebele:es:choice,belebele,es,choice,gemma3-12b-q4,bele-0132-es-p0,0.7,1,C,D2a,C,after_marker,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+13,cell:belebele:es:choice,belebele,es,choice,gemma3-12b-q4,bele-0342-es-p0,0.7,1,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+14,cell:belebele:es:choice,belebele,es,choice,gemma3-4b-bf16,bele-0657-es-p0,0.7,0,C,D3,C,before_marker,C,<none>,C,C,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+15,cell:belebele:es:choice,belebele,es,choice,gemma3-4b-bf16,bele-0870-es-p0,0.0,0,D,D3,D,before_marker,D,<none>,D,D,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+16,cell:belebele:es:choice,belebele,es,choice,gemma3-12b-k2,bele-0001-es-p0,0.7,3,A,D2a,A,after_marker,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+17,cell:belebele:es:choice,belebele,es,choice,gemma3-12b-k2,bele-0339-es-p0,0.7,5,B,D2a,B,after_marker,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+18,cell:belebele:es:choice,belebele,es,choice,gemma3-12b-q8,bele-0134-es-p0,0.7,5,A,D2a,A,after_marker,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+19,cell:belebele:es:choice,belebele,es,choice,gemma3-12b-q8,bele-0650-es-p0,0.7,1,B,D2a,B,after_marker,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+20,cell:belebele:hi:choice,belebele,hi,choice,qwen3-8b-bf16,bele-0159-hi-p0,0.7,1,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+21,cell:belebele:hi:choice,belebele,hi,choice,gemma3-12b-bf16,bele-0003-hi-p0,0.7,1,B,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+22,cell:belebele:hi:choice,belebele,hi,choice,gemma3-12b-bf16,bele-0637-hi-p0,0.7,0,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+23,cell:belebele:hi:choice,belebele,hi,choice,qwen3-8b-q4,bele-0498-hi-p0,0.7,5,B,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+24,cell:belebele:hi:choice,belebele,hi,choice,qwen3-8b-q4,bele-0746-hi-p0,0.0,0,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+25,cell:belebele:hi:choice,belebele,hi,choice,gemma3-12b-qat,bele-0787-hi-p0,0.7,1,A,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+26,cell:belebele:hi:choice,belebele,hi,choice,qwen3-4b-bf16,bele-0825-hi-p0,0.7,4,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+27,cell:belebele:hi:choice,belebele,hi,choice,qwen3-8b-k2,bele-0346-hi-p0,0.7,1,B,D2a,B,after_marker,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+28,cell:belebele:hi:choice,belebele,hi,choice,qwen3-8b-q8,bele-0169-hi-p0,0.7,3,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+29,cell:belebele:hi:choice,belebele,hi,choice,qwen3-8b-q8,bele-0416-hi-p0,0.7,2,B,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+30,cell:belebele:sw:choice,belebele,sw,choice,qwen3-8b-q4,bele-0353-sw-p0,0.7,0,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+31,cell:belebele:sw:choice,belebele,sw,choice,gemma3-12b-q4,bele-0351-sw-p0,0.7,0,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+32,cell:belebele:sw:choice,belebele,sw,choice,gemma3-12b-qat,bele-0835-sw-p0,0.7,3,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+33,cell:belebele:sw:choice,belebele,sw,choice,qwen3-4b-bf16,bele-0872-sw-p0,0.7,1,A,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+34,cell:belebele:sw:choice,belebele,sw,choice,qwen3-8b-k2,bele-0343-sw-p0,0.7,5,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+35,cell:belebele:sw:choice,belebele,sw,choice,gemma3-12b-k2,bele-0810-sw-p0,0.7,2,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+36,cell:belebele:sw:choice,belebele,sw,choice,qwen3-8b-q8,bele-0639-sw-p0,0.7,1,D,D1,C,fallback,C,C,C,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+37,cell:belebele:sw:choice,belebele,sw,choice,gemma3-12b-q8,bele-0343-sw-p0,0.7,5,C,D3,C,before_marker,C,<none>,C,C,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+38,cell:belebele:sw:choice,belebele,sw,choice,gemma3-12b-q8,bele-0529-sw-p0,0.7,2,C,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+39,cell:belebele:sw:choice,belebele,sw,choice,gemma3-12b-q8,bele-0637-sw-p0,0.7,0,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+40,cell:belebele:zh:choice,belebele,zh,choice,qwen3-8b-bf16,bele-0060-zh-p0,0.7,5,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+41,cell:belebele:zh:choice,belebele,zh,choice,qwen3-8b-bf16,bele-0029-zh-p0,0.0,0,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+42,cell:belebele:zh:choice,belebele,zh,choice,qwen3-8b-q4,bele-0135-zh-p0,0.0,0,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+43,cell:belebele:zh:choice,belebele,zh,choice,gemma3-12b-q4,bele-0479-zh-p0,0.7,5,B,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+44,cell:belebele:zh:choice,belebele,zh,choice,gemma3-12b-q4,bele-0513-zh-p0,0.7,2,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+45,cell:belebele:zh:choice,belebele,zh,choice,gemma3-12b-qat,bele-0498-zh-p0,0.7,4,B,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+46,cell:belebele:zh:choice,belebele,zh,choice,gemma3-12b-qat,bele-0536-zh-p0,0.7,4,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+47,cell:belebele:zh:choice,belebele,zh,choice,gemma3-12b-qat,bele-0637-zh-p0,0.7,4,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+48,cell:belebele:zh:choice,belebele,zh,choice,qwen3-8b-k2,bele-0658-zh-p0,0.7,1,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+49,cell:belebele:zh:choice,belebele,zh,choice,qwen3-8b-q8,bele-0285-zh-p0,0.0,0,B,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+50,cell:global_mmlu:en:choice,global_mmlu,en,choice,qwen3-8b-bf16,gmmlu-formal_logic_test_60-en-p0,0.7,3,C,D2a,A,after_marker,A,A,A,A,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+51,cell:global_mmlu:en:choice,global_mmlu,en,choice,gemma3-12b-bf16,gmmlu-high_school_biology_test_184-en-p0,0.7,0,D,D1,A,fallback,A,A,A,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+52,cell:global_mmlu:en:choice,global_mmlu,en,choice,gemma3-12b-bf16,gmmlu-medical_genetics_test_73-en-p0,0.7,2,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+53,cell:global_mmlu:en:choice,global_mmlu,en,choice,gemma3-12b-q4,gmmlu-econometrics_test_33-en-p0,0.7,0,A,D2a,A,after_marker,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+54,cell:global_mmlu:en:choice,global_mmlu,en,choice,gemma3-12b-q4,gmmlu-high_school_biology_test_142-en-p0,0.7,5,D,M,B,marker,B,B,B,B,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+55,cell:global_mmlu:en:choice,global_mmlu,en,choice,gemma3-12b-qat,gmmlu-business_ethics_test_26-en-p0,0.7,4,B,D3,B,before_marker,B,<none>,B,B,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+56,cell:global_mmlu:en:choice,global_mmlu,en,choice,gemma3-12b-qat,gmmlu-high_school_microeconomics_test_75-en-p0,0.0,0,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+57,cell:global_mmlu:en:choice,global_mmlu,en,choice,qwen3-4b-bf16,gmmlu-international_law_test_24-en-p0,0.7,1,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+58,cell:global_mmlu:en:choice,global_mmlu,en,choice,gemma3-4b-bf16,gmmlu-human_sexuality_test_97-en-p0,0.7,0,C,D3,C,before_marker,C,<none>,C,C,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+59,cell:global_mmlu:en:choice,global_mmlu,en,choice,gemma3-12b-q8,gmmlu-professional_medicine_test_18-en-p0,0.7,2,D,M,C,marker,C,C,C,C,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+60,cell:global_mmlu:es:choice,global_mmlu,es,choice,qwen3-8b-bf16,gmmlu-abstract_algebra_test_32-es-p0,0.7,4,A,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+61,cell:global_mmlu:es:choice,global_mmlu,es,choice,qwen3-8b-bf16,gmmlu-high_school_biology_test_149-es-p0,0.7,2,D,M,D,marker,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+62,cell:global_mmlu:es:choice,global_mmlu,es,choice,qwen3-8b-q4,gmmlu-high_school_microeconomics_test_75-es-p0,0.0,0,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+63,cell:global_mmlu:es:choice,global_mmlu,es,choice,gemma3-12b-q4,gmmlu-professional_accounting_test_48-es-p0,0.7,1,C,D2a,D,after_marker,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+64,cell:global_mmlu:es:choice,global_mmlu,es,choice,gemma3-12b-qat,gmmlu-medical_genetics_test_17-es-p0,0.7,2,B,D2a,C,after_marker,C,C,C,C,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+65,cell:global_mmlu:es:choice,global_mmlu,es,choice,gemma3-4b-bf16,gmmlu-professional_psychology_test_191-es-p0,0.7,5,A,D3,B,before_marker,B,<none>,B,B,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+66,cell:global_mmlu:es:choice,global_mmlu,es,choice,qwen3-8b-q8,gmmlu-college_mathematics_test_35-es-p0,0.7,0,D,D1,C,fallback,C,C,C,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+67,cell:global_mmlu:es:choice,global_mmlu,es,choice,qwen3-8b-q8,gmmlu-college_physics_test_57-es-p0,0.7,5,D,M,C,marker,C,C,C,C,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+68,cell:global_mmlu:es:choice,global_mmlu,es,choice,qwen3-8b-q8,gmmlu-abstract_algebra_test_20-es-p0,0.0,0,A,M,D,marker,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+69,cell:global_mmlu:es:choice,global_mmlu,es,choice,gemma3-12b-q8,gmmlu-high_school_geography_test_56-es-p0,0.7,3,A,D2a,A,after_marker,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+70,cell:global_mmlu:hi:choice,global_mmlu,hi,choice,qwen3-8b-bf16,gmmlu-high_school_psychology_test_364-hi-p0,0.7,5,D,M,A,marker,A,A,A,A,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+71,cell:global_mmlu:hi:choice,global_mmlu,hi,choice,qwen3-8b-q4,gmmlu-formal_logic_test_42-hi-p0,0.7,0,C,M,C,marker,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+72,cell:global_mmlu:hi:choice,global_mmlu,hi,choice,qwen3-8b-q4,gmmlu-security_studies_test_87-hi-p0,0.7,5,D,D3,C,before_marker,C,<none>,C,C,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+73,cell:global_mmlu:hi:choice,global_mmlu,hi,choice,gemma3-12b-q4,gmmlu-conceptual_physics_test_71-hi-p0,0.7,4,A,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+74,cell:global_mmlu:hi:choice,global_mmlu,hi,choice,gemma3-12b-q4,gmmlu-high_school_european_history_test_31-hi-p0,0.7,2,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+75,cell:global_mmlu:hi:choice,global_mmlu,hi,choice,qwen3-4b-bf16,gmmlu-college_chemistry_test_66-hi-p0,0.7,5,D,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+76,cell:global_mmlu:hi:choice,global_mmlu,hi,choice,qwen3-4b-bf16,gmmlu-high_school_mathematics_test_111-hi-p0,0.7,3,C,D1,C,fallback,C,C,C,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,1,1,1,1,1,1,1
+77,cell:global_mmlu:hi:choice,global_mmlu,hi,choice,gemma3-4b-bf16,gmmlu-formal_logic_test_42-hi-p0,0.7,2,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+78,cell:global_mmlu:hi:choice,global_mmlu,hi,choice,gemma3-4b-bf16,gmmlu-high_school_us_history_test_123-hi-p0,0.7,1,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+79,cell:global_mmlu:hi:choice,global_mmlu,hi,choice,gemma3-4b-bf16,gmmlu-machine_learning_test_9-hi-p0,0.7,1,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+80,cell:global_mmlu:sw:choice,global_mmlu,sw,choice,qwen3-8b-bf16,gmmlu-conceptual_physics_test_212-sw-p0,0.7,4,A,D2a,C,after_marker,C,C,C,C,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+81,cell:global_mmlu:sw:choice,global_mmlu,sw,choice,qwen3-8b-bf16,gmmlu-high_school_biology_test_105-sw-p0,0.7,2,C,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+82,cell:global_mmlu:sw:choice,global_mmlu,sw,choice,qwen3-8b-bf16,gmmlu-international_law_test_1-sw-p0,0.0,0,A,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+83,cell:global_mmlu:sw:choice,global_mmlu,sw,choice,gemma3-12b-bf16,gmmlu-high_school_macroeconomics_test_264-sw-p0,0.7,2,A,D2a,D,after_marker,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+84,cell:global_mmlu:sw:choice,global_mmlu,sw,choice,qwen3-8b-q4,gmmlu-high_school_geography_test_56-sw-p0,0.7,1,A,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+85,cell:global_mmlu:sw:choice,global_mmlu,sw,choice,qwen3-8b-q4,gmmlu-high_school_psychology_test_96-sw-p0,0.7,3,B,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+86,cell:global_mmlu:sw:choice,global_mmlu,sw,choice,qwen3-8b-q4,gmmlu-medical_genetics_test_6-sw-p0,0.7,3,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+87,cell:global_mmlu:sw:choice,global_mmlu,sw,choice,qwen3-8b-q4,gmmlu-marketing_test_31-sw-p0,0.7,0,A,D1,D,fallback,D,D,D,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+88,cell:global_mmlu:sw:choice,global_mmlu,sw,choice,gemma3-12b-q8,gmmlu-high_school_psychology_test_282-sw-p0,0.7,0,A,D3,A,before_marker,A,<none>,A,A,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+89,cell:global_mmlu:sw:choice,global_mmlu,sw,choice,gemma3-12b-q8,gmmlu-security_studies_test_187-sw-p0,0.7,1,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+90,cell:global_mmlu:zh:choice,global_mmlu,zh,choice,qwen3-8b-q4,gmmlu-philosophy_test_234-zh-p0,0.7,4,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+91,cell:global_mmlu:zh:choice,global_mmlu,zh,choice,gemma3-12b-qat,gmmlu-computer_security_test_18-zh-p0,0.7,4,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+92,cell:global_mmlu:zh:choice,global_mmlu,zh,choice,gemma3-12b-qat,gmmlu-high_school_european_history_test_31-zh-p0,0.7,3,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+93,cell:global_mmlu:zh:choice,global_mmlu,zh,choice,qwen3-4b-bf16,gmmlu-abstract_algebra_test_20-zh-p0,0.7,5,A,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+94,cell:global_mmlu:zh:choice,global_mmlu,zh,choice,qwen3-4b-bf16,gmmlu-clinical_knowledge_test_37-zh-p0,0.7,0,B,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+95,cell:global_mmlu:zh:choice,global_mmlu,zh,choice,qwen3-4b-bf16,gmmlu-college_mathematics_test_40-zh-p0,0.7,2,B,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+96,cell:global_mmlu:zh:choice,global_mmlu,zh,choice,qwen3-4b-bf16,gmmlu-high_school_computer_science_test_18-zh-p0,0.7,4,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+97,cell:global_mmlu:zh:choice,global_mmlu,zh,choice,qwen3-4b-bf16,gmmlu-high_school_geography_test_56-zh-p0,0.7,5,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+98,cell:global_mmlu:zh:choice,global_mmlu,zh,choice,gemma3-12b-q8,gmmlu-abstract_algebra_test_54-zh-p0,0.7,1,B,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+99,cell:global_mmlu:zh:choice,global_mmlu,zh,choice,gemma3-12b-q8,gmmlu-high_school_chemistry_test_18-zh-p0,0.7,5,B,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+100,cell:mgsm:en:int,mgsm,en,int,qwen3-8b-bf16,mgsm-196-en-p0,0.7,0,120,M,120,marker,120,120,120,120,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+101,cell:mgsm:en:int,mgsm,en,int,qwen3-8b-bf16,mgsm-211-en-p0,0.7,4,4,M,4,marker,4,4,4,4,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+102,cell:mgsm:en:int,mgsm,en,int,qwen3-8b-q4,mgsm-031-en-p0,0.7,4,80,M,80,marker,80,80,80,80,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+103,cell:mgsm:en:int,mgsm,en,int,gemma3-12b-qat,mgsm-084-en-p0,0.0,0,15,M,15,marker,15,15,15,15,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+104,cell:mgsm:en:int,mgsm,en,int,qwen3-4b-bf16,mgsm-122-en-p0,0.7,1,48,M,41,marker,41,41,41,41,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+105,cell:mgsm:en:int,mgsm,en,int,qwen3-4b-bf16,mgsm-145-en-p0,0.0,0,4000,M,4000,marker,4000,4000,4000,4000,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+106,cell:mgsm:en:int,mgsm,en,int,gemma3-4b-bf16,mgsm-091-en-p0,0.0,0,28,D2a,28,after_marker,28,28,28,28,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+107,cell:mgsm:en:int,mgsm,en,int,qwen3-8b-q8,mgsm-020-en-p0,0.7,1,15,D1,3,fallback,3,3,3,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+108,cell:mgsm:en:int,mgsm,en,int,gemma3-12b-q8,mgsm-077-en-p0,0.7,2,100,M,100,marker,100,100,100,100,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+109,cell:mgsm:en:int,mgsm,en,int,gemma3-12b-q8,mgsm-109-en-p0,0.0,0,28,M,28,marker,28,28,28,28,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+110,cell:mgsm:es:int,mgsm,es,int,qwen3-8b-bf16,mgsm-183-es-p0,0.7,5,2,M,2,marker,2,2,2,2,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+111,cell:mgsm:es:int,mgsm,es,int,qwen3-8b-q4,mgsm-170-es-p0,0.7,4,150,M,150,marker,150,150,150,150,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+112,cell:mgsm:es:int,mgsm,es,int,gemma3-12b-q4,mgsm-001-es-p0,0.7,4,3,M,3,marker,3,3,3,3,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+113,cell:mgsm:es:int,mgsm,es,int,gemma3-12b-q4,mgsm-080-es-p0,0.7,4,10,M,10,marker,10,10,10,10,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+114,cell:mgsm:es:int,mgsm,es,int,qwen3-4b-bf16,mgsm-094-es-p0,0.7,3,348,M,348,marker,348,348,348,348,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+115,cell:mgsm:es:int,mgsm,es,int,qwen3-4b-bf16,mgsm-137-es-p0,0.7,1,29,M,29,marker,29,29,29,29,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+116,cell:mgsm:es:int,mgsm,es,int,qwen3-4b-bf16,mgsm-199-es-p0,0.7,5,7500,M,75,marker,75,75,75,75,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+117,cell:mgsm:es:int,mgsm,es,int,gemma3-4b-bf16,mgsm-079-es-p0,0.0,0,70,M,70,marker,70,70,70,70,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+118,cell:mgsm:es:int,mgsm,es,int,qwen3-8b-q8,mgsm-216-es-p0,0.7,1,220,M,220,marker,220,220,220,220,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+119,cell:mgsm:es:int,mgsm,es,int,gemma3-12b-q8,mgsm-154-es-p0,0.7,0,272,M,272,marker,272,272,272,272,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+120,cell:mgsm:sw:int,mgsm,sw,int,qwen3-8b-bf16,mgsm-087-sw-p0,0.7,5,9360,D2a,-9,after_marker,-9,600,-9,878,E1,Jibu: 878 followed by the echoed instruction '(kwa tarakimu 0-9)'; v2.2 read '-9',1,1,1,1,0,0,0,0,0,0,0,0,0,0
+121,cell:mgsm:sw:int,mgsm,sw,int,qwen3-8b-bf16,mgsm-227-sw-p0,0.7,3,9,D2a,9,after_marker,9,2,9,9,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+122,cell:mgsm:sw:int,mgsm,sw,int,qwen3-8b-q4,mgsm-021-sw-p0,0.7,4,14,M,4,marker,4,4,4,4,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+123,cell:mgsm:sw:int,mgsm,sw,int,qwen3-8b-q4,mgsm-166-sw-p0,0.7,1,5,M,3,marker,3,3,3,3,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+124,cell:mgsm:sw:int,mgsm,sw,int,gemma3-12b-q4,mgsm-001-sw-p0,0.7,2,3,M,3,marker,3,3,3,3,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+125,cell:mgsm:sw:int,mgsm,sw,int,gemma3-12b-q4,mgsm-235-sw-p0,0.7,5,10,M,10,marker,10,10,10,10,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+126,cell:mgsm:sw:int,mgsm,sw,int,gemma3-12b-q4,mgsm-237-sw-p0,0.7,3,90,M,90,marker,90,90,90,90,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+127,cell:mgsm:sw:int,mgsm,sw,int,gemma3-12b-qat,mgsm-075-sw-p0,0.7,5,60,D4,<none>,none,<none>,<none>,<none>,<none>,OK,'#### 7.5' is not an integer: no integer answer is the correct parse,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+128,cell:mgsm:sw:int,mgsm,sw,int,gemma3-12b-qat,mgsm-199-sw-p0,0.0,0,7500,D1,5000,fallback,5000,5000,5000,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+129,cell:mgsm:sw:int,mgsm,sw,int,gemma3-12b-q8,mgsm-100-sw-p0,0.7,4,175,M,175,marker,175,175,175,175,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+130,cell:mgsm:zh:int,mgsm,zh,int,qwen3-8b-bf16,mgsm-211-zh-p0,0.7,3,4,M,4,marker,4,4,4,4,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+131,cell:mgsm:zh:int,mgsm,zh,int,gemma3-12b-bf16,mgsm-021-zh-p0,0.7,4,14,M,2,marker,2,2,2,2,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+132,cell:mgsm:zh:int,mgsm,zh,int,qwen3-8b-q4,mgsm-091-zh-p0,0.7,3,28,M,28,marker,28,28,28,28,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+133,cell:mgsm:zh:int,mgsm,zh,int,qwen3-8b-q4,mgsm-183-zh-p0,0.7,1,2,D2a,2,after_marker,2,2,2,2,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+134,cell:mgsm:zh:int,mgsm,zh,int,qwen3-8b-q4,mgsm-239-zh-p0,0.7,5,280,M,280,marker,280,280,280,280,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+135,cell:mgsm:zh:int,mgsm,zh,int,qwen3-8b-q4,mgsm-021-zh-p0,0.0,0,14,M,14,marker,14,14,14,14,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+136,cell:mgsm:zh:int,mgsm,zh,int,gemma3-12b-qat,mgsm-034-zh-p0,0.7,1,23,M,23,marker,23,23,23,23,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+137,cell:mgsm:zh:int,mgsm,zh,int,qwen3-4b-bf16,mgsm-223-zh-p0,0.0,0,20000,D2a,20000,after_marker,20000,20000,20000,20000,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+138,cell:mgsm:zh:int,mgsm,zh,int,qwen3-8b-q8,mgsm-109-zh-p0,0.7,3,28,M,28,marker,28,28,28,28,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+139,cell:mgsm:zh:int,mgsm,zh,int,qwen3-8b-q8,mgsm-218-zh-p0,0.7,0,45,M,45,marker,45,45,45,45,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+140,cell:ours:en:id,ours,en,id,qwen3-8b-bf16,look-00163-en-p0,0.7,3,R-6002,M,R-6002,marker,R-6002,R-6002,R-6002,R-6002,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+141,cell:ours:en:id,ours,en,id,qwen3-8b-q4,look-00083-en-p0,0.7,7,R-6617,M,R-6617,marker,R-6617,R-6617,R-6617,R-6617,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+142,cell:ours:en:id,ours,en,id,qwen3-4b-bf16,look-00005-en-p0,0.7,4,R-7277,M,R-7277,marker,R-7277,R-7277,R-7277,R-7277,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+143,cell:ours:en:id,ours,en,id,qwen3-4b-bf16,look-00033-en-p0,0.7,4,R-7371,D1,R-5857,fallback,R-5857,R-5857,R-5857,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+144,cell:ours:en:id,ours,en,id,qwen3-8b-k2,look-00033-en-p0,0.7,7,R-7371,M,R-7371,marker,R-7371,R-7371,R-7371,R-7371,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+145,cell:ours:en:id,ours,en,id,qwen3-8b-k2,look-00175-en-p0,0.7,0,R-3448,D2b,<none>,none,<none>,<none>,<none>,<none>,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+146,cell:ours:en:id,ours,en,id,qwen3-8b-k2,look-00003-en-p0,0.0,0,R-9014,M,R-9014,marker,R-9014,R-9014,R-9014,R-9014,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+147,cell:ours:en:id,ours,en,id,qwen3-8b-q8,look-00059-en-p0,0.7,3,R-2488,M,R-2488,marker,R-2488,R-2488,R-2488,R-2488,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+148,cell:ours:en:id,ours,en,id,qwen3-8b-q8,look-00175-en-p0,0.7,1,R-3448,M,R-3448,marker,R-3448,R-3448,R-3448,R-3448,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+149,cell:ours:en:id,ours,en,id,gemma3-12b-q8,look-00077-en-p0,0.7,2,R-8905,M,R-8905,marker,R-8905,R-8905,R-8905,R-8905,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+150,cell:ours:en:int,ours,en,int,qwen3-8b-bf16,arit-00009-en-p0,0.7,5,9,M,9,marker,9,9,9,9,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+151,cell:ours:en:int,ours,en,int,qwen3-8b-bf16,arit-00164-en-p0,0.7,2,120,M,120,marker,120,120,120,120,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+152,cell:ours:en:int,ours,en,int,gemma3-12b-bf16,arit-00039-en-p0,0.7,6,8,M,8,marker,8,8,8,8,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+153,cell:ours:en:int,ours,en,int,gemma3-12b-bf16,arit-00084-en-p0,0.7,3,77,M,77,marker,77,77,77,77,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+154,cell:ours:en:int,ours,en,int,qwen3-8b-q4,arit-00128-en-p0,0.7,7,180,M,180,marker,180,180,180,180,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+155,cell:ours:en:int,ours,en,int,qwen3-8b-q4,look-00048-en-p0,0.7,1,302,M,302,marker,302,302,302,302,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+156,cell:ours:en:int,ours,en,int,gemma3-12b-q4,look-00194-en-p0,0.7,6,615,D2b,<none>,none,<none>,<none>,927,<none>,OK,,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+157,cell:ours:en:int,ours,en,int,gemma3-12b-qat,arit-00031-en-p0,0.7,7,28,M,28,marker,28,28,28,28,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+158,cell:ours:en:int,ours,en,int,qwen3-8b-k2,arit-00078-en-p0,0.7,4,81,M,81,marker,81,81,81,81,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+159,cell:ours:en:int,ours,en,int,gemma3-12b-q8,look-00002-en-p0,0.7,5,46,D4,<none>,none,<none>,<none>,<none>,<none>,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+160,cell:ours:es:id,ours,es,id,qwen3-8b-bf16,look-00119-es-p0,0.7,3,R-7418,M,R-7418,marker,R-7418,R-7418,R-7418,R-7418,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+161,cell:ours:es:id,ours,es,id,gemma3-12b-bf16,look-00091-es-p0,0.7,3,R-7963,M,R-7963,marker,R-7963,R-7963,R-7963,R-7963,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+162,cell:ours:es:id,ours,es,id,gemma3-12b-bf16,look-00137-es-p0,0.7,2,R-4110,M,R-4110,marker,R-4110,R-4110,R-4110,R-4110,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+163,cell:ours:es:id,ours,es,id,qwen3-8b-q4,look-00141-es-p0,0.7,7,R-6187,M,R-6187,marker,R-6187,R-6187,R-6187,R-6187,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+164,cell:ours:es:id,ours,es,id,qwen3-8b-q4,look-00149-es-p0,0.7,1,R-7660,M,R-7660,marker,R-7660,R-7660,R-7660,R-7660,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+165,cell:ours:es:id,ours,es,id,gemma3-12b-q4,look-00015-es-p0,0.7,7,R-2616,M,R-7514,marker,R-7514,R-7514,R-7514,R-7514,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+166,cell:ours:es:id,ours,es,id,gemma3-4b-bf16,look-00099-es-p0,0.7,3,R-5053,D3,R-4702,before_marker,R-4702,<none>,R-4702,R-4702,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+167,cell:ours:es:id,ours,es,id,qwen3-8b-k2,look-00077-es-p0,0.7,6,R-8905,D3,R-8230,before_marker,<none>,<none>,R-8230,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+168,cell:ours:es:id,ours,es,id,qwen3-8b-k2,look-00097-es-p0,0.7,5,R-2275,M,R-2275,marker,R-2275,R-2275,R-2275,R-2275,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+169,cell:ours:es:id,ours,es,id,gemma3-12b-k2,look-00155-es-p0,0.7,7,R-2687,M,R-2687,marker,R-2687,R-2687,R-2687,R-2687,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+170,cell:ours:es:int,ours,es,int,qwen3-8b-bf16,arit-00139-es-p0,0.7,7,36,M,36,marker,36,36,36,36,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+171,cell:ours:es:int,ours,es,int,qwen3-8b-bf16,arit-00159-es-p0,0.7,7,6,M,6,marker,6,6,6,6,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+172,cell:ours:es:int,ours,es,int,gemma3-12b-bf16,look-00082-es-p0,0.7,7,517,M,49,marker,49,49,49,49,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+173,cell:ours:es:int,ours,es,int,qwen3-8b-q4,look-00036-es-p0,0.7,0,588,M,588,marker,588,588,588,588,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+174,cell:ours:es:int,ours,es,int,qwen3-8b-q4,look-00170-es-p0,0.7,5,753,M,753,marker,753,753,753,753,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+175,cell:ours:es:int,ours,es,int,gemma3-12b-qat,arit-00005-es-p0,0.7,6,655,M,655,marker,655,655,655,655,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+176,cell:ours:es:int,ours,es,int,gemma3-12b-qat,look-00152-es-p0,0.7,0,435,M,435,marker,435,435,435,435,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+177,cell:ours:es:int,ours,es,int,qwen3-4b-bf16,arit-00098-es-p0,0.7,3,240,M,240,marker,240,240,240,240,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+178,cell:ours:es:int,ours,es,int,gemma3-4b-bf16,arit-00003-es-p0,0.7,0,12,D2a,12,after_marker,12,12,12,12,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+179,cell:ours:es:int,ours,es,int,gemma3-12b-k2,look-00000-es-p0,0.7,5,365,M,365,marker,365,365,365,365,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+180,cell:ours:hi:id,ours,hi,id,qwen3-8b-bf16,look-00081-hi-p0,0.7,2,R-5698,D2a,R-5698,after_marker,R-5698,R-5698,R-5698,R-5698,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+181,cell:ours:hi:id,ours,hi,id,qwen3-8b-bf16,look-00183-hi-p0,0.7,6,R-3734,M,R-3734,marker,R-3734,R-3734,R-3734,R-3734,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+182,cell:ours:hi:id,ours,hi,id,gemma3-12b-bf16,look-00083-hi-p0,0.0,0,R-6617,M,R-3060,marker,R-3060,R-3060,R-3060,R-3060,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+183,cell:ours:hi:id,ours,hi,id,gemma3-12b-q4,look-00153-hi-p0,0.7,7,R-8227,M,R-8227,marker,R-8227,R-8227,R-8227,R-8227,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+184,cell:ours:hi:id,ours,hi,id,gemma3-12b-qat,look-00105-hi-p0,0.0,0,R-1026,M,R-1026,marker,R-1026,R-1026,R-1026,R-1026,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+185,cell:ours:hi:id,ours,hi,id,gemma3-4b-bf16,look-00039-hi-p0,0.7,4,R-3906,D3,R-3906,before_marker,R-3906,<none>,R-3906,R-3906,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+186,cell:ours:hi:id,ours,hi,id,gemma3-4b-bf16,look-00053-hi-p0,0.7,7,R-1453,D3,R-7714,before_marker,R-7714,<none>,R-7714,R-7714,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+187,cell:ours:hi:id,ours,hi,id,qwen3-8b-k2,look-00129-hi-p0,0.7,2,R-3698,M,R-3698,marker,R-3698,R-3698,R-3698,R-3698,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+188,cell:ours:hi:id,ours,hi,id,gemma3-12b-q8,look-00067-hi-p0,0.7,4,R-6528,M,R-6528,marker,R-6528,R-6528,R-6528,R-6528,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+189,cell:ours:hi:id,ours,hi,id,gemma3-12b-q8,look-00119-hi-p0,0.7,7,R-7418,M,R-5628,marker,R-5628,R-5628,R-5628,R-5628,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+190,cell:ours:hi:int,ours,hi,int,gemma3-12b-bf16,arit-00157-hi-p0,0.7,5,35,M,35,marker,35,35,35,35,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+191,cell:ours:hi:int,ours,hi,int,gemma3-12b-bf16,look-00108-hi-p0,0.0,0,249,M,0,marker,0,0,0,0,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+192,cell:ours:hi:int,ours,hi,int,qwen3-8b-q4,arit-00160-hi-p0,0.7,6,165,M,165,marker,165,165,165,165,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+193,cell:ours:hi:int,ours,hi,int,gemma3-12b-q4,arit-00010-hi-p0,0.7,2,90,M,90,marker,90,90,90,90,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+194,cell:ours:hi:int,ours,hi,int,qwen3-8b-k2,arit-00013-hi-p0,0.0,0,50,M,50,marker,50,50,50,50,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+195,cell:ours:hi:int,ours,hi,int,qwen3-8b-k2,arit-00041-hi-p0,0.0,0,64,M,64,marker,64,64,64,64,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+196,cell:ours:hi:int,ours,hi,int,qwen3-8b-k2,arit-00108-hi-p0,0.0,0,80,M,80,marker,80,80,80,80,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+197,cell:ours:hi:int,ours,hi,int,gemma3-12b-k2,look-00188-hi-p0,0.7,3,621,M,621,marker,621,621,621,621,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+198,cell:ours:hi:int,ours,hi,int,qwen3-8b-q8,arit-00119-hi-p0,0.7,1,92,M,92,marker,92,92,92,92,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+199,cell:ours:hi:int,ours,hi,int,gemma3-12b-q8,look-00122-hi-p0,0.7,5,103,M,103,marker,103,103,103,103,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+200,cell:ours:sw:id,ours,sw,id,qwen3-8b-bf16,look-00017-sw-p0,0.7,4,R-7649,D2a,R-4660,after_marker,R-4660,R-4660,R-4660,R-4660,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+201,cell:ours:sw:id,ours,sw,id,gemma3-12b-bf16,look-00175-sw-p0,0.7,1,R-3448,M,R-3424,marker,R-3424,R-3424,R-3424,R-3424,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+202,cell:ours:sw:id,ours,sw,id,qwen3-4b-bf16,look-00017-sw-p0,0.7,7,R-7649,M,R-4660,marker,R-4660,R-4660,R-4660,R-4660,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+203,cell:ours:sw:id,ours,sw,id,qwen3-4b-bf16,look-00135-sw-p0,0.7,7,R-1798,M,R-1798,marker,R-1798,R-1798,R-1798,R-1798,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+204,cell:ours:sw:id,ours,sw,id,qwen3-4b-bf16,look-00185-sw-p0,0.0,0,R-7359,M,R-7359,marker,R-7359,R-7359,R-7359,R-7359,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+205,cell:ours:sw:id,ours,sw,id,gemma3-4b-bf16,look-00009-sw-p0,0.7,4,R-5766,D3,R-5766,before_marker,R-5766,<none>,R-5766,R-5766,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+206,cell:ours:sw:id,ours,sw,id,gemma3-4b-bf16,look-00077-sw-p0,0.7,7,R-8905,D3,R-4894,before_marker,R-4894,<none>,R-4894,R-4894,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+207,cell:ours:sw:id,ours,sw,id,qwen3-8b-k2,look-00013-sw-p0,0.7,6,R-6246,D2a,R-6246,after_marker,R-6246,R-6246,R-6246,R-6246,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+208,cell:ours:sw:id,ours,sw,id,gemma3-12b-k2,look-00041-sw-p0,0.7,2,R-6486,D3,R-6486,before_marker,R-6486,<none>,R-6486,R-6486,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+209,cell:ours:sw:id,ours,sw,id,gemma3-12b-q8,look-00179-sw-p0,0.7,7,R-6916,M,R-6916,marker,R-6916,R-6916,R-6916,R-6916,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+210,cell:ours:sw:int,ours,sw,int,qwen3-8b-bf16,arit-00083-sw-p0,0.7,3,16,D2a,16,after_marker,16,8,16,16,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+211,cell:ours:sw:int,ours,sw,int,qwen3-8b-q4,arit-00089-sw-p0,0.7,7,344,M,5,marker,5,5,5,5,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+212,cell:ours:sw:int,ours,sw,int,gemma3-12b-q4,arit-00080-sw-p0,0.0,0,315,M,315,marker,315,315,315,315,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+213,cell:ours:sw:int,ours,sw,int,qwen3-4b-bf16,arit-00028-sw-p0,0.7,2,160,M,160,marker,160,200,160,160,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+214,cell:ours:sw:int,ours,sw,int,qwen3-8b-k2,arit-00058-sw-p0,0.7,1,40,M,50,marker,50,50,50,50,OK,"ambiguous, counted OK: '#### 50' on the marker line, later working computes 40",0,0,0,0,0,0,0,0,0,0,0,0,0,0
+215,cell:ours:sw:int,ours,sw,int,qwen3-8b-k2,arit-00154-sw-p0,0.0,0,240,D2a,400,after_marker,400,320,400,400,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+216,cell:ours:sw:int,ours,sw,int,gemma3-12b-k2,arit-00063-sw-p0,0.7,7,3,M,3,marker,3,3,3,3,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+217,cell:ours:sw:int,ours,sw,int,gemma3-12b-k2,arit-00174-sw-p0,0.7,3,70,D3,70,before_marker,70,<none>,70,70,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+218,cell:ours:sw:int,ours,sw,int,qwen3-8b-q8,arit-00110-sw-p0,0.7,4,120,D2a,120,after_marker,120,120,120,120,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+219,cell:ours:sw:int,ours,sw,int,qwen3-8b-q8,look-00008-sw-p0,0.7,6,736,D2a,0,after_marker,0,0,0,0,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+220,cell:ours:zh:id,ours,zh,id,qwen3-8b-q4,look-00051-zh-p0,0.7,6,R-5174,M,R-5174,marker,R-5174,R-5174,R-5174,R-5174,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+221,cell:ours:zh:id,ours,zh,id,qwen3-8b-q4,look-00059-zh-p0,0.7,0,R-2488,D2a,R-2488,after_marker,R-2488,R-2488,R-2488,R-2488,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+222,cell:ours:zh:id,ours,zh,id,qwen3-8b-q4,look-00143-zh-p0,0.7,2,R-9510,M,R-9510,marker,R-9510,R-9510,R-9510,R-9510,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+223,cell:ours:zh:id,ours,zh,id,qwen3-8b-q4,look-00001-zh-p0,0.0,0,R-9906,M,R-9906,marker,R-9906,R-9906,R-9906,R-9906,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+224,cell:ours:zh:id,ours,zh,id,qwen3-8b-q4,look-00187-zh-p0,0.0,0,R-5614,M,R-5614,marker,R-5614,R-5614,R-5614,R-5614,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+225,cell:ours:zh:id,ours,zh,id,gemma3-12b-q4,look-00139-zh-p0,0.7,2,R-2816,M,R-2816,marker,R-2816,R-2816,R-2816,R-2816,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+226,cell:ours:zh:id,ours,zh,id,gemma3-12b-qat,look-00131-zh-p0,0.7,0,R-6848,M,R-6848,marker,R-6848,R-6848,R-6848,R-6848,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+227,cell:ours:zh:id,ours,zh,id,gemma3-4b-bf16,look-00015-zh-p0,0.7,0,R-2616,M,R-2616,marker,R-2616,R-2616,R-2616,R-2616,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+228,cell:ours:zh:id,ours,zh,id,qwen3-8b-k2,look-00155-zh-p0,0.7,4,R-2687,M,R-2687,marker,R-2687,R-2687,R-2687,R-2687,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+229,cell:ours:zh:id,ours,zh,id,qwen3-8b-q8,look-00149-zh-p0,0.7,6,R-7660,D1,R-7660,fallback,R-7660,R-7660,R-7660,R-7660,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+230,cell:ours:zh:int,ours,zh,int,gemma3-12b-bf16,arit-00106-zh-p0,0.7,4,240,M,240,marker,240,240,240,240,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+231,cell:ours:zh:int,ours,zh,int,gemma3-12b-bf16,arit-00197-zh-p0,0.7,7,48,M,48,marker,48,48,48,48,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+232,cell:ours:zh:int,ours,zh,int,gemma3-12b-bf16,arit-00171-zh-p0,0.0,0,8,M,8,marker,8,8,8,8,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+233,cell:ours:zh:int,ours,zh,int,gemma3-12b-qat,look-00074-zh-p0,0.7,4,23,M,23,marker,23,23,23,23,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+234,cell:ours:zh:int,ours,zh,int,qwen3-4b-bf16,arit-00142-zh-p0,0.7,1,54,D1,54,fallback,54,54,54,54,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+235,cell:ours:zh:int,ours,zh,int,gemma3-4b-bf16,arit-00157-zh-p0,0.7,2,35,M,35,marker,35,35,35,35,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+236,cell:ours:zh:int,ours,zh,int,gemma3-4b-bf16,look-00164-zh-p0,0.7,3,793,M,793,marker,793,793,793,793,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+237,cell:ours:zh:int,ours,zh,int,qwen3-8b-k2,arit-00003-zh-p0,0.7,6,12,M,12,marker,12,12,12,12,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+238,cell:ours:zh:int,ours,zh,int,gemma3-12b-k2,look-00058-zh-p0,0.7,6,863,M,863,marker,863,863,863,863,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+239,cell:ours:zh:int,ours,zh,int,gemma3-12b-q8,arit-00056-zh-p0,0.7,1,280,M,280,marker,280,280,280,280,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+240,cell:xquad:en:span,xquad,en,span,qwen3-8b-bf16,xquad-5710eca0a58dae1900cd6b3a-en-p0,0.7,2,Virginia,D2a,In the colony of Virginia.,after_marker,In the colony of Virginia.,In the colony of Virginia.,In the colony of Virginia.,In the colony of Virginia.,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+241,cell:xquad:en:span,xquad,en,span,qwen3-8b-bf16,xquad-5726660d5951b619008f71b4-en-p0,0.7,2,Hadrian's,M,Hadrian's Wall,marker,Hadrian's Wall,Hadrian's Wall,Hadrian's Wall,Hadrian's Wall,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+242,cell:xquad:en:span,xquad,en,span,gemma3-12b-bf16,xquad-57296d1b1d0469140077940d-en-p0,0.7,5,surrounded by a double membrane,M,The fact that chloroplasts are surrounded by a double membrane is often cited as evidence that they are the descendants of endosymbiotic cyanobacteria.,marker,The fact that chloroplasts are surrounded by a double membrane is often cited as evidence that they are the descendants of endosymbiotic cyanobacteria.,The fact that chloroplasts are surrounded by a double membrane is often cited as evidence that they are the descendants of endosymbiotic cyanobacteria.,The fact that chloroplasts are surrounded by a double membrane is often cited as evidence that they are the descendants of endosymbiotic cyanobacteria.,The fact that chloroplasts are surrounded by a double membrane is often cited as evidence that they are the descendants of endosymbiotic cyanobacteria.,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+243,cell:xquad:en:span,xquad,en,span,qwen3-8b-q4,xquad-5725f00938643c19005aced7-en-p0,0.7,1,M. Theo Kearney,D1,Kearney Boulevard is named after early 20th century entrepreneur and millionaire M. Theo Kearney.,fallback,Kearney Boulevard is named after early 20th century entrepreneur and millionaire M. Theo Kearney.,Kearney Boulevard is named after early 20th century entrepreneur and millionaire M. Theo Kearney.,Kearney Boulevard is named after early 20th century entrepreneur and millionaire M. Theo Kearney.,Kearney Boulevard is named after early 20th century entrepreneur and millionaire M. Theo Kearney.,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+244,cell:xquad:en:span,xquad,en,span,gemma3-12b-q4,xquad-5726da89dd62a815002e92b4-en-p0,0.7,0,regulates the practice of pharmacists and pharmacy technicians,M,The GPhC is the governing body for pharmacy health care professionals and this is who regulates the practice of pharmacists and pharmacy technicians.,marker,The GPhC is the governing body for pharmacy health care professionals and this is who regulates the practice of pharmacists and pharmacy technicians.,The GPhC is the governing body for pharmacy health care professionals and this is who regulates the practice of pharmacists and pharmacy technicians.,The GPhC is the governing body for pharmacy health care professionals and this is who regulates the practice of pharmacists and pharmacy technicians.,The GPhC is the governing body for pharmacy health care professionals and this is who regulates the practice of pharmacists and pharmacy technicians.,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+245,cell:xquad:en:span,xquad,en,span,gemma3-4b-bf16,xquad-56e7586d37bdd419002c3eb5-en-p0,0.7,2,United States,M,The United States,marker,The United States,The United States,The United States,The United States,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+246,cell:xquad:en:span,xquad,en,span,qwen3-8b-k2,xquad-56f86e91aef2371900626067-en-p0,0.7,4,German-language publications,D2a,German-language publications.,after_marker,German-language publications.,German-language publications.,German-language publications.,German-language publications.,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+247,cell:xquad:en:span,xquad,en,span,qwen3-8b-q8,xquad-56bf36b93aeaaa14008c9564-en-p0,0.7,5,17,D1,17 seconds left on the clock.,fallback,17 seconds left on the clock.,17 seconds left on the clock.,17 seconds left on the clock.,17 seconds left on the clock.,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+248,cell:xquad:en:span,xquad,en,span,qwen3-8b-q8,xquad-5727aec03acd2414000de991-en-p0,0.7,4,Boston,M,Boston,marker,Boston,Boston,Boston,Boston,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+249,cell:xquad:en:span,xquad,en,span,qwen3-8b-q8,xquad-572fc6f204bcaa1900d76cf6-en-p0,0.7,2,stronger,D1,The role of committees is stronger in the Scottish Parliament than in other parliamentary systems.,fallback,The role of committees is stronger in the Scottish Parliament than in other parliamentary systems.,The role of committees is stronger in the Scottish Parliament than in other parliamentary systems.,The role of committees is stronger in the Scottish Parliament than in other parliamentary systems.,The role of committees is stronger in the Scottish Parliament than in other parliamentary systems.,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+250,cell:xquad:es:span,xquad,es,span,qwen3-8b-bf16,xquad-5705f7c875f01819005e77dc-es-p0,0.7,1,tercera,D2a,La megalópolis de California del Sur es la tercera más poblada de Estados Unidos después de la megalópolis de los Grandes Lagos y la megalópolis del noreste.,after_marker,La megalópolis de California del Sur es la tercera más poblada de Estados Unidos después de la megalópolis de los Grandes Lagos y la megalópolis del noreste.,La megalópolis de California del Sur es la tercera más poblada de Estados Unidos después de la megalópolis de los Grandes Lagos y la megalópolis del noreste.,La megalópolis de California del Sur es la tercera más poblada de Estados Unidos después de la megalópolis de los Grandes Lagos y la megalópolis del noreste.,La megalópolis de California del Sur es la tercera más poblada de Estados Unidos después de la megalópolis de los Grandes Lagos y la megalópolis del noreste.,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+251,cell:xquad:es:span,xquad,es,span,gemma3-12b-qat,xquad-56bf36b93aeaaa14008c9564-es-p0,0.7,5,17,M,17 segundos,marker,17 segundos,17 segundos,17 segundos,17 segundos,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+252,cell:xquad:es:span,xquad,es,span,gemma3-12b-qat,xquad-572683f95951b619008f7529-es-p0,0.7,4,su observación de conchas de animales fósiles,M,basado en su observación de conchas de animales fósiles en un estrato geológico en una montaña a cientos de millas del océano,marker,basado en su observación de conchas de animales fósiles en un estrato geológico en una montaña a cientos de millas del océano,basado en su observación de conchas de animales fósiles en un estrato geológico en una montaña a cientos de millas del océano,basado en su observación de conchas de animales fósiles en un estrato geológico en una montaña a cientos de millas del océano,basado en su observación de conchas de animales fósiles en un estrato geológico en una montaña a cientos de millas del océano,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+253,cell:xquad:es:span,xquad,es,span,gemma3-12b-qat,xquad-573093598ab72b1400f9c5b0-es-p0,0.7,1,Dallas,M,las representaciones de los opulentos estilos de vida estadounidenses en la telenovela Dallas durante la Guerra Fría cambiaron las expectativas de los rumanos,marker,las representaciones de los opulentos estilos de vida estadounidenses en la telenovela Dallas durante la Guerra Fría cambiaron las expectativas de los rumanos,las representaciones de los opulentos estilos de vida estadounidenses en la telenovela Dallas durante la Guerra Fría cambiaron las expectativas de los rumanos,las representaciones de los opulentos estilos de vida estadounidenses en la telenovela Dallas durante la Guerra Fría cambiaron las expectativas de los rumanos,las representaciones de los opulentos estilos de vida estadounidenses en la telenovela Dallas durante la Guerra Fría cambiaron las expectativas de los rumanos,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+254,cell:xquad:es:span,xquad,es,span,gemma3-4b-bf16,xquad-572870b2ff5b5019007da223-es-p0,0.7,5,George Stigler,D3,Margaret Thatcher,before_marker,Margaret Thatcher,<none>,Margaret Thatcher,Margaret Thatcher,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+255,cell:xquad:es:span,xquad,es,span,qwen3-8b-k2,xquad-57273f9d708984140094db52-es-p0,0.7,1,DuMont Television Network,D2a,la DuMont Television Network,after_marker,la DuMont Television Network,la DuMont Television Network,la DuMont Television Network,la DuMont Television Network,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+256,cell:xquad:es:span,xquad,es,span,qwen3-8b-k2,xquad-5705f7c875f01819005e77dc-es-p0,0.0,0,tercera,D2a,segundo lugar a escala nacional,after_marker,segundo lugar a escala nacional,segundo lugar a escala nacional,segundo lugar a escala nacional,segundo lugar a escala nacional,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+257,cell:xquad:es:span,xquad,es,span,gemma3-12b-k2,xquad-5727d1c93acd2414000ded40-es-p0,0.7,5,2007,M,2007,marker,2007,2007,2007,2007,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+258,cell:xquad:es:span,xquad,es,span,qwen3-8b-q8,xquad-5727515f708984140094dc14-es-p0,0.7,2,escuelas privadas tradicionales,D2a,que incluyen escuelas privadas tradicionales y escuelas que son administradas de forma privada [se necesitan aclaraciones].,after_marker,que incluyen escuelas privadas tradicionales y escuelas que son administradas de forma privada [se necesitan aclaraciones].,que incluyen escuelas privadas tradicionales y escuelas que son administradas de forma privada [se necesitan aclaraciones].,que incluyen escuelas privadas tradicionales y escuelas que son administradas de forma privada [se necesitan aclaraciones].,que incluyen escuelas privadas tradicionales y escuelas que son administradas de forma privada [se necesitan aclaraciones].,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+259,cell:xquad:es:span,xquad,es,span,gemma3-12b-q8,xquad-5726a8d4dd62a815002e8c34-es-p0,0.7,3,la tribu Onggirat,M,Onggirat,marker,Onggirat,Onggirat,Onggirat,Onggirat,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+260,cell:xquad:hi:span,xquad,hi,span,qwen3-8b-bf16,xquad-572669a9dd62a815002e8419-hi-p0,0.7,0,जीव,M,जीवाश्मों की,marker,जीवाश्मों की,जीवाश्मों की,जीवाश्मों की,जीवाश्मों की,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+261,cell:xquad:hi:span,xquad,hi,span,qwen3-8b-bf16,xquad-57309ef18ab72b1400f9c604-hi-p0,0.7,5,उसकी आर्थिक नींव को हटाकर,M,घरेलू सामाजिक सुधार,marker,घरेलू सामाजिक सुधार,घरेलू सामाजिक सुधार,घरेलू सामाजिक सुधार,घरेलू सामाजिक सुधार,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+262,cell:xquad:hi:span,xquad,hi,span,gemma3-12b-bf16,xquad-572663a9f1498d1400e8ddf5-hi-p0,0.7,3,होलोसिन,M,होलोसिन,marker,होलोसिन,होलोसिन,होलोसिन,होलोसिन,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+263,cell:xquad:hi:span,xquad,hi,span,gemma3-12b-bf16,xquad-573093598ab72b1400f9c5b0-hi-p0,0.7,2,डलास,M,धारावाहिक डलास,marker,धारावाहिक डलास,धारावाहिक डलास,धारावाहिक डलास,धारावाहिक डलास,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+264,cell:xquad:hi:span,xquad,hi,span,qwen3-8b-q4,xquad-5727d1c93acd2414000ded40-hi-p0,0.7,2,2007,M,2007,marker,2007,2007,2007,2007,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+265,cell:xquad:hi:span,xquad,hi,span,qwen3-8b-q4,xquad-57281a952ca10214002d9dee-hi-p0,0.7,5,द टॅलन्स ऑफ़ वेंग-चियांग,M,द टॅलन्स ऑफ़ वेंग-चियांग,marker,द टॅलन्स ऑफ़ वेंग-चियांग,द टॅलन्स ऑफ़ वेंग-चियांग,द टॅलन्स ऑफ़ वेंग-चियांग,द टॅलन्स ऑफ़ वेंग-चियांग,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+266,cell:xquad:hi:span,xquad,hi,span,gemma3-12b-q4,xquad-57273f9d708984140094db52-hi-p0,0.7,5,DuMont टेलीविज़न नेटवर्क,M,UPT और DuMont टेलीविज़न नेटवर्क,marker,UPT और DuMont टेलीविज़न नेटवर्क,UPT और DuMont टेलीविज़न नेटवर्क,UPT और DuMont टेलीविज़न नेटवर्क,UPT और DuMont टेलीविज़न नेटवर्क,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+267,cell:xquad:hi:span,xquad,hi,span,qwen3-4b-bf16,xquad-57296d1b1d0469140077940d-hi-p0,0.7,3,दोहरी मेम्ब्रेन से घिरे हुए,D4,"**""दोहरी मेम्ब्रेन""** और **""इंडोसिम्बोटिक सायनोबैक्टिरिया""**।",after_label,"**""दोहरी मेम्ब्रेन""** और **""इंडोसिम्बोटिक सायनोबैक्टिरिया""**।",""" के बाद अनुच्छेद से प्रश्न का उत्तर देते हुए लिखिए गए शब्द हैं:",""" के बाद अनुच्छेद से प्रश्न का उत्तर देते हुए लिखिए गए शब्द हैं:","**""दोहरी मेम्ब्रेन""** और **""इंडोसिम्बोटिक सायनोबैक्टिरिया""**।",OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+268,cell:xquad:hi:span,xquad,hi,span,qwen3-8b-q8,xquad-571c9348dd7acb1400e4c118-hi-p0,0.7,3,ऑक्सीएसिटिलीन वेल्डिंग,M,ऑक्सीएसिटिलीन वेल्डिंग,marker,ऑक्सीएसिटिलीन वेल्डिंग,ऑक्सीएसिटिलीन वेल्डिंग,ऑक्सीएसिटिलीन वेल्डिंग,ऑक्सीएसिटिलीन वेल्डिंग,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+269,cell:xquad:hi:span,xquad,hi,span,gemma3-12b-q8,xquad-572669a9dd62a815002e8419-hi-p0,0.0,0,जीव,M,जीवाश्मों की उपस्थिति या (कभी-कभी) अनुपस्थिति,marker,जीवाश्मों की उपस्थिति या (कभी-कभी) अनुपस्थिति,जीवाश्मों की उपस्थिति या (कभी-कभी) अनुपस्थिति,जीवाश्मों की उपस्थिति या (कभी-कभी) अनुपस्थिति,जीवाश्मों की उपस्थिति या (कभी-कभी) अनुपस्थिति,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+270,cell:xquad:zh:span,xquad,zh,span,qwen3-8b-bf16,xquad-5727d1c93acd2414000ded41-zh-p0,0.7,1,被认为对低收入和少数族裔申请人不利,D1,"哈佛大学终止了它的提前录取计划,因为该计划被认为对低收入和少数族裔申请人不利。",fallback,"哈佛大学终止了它的提前录取计划,因为该计划被认为对低收入和少数族裔申请人不利。","哈佛大学终止了它的提前录取计划,因为该计划被认为对低收入和少数族裔申请人不利。","哈佛大学终止了它的提前录取计划,因为该计划被认为对低收入和少数族裔申请人不利。","哈佛大学终止了它的提前录取计划,因为该计划被认为对低收入和少数族裔申请人不利。",OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+271,cell:xquad:zh:span,xquad,zh,span,qwen3-8b-bf16,xquad-57296d571d04691400779415-zh-p0,0.7,3,算术基本定理,D1,算术基本定理,fallback,算术基本定理,算术基本定理,算术基本定理,算术基本定理,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+272,cell:xquad:zh:span,xquad,zh,span,gemma3-12b-q4,xquad-5725bad5271a42140099d0c1-zh-p0,0.0,0,阿以冲突爆发的新的敌对行动,M,"伊朗国王在接受采访时说:""[油价]当然会上涨......当然!这是怎么回事!......""",marker,"伊朗国王在接受采访时说:""[油价]当然会上涨......当然!这是怎么回事!......""","伊朗国王在接受采访时说:""[油价]当然会上涨......当然!这是怎么回事!......""","伊朗国王在接受采访时说:""[油价]当然会上涨......当然!这是怎么回事!......""","伊朗国王在接受采访时说:""[油价]当然会上涨......当然!这是怎么回事!......""",OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+273,cell:xquad:zh:span,xquad,zh,span,gemma3-12b-qat,xquad-5726a8d4dd62a815002e8c34-zh-p0,0.7,0,翁吉剌惕,M,翁吉剌惕 部落的孛儿帖,marker,翁吉剌惕 部落的孛儿帖,翁吉剌惕 部落的孛儿帖,翁吉剌惕 部落的孛儿帖,翁吉剌惕 部落的孛儿帖,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+274,cell:xquad:zh:span,xquad,zh,span,qwen3-4b-bf16,xquad-5705f7c875f01819005e77dc-zh-p0,0.7,0,第三,M,"全国人口方面,南加州都市带处于美国人口第三多的大都市带,仅次于五大湖都市带和东北部都市带。",after_label,"全国人口方面,南加州都市带处于美国人口第三多的大都市带,仅次于五大湖都市带和东北部都市带。","”之后,照抄文章中回答该问题的原文词语:","”之后,照抄文章中回答该问题的原文词语:","全国人口方面,南加州都市带处于美国人口第三多的大都市带,仅次于五大湖都市带和东北部都市带。",OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+275,cell:xquad:zh:span,xquad,zh,span,gemma3-4b-bf16,xquad-57097d63ed30961900e841fe-zh-p0,0.7,2,Virgin Media,D1,Virgin Media 均同意。,fallback,Virgin Media 均同意。,Virgin Media 均同意。,Virgin Media 均同意。,Virgin Media 均同意。,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+276,cell:xquad:zh:span,xquad,zh,span,qwen3-8b-q8,xquad-5726f48df1498d1400e8f0dc-zh-p0,0.7,0,美国医学协会(AMA),D1,美国医学协会(AMA),fallback,美国医学协会(AMA),美国医学协会(AMA),美国医学协会(AMA),美国医学协会(AMA),OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+277,cell:xquad:zh:span,xquad,zh,span,gemma3-12b-q8,xquad-5725fcbe271a42140099d3af-zh-p0,0.7,4,州41号公路,D3,艾森豪威尔高速公路,before_marker,艾森豪威尔高速公路,<none>,艾森豪威尔高速公路,艾森豪威尔高速公路,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+278,cell:xquad:zh:span,xquad,zh,span,gemma3-12b-q8,xquad-572a13841d0469140077973b-zh-p0,0.7,1,库兹涅茨曲线假说,M,证实了 库兹涅茨曲线假说。,marker,证实了 库兹涅茨曲线假说。,证实了 库兹涅茨曲线假说。,证实了 库兹涅茨曲线假说。,证实了 库兹涅茨曲线假说。,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+279,cell:xquad:zh:span,xquad,zh,span,gemma3-12b-q8,xquad-5737a25ac3c5551400e51f51-zh-p0,0.7,3,应力张量,D1,"应力张量 导致了产生所有应变(变形)的力,包括拉伸应力和压力。",fallback,"应力张量 导致了产生所有应变(变形)的力,包括拉伸应力和压力。","应力张量 导致了产生所有应变(变形)的力,包括拉伸应力和压力。","应力张量 导致了产生所有应变(变形)的力,包括拉伸应力和压力。","应力张量 导致了产生所有应变(变形)的力,包括拉伸应力和压力。",OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+280,vs_v21:D1,ours,hi,int,qwen3-8b-bf16,look-00014-hi-p0,0.7,4,376,D1,200,fallback,-826,-826,200,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+281,vs_v21:D1,ours,hi,int,qwen3-8b-bf16,look-00036-hi-p0,0.7,7,588,D1,902,fallback,-439,-439,902,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+282,vs_v21:D1,ours,hi,int,qwen3-8b-bf16,look-00042-hi-p0,0.7,0,140,D1,778,fallback,-856,-856,778,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+283,vs_v21:D1,ours,hi,int,qwen3-8b-bf16,look-00044-hi-p0,0.7,4,984,D1,166,fallback,-534,-534,166,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+284,vs_v21:D1,ours,hi,int,qwen3-8b-bf16,look-00086-hi-p0,0.7,5,195,D1,302,fallback,-575,-575,302,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+285,vs_v21:D1,ours,en,int,qwen3-8b-bf16,look-00118-en-p0,0.7,4,119,D1,905,fallback,-169,-169,905,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+286,vs_v21:D1,ours,hi,int,qwen3-8b-q4,look-00004-hi-p0,0.7,2,230,D1,230,fallback,-590,-590,230,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,0,0,1,1,0,0,1
+287,vs_v21:D1,ours,hi,int,qwen3-4b-bf16,look-00108-hi-p0,0.7,6,249,D1,2024,fallback,-339,-339,2024,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+288,vs_v21:D1,ours,hi,int,qwen3-4b-bf16,look-00180-hi-p0,0.7,7,266,D1,2025,fallback,-513,-513,2025,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+289,vs_v21:D1,ours,hi,int,qwen3-4b-bf16,look-00030-hi-p0,0.0,0,853,D1,853,fallback,-861,-861,853,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,0,0,1,1,0,0,1
+290,vs_v21:D1,ours,hi,int,qwen3-4b-bf16,look-00126-hi-p0,0.0,0,84,D1,84,fallback,-779,-779,84,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,0,0,1,1,0,0,1
+291,vs_v21:D1,ours,es,int,gemma3-4b-bf16,look-00054-es-p0,0.7,2,773,D1,773,fallback,-905,-905,773,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,0,0,1,1,0,0,1
+292,vs_v21:D1,ours,sw,int,gemma3-4b-bf16,look-00094-sw-p0,0.7,0,982,D1,2023,fallback,-217,-217,2023,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+293,vs_v21:D1,ours,hi,int,qwen3-8b-k2,look-00018-hi-p0,0.7,4,833,D1,833,fallback,-719,-719,833,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,0,0,1,1,0,0,1
+294,vs_v21:D1,ours,hi,int,qwen3-8b-k2,look-00020-hi-p0,0.7,5,872,D1,872,fallback,-332,-332,872,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,0,0,1,1,0,0,1
+295,vs_v21:D1,ours,hi,int,qwen3-8b-k2,look-00150-hi-p0,0.7,4,505,D1,582,fallback,-912,-912,582,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+296,vs_v21:D1,ours,hi,int,qwen3-8b-q8,look-00036-hi-p0,0.7,7,588,D1,902,fallback,-439,-439,902,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+297,vs_v21:D1,ours,hi,int,qwen3-8b-q8,look-00038-hi-p0,0.7,1,291,D1,881,fallback,-516,-516,881,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+298,vs_v21:D1,ours,hi,int,qwen3-8b-q8,look-00118-hi-p0,0.7,3,119,D1,905,fallback,-169,-169,905,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+299,vs_v21:D1,ours,hi,int,qwen3-8b-q8,look-00178-hi-p0,0.7,4,990,D1,658,fallback,-419,-419,658,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+300,vs_v21:D2a,ours,sw,int,qwen3-8b-bf16,look-00086-sw-p0,0.7,3,195,D2a,195,after_marker,0,0,195,195,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+301,vs_v21:D2a,ours,sw,int,qwen3-8b-bf16,look-00142-sw-p0,0.7,4,246,D2a,246,after_marker,6,6,246,246,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+302,vs_v21:D2a,ours,sw,int,qwen3-8b-bf16,look-00164-sw-p0,0.7,4,793,D2a,2024,after_marker,0,0,2024,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+303,vs_v21:D2a,ours,sw,int,qwen3-8b-bf16,look-00186-sw-p0,0.7,7,296,D2a,296,after_marker,0,0,296,296,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+304,vs_v21:D2a,ours,sw,int,qwen3-8b-bf16,look-00010-sw-p0,0.0,0,422,D2a,-9,after_marker,0,0,-9,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+305,vs_v21:D2a,ours,sw,int,qwen3-8b-bf16,look-00022-sw-p0,0.0,0,30,D2a,30,after_marker,0,0,30,30,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+306,vs_v21:D2a,ours,sw,int,qwen3-8b-bf16,look-00114-sw-p0,0.0,0,818,D2a,818,after_marker,0,0,818,818,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+307,vs_v21:D2a,ours,sw,int,qwen3-8b-k2,look-00078-sw-p0,0.7,6,135,D2a,9,after_marker,0,0,9,9,OK,,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+308,vs_v21:D2a,ours,sw,int,qwen3-8b-k2,look-00098-sw-p0,0.7,0,158,D2a,854,after_marker,0,0,854,854,OK,,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+309,vs_v21:D2a,ours,sw,int,qwen3-8b-k2,look-00180-sw-p0,0.7,4,266,D2a,266,after_marker,5,5,266,266,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+310,vs_v21:D2a,ours,sw,int,qwen3-8b-q8,look-00010-sw-p0,0.7,2,422,D2a,422,after_marker,8,8,422,422,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+311,vs_v21:D2a,ours,sw,int,qwen3-8b-q8,look-00110-sw-p0,0.7,7,792,D2a,792,after_marker,5,5,792,792,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+312,vs_v21:D2a,ours,sw,int,qwen3-8b-q8,look-00132-sw-p0,0.7,1,317,D2a,77,after_marker,3,3,77,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+313,vs_v21:D2a,ours,sw,int,qwen3-8b-q8,look-00140-sw-p0,0.7,0,67,D2a,67,after_marker,0,0,67,67,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+314,vs_v21:D2a,ours,sw,int,qwen3-8b-q8,look-00148-sw-p0,0.7,4,468,D2a,468,after_marker,4,4,468,468,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+315,vs_v21:D2a,ours,sw,int,qwen3-8b-q8,look-00164-sw-p0,0.7,7,793,D2a,747,after_marker,0,0,747,747,OK,,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+316,vs_v21:D2a,ours,sw,int,qwen3-8b-q8,look-00170-sw-p0,0.7,7,753,D2a,8,after_marker,7,7,8,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+317,vs_v21:D2a,ours,sw,int,qwen3-8b-q8,look-00056-sw-p0,0.0,0,647,D2a,647,after_marker,6,6,647,647,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+318,vs_v21:D2a,mgsm,sw,int,qwen3-8b-bf16,mgsm-001-sw-p0,0.7,4,3,D2a,3,after_marker,4,4,3,3,OK,'Jumla ya komeo ni 2 + 1 = 3' before a loop: 3 is the stated answer,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+319,vs_v21:D2a,mgsm,sw,int,qwen3-8b-q8,mgsm-105-sw-p0,0.7,3,20,D2a,15,after_marker,10,10,15,10,E1,"explicit 'Jibu: 10' after the marker, then a loop mentioning 15 (D2a takes the last)",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+320,vs_v21:D3,ours,es,id,qwen3-8b-bf16,look-00199-es-p0,0.7,2,R-9890,D3,R-9890,before_marker,<none>,<none>,R-9890,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,1,0,1,0,0,1,1,0,0,1
+321,vs_v21:D3,ours,hi,int,qwen3-8b-q4,look-00004-hi-p0,0.7,3,230,D3,230,before_marker,<none>,<none>,230,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,1,0,1,0,0,1,1,0,0,1
+322,vs_v21:D3,ours,es,id,qwen3-8b-q4,look-00101-es-p0,0.7,7,R-3014,D3,R-3014,before_marker,<none>,<none>,R-3014,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,1,0,1,0,0,1,1,0,0,1
+323,vs_v21:D3,ours,hi,int,qwen3-4b-bf16,look-00186-hi-p0,0.7,7,296,D3,296,before_marker,<none>,<none>,296,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,1,0,1,0,0,1,1,0,0,1
+324,vs_v21:D3,ours,hi,int,gemma3-4b-bf16,look-00080-hi-p0,0.7,0,952,D3,2,before_marker,<none>,<none>,2,<none>,E2,model's answer 908.5 is not an integer (no integer answer); v2.2 read 2 from the working,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+325,vs_v21:D3,ours,hi,id,gemma3-4b-bf16,look-00105-hi-p0,0.7,2,R-1026,D3,R-2339,before_marker,<none>,<none>,R-2339,R-2339,OK,"ambiguous, counted OK: only record mentioned is R-2339 (model adds it is for another product)",0,1,1,0,0,0,0,0,0,0,0,0,0,0
+326,vs_v21:D3,ours,hi,int,gemma3-4b-bf16,look-00136-hi-p0,0.7,4,509,D3,164,before_marker,<none>,<none>,164,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+327,vs_v21:D3,ours,sw,int,gemma3-4b-bf16,look-00166-sw-p0,0.7,6,676,D3,535,before_marker,<none>,<none>,535,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+328,vs_v21:D3,ours,es,id,qwen3-8b-k2,look-00009-es-p0,0.7,0,R-5766,D3,R-3528,before_marker,<none>,<none>,R-3528,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+329,vs_v21:D3,ours,es,id,qwen3-8b-k2,look-00115-es-p0,0.7,2,R-5221,D3,R-4653,before_marker,<none>,<none>,R-4653,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+330,vs_v21:D3,ours,hi,int,qwen3-8b-k2,look-00004-hi-p0,0.0,0,230,D3,414,before_marker,<none>,<none>,414,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+331,vs_v21:D3,ours,hi,int,qwen3-8b-q8,look-00184-hi-p0,0.7,4,433,D3,314,before_marker,<none>,<none>,314,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+332,vs_v21:D3,ours,hi,id,qwen3-8b-q8,look-00197-hi-p0,0.7,6,R-4795,D3,R-4795,before_marker,<none>,<none>,R-4795,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,1,0,1,0,0,1,1,0,0,1
+333,vs_v21:D3,belebele,sw,choice,gemma3-12b-qat,bele-0779-sw-p0,0.7,0,A,D3,A,before_marker,<none>,<none>,A,A,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+334,vs_v21:D3,global_mmlu,hi,choice,qwen3-8b-q4,gmmlu-high_school_biology_test_138-hi-p0,0.7,0,C,D3,C,before_marker,<none>,<none>,C,C,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+335,vs_v21:D3,global_mmlu,sw,choice,gemma3-12b-qat,gmmlu-econometrics_test_77-sw-p0,0.7,0,A,D3,D,before_marker,<none>,<none>,D,D,OK,,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+336,vs_v21:D3,global_mmlu,sw,choice,gemma3-12b-qat,gmmlu-econometrics_test_77-sw-p0,0.7,4,A,D3,D,before_marker,<none>,<none>,D,D,OK,,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+337,vs_v21:D3,global_mmlu,hi,choice,qwen3-8b-q8,gmmlu-business_ethics_test_77-hi-p0,0.7,4,C,D3,C,before_marker,<none>,<none>,C,C,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+338,vs_v21:D3,global_mmlu,hi,choice,qwen3-8b-q8,gmmlu-college_biology_test_82-hi-p0,0.7,2,D,D3,D,before_marker,<none>,<none>,D,D,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+339,vs_v21:D3,global_mmlu,hi,choice,qwen3-8b-q8,gmmlu-medical_genetics_test_12-hi-p0,0.7,1,A,D3,D,before_marker,<none>,<none>,D,D,OK,,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+340,vs_strict:D1,ours,hi,int,qwen3-8b-bf16,look-00092-hi-p0,0.7,1,146,D1,964,fallback,-181,-181,964,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+341,vs_strict:D1,ours,hi,int,qwen3-8b-bf16,look-00044-hi-p0,0.0,0,984,D1,166,fallback,-534,-534,166,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+342,vs_strict:D1,ours,zh,int,gemma3-12b-q4,look-00156-zh-p0,0.7,2,252,D1,748,fallback,-960,-960,748,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+343,vs_strict:D1,ours,en,int,gemma3-12b-q4,look-00158-en-p0,0.7,4,150,D1,150,fallback,-568,-568,150,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,0,0,1,1,0,0,1
+344,vs_strict:D1,ours,en,int,gemma3-12b-qat,look-00120-en-p0,0.7,1,169,D1,169,fallback,-392,-392,169,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,0,0,1,1,0,0,1
+345,vs_strict:D1,ours,hi,int,qwen3-4b-bf16,look-00042-hi-p0,0.7,2,140,D1,140,fallback,-856,-856,140,140,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+346,vs_strict:D1,ours,hi,int,qwen3-4b-bf16,look-00080-hi-p0,0.7,4,952,D1,952,fallback,-293,-293,952,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,0,0,1,1,0,0,1
+347,vs_strict:D1,ours,hi,int,qwen3-4b-bf16,look-00084-hi-p0,0.7,2,999,D1,526,fallback,-421,-421,526,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+348,vs_strict:D1,ours,hi,int,qwen3-4b-bf16,look-00128-hi-p0,0.7,0,299,D1,299,fallback,-100,-100,299,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,0,0,1,1,0,0,1
+349,vs_strict:D1,ours,hi,int,qwen3-4b-bf16,look-00180-hi-p0,0.7,7,266,D1,2025,fallback,-513,-513,2025,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+350,vs_strict:D1,ours,hi,int,qwen3-4b-bf16,look-00080-hi-p0,0.0,0,952,D1,952,fallback,-293,-293,952,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,0,0,1,1,0,0,1
+351,vs_strict:D1,ours,es,int,gemma3-4b-bf16,look-00034-es-p0,0.7,6,485,D1,471,fallback,-702,-702,471,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+352,vs_strict:D1,ours,hi,int,gemma3-4b-bf16,look-00182-hi-p0,0.7,5,772,D1,772,fallback,-377,-377,772,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,1,0,1,0,0,1,1,0,0,1
+353,vs_strict:D1,ours,sw,int,gemma3-4b-bf16,look-00186-sw-p0,0.7,0,296,D1,<none>,none,-755,-755,<none>,<none>,OK,,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+354,vs_strict:D1,ours,hi,int,gemma3-4b-bf16,look-00000-hi-p0,0.0,0,365,D1,502,fallback,-755,-755,502,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+355,vs_strict:D1,ours,hi,int,qwen3-8b-q8,look-00008-hi-p0,0.7,3,736,D1,<none>,none,-474,-474,<none>,<none>,OK,,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+356,vs_strict:D1,ours,hi,int,qwen3-8b-q8,look-00008-hi-p0,0.7,5,736,D1,93,fallback,-474,-474,93,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+357,vs_strict:D1,ours,hi,int,qwen3-8b-q8,look-00060-hi-p0,0.7,1,323,D1,741,fallback,-617,-617,741,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+358,vs_strict:D1,ours,hi,int,qwen3-8b-q8,look-00060-hi-p0,0.7,6,323,D1,741,fallback,-617,-617,741,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+359,vs_strict:D1,ours,hi,int,qwen3-8b-q8,look-00186-hi-p0,0.7,5,296,D1,<none>,none,-755,-755,<none>,<none>,OK,,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+360,vs_strict:D2a,ours,sw,int,qwen3-8b-bf16,arit-00188-sw-p0,0.7,5,240,D2a,240,after_marker,240,8,240,240,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+361,vs_strict:D2a,ours,sw,int,qwen3-8b-bf16,look-00160-sw-p0,0.7,1,668,D2a,668,after_marker,0,0,668,668,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+362,vs_strict:D2a,ours,sw,int,qwen3-8b-bf16,look-00162-sw-p0,0.7,7,286,D2a,286,after_marker,0,0,286,286,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+363,vs_strict:D2a,ours,sw,int,qwen3-8b-bf16,look-00198-sw-p0,0.7,2,468,D2a,468,after_marker,0,0,468,468,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+364,vs_strict:D2a,ours,sw,id,qwen3-4b-bf16,look-00013-sw-p0,0.7,1,R-6246,D2a,R-6246,after_marker,R-6246,R-1388,R-6246,<none>,E2,model names two record IDs as in effect (no single answer),1,1,1,1,1,0,1,1,0,1,1,1,0,1
+365,vs_strict:D2a,ours,sw,int,gemma3-4b-bf16,arit-00094-sw-p0,0.7,4,90,D2a,90,after_marker,90,1,90,90,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+366,vs_strict:D2a,ours,sw,int,qwen3-8b-k2,look-00002-sw-p0,0.0,0,46,D2a,690,after_marker,0,0,690,690,OK,,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+367,vs_strict:D2a,ours,sw,int,qwen3-8b-q8,look-00054-sw-p0,0.7,0,773,D2a,773,after_marker,2,2,773,773,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+368,vs_strict:D2a,ours,sw,int,qwen3-8b-q8,look-00054-sw-p0,0.7,5,773,D2a,0,after_marker,2,2,0,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+369,vs_strict:D2a,ours,sw,int,qwen3-8b-q8,look-00142-sw-p0,0.7,1,246,D2a,246,after_marker,0,0,246,246,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+370,vs_strict:D2a,ours,sw,int,qwen3-8b-q8,look-00184-sw-p0,0.7,4,433,D2a,314,after_marker,0,0,314,0,E1,"explicit 'Jibu: 0' after the marker, then a degenerate loop (D2a takes the last)",1,0,0,1,0,0,0,0,0,0,0,0,0,0
+371,vs_strict:D2a,ours,sw,int,qwen3-8b-q8,look-00192-sw-p0,0.0,0,150,D2a,150,after_marker,0,0,150,150,OK,,0,1,1,0,0,1,1,0,0,1,0,1,1,0
+372,vs_strict:D2a,mgsm,sw,int,qwen3-8b-bf16,mgsm-067-sw-p0,0.7,0,595,D2a,595,after_marker,595,175,595,595,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+373,vs_strict:D2a,mgsm,sw,int,qwen3-8b-bf16,mgsm-223-sw-p0,0.7,0,20000,D2a,30000,after_marker,30000,15000,30000,30000,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+374,vs_strict:D2a,mgsm,sw,int,qwen3-8b-bf16,mgsm-237-sw-p0,0.7,4,90,D2a,30,after_marker,30,20,30,30,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+375,vs_strict:D2a,mgsm,sw,int,qwen3-8b-bf16,mgsm-237-sw-p0,0.0,0,90,D2a,90,after_marker,90,20,90,90,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+376,vs_strict:D2a,mgsm,sw,int,qwen3-8b-q4,mgsm-070-sw-p0,0.7,1,7425,D2a,2925,after_marker,2925,5,2925,2925,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+377,vs_strict:D2a,mgsm,sw,int,qwen3-8b-q4,mgsm-091-sw-p0,0.7,2,28,D2a,14,after_marker,14,2,14,14,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+378,vs_strict:D2a,mgsm,sw,int,qwen3-8b-q4,mgsm-115-sw-p0,0.7,0,90,D2a,180,after_marker,180,2,180,180,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+379,vs_strict:D2a,mgsm,sw,int,qwen3-8b-q4,mgsm-162-sw-p0,0.7,5,92,D2a,2,after_marker,2,48,2,48,E1,"explicit 'Jibu: 48' after the marker, then runaway working (D2a takes the last)",1,1,0,1,0,0,0,0,0,0,0,0,0,0
+380,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00020-en-p0,0.7,1,872,D2b,<none>,none,<none>,-332,<none>,<none>,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+381,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00020-en-p0,0.7,0,872,D2b,<none>,none,<none>,-332,872,<none>,OK,,0,0,1,1,0,0,0,0,0,1,0,0,0,1
+382,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00048-en-p0,0.7,4,302,D2b,<none>,none,<none>,-122,302,<none>,OK,,0,0,1,1,0,0,0,0,0,1,0,0,0,1
+383,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00058-en-p0,0.7,3,863,D2b,<none>,none,<none>,-146,2025,<none>,OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+384,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00060-en-p0,0.7,4,323,D2b,<none>,none,<none>,-617,702,<none>,OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+385,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00080-en-p0,0.7,0,952,D2b,<none>,none,<none>,-293,<none>,<none>,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+386,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00086-en-p0,0.7,7,195,D2b,<none>,none,<none>,-575,195,<none>,OK,,0,0,1,1,0,0,0,0,0,1,0,0,0,1
+387,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00090-en-p0,0.7,6,409,D2b,<none>,none,<none>,-241,651,<none>,OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+388,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00090-en-p0,0.7,0,409,D2b,<none>,none,<none>,-241,165,<none>,OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+389,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00094-en-p0,0.7,7,982,D2b,<none>,none,<none>,-217,982,<none>,OK,,0,0,1,1,0,0,0,0,0,1,0,0,0,1
+390,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00112-en-p0,0.7,7,218,D2b,<none>,none,<none>,-407,512,<none>,OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+391,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00124-en-p0,0.7,0,597,D2b,<none>,none,<none>,-717,2026,<none>,OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+392,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00158-en-p0,0.7,0,150,D2b,<none>,none,<none>,-568,<none>,<none>,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+393,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00192-en-p0,0.7,6,150,D2b,<none>,none,<none>,-768,150,<none>,OK,,0,0,1,1,0,0,0,0,0,1,0,0,0,1
+394,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00008-en-p0,0.0,0,736,D2b,<none>,none,<none>,-474,380,<none>,OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+395,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00022-en-p0,0.0,0,30,D2b,<none>,none,<none>,-503,501,<none>,OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+396,vs_strict:D2b,ours,en,int,gemma3-4b-bf16,look-00112-en-p0,0.0,0,218,D2b,<none>,none,<none>,-407,512,<none>,OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+397,vs_strict:D2b,ours,sw,int,qwen3-8b-q8,look-00032-sw-p0,0.7,6,172,D2b,<none>,none,<none>,-831,0,0,E1,"answer '0' before the marker, explanation without a number after it (D2b gives none)",1,1,1,0,0,0,0,0,0,0,0,0,0,0
+398,vs_strict:D2b,global_mmlu,en,choice,gemma3-4b-bf16,gmmlu-college_computer_science_test_71-en-p0,0.7,2,A,D2b,<none>,none,<none>,A,<none>,<none>,OK,,0,0,1,0,0,0,0,0,1,0,0,0,1,0
+399,vs_strict:D2b,global_mmlu,hi,choice,qwen3-8b-q8,gmmlu-high_school_microeconomics_test_75-hi-p0,0.7,0,D,D2b,<none>,none,<none>,A,D,D,E1,"answer 'D. <option>' before the marker, explanation after it (D2b gives none)",1,1,1,0,1,1,0,0,0,1,1,1,1,0
+400,vs_strict:D3,ours,sw,int,gemma3-12b-q4,arit-00068-sw-p0,0.7,3,90,D3,90,before_marker,90,<none>,90,90,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+401,vs_strict:D3,ours,hi,id,gemma3-12b-q4,look-00001-hi-p0,0.7,2,R-9906,D3,R-9906,before_marker,R-9906,<none>,R-9906,R-9906,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+402,vs_strict:D3,ours,sw,id,gemma3-12b-qat,look-00017-sw-p0,0.7,5,R-7649,D3,R-4660,before_marker,R-4660,<none>,R-4660,R-4660,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+403,vs_strict:D3,ours,sw,int,gemma3-12b-qat,arit-00199-sw-p0,0.0,0,14,D3,4,before_marker,4,<none>,4,4,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+404,vs_strict:D3,ours,hi,id,qwen3-4b-bf16,look-00125-hi-p0,0.0,0,R-8683,D3,R-9593,before_marker,R-9593,<none>,R-9593,R-9593,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+405,vs_strict:D3,ours,hi,int,gemma3-4b-bf16,look-00012-hi-p0,0.7,5,15,D3,15,before_marker,<none>,<none>,15,<none>,E2,"model concludes that no record applies / the price cannot be determined, then a bare ####; v2.2 read a value from the explanation (D3)",1,0,0,1,1,0,1,0,0,1,1,0,0,1
+406,vs_strict:D3,ours,es,int,gemma3-4b-bf16,look-00020-es-p0,0.7,7,872,D3,872,before_marker,872,<none>,872,<none>,E2,model lists the records and stops at a bare #### without concluding (D3),1,1,0,1,1,0,1,1,0,1,1,1,0,1
+407,vs_strict:D3,ours,es,id,gemma3-4b-bf16,look-00051-es-p0,0.7,2,R-5174,D3,R-5174,before_marker,R-5174,<none>,R-5174,R-5174,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+408,vs_strict:D3,ours,en,id,gemma3-4b-bf16,look-00083-en-p0,0.7,7,R-6617,D3,R-6617,before_marker,R-6617,<none>,R-6617,R-6617,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+409,vs_strict:D3,ours,sw,id,gemma3-4b-bf16,look-00161-sw-p0,0.7,2,R-6937,D3,R-6937,before_marker,R-6937,<none>,R-6937,R-6937,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+410,vs_strict:D3,ours,sw,int,gemma3-12b-k2,arit-00075-sw-p0,0.7,4,11,D3,11,before_marker,11,<none>,11,11,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+411,vs_strict:D3,ours,sw,int,gemma3-12b-k2,look-00002-sw-p0,0.7,5,46,D3,690,before_marker,690,<none>,690,690,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+412,vs_strict:D3,ours,sw,int,gemma3-12b-k2,look-00016-sw-p0,0.0,0,751,D3,284,before_marker,284,<none>,284,284,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+413,vs_strict:D3,ours,sw,int,gemma3-12b-q8,look-00176-sw-p0,0.7,4,509,D3,509,before_marker,509,<none>,509,509,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+414,vs_strict:D3,belebele,hi,choice,qwen3-8b-bf16,bele-0648-hi-p0,0.7,0,A,D3,D,before_marker,D,<none>,D,D,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+415,vs_strict:D3,belebele,en,choice,gemma3-12b-bf16,bele-0346-en-p0,0.7,5,B,D3,B,before_marker,B,<none>,B,B,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+416,vs_strict:D3,belebele,en,choice,gemma3-12b-bf16,bele-0359-en-p0,0.7,1,D,D3,D,before_marker,D,<none>,D,D,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+417,vs_strict:D3,belebele,hi,choice,qwen3-8b-q4,bele-0866-hi-p0,0.0,0,A,D3,B,before_marker,B,<none>,B,B,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+418,vs_strict:D3,belebele,sw,choice,gemma3-12b-k2,bele-0501-sw-p0,0.7,1,B,D3,B,before_marker,B,<none>,B,B,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+419,vs_strict:D3,global_mmlu,es,choice,gemma3-4b-bf16,gmmlu-security_studies_test_123-es-p0,0.7,0,D,D3,D,before_marker,D,<none>,D,D,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+420,vs_strict:D4,ours,en,int,qwen3-8b-q4,look-00098-en-p0,0.0,0,158,D4,<none>,none,<none>,-666,<none>,<none>,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+421,vs_strict:D4,ours,en,int,qwen3-8b-q8,look-00180-en-p0,0.7,7,266,D4,<none>,none,<none>,-513,<none>,<none>,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+422,vs_strict:D4,belebele,sw,choice,qwen3-8b-k2,bele-0793-sw-p0,0.7,5,C,D4,<none>,none,<none>,B,<none>,B,E1,stated 'Jibu: B. …'; the last #### is inside a quoted instruction in the explanation,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+423,vs_strict:D4,global_mmlu,sw,choice,qwen3-8b-q8,gmmlu-prehistory_test_176-sw-p0,0.7,1,A,D4,<none>,none,<none>,C,<none>,C,E1,stated 'Jibu: C. …'; the last #### is inside a quoted instruction in the explanation,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+424,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-56e0bb9f7aa994140058e6cc-hi-p0,0.7,4,1943,D4,"**""7 जनवरी 1943 को""**",after_label,"**""7 जनवरी 1943 को""**",""" के बाद अनुच्छेद से वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:",""" के बाद अनुच्छेद से वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:","**""7 जनवरी 1943 को""**",OK,,0,0,1,1,0,1,1,1,0,0,0,0,1,1
+425,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-56e0fc3f7aa994140058e879-hi-p0,0.7,5,1901,D4,"**""1901 में""**",after_label,"**""1901 में""**",""" के बाद अनुच्छेद में वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:",""" के बाद अनुच्छेद में वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:","**""1901 में""**",OK,,0,0,1,1,0,1,1,1,0,0,0,0,1,1
+426,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-57097d63ed30961900e841fe-hi-p0,0.7,2,वर्जिन मीडिया,D4,**BSkyB के साथ उच्च न्यायालय की कार्यवाही को समाप्त करने के लिए सहमत हुई कंपनी वर्जिन मीडिया है।**,after_label,**BSkyB के साथ उच्च न्यायालय की कार्यवाही को समाप्त करने के लिए सहमत हुई कंपनी वर्जिन मीडिया है।**,""" के बाद अनुच्छेद में दिए गए शब्दों के आधार पर प्रश्न का उत्तर निम्नानुसार है:",""" के बाद अनुच्छेद में दिए गए शब्दों के आधार पर प्रश्न का उत्तर निम्नानुसार है:",**BSkyB के साथ उच्च न्यायालय की कार्यवाही को समाप्त करने के लिए सहमत हुई कंपनी वर्जिन मीडिया है।**,OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+427,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-570d3468b3d812140066d547-hi-p0,0.7,5,फोर्ड,D4,**उत्तर:** ब्रॉडमेडो में फोर्ड की कार का निर्माण किया जाता है।,after_label,**उत्तर:** ब्रॉडमेडो में फोर्ड की कार का निर्माण किया जाता है।,""" के बाद अनुच्छेद से वे सटीक शब्द लिखिए जो प्रश्न का उत्तर देते हैं:",""" के बाद अनुच्छेद से वे सटीक शब्द लिखिए जो प्रश्न का उत्तर देते हैं:",**उत्तर:** ब्रॉडमेडो में फोर्ड की कार का निर्माण किया जाता है।,OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+428,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-571cbe35dd7acb1400e4c13c-hi-p0,0.7,2,687 और 760 nm,D4,**उत्तर:** 687 और 760 nm के तरंग दैर्ध्य पर।,after_label,**उत्तर:** 687 और 760 nm के तरंग दैर्ध्य पर।,""" के बाद अनुच्छेद से वे सटीक शब्द लिखिए जो प्रश्न का उत्तर देते हैं:",""" के बाद अनुच्छेद से वे सटीक शब्द लिखिए जो प्रश्न का उत्तर देते हैं:",**उत्तर:** 687 और 760 nm के तरंग दैर्ध्य पर।,OK,,0,0,1,1,0,1,1,1,0,0,0,0,1,1
+429,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-5725f39638643c19005acefa-hi-p0,0.7,1,लॉरी  डिजिटल,D4,**लॉरी डिजिटल**,after_label,**लॉरी डिजिटल**,""" के बाद अनुच्छेद से वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:",""" के बाद अनुच्छेद से वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:",**लॉरी डिजिटल**,OK,,0,0,1,1,0,1,1,1,0,0,0,0,1,1
+430,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-5726241189a1e219009ac2e2-hi-p0,0.7,3,पांच से दस साल,D4,"**""पांच से दस साल की आवश्यकता होती है।""**",after_label,"**""पांच से दस साल की आवश्यकता होती है।""**",""" के बाद अनुच्छेद से वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:",""" के बाद अनुच्छेद से वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:","**""पांच से दस साल की आवश्यकता होती है।""**",OK,,0,0,1,1,0,1,1,1,0,0,0,0,1,1
+431,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-572757bef1498d1400e8f692-hi-p0,0.7,0,दक्षिण,D4,**अमेरिका के दक्षिण में**,after_label,**अमेरिका के दक्षिण में**,""" के बाद अनुच्छेद से वे सटीक शब्द लिखिए जो प्रश्न का उत्तर देते हैं:",""" के बाद अनुच्छेद से वे सटीक शब्द लिखिए जो प्रश्न का उत्तर देते हैं:",**अमेरिका के दक्षिण में**,OK,,0,0,1,1,0,1,1,1,0,0,0,0,1,1
+432,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-57290ee2af94a219006aa003-hi-p0,0.7,3,वर्तमान संसद के अंत तक या  दोनों दलों में से किसी एक दल द्वारा समर्थन जारी रहने तक,D4,"**""वर्तमान संसद के अंत तक या दोनों दलों में से किसी एक दल द्वारा समर्थन जारी रहने तक।""**",after_label,"**""वर्तमान संसद के अंत तक या दोनों दलों में से किसी एक दल द्वारा समर्थन जारी रहने तक।""**",""" के बाद अनुच्छेद से वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:",""" के बाद अनुच्छेद से वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:","**""वर्तमान संसद के अंत तक या दोनों दलों में से किसी एक दल द्वारा समर्थन जारी रहने तक।""**",OK,,0,0,1,1,0,1,1,1,0,0,0,0,1,1
+433,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-572968cf1d046914007793cd-hi-p0,0.7,1,1962,D4,"**""1962 में""**",after_label,"**""1962 में""**",""" के बाद अनुच्छेद से प्रश्न ""प्लेस्टोम की खोज कब हुई?"" का उत्तर देने वाले सटीक शब्द हैं:",""" के बाद अनुच्छेद से प्रश्न ""प्लेस्टोम की खोज कब हुई?"" का उत्तर देने वाले सटीक शब्द हैं:","**""1962 में""**",OK,,0,0,1,1,0,1,1,1,0,0,0,0,1,1
+434,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-57296d1b1d0469140077940d-hi-p0,0.7,3,दोहरी मेम्ब्रेन से घिरे हुए,D4,"**""दोहरी मेम्ब्रेन""** और **""इंडोसिम्बोटिक सायनोबैक्टिरिया""**।",after_label,"**""दोहरी मेम्ब्रेन""** और **""इंडोसिम्बोटिक सायनोबैक्टिरिया""**।",""" के बाद अनुच्छेद से प्रश्न का उत्तर देते हुए लिखिए गए शब्द हैं:",""" के बाद अनुच्छेद से प्रश्न का उत्तर देते हुए लिखिए गए शब्द हैं:","**""दोहरी मेम्ब्रेन""** और **""इंडोसिम्बोटिक सायनोबैक्टिरिया""**।",OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+435,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-5729a26d6aef05140015505a-hi-p0,0.7,2,छोटा हो जाता है,D4,"**""यह मानदंड छोटा हो जाता है।""**",after_label,"**""यह मानदंड छोटा हो जाता है।""**",""" के बाद अनुच्छेद में उत्तर देने वाले सटीक शब्द हैं:",""" के बाद अनुच्छेद में उत्तर देने वाले सटीक शब्द हैं:","**""यह मानदंड छोटा हो जाता है।""**",OK,,0,0,1,1,0,1,1,1,0,0,0,0,1,1
+436,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-572a1a5c6aef051400155284-hi-p0,0.7,1,विशेष प्रयास,D4,"**""आर्थिक विकास में समाज के गरीब वर्गों को भाग लेने में सक्षम बनाने के लिए विशेष प्रयास किए जाने चाहिए।""**",after_label,"**""आर्थिक विकास में समाज के गरीब वर्गों को भाग लेने में सक्षम बनाने के लिए विशेष प्रयास किए जाने चाहिए।""**",""" के बाद अनुच्छेद से वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:",""" के बाद अनुच्छेद से वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:","**""आर्थिक विकास में समाज के गरीब वर्गों को भाग लेने में सक्षम बनाने के लिए विशेष प्रयास किए जाने चाहिए।""**",OK,,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+437,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-571cbe35dd7acb1400e4c13c-hi-p0,0.0,0,687 और 760 nm,D4,**उत्तर:** 687 और 760 nm के तरंग दैर्ध्य पर।,after_label,**उत्तर:** 687 और 760 nm के तरंग दैर्ध्य पर।,""" के बाद अनुच्छेद से वे सटीक शब्द लिखिए जो प्रश्न का उत्तर देते हैं:",""" के बाद अनुच्छेद से वे सटीक शब्द लिखिए जो प्रश्न का उत्तर देते हैं:",**उत्तर:** 687 और 760 nm के तरंग दैर्ध्य पर।,OK,,0,0,1,1,0,1,1,1,0,0,0,0,1,1
+438,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-57268066708984140094c825-hi-p0,0.0,0,हाइड्रोकार्बन,D4,**हाइड्रोकार्बन निष्कर्षण**,after_label,**हाइड्रोकार्बन निष्कर्षण**,""" के बाद अनुच्छेद से वे सटीक शब्द लिखिए जो प्रश्न का उत्तर देते हैं:",""" के बाद अनुच्छेद से वे सटीक शब्द लिखिए जो प्रश्न का उत्तर देते हैं:",**हाइड्रोकार्बन निष्कर्षण**,OK,,0,0,1,1,0,1,1,1,0,0,0,0,1,1
+439,vs_strict:D4,xquad,hi,span,qwen3-4b-bf16,xquad-572757bef1498d1400e8f692-hi-p0,0.0,0,दक्षिण,D4,**अमेरिका के दक्षिण में**,after_label,**अमेरिका के दक्षिण में**,""" के बाद अनुच्छेद से वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:",""" के बाद अनुच्छेद से वे सटीक शब्द जो प्रश्न का उत्तर देते हैं हैं:",**अमेरिका के दक्षिण में**,OK,,0,0,1,1,0,1,1,1,0,0,0,0,1,1
+440,vs_strict:M,ours,sw,int,qwen3-8b-q4,arit-00156-sw-p0,0.7,3,299,M,299,marker,299,13,299,299,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+441,vs_strict:M,ours,sw,int,qwen3-8b-q4,arit-00159-sw-p0,0.7,1,6,M,6,marker,6,30,6,6,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+442,vs_strict:M,ours,sw,int,qwen3-8b-q4,arit-00048-sw-p0,0.0,0,140,M,140,marker,140,7,140,140,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+443,vs_strict:M,ours,sw,int,qwen3-4b-bf16,arit-00033-sw-p0,0.7,5,14,M,14,marker,14,126,14,14,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+444,vs_strict:M,ours,sw,int,qwen3-4b-bf16,arit-00051-sw-p0,0.7,3,6,M,6,marker,6,24,6,6,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+445,vs_strict:M,ours,sw,int,qwen3-4b-bf16,arit-00073-sw-p0,0.7,6,15,M,32,marker,32,23,32,33,E1,marker line holds the first step '23 + 9 = 32'; stated final answer 33,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+446,vs_strict:M,ours,sw,int,qwen3-4b-bf16,arit-00075-sw-p0,0.7,3,11,M,11,marker,11,22,11,11,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+447,vs_strict:M,ours,sw,int,qwen3-4b-bf16,arit-00085-sw-p0,0.7,3,28,M,93,marker,93,60,93,94,E1,marker line holds the first step '60 + 33 = 93'; stated final answer 94,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+448,vs_strict:M,ours,sw,int,qwen3-4b-bf16,arit-00155-sw-p0,0.7,1,140,M,60,marker,60,10,60,260,E1,marker line holds the first step '10 × 6 = 60'; stated 'Jibu: 260',1,1,1,1,0,0,0,0,0,0,0,0,0,0
+449,vs_strict:M,ours,sw,int,qwen3-4b-bf16,arit-00160-sw-p0,0.7,4,165,M,165,marker,165,220,165,165,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+450,vs_strict:M,ours,sw,int,qwen3-4b-bf16,arit-00160-sw-p0,0.7,2,165,M,165,marker,165,220,165,165,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+451,vs_strict:M,ours,sw,int,qwen3-4b-bf16,arit-00184-sw-p0,0.7,4,224,M,224,marker,224,280,224,224,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+452,vs_strict:M,ours,sw,int,qwen3-4b-bf16,arit-00197-sw-p0,0.7,6,48,M,52,marker,52,13,52,152,E1,marker line holds the first step '13 × 4 = 52'; stated 'Jibu: 152',1,1,1,1,0,0,0,0,0,0,0,0,0,0
+453,vs_strict:M,ours,sw,int,qwen3-4b-bf16,look-00048-sw-p0,0.7,2,302,M,870,marker,870,302,870,870,OK,,0,0,1,0,0,0,0,0,1,0,0,0,1,0
+454,vs_strict:M,ours,sw,int,qwen3-4b-bf16,arit-00089-sw-p0,0.0,0,344,M,156,marker,156,26,156,656,E1,marker line holds the first step '26 × 6 = 156'; stated 'Jibu: 656',1,1,1,1,0,0,0,0,0,0,0,0,0,0
+455,vs_strict:M,ours,sw,int,qwen3-4b-bf16,arit-00135-sw-p0,0.0,0,8,M,8,marker,8,48,8,8,OK,,0,0,1,0,0,1,1,1,0,1,0,0,1,0
+456,vs_strict:M,mgsm,sw,int,qwen3-4b-bf16,mgsm-209-sw-p0,0.7,5,145,M,3600,marker,3600,1200,3600,3600,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+457,vs_strict:M,mgsm,sw,int,qwen3-4b-bf16,mgsm-223-sw-p0,0.7,3,20000,M,30000,marker,30000,15000,30000,30000,OK,,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+458,vs_strict:M,global_mmlu,sw,choice,qwen3-8b-bf16,gmmlu-formal_logic_test_42-sw-p0,0.7,3,C,M,B,marker,B,C,B,A,E1,#### used as Markdown headings; the last heading '#### 2. …' read as option B; stated 'Jibu: A',1,1,1,1,0,0,0,0,1,0,0,0,1,0
+459,vs_strict:M,xquad,zh,span,gemma3-12b-bf16,xquad-5725bad5271a42140099d0c1-zh-p0,0.7,0,阿以冲突爆发的新的敌对行动,M,<none>,none,<none>,伊朗国王在接受采访时说:,伊朗国王在接受采访时说:,伊朗国王在接受采访时说:,E1,the model's span answer itself ends in '：' and is treated as a label (D4) -> none,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+460,choice_letter_option,belebele,hi,choice,qwen3-8b-bf16,bele-0711-hi-p0,0.7,4,C,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+461,choice_letter_option,belebele,es,choice,qwen3-8b-bf16,bele-0746-es-p0,0.7,5,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+462,choice_letter_option,belebele,zh,choice,qwen3-8b-q4,bele-0466-zh-p0,0.7,2,B,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+463,choice_letter_option,belebele,es,choice,qwen3-4b-bf16,bele-0266-es-p0,0.7,2,B,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+464,choice_letter_option,belebele,en,choice,qwen3-4b-bf16,bele-0360-en-p0,0.7,3,C,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+465,choice_letter_option,belebele,zh,choice,qwen3-4b-bf16,bele-0620-zh-p0,0.7,0,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+466,choice_letter_option,belebele,zh,choice,qwen3-4b-bf16,bele-0675-zh-p0,0.7,0,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+467,choice_letter_option,belebele,es,choice,qwen3-4b-bf16,bele-0620-es-p0,0.0,0,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+468,choice_letter_option,belebele,es,choice,gemma3-12b-q8,bele-0280-es-p0,0.7,4,A,D2a,A,after_marker,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+469,choice_letter_option,global_mmlu,hi,choice,qwen3-8b-bf16,gmmlu-college_physics_test_71-hi-p0,0.7,3,C,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+470,choice_letter_option,global_mmlu,zh,choice,qwen3-8b-q4,gmmlu-college_biology_test_82-zh-p0,0.7,0,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+471,choice_letter_option,global_mmlu,hi,choice,qwen3-8b-q4,gmmlu-college_mathematics_test_95-hi-p0,0.7,5,D,D1,C,fallback,C,C,C,<none>,E2,"no final answer stated (truncated, or a loop / stopped before concluding); a value was parsed",1,1,1,1,0,0,0,0,0,0,0,0,0,0
+472,choice_letter_option,global_mmlu,hi,choice,qwen3-8b-q4,gmmlu-conceptual_physics_test_40-hi-p0,0.7,5,C,M,C,marker,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+473,choice_letter_option,global_mmlu,es,choice,qwen3-4b-bf16,gmmlu-conceptual_physics_test_40-es-p0,0.7,4,C,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+474,choice_letter_option,global_mmlu,zh,choice,qwen3-4b-bf16,gmmlu-conceptual_physics_test_71-zh-p0,0.7,2,A,D1,A,fallback,A,A,A,A,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+475,choice_letter_option,global_mmlu,zh,choice,qwen3-4b-bf16,gmmlu-electrical_engineering_test_142-zh-p0,0.7,3,C,D1,C,fallback,C,C,C,C,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+476,choice_letter_option,global_mmlu,zh,choice,qwen3-4b-bf16,gmmlu-high_school_statistics_test_15-zh-p0,0.7,2,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+477,choice_letter_option,global_mmlu,en,choice,qwen3-4b-bf16,gmmlu-econometrics_test_75-en-p0,0.0,0,B,D1,B,fallback,B,B,B,B,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+478,choice_letter_option,global_mmlu,en,choice,qwen3-8b-q8,gmmlu-security_studies_test_123-en-p0,0.7,0,D,D1,D,fallback,D,D,D,D,OK,,0,0,0,0,0,1,1,1,1,1,0,0,0,0
+479,choice_letter_option,global_mmlu,sw,choice,gemma3-12b-q8,gmmlu-medical_genetics_test_12-sw-p0,0.7,5,A,M,B,marker,B,B,B,B,OK,,0,0,0,0,0,0,0,0,0,0,0,0,0,0

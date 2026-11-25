@@ -1,0 +1,791 @@
+dataset,pair,language,d,stratum,gate,miss
+ours,qwen3-8b-bf16->qwen3-8b-q4,es,0.0225,near (2-5 pts),G2 fixed,0.84
+ours,qwen3-8b-bf16->qwen3-8b-q4,es,0.0225,near (2-5 pts),G3,1.0
+ours,qwen3-8b-bf16->qwen3-8b-q4,es,0.0225,near (2-5 pts),G4,0.0
+ours,qwen3-8b-bf16->qwen3-8b-q4,es,0.0225,near (2-5 pts),G4-prop,0.63
+ours,qwen3-8b-bf16->qwen3-8b-q4,es,0.0225,near (2-5 pts),G3L-corrected,0.5900000000000001
+ours,qwen3-8b-bf16->qwen3-8b-q4,sw,0.1775,strong (>5 pts),G2 fixed,0.84
+ours,qwen3-8b-bf16->qwen3-8b-q4,sw,0.1775,strong (>5 pts),G3,1.0
+ours,qwen3-8b-bf16->qwen3-8b-q4,sw,0.1775,strong (>5 pts),G4,0.0
+ours,qwen3-8b-bf16->qwen3-8b-q4,sw,0.1775,strong (>5 pts),G4-prop,0.63
+ours,qwen3-8b-bf16->qwen3-8b-q4,sw,0.1775,strong (>5 pts),G3L-corrected,0.5900000000000001
+ours,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.048214285714,near (2-5 pts),G2 fixed,0.020000000000000018
+ours,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.048214285714,near (2-5 pts),G3,1.0
+ours,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.048214285714,near (2-5 pts),G4,0.020000000000000018
+ours,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.048214285714,near (2-5 pts),G4-prop,0.19999999999999996
+ours,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.048214285714,near (2-5 pts),G3L-corrected,0.81
+ours,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.135357142857,strong (>5 pts),G2 fixed,0.020000000000000018
+ours,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.135357142857,strong (>5 pts),G3,1.0
+ours,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.135357142857,strong (>5 pts),G4,0.020000000000000018
+ours,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.135357142857,strong (>5 pts),G4-prop,0.19999999999999996
+ours,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.135357142857,strong (>5 pts),G3L-corrected,0.81
+ours,qwen3-8b-bf16->qwen3-8b-k2,es,0.095714285714,strong (>5 pts),G2 fixed,0.0
+ours,qwen3-8b-bf16->qwen3-8b-k2,es,0.095714285714,strong (>5 pts),G3,0.0
+ours,qwen3-8b-bf16->qwen3-8b-k2,es,0.095714285714,strong (>5 pts),G4,0.0
+ours,qwen3-8b-bf16->qwen3-8b-k2,es,0.095714285714,strong (>5 pts),G4-prop,0.0
+ours,qwen3-8b-bf16->qwen3-8b-k2,es,0.095714285714,strong (>5 pts),G3L-corrected,0.0
+ours,qwen3-8b-bf16->qwen3-8b-k2,zh,0.091428571429,strong (>5 pts),G2 fixed,0.0
+ours,qwen3-8b-bf16->qwen3-8b-k2,zh,0.091428571429,strong (>5 pts),G3,0.0
+ours,qwen3-8b-bf16->qwen3-8b-k2,zh,0.091428571429,strong (>5 pts),G4,0.0
+ours,qwen3-8b-bf16->qwen3-8b-k2,zh,0.091428571429,strong (>5 pts),G4-prop,0.0
+ours,qwen3-8b-bf16->qwen3-8b-k2,zh,0.091428571429,strong (>5 pts),G3L-corrected,0.0
+ours,qwen3-8b-bf16->gemma3-12b-bf16,es,0.102857142857,strong (>5 pts),G2 fixed,0.10999999999999999
+ours,qwen3-8b-bf16->gemma3-12b-bf16,es,0.102857142857,strong (>5 pts),G3,0.0
+ours,qwen3-8b-bf16->gemma3-12b-bf16,es,0.102857142857,strong (>5 pts),G4,0.0
+ours,qwen3-8b-bf16->gemma3-12b-bf16,es,0.102857142857,strong (>5 pts),G4-prop,0.0
+ours,qwen3-8b-bf16->gemma3-12b-bf16,es,0.102857142857,strong (>5 pts),G3L-corrected,0.0
+ours,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.062142857143,strong (>5 pts),G2 fixed,0.10999999999999999
+ours,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.062142857143,strong (>5 pts),G3,0.0
+ours,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.062142857143,strong (>5 pts),G4,0.0
+ours,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.062142857143,strong (>5 pts),G4-prop,0.0
+ours,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.062142857143,strong (>5 pts),G3L-corrected,0.0
+ours,qwen3-8b-bf16->gemma3-12b-bf16,hi,0.099264392324,strong (>5 pts),G2 fixed,0.10999999999999999
+ours,qwen3-8b-bf16->gemma3-12b-bf16,hi,0.099264392324,strong (>5 pts),G3,0.0
+ours,qwen3-8b-bf16->gemma3-12b-bf16,hi,0.099264392324,strong (>5 pts),G4,0.0
+ours,qwen3-8b-bf16->gemma3-12b-bf16,hi,0.099264392324,strong (>5 pts),G4-prop,0.0
+ours,qwen3-8b-bf16->gemma3-12b-bf16,hi,0.099264392324,strong (>5 pts),G3L-corrected,0.0
+ours,qwen3-8b-bf16->llama31-8b-bf16,es,0.052857142857,strong (>5 pts),G2 fixed,0.15000000000000002
+ours,qwen3-8b-bf16->llama31-8b-bf16,es,0.052857142857,strong (>5 pts),G3,0.0
+ours,qwen3-8b-bf16->llama31-8b-bf16,es,0.052857142857,strong (>5 pts),G4,0.0
+ours,qwen3-8b-bf16->llama31-8b-bf16,es,0.052857142857,strong (>5 pts),G4-prop,0.0
+ours,qwen3-8b-bf16->llama31-8b-bf16,es,0.052857142857,strong (>5 pts),G3L-corrected,0.0
+ours,qwen3-8b-bf16->llama31-8b-bf16,zh,0.153214285714,strong (>5 pts),G2 fixed,0.15000000000000002
+ours,qwen3-8b-bf16->llama31-8b-bf16,zh,0.153214285714,strong (>5 pts),G3,0.0
+ours,qwen3-8b-bf16->llama31-8b-bf16,zh,0.153214285714,strong (>5 pts),G4,0.0
+ours,qwen3-8b-bf16->llama31-8b-bf16,zh,0.153214285714,strong (>5 pts),G4-prop,0.0
+ours,qwen3-8b-bf16->llama31-8b-bf16,zh,0.153214285714,strong (>5 pts),G3L-corrected,0.0
+ours,qwen3-8b-bf16->llama31-8b-bf16,hi,0.116273987207,strong (>5 pts),G2 fixed,0.15000000000000002
+ours,qwen3-8b-bf16->llama31-8b-bf16,hi,0.116273987207,strong (>5 pts),G3,0.0
+ours,qwen3-8b-bf16->llama31-8b-bf16,hi,0.116273987207,strong (>5 pts),G4,0.0
+ours,qwen3-8b-bf16->llama31-8b-bf16,hi,0.116273987207,strong (>5 pts),G4-prop,0.0
+ours,qwen3-8b-bf16->llama31-8b-bf16,hi,0.116273987207,strong (>5 pts),G3L-corrected,0.0
+ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,zh,0.026785714286,near (2-5 pts),G2 fixed,0.92
+ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,zh,0.026785714286,near (2-5 pts),G3,1.0
+ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,zh,0.026785714286,near (2-5 pts),G4,0.95
+ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,zh,0.026785714286,near (2-5 pts),G4-prop,0.97
+ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,zh,0.026785714286,near (2-5 pts),G3L-corrected,0.98
+ours,gemma3-12b-bf16->gemma3-12b-qat,hi,0.034557569296,near (2-5 pts),G2 fixed,0.95
+ours,gemma3-12b-bf16->gemma3-12b-qat,hi,0.034557569296,near (2-5 pts),G3,1.0
+ours,gemma3-12b-bf16->gemma3-12b-qat,hi,0.034557569296,near (2-5 pts),G4,0.75
+ours,gemma3-12b-bf16->gemma3-12b-qat,hi,0.034557569296,near (2-5 pts),G4-prop,0.95
+ours,gemma3-12b-bf16->gemma3-12b-qat,hi,0.034557569296,near (2-5 pts),G3L-corrected,0.92
+ours,gemma3-12b-bf16->gemma3-4b-bf16,es,0.075357142857,strong (>5 pts),G2 fixed,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,es,0.075357142857,strong (>5 pts),G3,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,es,0.075357142857,strong (>5 pts),G4,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,es,0.075357142857,strong (>5 pts),G4-prop,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,es,0.075357142857,strong (>5 pts),G3L-corrected,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.134285714286,strong (>5 pts),G2 fixed,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.134285714286,strong (>5 pts),G3,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.134285714286,strong (>5 pts),G4,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.134285714286,strong (>5 pts),G4-prop,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.134285714286,strong (>5 pts),G3L-corrected,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.195714285714,strong (>5 pts),G2 fixed,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.195714285714,strong (>5 pts),G3,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.195714285714,strong (>5 pts),G4,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.195714285714,strong (>5 pts),G4-prop,0.0
+ours,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.195714285714,strong (>5 pts),G3L-corrected,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,es,0.020714285714,near (2-5 pts),G2 fixed,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,es,0.020714285714,near (2-5 pts),G3,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,es,0.020714285714,near (2-5 pts),G4,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,es,0.020714285714,near (2-5 pts),G4-prop,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,es,0.020714285714,near (2-5 pts),G3L-corrected,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,zh,0.062857142857,strong (>5 pts),G2 fixed,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,zh,0.062857142857,strong (>5 pts),G3,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,zh,0.062857142857,strong (>5 pts),G4,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,zh,0.062857142857,strong (>5 pts),G4-prop,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,zh,0.062857142857,strong (>5 pts),G3L-corrected,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,sw,0.023928571429,near (2-5 pts),G2 fixed,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,sw,0.023928571429,near (2-5 pts),G3,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,sw,0.023928571429,near (2-5 pts),G4,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,sw,0.023928571429,near (2-5 pts),G4-prop,0.0
+ours,gemma3-12b-bf16->gemma3-12b-k2,sw,0.023928571429,near (2-5 pts),G3L-corrected,0.0
+ours,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.185714285714,strong (>5 pts),G2 fixed,0.91
+ours,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.185714285714,strong (>5 pts),G3,1.0
+ours,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.185714285714,strong (>5 pts),G4,0.06000000000000005
+ours,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.185714285714,strong (>5 pts),G4-prop,0.88
+ours,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.185714285714,strong (>5 pts),G3L-corrected,0.9299999999999999
+ours,gemma3-12b-bf16->llama31-8b-bf16,zh,0.091071428571,strong (>5 pts),G2 fixed,0.0
+ours,gemma3-12b-bf16->llama31-8b-bf16,zh,0.091071428571,strong (>5 pts),G3,0.94
+ours,gemma3-12b-bf16->llama31-8b-bf16,zh,0.091071428571,strong (>5 pts),G4,0.0
+ours,gemma3-12b-bf16->llama31-8b-bf16,zh,0.091071428571,strong (>5 pts),G4-prop,0.13
+ours,gemma3-12b-bf16->llama31-8b-bf16,zh,0.091071428571,strong (>5 pts),G3L-corrected,0.5
+ours,gemma3-12b-bf16->llama31-8b-bf16,sw,0.197857142857,strong (>5 pts),G2 fixed,0.0
+ours,gemma3-12b-bf16->llama31-8b-bf16,sw,0.197857142857,strong (>5 pts),G3,0.94
+ours,gemma3-12b-bf16->llama31-8b-bf16,sw,0.197857142857,strong (>5 pts),G4,0.0
+ours,gemma3-12b-bf16->llama31-8b-bf16,sw,0.197857142857,strong (>5 pts),G4-prop,0.13
+ours,gemma3-12b-bf16->llama31-8b-bf16,sw,0.197857142857,strong (>5 pts),G3L-corrected,0.5
+ours,llama31-8b-bf16->llama31-8b-q4,zh,0.062857142857,strong (>5 pts),G2 fixed,0.89
+ours,llama31-8b-bf16->llama31-8b-q4,zh,0.062857142857,strong (>5 pts),G3,1.0
+ours,llama31-8b-bf16->llama31-8b-q4,zh,0.062857142857,strong (>5 pts),G4,0.28
+ours,llama31-8b-bf16->llama31-8b-q4,zh,0.062857142857,strong (>5 pts),G4-prop,0.71
+ours,llama31-8b-bf16->llama31-8b-q4,zh,0.062857142857,strong (>5 pts),G3L-corrected,0.6599999999999999
+ours,llama31-8b-bf16->llama32-3b-bf16,es,0.235357142857,strong (>5 pts),G2 fixed,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,es,0.235357142857,strong (>5 pts),G3,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,es,0.235357142857,strong (>5 pts),G4,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,es,0.235357142857,strong (>5 pts),G4-prop,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,es,0.235357142857,strong (>5 pts),G3L-corrected,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,zh,0.251428571429,strong (>5 pts),G2 fixed,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,zh,0.251428571429,strong (>5 pts),G3,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,zh,0.251428571429,strong (>5 pts),G4,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,zh,0.251428571429,strong (>5 pts),G4-prop,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,zh,0.251428571429,strong (>5 pts),G3L-corrected,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,hi,0.214520255864,strong (>5 pts),G2 fixed,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,hi,0.214520255864,strong (>5 pts),G3,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,hi,0.214520255864,strong (>5 pts),G4,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,hi,0.214520255864,strong (>5 pts),G4-prop,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,hi,0.214520255864,strong (>5 pts),G3L-corrected,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,sw,0.103214285714,strong (>5 pts),G2 fixed,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,sw,0.103214285714,strong (>5 pts),G3,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,sw,0.103214285714,strong (>5 pts),G4,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,sw,0.103214285714,strong (>5 pts),G4-prop,0.0
+ours,llama31-8b-bf16->llama32-3b-bf16,sw,0.103214285714,strong (>5 pts),G3L-corrected,0.0
+ours,llama31-8b-bf16->llama31-8b-k2,es,0.022142857143,near (2-5 pts),G2 fixed,0.07999999999999996
+ours,llama31-8b-bf16->llama31-8b-k2,es,0.022142857143,near (2-5 pts),G3,0.0
+ours,llama31-8b-bf16->llama31-8b-k2,es,0.022142857143,near (2-5 pts),G4,0.010000000000000009
+ours,llama31-8b-bf16->llama31-8b-k2,es,0.022142857143,near (2-5 pts),G4-prop,0.010000000000000009
+ours,llama31-8b-bf16->llama31-8b-k2,es,0.022142857143,near (2-5 pts),G3L-corrected,0.06000000000000005
+ours,llama31-8b-bf16->llama31-8b-k2,sw,0.0425,near (2-5 pts),G2 fixed,0.07999999999999996
+ours,llama31-8b-bf16->llama31-8b-k2,sw,0.0425,near (2-5 pts),G3,0.0
+ours,llama31-8b-bf16->llama31-8b-k2,sw,0.0425,near (2-5 pts),G4,0.010000000000000009
+ours,llama31-8b-bf16->llama31-8b-k2,sw,0.0425,near (2-5 pts),G4-prop,0.010000000000000009
+ours,llama31-8b-bf16->llama31-8b-k2,sw,0.0425,near (2-5 pts),G3L-corrected,0.06000000000000005
+ours,llama31-8b-bf16->gemma3-12b-bf16,es,0.05,near (2-5 pts),G2 fixed,0.9
+ours,llama31-8b-bf16->gemma3-12b-bf16,es,0.05,near (2-5 pts),G3,0.97
+ours,llama31-8b-bf16->gemma3-12b-bf16,es,0.05,near (2-5 pts),G4,0.91
+ours,llama31-8b-bf16->gemma3-12b-bf16,es,0.05,near (2-5 pts),G4-prop,0.89
+ours,llama31-8b-bf16->gemma3-12b-bf16,es,0.05,near (2-5 pts),G3L-corrected,0.9
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,es,0.0325,near (2-5 pts),G2 fixed,0.30000000000000004
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,es,0.0325,near (2-5 pts),G3,0.0
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,es,0.0325,near (2-5 pts),G4,0.020000000000000018
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,es,0.0325,near (2-5 pts),G4-prop,0.0
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,es,0.0325,near (2-5 pts),G3L-corrected,0.06000000000000005
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,zh,0.036071428571,near (2-5 pts),G2 fixed,0.30000000000000004
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,zh,0.036071428571,near (2-5 pts),G3,0.0
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,zh,0.036071428571,near (2-5 pts),G4,0.020000000000000018
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,zh,0.036071428571,near (2-5 pts),G4-prop,0.0
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,zh,0.036071428571,near (2-5 pts),G3L-corrected,0.06000000000000005
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,hi,0.042857142857,near (2-5 pts),G2 fixed,0.30000000000000004
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,hi,0.042857142857,near (2-5 pts),G3,0.0
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,hi,0.042857142857,near (2-5 pts),G4,0.020000000000000018
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,hi,0.042857142857,near (2-5 pts),G4-prop,0.0
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,hi,0.042857142857,near (2-5 pts),G3L-corrected,0.06000000000000005
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,sw,0.039285714286,near (2-5 pts),G2 fixed,0.30000000000000004
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,sw,0.039285714286,near (2-5 pts),G3,0.0
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,sw,0.039285714286,near (2-5 pts),G4,0.020000000000000018
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,sw,0.039285714286,near (2-5 pts),G4-prop,0.0
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,sw,0.039285714286,near (2-5 pts),G3L-corrected,0.06000000000000005
+ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.117857142857,strong (>5 pts),G2 fixed,0.0
+ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.117857142857,strong (>5 pts),G3,0.0
+ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.117857142857,strong (>5 pts),G4,0.0
+ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.117857142857,strong (>5 pts),G4-prop,0.010000000000000009
+ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.117857142857,strong (>5 pts),G3L-corrected,0.0
+belebele,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.043333333333,near (2-5 pts),G2 fixed,0.0
+belebele,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.043333333333,near (2-5 pts),G3,0.89
+belebele,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.043333333333,near (2-5 pts),G4,0.0
+belebele,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.043333333333,near (2-5 pts),G4-prop,0.0
+belebele,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.043333333333,near (2-5 pts),G3L-corrected,0.89
+belebele,qwen3-8b-bf16->qwen3-8b-k2,es,0.073333333333,strong (>5 pts),G2 fixed,0.15000000000000002
+belebele,qwen3-8b-bf16->qwen3-8b-k2,es,0.073333333333,strong (>5 pts),G3,0.0
+belebele,qwen3-8b-bf16->qwen3-8b-k2,es,0.073333333333,strong (>5 pts),G4,0.0
+belebele,qwen3-8b-bf16->qwen3-8b-k2,es,0.073333333333,strong (>5 pts),G4-prop,0.0
+belebele,qwen3-8b-bf16->qwen3-8b-k2,es,0.073333333333,strong (>5 pts),G3L-corrected,0.0
+belebele,qwen3-8b-bf16->qwen3-8b-k2,zh,0.078888888889,strong (>5 pts),G2 fixed,0.15000000000000002
+belebele,qwen3-8b-bf16->qwen3-8b-k2,zh,0.078888888889,strong (>5 pts),G3,0.0
+belebele,qwen3-8b-bf16->qwen3-8b-k2,zh,0.078888888889,strong (>5 pts),G4,0.0
+belebele,qwen3-8b-bf16->qwen3-8b-k2,zh,0.078888888889,strong (>5 pts),G4-prop,0.0
+belebele,qwen3-8b-bf16->qwen3-8b-k2,zh,0.078888888889,strong (>5 pts),G3L-corrected,0.0
+belebele,qwen3-8b-bf16->qwen3-8b-k2,hi,0.051111111111,strong (>5 pts),G2 fixed,0.15000000000000002
+belebele,qwen3-8b-bf16->qwen3-8b-k2,hi,0.051111111111,strong (>5 pts),G3,0.0
+belebele,qwen3-8b-bf16->qwen3-8b-k2,hi,0.051111111111,strong (>5 pts),G4,0.0
+belebele,qwen3-8b-bf16->qwen3-8b-k2,hi,0.051111111111,strong (>5 pts),G4-prop,0.0
+belebele,qwen3-8b-bf16->qwen3-8b-k2,hi,0.051111111111,strong (>5 pts),G3L-corrected,0.0
+belebele,qwen3-8b-bf16->llama31-8b-bf16,zh,0.105555555556,strong (>5 pts),G2 fixed,0.0
+belebele,qwen3-8b-bf16->llama31-8b-bf16,zh,0.105555555556,strong (>5 pts),G3,0.0
+belebele,qwen3-8b-bf16->llama31-8b-bf16,zh,0.105555555556,strong (>5 pts),G4,0.0
+belebele,qwen3-8b-bf16->llama31-8b-bf16,zh,0.105555555556,strong (>5 pts),G4-prop,0.0
+belebele,qwen3-8b-bf16->llama31-8b-bf16,zh,0.105555555556,strong (>5 pts),G3L-corrected,0.0
+belebele,qwen3-8b-bf16->llama31-8b-bf16,hi,0.043333333333,near (2-5 pts),G2 fixed,0.0
+belebele,qwen3-8b-bf16->llama31-8b-bf16,hi,0.043333333333,near (2-5 pts),G3,0.0
+belebele,qwen3-8b-bf16->llama31-8b-bf16,hi,0.043333333333,near (2-5 pts),G4,0.0
+belebele,qwen3-8b-bf16->llama31-8b-bf16,hi,0.043333333333,near (2-5 pts),G4-prop,0.0
+belebele,qwen3-8b-bf16->llama31-8b-bf16,hi,0.043333333333,near (2-5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-q4,hi,0.031111111111,near (2-5 pts),G2 fixed,0.21999999999999997
+belebele,gemma3-12b-bf16->gemma3-12b-q4,hi,0.031111111111,near (2-5 pts),G3,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-q4,hi,0.031111111111,near (2-5 pts),G4,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-q4,hi,0.031111111111,near (2-5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-q4,hi,0.031111111111,near (2-5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-qat,es,0.025555555556,near (2-5 pts),G2 fixed,0.010000000000000009
+belebele,gemma3-12b-bf16->gemma3-12b-qat,es,0.025555555556,near (2-5 pts),G3,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-qat,es,0.025555555556,near (2-5 pts),G4,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-qat,es,0.025555555556,near (2-5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-qat,es,0.025555555556,near (2-5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,es,0.176666666667,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,es,0.176666666667,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,es,0.176666666667,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,es,0.176666666667,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,es,0.176666666667,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.136666666667,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.136666666667,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.136666666667,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.136666666667,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.136666666667,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.126666666667,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.126666666667,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.126666666667,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.126666666667,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.126666666667,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.18,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.18,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.18,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.18,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.18,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,es,0.086666666667,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,es,0.086666666667,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,es,0.086666666667,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,es,0.086666666667,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,es,0.086666666667,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,zh,0.1,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,zh,0.1,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,zh,0.1,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,zh,0.1,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,zh,0.1,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,hi,0.091111111111,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,hi,0.091111111111,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,hi,0.091111111111,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,hi,0.091111111111,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,hi,0.091111111111,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,sw,0.123333333333,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,sw,0.123333333333,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,sw,0.123333333333,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,sw,0.123333333333,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->gemma3-12b-k2,sw,0.123333333333,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,es,0.145555555556,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,es,0.145555555556,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,es,0.145555555556,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,es,0.145555555556,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,es,0.145555555556,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,zh,0.036666666667,near (2-5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,zh,0.036666666667,near (2-5 pts),G3,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,zh,0.036666666667,near (2-5 pts),G4,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,zh,0.036666666667,near (2-5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,zh,0.036666666667,near (2-5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.175555555556,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.175555555556,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.175555555556,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.175555555556,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.175555555556,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.327777777778,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.327777777778,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.327777777778,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.327777777778,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.327777777778,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,es,0.146666666667,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,es,0.146666666667,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,es,0.146666666667,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,es,0.146666666667,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,es,0.146666666667,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,zh,0.142222222222,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,zh,0.142222222222,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,zh,0.142222222222,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,zh,0.142222222222,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,zh,0.142222222222,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,hi,0.218888888889,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,hi,0.218888888889,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,hi,0.218888888889,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,hi,0.218888888889,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,hi,0.218888888889,strong (>5 pts),G3L-corrected,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,sw,0.303333333333,strong (>5 pts),G2 fixed,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,sw,0.303333333333,strong (>5 pts),G3,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,sw,0.303333333333,strong (>5 pts),G4,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,sw,0.303333333333,strong (>5 pts),G4-prop,0.0
+belebele,gemma3-12b-bf16->llama31-8b-bf16,sw,0.303333333333,strong (>5 pts),G3L-corrected,0.0
+belebele,llama31-8b-bf16->llama31-8b-q8,sw,0.031111111111,near (2-5 pts),G2 fixed,1.0
+belebele,llama31-8b-bf16->llama31-8b-q8,sw,0.031111111111,near (2-5 pts),G3,0.8200000000000001
+belebele,llama31-8b-bf16->llama31-8b-q8,sw,0.031111111111,near (2-5 pts),G4,0.92
+belebele,llama31-8b-bf16->llama31-8b-q8,sw,0.031111111111,near (2-5 pts),G4-prop,0.94
+belebele,llama31-8b-bf16->llama31-8b-q8,sw,0.031111111111,near (2-5 pts),G3L-corrected,0.96
+belebele,llama31-8b-bf16->llama31-8b-q4,sw,0.03,near (2-5 pts),G2 fixed,0.98
+belebele,llama31-8b-bf16->llama31-8b-q4,sw,0.03,near (2-5 pts),G3,0.89
+belebele,llama31-8b-bf16->llama31-8b-q4,sw,0.03,near (2-5 pts),G4,0.85
+belebele,llama31-8b-bf16->llama31-8b-q4,sw,0.03,near (2-5 pts),G4-prop,0.99
+belebele,llama31-8b-bf16->llama31-8b-q4,sw,0.03,near (2-5 pts),G3L-corrected,0.95
+belebele,llama31-8b-bf16->llama32-3b-bf16,es,0.147777777778,strong (>5 pts),G2 fixed,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,es,0.147777777778,strong (>5 pts),G3,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,es,0.147777777778,strong (>5 pts),G4,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,es,0.147777777778,strong (>5 pts),G4-prop,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,es,0.147777777778,strong (>5 pts),G3L-corrected,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,zh,0.076666666667,strong (>5 pts),G2 fixed,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,zh,0.076666666667,strong (>5 pts),G3,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,zh,0.076666666667,strong (>5 pts),G4,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,zh,0.076666666667,strong (>5 pts),G4-prop,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,zh,0.076666666667,strong (>5 pts),G3L-corrected,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,hi,0.126666666667,strong (>5 pts),G2 fixed,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,hi,0.126666666667,strong (>5 pts),G3,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,hi,0.126666666667,strong (>5 pts),G4,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,hi,0.126666666667,strong (>5 pts),G4-prop,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,hi,0.126666666667,strong (>5 pts),G3L-corrected,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,sw,0.144444444444,strong (>5 pts),G2 fixed,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,sw,0.144444444444,strong (>5 pts),G3,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,sw,0.144444444444,strong (>5 pts),G4,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,sw,0.144444444444,strong (>5 pts),G4-prop,0.0
+belebele,llama31-8b-bf16->llama32-3b-bf16,sw,0.144444444444,strong (>5 pts),G3L-corrected,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,es,0.08,strong (>5 pts),G2 fixed,0.16000000000000003
+belebele,llama31-8b-bf16->llama31-8b-k2,es,0.08,strong (>5 pts),G3,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,es,0.08,strong (>5 pts),G4,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,es,0.08,strong (>5 pts),G4-prop,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,es,0.08,strong (>5 pts),G3L-corrected,0.010000000000000009
+belebele,llama31-8b-bf16->llama31-8b-k2,zh,0.068888888889,strong (>5 pts),G2 fixed,0.16000000000000003
+belebele,llama31-8b-bf16->llama31-8b-k2,zh,0.068888888889,strong (>5 pts),G3,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,zh,0.068888888889,strong (>5 pts),G4,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,zh,0.068888888889,strong (>5 pts),G4-prop,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,zh,0.068888888889,strong (>5 pts),G3L-corrected,0.010000000000000009
+belebele,llama31-8b-bf16->llama31-8b-k2,hi,0.043333333333,near (2-5 pts),G2 fixed,0.16000000000000003
+belebele,llama31-8b-bf16->llama31-8b-k2,hi,0.043333333333,near (2-5 pts),G3,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,hi,0.043333333333,near (2-5 pts),G4,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,hi,0.043333333333,near (2-5 pts),G4-prop,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,hi,0.043333333333,near (2-5 pts),G3L-corrected,0.010000000000000009
+belebele,llama31-8b-bf16->llama31-8b-k2,sw,0.051111111111,strong (>5 pts),G2 fixed,0.16000000000000003
+belebele,llama31-8b-bf16->llama31-8b-k2,sw,0.051111111111,strong (>5 pts),G3,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,sw,0.051111111111,strong (>5 pts),G4,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,sw,0.051111111111,strong (>5 pts),G4-prop,0.0
+belebele,llama31-8b-bf16->llama31-8b-k2,sw,0.051111111111,strong (>5 pts),G3L-corrected,0.010000000000000009
+belebele,llama31-8b-bf16->qwen3-8b-bf16,sw,0.024444444444,near (2-5 pts),G2 fixed,0.84
+belebele,llama31-8b-bf16->qwen3-8b-bf16,sw,0.024444444444,near (2-5 pts),G3,1.0
+belebele,llama31-8b-bf16->qwen3-8b-bf16,sw,0.024444444444,near (2-5 pts),G4,0.95
+belebele,llama31-8b-bf16->qwen3-8b-bf16,sw,0.024444444444,near (2-5 pts),G4-prop,0.99
+belebele,llama31-8b-bf16->qwen3-8b-bf16,sw,0.024444444444,near (2-5 pts),G3L-corrected,1.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.171111111111,strong (>5 pts),G2 fixed,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.171111111111,strong (>5 pts),G3,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.171111111111,strong (>5 pts),G4,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.171111111111,strong (>5 pts),G4-prop,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.171111111111,strong (>5 pts),G3L-corrected,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G2 fixed,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G3,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G4,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G4-prop,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G3L-corrected,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,hi,0.158888888889,strong (>5 pts),G2 fixed,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,hi,0.158888888889,strong (>5 pts),G3,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,hi,0.158888888889,strong (>5 pts),G4,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,hi,0.158888888889,strong (>5 pts),G4-prop,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,hi,0.158888888889,strong (>5 pts),G3L-corrected,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.106666666667,strong (>5 pts),G2 fixed,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.106666666667,strong (>5 pts),G3,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.106666666667,strong (>5 pts),G4,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.106666666667,strong (>5 pts),G4-prop,0.0
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.106666666667,strong (>5 pts),G3L-corrected,0.0
+mgsm,qwen3-8b-bf16->qwen3-8b-q4,sw,0.206666666667,strong (>5 pts),G2 fixed,0.78
+mgsm,qwen3-8b-bf16->qwen3-8b-q4,sw,0.206666666667,strong (>5 pts),G3,1.0
+mgsm,qwen3-8b-bf16->qwen3-8b-q4,sw,0.206666666667,strong (>5 pts),G4,0.0
+mgsm,qwen3-8b-bf16->qwen3-8b-q4,sw,0.206666666667,strong (>5 pts),G4-prop,0.44999999999999996
+mgsm,qwen3-8b-bf16->qwen3-8b-q4,sw,0.206666666667,strong (>5 pts),G3L-corrected,0.43000000000000005
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,zh,0.041111111111,near (2-5 pts),G2 fixed,0.0
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,zh,0.041111111111,near (2-5 pts),G3,0.77
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,zh,0.041111111111,near (2-5 pts),G4,0.0
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,zh,0.041111111111,near (2-5 pts),G4-prop,0.010000000000000009
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,zh,0.041111111111,near (2-5 pts),G3L-corrected,0.050000000000000044
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.31,strong (>5 pts),G2 fixed,0.0
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.31,strong (>5 pts),G3,0.77
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.31,strong (>5 pts),G4,0.0
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.31,strong (>5 pts),G4-prop,0.010000000000000009
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.31,strong (>5 pts),G3L-corrected,0.050000000000000044
+mgsm,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.033333333333,near (2-5 pts),G2 fixed,1.0
+mgsm,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.033333333333,near (2-5 pts),G3,0.63
+mgsm,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.033333333333,near (2-5 pts),G4,0.64
+mgsm,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.033333333333,near (2-5 pts),G4-prop,0.65
+mgsm,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.033333333333,near (2-5 pts),G3L-corrected,0.5800000000000001
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,es,0.107777777778,strong (>5 pts),G2 fixed,0.6799999999999999
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,es,0.107777777778,strong (>5 pts),G3,0.0
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,es,0.107777777778,strong (>5 pts),G4,0.0
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,es,0.107777777778,strong (>5 pts),G4-prop,0.0
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,es,0.107777777778,strong (>5 pts),G3L-corrected,0.0
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,zh,0.251111111111,strong (>5 pts),G2 fixed,0.6799999999999999
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,zh,0.251111111111,strong (>5 pts),G3,0.0
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,zh,0.251111111111,strong (>5 pts),G4,0.0
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,zh,0.251111111111,strong (>5 pts),G4-prop,0.0
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,zh,0.251111111111,strong (>5 pts),G3L-corrected,0.0
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,zh,0.021111111111,near (2-5 pts),G2 fixed,0.8
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,zh,0.021111111111,near (2-5 pts),G3,0.010000000000000009
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,zh,0.021111111111,near (2-5 pts),G4,0.010000000000000009
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,zh,0.021111111111,near (2-5 pts),G4-prop,0.0
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,zh,0.021111111111,near (2-5 pts),G3L-corrected,0.040000000000000036
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,sw,0.022222222222,near (2-5 pts),G2 fixed,0.8
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,sw,0.022222222222,near (2-5 pts),G3,0.010000000000000009
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,sw,0.022222222222,near (2-5 pts),G4,0.010000000000000009
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,sw,0.022222222222,near (2-5 pts),G4-prop,0.0
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,sw,0.022222222222,near (2-5 pts),G3L-corrected,0.040000000000000036
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,zh,0.032222222222,near (2-5 pts),G2 fixed,0.75
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,zh,0.032222222222,near (2-5 pts),G3,0.19999999999999996
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,zh,0.032222222222,near (2-5 pts),G4,0.53
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,zh,0.032222222222,near (2-5 pts),G4-prop,0.53
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,zh,0.032222222222,near (2-5 pts),G3L-corrected,0.76
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,sw,0.03,near (2-5 pts),G2 fixed,0.75
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,sw,0.03,near (2-5 pts),G3,0.19999999999999996
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,sw,0.03,near (2-5 pts),G4,0.53
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,sw,0.03,near (2-5 pts),G4-prop,0.53
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,sw,0.03,near (2-5 pts),G3L-corrected,0.76
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,es,0.144444444444,strong (>5 pts),G2 fixed,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,es,0.144444444444,strong (>5 pts),G3,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,es,0.144444444444,strong (>5 pts),G4,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,es,0.144444444444,strong (>5 pts),G4-prop,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,es,0.144444444444,strong (>5 pts),G3L-corrected,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.164444444444,strong (>5 pts),G2 fixed,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.164444444444,strong (>5 pts),G3,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.164444444444,strong (>5 pts),G4,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.164444444444,strong (>5 pts),G4-prop,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.164444444444,strong (>5 pts),G3L-corrected,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.277777777778,strong (>5 pts),G2 fixed,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.277777777778,strong (>5 pts),G3,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.277777777778,strong (>5 pts),G4,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.277777777778,strong (>5 pts),G4-prop,0.0
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.277777777778,strong (>5 pts),G3L-corrected,0.0
+mgsm,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.446666666667,strong (>5 pts),G2 fixed,0.21999999999999997
+mgsm,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.446666666667,strong (>5 pts),G3,1.0
+mgsm,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.446666666667,strong (>5 pts),G4,0.0
+mgsm,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.446666666667,strong (>5 pts),G4-prop,0.030000000000000027
+mgsm,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.446666666667,strong (>5 pts),G3L-corrected,0.06000000000000005
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,es,0.106666666667,strong (>5 pts),G2 fixed,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,es,0.106666666667,strong (>5 pts),G3,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,es,0.106666666667,strong (>5 pts),G4,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,es,0.106666666667,strong (>5 pts),G4-prop,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,es,0.106666666667,strong (>5 pts),G3L-corrected,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,zh,0.217777777778,strong (>5 pts),G2 fixed,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,zh,0.217777777778,strong (>5 pts),G3,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,zh,0.217777777778,strong (>5 pts),G4,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,zh,0.217777777778,strong (>5 pts),G4-prop,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,zh,0.217777777778,strong (>5 pts),G3L-corrected,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,sw,0.206666666667,strong (>5 pts),G2 fixed,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,sw,0.206666666667,strong (>5 pts),G3,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,sw,0.206666666667,strong (>5 pts),G4,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,sw,0.206666666667,strong (>5 pts),G4-prop,0.0
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,sw,0.206666666667,strong (>5 pts),G3L-corrected,0.0
+mgsm,llama31-8b-bf16->llama31-8b-q4,zh,0.393333333333,strong (>5 pts),G2 fixed,0.0
+mgsm,llama31-8b-bf16->llama31-8b-q4,zh,0.393333333333,strong (>5 pts),G3,0.36
+mgsm,llama31-8b-bf16->llama31-8b-q4,zh,0.393333333333,strong (>5 pts),G4,0.0
+mgsm,llama31-8b-bf16->llama31-8b-q4,zh,0.393333333333,strong (>5 pts),G4-prop,0.0
+mgsm,llama31-8b-bf16->llama31-8b-q4,zh,0.393333333333,strong (>5 pts),G3L-corrected,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,es,0.286666666667,strong (>5 pts),G2 fixed,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,es,0.286666666667,strong (>5 pts),G3,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,es,0.286666666667,strong (>5 pts),G4,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,es,0.286666666667,strong (>5 pts),G4-prop,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,es,0.286666666667,strong (>5 pts),G3L-corrected,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,zh,0.345555555556,strong (>5 pts),G2 fixed,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,zh,0.345555555556,strong (>5 pts),G3,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,zh,0.345555555556,strong (>5 pts),G4,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,zh,0.345555555556,strong (>5 pts),G4-prop,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,zh,0.345555555556,strong (>5 pts),G3L-corrected,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,sw,0.3,strong (>5 pts),G2 fixed,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,sw,0.3,strong (>5 pts),G3,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,sw,0.3,strong (>5 pts),G4,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,sw,0.3,strong (>5 pts),G4-prop,0.0
+mgsm,llama31-8b-bf16->llama32-3b-bf16,sw,0.3,strong (>5 pts),G3L-corrected,0.0
+mgsm,llama31-8b-bf16->qwen3-8b-bf16,sw,0.24,strong (>5 pts),G2 fixed,1.0
+mgsm,llama31-8b-bf16->qwen3-8b-bf16,sw,0.24,strong (>5 pts),G3,1.0
+mgsm,llama31-8b-bf16->qwen3-8b-bf16,sw,0.24,strong (>5 pts),G4,0.010000000000000009
+mgsm,llama31-8b-bf16->qwen3-8b-bf16,sw,0.24,strong (>5 pts),G4-prop,0.69
+mgsm,llama31-8b-bf16->qwen3-8b-bf16,sw,0.24,strong (>5 pts),G3L-corrected,0.5900000000000001
+mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,zh,0.044444444444,near (2-5 pts),G2 fixed,0.9299999999999999
+mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,zh,0.044444444444,near (2-5 pts),G3,0.95
+mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,zh,0.044444444444,near (2-5 pts),G4,0.86
+mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,zh,0.044444444444,near (2-5 pts),G4-prop,0.99
+mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,zh,0.044444444444,near (2-5 pts),G3L-corrected,0.96
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.056666666667,strong (>5 pts),G2 fixed,0.0
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.056666666667,strong (>5 pts),G3,0.0
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.056666666667,strong (>5 pts),G4,0.0
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.056666666667,strong (>5 pts),G4-prop,0.0
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.056666666667,strong (>5 pts),G3L-corrected,0.030000000000000027
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G2 fixed,0.0
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G3,0.0
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G4,0.0
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G4-prop,0.0
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G3L-corrected,0.030000000000000027
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.121111111111,strong (>5 pts),G2 fixed,0.0
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.121111111111,strong (>5 pts),G3,0.0
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.121111111111,strong (>5 pts),G4,0.0
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.121111111111,strong (>5 pts),G4-prop,0.0
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.121111111111,strong (>5 pts),G3L-corrected,0.030000000000000027
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,zh,0.021111111111,near (2-5 pts),G2 fixed,0.73
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,zh,0.021111111111,near (2-5 pts),G3,1.0
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,zh,0.021111111111,near (2-5 pts),G4,0.92
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,zh,0.021111111111,near (2-5 pts),G4-prop,0.97
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,zh,0.021111111111,near (2-5 pts),G3L-corrected,0.97
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.076666666667,strong (>5 pts),G2 fixed,0.0
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.076666666667,strong (>5 pts),G3,1.0
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.076666666667,strong (>5 pts),G4,0.0
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.076666666667,strong (>5 pts),G4-prop,0.0
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.076666666667,strong (>5 pts),G3L-corrected,0.92
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.023333333333,near (2-5 pts),G2 fixed,0.0
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.023333333333,near (2-5 pts),G3,1.0
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.023333333333,near (2-5 pts),G4,0.0
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.023333333333,near (2-5 pts),G4-prop,0.0
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,sw,0.023333333333,near (2-5 pts),G3L-corrected,0.92
+global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.078888888889,strong (>5 pts),G2 fixed,0.0
+global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.078888888889,strong (>5 pts),G3,0.95
+global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.078888888889,strong (>5 pts),G4,0.020000000000000018
+global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.078888888889,strong (>5 pts),G4-prop,0.10999999999999999
+global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,zh,0.078888888889,strong (>5 pts),G3L-corrected,0.71
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,es,0.044444444444,near (2-5 pts),G2 fixed,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,es,0.044444444444,near (2-5 pts),G3,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,es,0.044444444444,near (2-5 pts),G4,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,es,0.044444444444,near (2-5 pts),G4-prop,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,es,0.044444444444,near (2-5 pts),G3L-corrected,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,zh,0.272222222222,strong (>5 pts),G2 fixed,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,zh,0.272222222222,strong (>5 pts),G3,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,zh,0.272222222222,strong (>5 pts),G4,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,zh,0.272222222222,strong (>5 pts),G4-prop,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,zh,0.272222222222,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,hi,0.098888888889,strong (>5 pts),G2 fixed,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,hi,0.098888888889,strong (>5 pts),G3,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,hi,0.098888888889,strong (>5 pts),G4,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,hi,0.098888888889,strong (>5 pts),G4-prop,0.0
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,hi,0.098888888889,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,es,0.033333333333,near (2-5 pts),G2 fixed,0.050000000000000044
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,es,0.033333333333,near (2-5 pts),G3,0.28
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,es,0.033333333333,near (2-5 pts),G4,0.32999999999999996
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,es,0.033333333333,near (2-5 pts),G4-prop,0.25
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,es,0.033333333333,near (2-5 pts),G3L-corrected,0.76
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,hi,0.025555555556,near (2-5 pts),G2 fixed,0.050000000000000044
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,hi,0.025555555556,near (2-5 pts),G3,0.28
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,hi,0.025555555556,near (2-5 pts),G4,0.32999999999999996
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,hi,0.025555555556,near (2-5 pts),G4-prop,0.25
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,hi,0.025555555556,near (2-5 pts),G3L-corrected,0.76
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,sw,0.032222222222,near (2-5 pts),G2 fixed,0.050000000000000044
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,sw,0.032222222222,near (2-5 pts),G3,0.28
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,sw,0.032222222222,near (2-5 pts),G4,0.32999999999999996
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,sw,0.032222222222,near (2-5 pts),G4-prop,0.25
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,sw,0.032222222222,near (2-5 pts),G3L-corrected,0.76
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,es,0.034444444444,near (2-5 pts),G2 fixed,0.040000000000000036
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,es,0.034444444444,near (2-5 pts),G3,1.0
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,es,0.034444444444,near (2-5 pts),G4,0.53
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,es,0.034444444444,near (2-5 pts),G4-prop,0.53
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,es,0.034444444444,near (2-5 pts),G3L-corrected,0.9
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,zh,0.035555555556,near (2-5 pts),G2 fixed,0.040000000000000036
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,zh,0.035555555556,near (2-5 pts),G3,1.0
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,zh,0.035555555556,near (2-5 pts),G4,0.53
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,zh,0.035555555556,near (2-5 pts),G4-prop,0.53
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,zh,0.035555555556,near (2-5 pts),G3L-corrected,0.9
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,hi,0.024444444444,near (2-5 pts),G2 fixed,0.040000000000000036
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,hi,0.024444444444,near (2-5 pts),G3,1.0
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,hi,0.024444444444,near (2-5 pts),G4,0.53
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,hi,0.024444444444,near (2-5 pts),G4-prop,0.53
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,hi,0.024444444444,near (2-5 pts),G3L-corrected,0.9
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,es,0.235555555556,strong (>5 pts),G2 fixed,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,es,0.235555555556,strong (>5 pts),G3,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,es,0.235555555556,strong (>5 pts),G4,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,es,0.235555555556,strong (>5 pts),G4-prop,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,es,0.235555555556,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.124444444444,strong (>5 pts),G2 fixed,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.124444444444,strong (>5 pts),G3,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.124444444444,strong (>5 pts),G4,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.124444444444,strong (>5 pts),G4-prop,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,zh,0.124444444444,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.144444444444,strong (>5 pts),G2 fixed,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.144444444444,strong (>5 pts),G3,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.144444444444,strong (>5 pts),G4,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.144444444444,strong (>5 pts),G4-prop,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.144444444444,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.101111111111,strong (>5 pts),G2 fixed,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.101111111111,strong (>5 pts),G3,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.101111111111,strong (>5 pts),G4,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.101111111111,strong (>5 pts),G4-prop,0.0
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,sw,0.101111111111,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,es,0.128888888889,strong (>5 pts),G2 fixed,0.0
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,es,0.128888888889,strong (>5 pts),G3,0.99
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,es,0.128888888889,strong (>5 pts),G4,0.0
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,es,0.128888888889,strong (>5 pts),G4-prop,0.0
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,es,0.128888888889,strong (>5 pts),G3L-corrected,0.36
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.111111111111,strong (>5 pts),G2 fixed,0.0
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.111111111111,strong (>5 pts),G3,0.99
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.111111111111,strong (>5 pts),G4,0.0
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.111111111111,strong (>5 pts),G4-prop,0.0
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.111111111111,strong (>5 pts),G3L-corrected,0.36
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.243333333333,strong (>5 pts),G2 fixed,0.0
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.243333333333,strong (>5 pts),G3,0.99
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.243333333333,strong (>5 pts),G4,0.0
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.243333333333,strong (>5 pts),G4-prop,0.0
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,sw,0.243333333333,strong (>5 pts),G3L-corrected,0.36
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,es,0.173333333333,strong (>5 pts),G2 fixed,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,es,0.173333333333,strong (>5 pts),G3,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,es,0.173333333333,strong (>5 pts),G4,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,es,0.173333333333,strong (>5 pts),G4-prop,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,es,0.173333333333,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,zh,0.193333333333,strong (>5 pts),G2 fixed,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,zh,0.193333333333,strong (>5 pts),G3,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,zh,0.193333333333,strong (>5 pts),G4,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,zh,0.193333333333,strong (>5 pts),G4-prop,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,zh,0.193333333333,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,hi,0.21,strong (>5 pts),G2 fixed,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,hi,0.21,strong (>5 pts),G3,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,hi,0.21,strong (>5 pts),G4,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,hi,0.21,strong (>5 pts),G4-prop,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,hi,0.21,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,sw,0.203333333333,strong (>5 pts),G2 fixed,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,sw,0.203333333333,strong (>5 pts),G3,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,sw,0.203333333333,strong (>5 pts),G4,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,sw,0.203333333333,strong (>5 pts),G4-prop,0.0
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,sw,0.203333333333,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,es,0.16,strong (>5 pts),G2 fixed,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,es,0.16,strong (>5 pts),G3,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,es,0.16,strong (>5 pts),G4,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,es,0.16,strong (>5 pts),G4-prop,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,es,0.16,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,zh,0.064444444444,strong (>5 pts),G2 fixed,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,zh,0.064444444444,strong (>5 pts),G3,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,zh,0.064444444444,strong (>5 pts),G4,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,zh,0.064444444444,strong (>5 pts),G4-prop,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,zh,0.064444444444,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,hi,0.085555555556,strong (>5 pts),G2 fixed,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,hi,0.085555555556,strong (>5 pts),G3,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,hi,0.085555555556,strong (>5 pts),G4,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,hi,0.085555555556,strong (>5 pts),G4-prop,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,hi,0.085555555556,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,sw,0.034444444444,near (2-5 pts),G2 fixed,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,sw,0.034444444444,near (2-5 pts),G3,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,sw,0.034444444444,near (2-5 pts),G4,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,sw,0.034444444444,near (2-5 pts),G4-prop,0.0
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,sw,0.034444444444,near (2-5 pts),G3L-corrected,0.0
+global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,sw,0.04,near (2-5 pts),G2 fixed,0.99
+global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,sw,0.04,near (2-5 pts),G3,1.0
+global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,sw,0.04,near (2-5 pts),G4,1.0
+global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,sw,0.04,near (2-5 pts),G4-prop,1.0
+global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,sw,0.04,near (2-5 pts),G3L-corrected,1.0
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.191111111111,strong (>5 pts),G2 fixed,0.0
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.191111111111,strong (>5 pts),G3,0.010000000000000009
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.191111111111,strong (>5 pts),G4,0.0
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.191111111111,strong (>5 pts),G4-prop,0.0
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.191111111111,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,hi,0.167777777778,strong (>5 pts),G2 fixed,0.0
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,hi,0.167777777778,strong (>5 pts),G3,0.010000000000000009
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,hi,0.167777777778,strong (>5 pts),G4,0.0
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,hi,0.167777777778,strong (>5 pts),G4-prop,0.0
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,hi,0.167777777778,strong (>5 pts),G3L-corrected,0.0
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.073333333333,strong (>5 pts),G2 fixed,0.0
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.073333333333,strong (>5 pts),G3,0.010000000000000009
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.073333333333,strong (>5 pts),G4,0.0
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.073333333333,strong (>5 pts),G4-prop,0.0
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,sw,0.073333333333,strong (>5 pts),G3L-corrected,0.0
+xquad,qwen3-8b-bf16->qwen3-8b-q4,hi,0.023333333333,near (2-5 pts),G2 fixed,0.76
+xquad,qwen3-8b-bf16->qwen3-8b-q4,hi,0.023333333333,near (2-5 pts),G3,1.0
+xquad,qwen3-8b-bf16->qwen3-8b-q4,hi,0.023333333333,near (2-5 pts),G4,0.65
+xquad,qwen3-8b-bf16->qwen3-8b-q4,hi,0.023333333333,near (2-5 pts),G4-prop,0.97
+xquad,qwen3-8b-bf16->qwen3-8b-q4,hi,0.023333333333,near (2-5 pts),G3L-corrected,0.96
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,es,0.17,strong (>5 pts),G2 fixed,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,es,0.17,strong (>5 pts),G3,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,es,0.17,strong (>5 pts),G4,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,es,0.17,strong (>5 pts),G4-prop,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,es,0.17,strong (>5 pts),G3L-corrected,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,zh,0.036666666667,near (2-5 pts),G2 fixed,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,zh,0.036666666667,near (2-5 pts),G3,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,zh,0.036666666667,near (2-5 pts),G4,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,zh,0.036666666667,near (2-5 pts),G4-prop,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,zh,0.036666666667,near (2-5 pts),G3L-corrected,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.225,strong (>5 pts),G2 fixed,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.225,strong (>5 pts),G3,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.225,strong (>5 pts),G4,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.225,strong (>5 pts),G4-prop,0.0
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,hi,0.225,strong (>5 pts),G3L-corrected,0.0
+xquad,qwen3-8b-bf16->qwen3-8b-k2,zh,0.07,strong (>5 pts),G2 fixed,0.010000000000000009
+xquad,qwen3-8b-bf16->qwen3-8b-k2,zh,0.07,strong (>5 pts),G3,0.0
+xquad,qwen3-8b-bf16->qwen3-8b-k2,zh,0.07,strong (>5 pts),G4,0.0
+xquad,qwen3-8b-bf16->qwen3-8b-k2,zh,0.07,strong (>5 pts),G4-prop,0.0
+xquad,qwen3-8b-bf16->qwen3-8b-k2,zh,0.07,strong (>5 pts),G3L-corrected,0.0
+xquad,qwen3-8b-bf16->qwen3-8b-k2,hi,0.148333333333,strong (>5 pts),G2 fixed,0.010000000000000009
+xquad,qwen3-8b-bf16->qwen3-8b-k2,hi,0.148333333333,strong (>5 pts),G3,0.0
+xquad,qwen3-8b-bf16->qwen3-8b-k2,hi,0.148333333333,strong (>5 pts),G4,0.0
+xquad,qwen3-8b-bf16->qwen3-8b-k2,hi,0.148333333333,strong (>5 pts),G4-prop,0.0
+xquad,qwen3-8b-bf16->qwen3-8b-k2,hi,0.148333333333,strong (>5 pts),G3L-corrected,0.0
+xquad,qwen3-8b-bf16->gemma3-12b-bf16,es,0.046666666667,near (2-5 pts),G2 fixed,0.0
+xquad,qwen3-8b-bf16->gemma3-12b-bf16,es,0.046666666667,near (2-5 pts),G3,0.0
+xquad,qwen3-8b-bf16->gemma3-12b-bf16,es,0.046666666667,near (2-5 pts),G4,0.0
+xquad,qwen3-8b-bf16->gemma3-12b-bf16,es,0.046666666667,near (2-5 pts),G4-prop,0.0
+xquad,qwen3-8b-bf16->gemma3-12b-bf16,es,0.046666666667,near (2-5 pts),G3L-corrected,0.0
+xquad,qwen3-8b-bf16->llama31-8b-bf16,es,0.051666666667,strong (>5 pts),G2 fixed,0.0
+xquad,qwen3-8b-bf16->llama31-8b-bf16,es,0.051666666667,strong (>5 pts),G3,0.0
+xquad,qwen3-8b-bf16->llama31-8b-bf16,es,0.051666666667,strong (>5 pts),G4,0.0
+xquad,qwen3-8b-bf16->llama31-8b-bf16,es,0.051666666667,strong (>5 pts),G4-prop,0.0
+xquad,qwen3-8b-bf16->llama31-8b-bf16,es,0.051666666667,strong (>5 pts),G3L-corrected,0.0
+xquad,qwen3-8b-bf16->llama31-8b-bf16,hi,0.14,strong (>5 pts),G2 fixed,0.0
+xquad,qwen3-8b-bf16->llama31-8b-bf16,hi,0.14,strong (>5 pts),G3,0.0
+xquad,qwen3-8b-bf16->llama31-8b-bf16,hi,0.14,strong (>5 pts),G4,0.0
+xquad,qwen3-8b-bf16->llama31-8b-bf16,hi,0.14,strong (>5 pts),G4-prop,0.0
+xquad,qwen3-8b-bf16->llama31-8b-bf16,hi,0.14,strong (>5 pts),G3L-corrected,0.0
+xquad,gemma3-12b-bf16->gemma3-12b-q4,es,0.023333333333,near (2-5 pts),G2 fixed,0.4
+xquad,gemma3-12b-bf16->gemma3-12b-q4,es,0.023333333333,near (2-5 pts),G3,0.0
+xquad,gemma3-12b-bf16->gemma3-12b-q4,es,0.023333333333,near (2-5 pts),G4,0.0
+xquad,gemma3-12b-bf16->gemma3-12b-q4,es,0.023333333333,near (2-5 pts),G4-prop,0.0
+xquad,gemma3-12b-bf16->gemma3-12b-q4,es,0.023333333333,near (2-5 pts),G3L-corrected,0.0
+xquad,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.236666666667,strong (>5 pts),G2 fixed,0.0
+xquad,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.236666666667,strong (>5 pts),G3,0.010000000000000009
+xquad,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.236666666667,strong (>5 pts),G4,0.0
+xquad,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.236666666667,strong (>5 pts),G4-prop,0.0
+xquad,gemma3-12b-bf16->gemma3-4b-bf16,hi,0.236666666667,strong (>5 pts),G3L-corrected,0.010000000000000009
+xquad,gemma3-12b-bf16->gemma3-12b-k2,zh,0.043333333333,near (2-5 pts),G2 fixed,0.17000000000000004
+xquad,gemma3-12b-bf16->gemma3-12b-k2,zh,0.043333333333,near (2-5 pts),G3,0.0
+xquad,gemma3-12b-bf16->gemma3-12b-k2,zh,0.043333333333,near (2-5 pts),G4,0.0
+xquad,gemma3-12b-bf16->gemma3-12b-k2,zh,0.043333333333,near (2-5 pts),G4-prop,0.0
+xquad,gemma3-12b-bf16->gemma3-12b-k2,zh,0.043333333333,near (2-5 pts),G3L-corrected,0.0
+xquad,gemma3-12b-bf16->gemma3-12b-k2,hi,0.065,strong (>5 pts),G2 fixed,0.17000000000000004
+xquad,gemma3-12b-bf16->gemma3-12b-k2,hi,0.065,strong (>5 pts),G3,0.0
+xquad,gemma3-12b-bf16->gemma3-12b-k2,hi,0.065,strong (>5 pts),G4,0.0
+xquad,gemma3-12b-bf16->gemma3-12b-k2,hi,0.065,strong (>5 pts),G4-prop,0.0
+xquad,gemma3-12b-bf16->gemma3-12b-k2,hi,0.065,strong (>5 pts),G3L-corrected,0.0
+xquad,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.026666666667,near (2-5 pts),G2 fixed,0.010000000000000009
+xquad,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.026666666667,near (2-5 pts),G3,1.0
+xquad,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.026666666667,near (2-5 pts),G4,0.64
+xquad,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.026666666667,near (2-5 pts),G4-prop,0.56
+xquad,gemma3-12b-bf16->qwen3-8b-bf16,hi,0.026666666667,near (2-5 pts),G3L-corrected,1.0
+xquad,gemma3-12b-bf16->llama31-8b-bf16,hi,0.166666666667,strong (>5 pts),G2 fixed,0.0
+xquad,gemma3-12b-bf16->llama31-8b-bf16,hi,0.166666666667,strong (>5 pts),G3,1.0
+xquad,gemma3-12b-bf16->llama31-8b-bf16,hi,0.166666666667,strong (>5 pts),G4,0.0
+xquad,gemma3-12b-bf16->llama31-8b-bf16,hi,0.166666666667,strong (>5 pts),G4-prop,0.010000000000000009
+xquad,gemma3-12b-bf16->llama31-8b-bf16,hi,0.166666666667,strong (>5 pts),G3L-corrected,0.20999999999999996
+xquad,llama31-8b-bf16->llama31-8b-q4,zh,0.025,near (2-5 pts),G2 fixed,0.9299999999999999
+xquad,llama31-8b-bf16->llama31-8b-q4,zh,0.025,near (2-5 pts),G3,0.98
+xquad,llama31-8b-bf16->llama31-8b-q4,zh,0.025,near (2-5 pts),G4,0.96
+xquad,llama31-8b-bf16->llama31-8b-q4,zh,0.025,near (2-5 pts),G4-prop,0.97
+xquad,llama31-8b-bf16->llama31-8b-q4,zh,0.025,near (2-5 pts),G3L-corrected,0.98
+xquad,llama31-8b-bf16->llama31-8b-q4,hi,0.075,strong (>5 pts),G2 fixed,0.9299999999999999
+xquad,llama31-8b-bf16->llama31-8b-q4,hi,0.075,strong (>5 pts),G3,0.98
+xquad,llama31-8b-bf16->llama31-8b-q4,hi,0.075,strong (>5 pts),G4,0.96
+xquad,llama31-8b-bf16->llama31-8b-q4,hi,0.075,strong (>5 pts),G4-prop,0.97
+xquad,llama31-8b-bf16->llama31-8b-q4,hi,0.075,strong (>5 pts),G3L-corrected,0.98
+xquad,llama31-8b-bf16->llama32-3b-bf16,es,0.116666666667,strong (>5 pts),G2 fixed,0.0
+xquad,llama31-8b-bf16->llama32-3b-bf16,es,0.116666666667,strong (>5 pts),G3,1.0
+xquad,llama31-8b-bf16->llama32-3b-bf16,es,0.116666666667,strong (>5 pts),G4,0.0
+xquad,llama31-8b-bf16->llama32-3b-bf16,es,0.116666666667,strong (>5 pts),G4-prop,0.0
+xquad,llama31-8b-bf16->llama32-3b-bf16,es,0.116666666667,strong (>5 pts),G3L-corrected,0.24
+xquad,llama31-8b-bf16->llama32-3b-bf16,zh,0.133333333333,strong (>5 pts),G2 fixed,0.0
+xquad,llama31-8b-bf16->llama32-3b-bf16,zh,0.133333333333,strong (>5 pts),G3,1.0
+xquad,llama31-8b-bf16->llama32-3b-bf16,zh,0.133333333333,strong (>5 pts),G4,0.0
+xquad,llama31-8b-bf16->llama32-3b-bf16,zh,0.133333333333,strong (>5 pts),G4-prop,0.0
+xquad,llama31-8b-bf16->llama32-3b-bf16,zh,0.133333333333,strong (>5 pts),G3L-corrected,0.24
+xquad,llama31-8b-bf16->llama32-3b-bf16,hi,0.106666666667,strong (>5 pts),G2 fixed,0.0
+xquad,llama31-8b-bf16->llama32-3b-bf16,hi,0.106666666667,strong (>5 pts),G3,1.0
+xquad,llama31-8b-bf16->llama32-3b-bf16,hi,0.106666666667,strong (>5 pts),G4,0.0
+xquad,llama31-8b-bf16->llama32-3b-bf16,hi,0.106666666667,strong (>5 pts),G4-prop,0.0
+xquad,llama31-8b-bf16->llama32-3b-bf16,hi,0.106666666667,strong (>5 pts),G3L-corrected,0.24
+xquad,llama31-8b-bf16->llama31-8b-k2,zh,0.106666666667,strong (>5 pts),G2 fixed,0.47
+xquad,llama31-8b-bf16->llama31-8b-k2,zh,0.106666666667,strong (>5 pts),G3,0.0
+xquad,llama31-8b-bf16->llama31-8b-k2,zh,0.106666666667,strong (>5 pts),G4,0.0
+xquad,llama31-8b-bf16->llama31-8b-k2,zh,0.106666666667,strong (>5 pts),G4-prop,0.0
+xquad,llama31-8b-bf16->llama31-8b-k2,zh,0.106666666667,strong (>5 pts),G3L-corrected,0.0
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,es,0.051666666667,strong (>5 pts),G2 fixed,0.77
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,es,0.051666666667,strong (>5 pts),G3,0.30000000000000004
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,es,0.051666666667,strong (>5 pts),G4,0.38
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,es,0.051666666667,strong (>5 pts),G4-prop,0.42000000000000004
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,es,0.051666666667,strong (>5 pts),G3L-corrected,0.54
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,hi,0.038333333333,near (2-5 pts),G2 fixed,0.77
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,hi,0.038333333333,near (2-5 pts),G3,0.30000000000000004
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,hi,0.038333333333,near (2-5 pts),G4,0.38
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,hi,0.038333333333,near (2-5 pts),G4-prop,0.42000000000000004
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,hi,0.038333333333,near (2-5 pts),G3L-corrected,0.54
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.096666666667,strong (>5 pts),G2 fixed,0.0
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.096666666667,strong (>5 pts),G3,0.0
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.096666666667,strong (>5 pts),G4,0.0
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.096666666667,strong (>5 pts),G4-prop,0.0
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,es,0.096666666667,strong (>5 pts),G3L-corrected,0.0
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G2 fixed,0.0
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G3,0.0
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G4,0.0
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G4-prop,0.0
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,zh,0.043333333333,near (2-5 pts),G3L-corrected,0.0

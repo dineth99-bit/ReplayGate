@@ -1,0 +1,28 @@
+{
+  "file": "xquad.jsonl",
+  "sha256": "b3015a0107327af420d7aee23bf29fe794b8780d93af85dd33787db585cbd648",
+  "n_items": 400,
+  "generator_version": "1.0",
+  "params": {
+    "dataset": "xquad",
+    "languages": [
+      "en",
+      "es",
+      "zh",
+      "hi"
+    ],
+    "source": null,
+    "n": 100,
+    "seed": 2026,
+    "revision": "rev2",
+    "subset": "CA",
+    "base_items": null,
+    "base_sha256": null
+  },
+  "counts": {
+    "xquad/en": 100,
+    "xquad/es": 100,
+    "xquad/zh": 100,
+    "xquad/hi": 100
+  }
+}

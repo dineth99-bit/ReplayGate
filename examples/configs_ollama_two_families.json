@@ -1,0 +1,27 @@
+{
+  "_comment": "Two families x sizes x quantizations x prompt x retriever, served by Ollama. VERIFY every tag on the model's Ollama page (Tags tab) and record exact digests in 'artifact' (ollama show --modelfile / ollama list).",
+  "defaults": {"base_url": "http://localhost:11434", "max_tokens": 384, "prompt": "v1", "timeout": 300},
+  "configs": [
+    {"name": "qwen7b-fp16",  "family": "qwen2.5", "size": "7B", "quant": "fp16",   "model": "qwen2.5:7b-instruct-fp16",   "artifact": "FILL: ollama digest"},
+    {"name": "qwen7b-q8",    "family": "qwen2.5", "size": "7B", "quant": "q8_0",   "model": "qwen2.5:7b-instruct-q8_0",   "mechanism": "quantization", "artifact": "FILL"},
+    {"name": "qwen7b-q4",    "family": "qwen2.5", "size": "7B", "quant": "q4_K_M", "model": "qwen2.5:7b-instruct-q4_K_M", "mechanism": "quantization", "artifact": "FILL"},
+    {"name": "qwen3b-fp16",  "family": "qwen2.5", "size": "3B", "quant": "fp16",   "model": "qwen2.5:3b-instruct-fp16",   "mechanism": "model_size",   "artifact": "FILL"},
+    {"name": "qwen7b-cot",   "family": "qwen2.5", "size": "7B", "quant": "fp16",   "model": "qwen2.5:7b-instruct-fp16",   "mechanism": "prompt", "prompt": "v2", "max_tokens": 768},
+    {"name": "qwen7b-k2",    "family": "qwen2.5", "size": "7B", "quant": "fp16",   "model": "qwen2.5:7b-instruct-fp16",   "mechanism": "retriever", "retrieval_k": 2},
+
+    {"name": "gemma9b-fp16", "family": "gemma2",  "size": "9B", "quant": "fp16",   "model": "gemma2:9b-instruct-fp16",    "artifact": "FILL"},
+    {"name": "gemma9b-q8",   "family": "gemma2",  "size": "9B", "quant": "q8_0",   "model": "gemma2:9b-instruct-q8_0",    "mechanism": "quantization", "artifact": "FILL"},
+    {"name": "gemma9b-q4",   "family": "gemma2",  "size": "9B", "quant": "q4_K_M", "model": "gemma2:9b-instruct-q4_K_M",  "mechanism": "quantization", "artifact": "FILL"},
+    {"name": "gemma2b-fp16", "family": "gemma2",  "size": "2B", "quant": "fp16",   "model": "gemma2:2b-instruct-fp16",    "mechanism": "model_size",   "artifact": "FILL"},
+    {"name": "gemma9b-cot",  "family": "gemma2",  "size": "9B", "quant": "fp16",   "model": "gemma2:9b-instruct-fp16",    "mechanism": "prompt", "prompt": "v2", "max_tokens": 768},
+    {"name": "gemma9b-k2",   "family": "gemma2",  "size": "9B", "quant": "fp16",   "model": "gemma2:9b-instruct-fp16",    "mechanism": "retriever", "retrieval_k": 2}
+  ],
+  "groups": [
+    {"name": "qwen2.5-7b", "baseline": "qwen7b-fp16",
+     "candidates": ["qwen7b-q8", "qwen7b-q4", "qwen3b-fp16", "qwen7b-cot", "qwen7b-k2", "gemma9b-fp16"],
+     "mechanisms": {"gemma9b-fp16": "model_swap"}},
+    {"name": "gemma2-9b", "baseline": "gemma9b-fp16",
+     "candidates": ["gemma9b-q8", "gemma9b-q4", "gemma2b-fp16", "gemma9b-cot", "gemma9b-k2", "qwen7b-fp16"],
+     "mechanisms": {"qwen7b-fp16": "model_swap"}}
+  ]
+}

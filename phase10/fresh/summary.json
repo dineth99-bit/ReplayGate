@@ -1,0 +1,42 @@
+{
+ "groups": [
+  "qwen3-8b",
+  "gemma3-12b",
+  "llama31-8b",
+  "qwen3-30b-a3b"
+ ],
+ "fresh_runs": [
+  12,
+  13,
+  14
+ ],
+ "n_configs": 19,
+ "pairs": 23,
+ "rtm_max_gap_fresh": 0.06648416750491284,
+ "rtm_max_gap_stored": 0.00748929503962148,
+ "rtm_mean_gap_fresh": 0.012631605771523084,
+ "case": {
+  "stored": {
+   "G2_fresh_replay/replay_fixed": 0.16,
+   "G3_representative/-": 0.0,
+   "G3L_per_language/-": 1.0,
+   "G3L_corrected/-": 0.41,
+   "G4_stratified/-": 1.0,
+   "G4_prop/-": 0.37,
+   "G4_margin/-": 1.0,
+   "abl_floor_lang/-": 1.0,
+   "abl_floor_lang+rec/-": 1.0
+  },
+  "fresh": {
+   "G2_fresh_replay/replay_fixed": 0.07,
+   "G3_representative/-": 0.0,
+   "G3L_per_language/-": 1.0,
+   "G3L_corrected/-": 0.19,
+   "G4_stratified/-": 0.99,
+   "G4_prop/-": 0.17,
+   "G4_margin/-": 0.93,
+   "abl_floor_lang/-": 1.0,
+   "abl_floor_lang+rec/-": 1.0
+  }
+ }
+}

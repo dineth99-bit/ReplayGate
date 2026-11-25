@@ -1,0 +1,28 @@
+{
+  "file": "mgsm.jsonl",
+  "sha256": "b85a32db33030048f9294bac747bed2a893f642e60c750e7758b3dc341fd6ac6",
+  "n_items": 600,
+  "generator_version": "1.0",
+  "params": {
+    "dataset": "mgsm",
+    "languages": [
+      "en",
+      "es",
+      "zh",
+      "sw"
+    ],
+    "source": null,
+    "n": 150,
+    "seed": 2026,
+    "revision": "rev2",
+    "subset": "CA",
+    "base_items": null,
+    "base_sha256": null
+  },
+  "counts": {
+    "mgsm/en": 150,
+    "mgsm/es": 150,
+    "mgsm/zh": 150,
+    "mgsm/sw": 150
+  }
+}
