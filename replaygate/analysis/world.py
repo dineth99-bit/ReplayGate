@@ -90,7 +90,7 @@ class World:
         self.lang_w = {}
         w = np.zeros(self.n)
         for l, idx in self.lang_items.items():
-            # Declared weights (revision 4, package 1): the tasks present in a language share its mass in
+            # Declared weights: the tasks present in a language share its mass in
             # proportion to task_weights (equal by default), and items are uniform within a language-task
             # cell: w_i = pi_l * tw_t / (sum_t' tw_t' * N_{l,t}). Unequal cell sizes (template exclusions)
             # no longer shift mass towards the larger task.

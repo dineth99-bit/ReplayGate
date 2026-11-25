@@ -1,0 +1,25 @@
+template_id,language,task,invariant,paraphrase,english_reference,target_text,gold_answer,numbers_in_english,back_translation,verdict,explanation,suggested_fix
+patch:lookup_rule,hi,lookup,lookup (all),,A price stays in effect from the date of its record until a later record for the same product replaces it.,कोई कीमत अपने अभिलेख की तिथि से तब तक लागू रहती है जब तक उसी उत्पाद का कोई बाद का अभिलेख उसे बदल न दे।,,,,,,
+patch:lookup_prompt_example,hi,lookup,lookup:price_on_date,0,"Answer the question. Write the final answer after ""####"". Write numbers with the digits 0-9. A price stays in effect from the date of its record until a later record for the same product replaces it.
+
+Records:
+Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.
+Record R-8748: from 2025-09-02, the price of product J-759 is 835.
+Record R-2548: from 2025-08-23, the price of product J-759 is 749.
+Record R-7798: from 2025-12-15, the price of product L-755 is 502.
+Record R-3245: from 2024-05-08, the price of product N-261 is 624.
+
+Question: What was the price of product L-755 on 2025-09-05?","प्रश्न का उत्तर दीजिए। अंतिम उत्तर ""####"" के बाद लिखिए। संख्याएँ 0-9 अंकों में लिखिए। कोई कीमत अपने अभिलेख की तिथि से तब तक लागू रहती है जब तक उसी उत्पाद का कोई बाद का अभिलेख उसे बदल न दे।
+
+अभिलेख:
+अभिलेख R-9635: 2025-07-02 से उत्पाद L-755 की कीमत 365 है।
+अभिलेख R-4409: 2024-02-14 से उत्पाद J-759 की कीमत 438 है।
+अभिलेख R-5023: 2023-01-24 से उत्पाद N-261 की कीमत 841 है।
+अभिलेख R-8748: 2025-09-02 से उत्पाद J-759 की कीमत 835 है।
+अभिलेख R-2548: 2025-08-23 से उत्पाद J-759 की कीमत 749 है।
+अभिलेख R-7798: 2025-12-15 से उत्पाद L-755 की कीमत 502 है।
+अभिलेख R-3245: 2024-05-08 से उत्पाद N-261 की कीमत 624 है।
+
+प्रश्न: 2025-09-05 को उत्पाद L-755 की कीमत क्या थी?",365,0 9 R-9635 2025-07-02 L-755 365 R-4409 2024-02-14 J-759 438 R-5023 502 2023-01-24 N-261 841 R-8748 2025-09-02 835 R-2548 2025-08-23 749 R-7798 2025-12-15 R-3245 2024-05-08 624 2025-09-05,,,,

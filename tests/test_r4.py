@@ -1,12 +1,11 @@
-"""Revision 4, package 4: the failure categoriser, declared development weights and frozen patch hashes."""
+"""The failure categoriser, declared development weights and frozen patch hashes."""
 import sys
 from pathlib import Path
 
 import numpy as np
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "phase11/dev"))
-import r4lib  # noqa: E402
+from replaygate import sequential_dev as r4lib  # noqa: E402
 
 LOOK = {"task": "lookup", "language": "en", "answer_type": "int", "answer": "365",
         "question": "What was the price of product L-755 on 2025-09-05?",

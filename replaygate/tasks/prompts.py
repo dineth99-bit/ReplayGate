@@ -9,7 +9,7 @@ Config keys used here (release mechanisms):
                  Items without context (arithmetic, MGSM, Global-MMLU) are unaffected.
     lookup_rule  True = append the carry-forward rule (patches.LOOKUP_RULE) to the instruction
                  paragraph of lookup items (revision B2); other items are unaffected.
-    instruction_patches  list of {"id", "task", "text": {language: sentence}} (revision 4, package 4):
+    instruction_patches  list of {"id", "task", "text": {language: sentence}}:
                  each sentence is appended, in list order and after the lookup rule, to the instruction
                  paragraph of items of its task ("all" = every task); a missing language raises.
 """

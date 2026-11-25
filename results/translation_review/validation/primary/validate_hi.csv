@@ -1,0 +1,5 @@
+item_id,language,task,template_id,ok,reviewer,comment
+arit-00000-hi-p0,hi,arithmetic,arithmetic:buy_total:p0,0,llm-review,"MEANING (reviewer 1 OK, reviewer 2 MEANING); template rejected"
+arit-00003-hi-p0,hi,arithmetic,arithmetic:share_equal:p0,0,llm-review,"MEANING (reviewer 1 STYLE, reviewer 2 MEANING); template rejected"
+arit-00004-hi-p0,hi,arithmetic,arithmetic:percent_off:p0,0,llm-review,"MEANING (reviewer 1 OK, reviewer 2 MEANING); template rejected"
+arit-00005-hi-p0,hi,arithmetic,arithmetic:change:p0,0,llm-review,"MEANING (reviewer 1 OK, reviewer 2 MEANING); template rejected"

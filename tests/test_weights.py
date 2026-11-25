@@ -1,4 +1,4 @@
-"""Revision 4, package 1: declared deployment weights. Language shares pi_l, the tasks of a language weighted
+"""Declared deployment weights. Language shares pi_l, the tasks of a language weighted
 equally, items uniform within a language-task cell: w_i = pi_l / (T_l * N_{l,t}) (T_l = tasks in language l).
 Traffic sampling, per-language sampling (G4) and the truth labels must all use these weights."""
 import numpy as np

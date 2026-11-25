@@ -2,14 +2,24 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 .venv/
-# large or local files
+logs/
+# raw responses: separate archive, unzipped to data/raw/
+data/raw/
+data/external/
 *.sqlite
 *.gguf
 *.safetensors
 /models/
-/logs/
-data/external/
-# per-replicate tables written by the analyses
-results*/**/raw/
-revision/logs_v2/
-phase11/logs/
+# large per-replicate tables that the scripts regenerate
+results/**/raw/
+results/matched/*/matched.csv
+results/matched/*/seqpower_positions.csv
+results/calibration/*/clustered_main.csv
+results/curation/*/curation_vs_size.csv
+# label-validation GPU queues
+results/label_validation/items/
+results/label_validation/queue_*.txt
+# human audit returns
+human_audit/completed/*
+!human_audit/completed/.gitkeep
+results/label_validation/VALIDATION_SET.rebuilt.json

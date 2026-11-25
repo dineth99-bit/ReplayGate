@@ -1,0 +1,79 @@
+template_id,language,task,invariant,paraphrase,english_reference,target_text,gold_answer,numbers_in_english,back_translation,verdict,explanation,suggested_fix
+arithmetic:buy_total:p0,hi,arithmetic,arithmetic:buy_total,0,"Liam buys 11 apples. Each apple costs 13 dollars. How many dollars does Liam spend in total?
+Liam buys 8 bananas. Each banana costs 19 dollars. How many dollars does Liam spend in total?
+Emma buys 13 mangoes. Each mango costs 7 dollars. How many dollars does Emma spend in total?
+Olivia buys 14 pens. Each pen costs 23 dollars. How many dollars does Olivia spend in total?","सीता ने 11 सेब खरीदे। हर एक सेब की कीमत 13 रुपये है। सीता ने कुल कितने रुपये खर्च किए?
+सीता ने 8 केले खरीदे। हर एक केले की कीमत 19 रुपये है। सीता ने कुल कितने रुपये खर्च किए?
+राम ने 13 आम खरीदे। हर एक आम की कीमत 7 रुपये है। राम ने कुल कितने रुपये खर्च किए?
+अमित ने 14 पेन खरीदे। हर एक पेन की कीमत 23 रुपये है। अमित ने कुल कितने रुपये खर्च किए?",143 | 152 | 91 | 322,"11, 13 | 8, 19 | 13, 7 | 14, 23",Sita bought 11 apples. The price of each apple is 13 rupees. How many rupees did Sita spend in total? (same pattern for the other objects; classifiers / noun classes checked for each line),OK,Faithful; oblique forms (केले की) correct; dollars localized to rupees (answer unchanged).,
+arithmetic:remaining:p0,hi,arithmetic,arithmetic:remaining,0,"Olivia has 23 apples. Olivia gives 3 of them to a friend and then buys 15 more. How many apples does Olivia have now?
+Olivia has 52 bananas. Olivia gives 34 of them to a friend and then buys 9 more. How many bananas does Olivia have now?
+Olivia has 28 mangoes. Olivia gives 13 of them to a friend and then buys 2 more. How many mangoes does Olivia have now?
+Liam has 43 pens. Liam gives 13 of them to a friend and then buys 20 more. How many pens does Liam have now?","अमित के पास 23 सेब हैं। अमित ने 3 सेब एक दोस्त को दे दिए और फिर 15 और खरीदे। अब अमित के पास कितने सेब हैं?
+अमित के पास 52 केले हैं। अमित ने 34 केले एक दोस्त को दे दिए और फिर 9 और खरीदे। अब अमित के पास कितने केले हैं?
+अमित के पास 28 आम हैं। अमित ने 13 आम एक दोस्त को दे दिए और फिर 2 और खरीदे। अब अमित के पास कितने आम हैं?
+सीता के पास 43 पेन हैं। सीता ने 13 पेन एक दोस्त को दे दिए और फिर 20 और खरीदे। अब सीता के पास कितने पेन हैं?",35 | 27 | 17 | 50,"23, 3, 15 | 52, 34, 9 | 28, 13, 2 | 43, 13, 20",Amit has 23 apples. Amit gave 3 apples to a friend and then bought 15 more. How many apples does Amit have now? (same pattern for the other objects; classifiers / noun classes checked for each line),OK,Faithful; ergative (ने … दे दिए) correct.,
+arithmetic:rate_time:p0,hi,arithmetic,arithmetic:rate_time,0,A train travels 35 kilometers every hour. How many kilometers does it travel in 8 hours?,एक रेलगाड़ी हर घंटे 35 किलोमीटर चलती है। 8 घंटों में वह कितने किलोमीटर चलेगी?,280,"35, 8",A train goes 35 kilometers every hour. How many kilometers will it go in 8 hours?,OK,Faithful.,
+arithmetic:share_equal:p0,hi,arithmetic,arithmetic:share_equal,0,"Emma shares 15 apples equally among 5 friends. How many apples does each friend get?
+Emma shares 72 bananas equally among 8 friends. How many bananas does each friend get?
+Emma shares 28 mangoes equally among 7 friends. How many mangoes does each friend get?
+Liam shares 108 pens equally among 9 friends. How many pens does each friend get?","15 सेबों को 5 दोस्तों में बराबर बाँटा गया। हर दोस्त को कितने सेब मिले?
+72 केलों को 8 दोस्तों में बराबर बाँटा गया। हर दोस्त को कितने केले मिले?
+28 आमों को 7 दोस्तों में बराबर बाँटा गया। हर दोस्त को कितने आम मिले?
+108 पेनों को 9 दोस्तों में बराबर बाँटा गया। हर दोस्त को कितने पेन मिले?",3 | 9 | 4 | 12,"15, 5 | 72, 8 | 28, 7 | 108, 9",15 apples were divided equally among 5 friends. How many apples did each friend get? (same pattern for the other objects; classifiers / noun classes checked for each line),STYLE,"Passive voice drops the person who shares (Emma/Liam in English); quantities and question unchanged, so the answer is the same.",राम ने 15 सेब 5 दोस्तों में बराबर बाँटे। हर दोस्त को कितने सेब मिले?
+arithmetic:percent_off:p0,hi,arithmetic,arithmetic:percent_off,0,A jacket costs 280 dollars. It is on sale for 10% off. What is the sale price in dollars?,एक जैकेट की कीमत 280 रुपये है। उस पर 10% की छूट है। छूट के बाद कीमत कितने रुपये है?,252,"280, 10%",The price of a jacket is 280 rupees. There is a 10% discount on it. What is the price after the discount in rupees?,OK,Faithful.,
+arithmetic:change:p0,hi,arithmetic,arithmetic:change,0,"Emma buys 8 apples at 14 dollars each and pays with a 200-dollar bill. How much change, in dollars, does Emma get?
+Ethan buys 8 bananas at 14 dollars each and pays with a 200-dollar bill. How much change, in dollars, does Ethan get?
+Ethan buys 15 mangoes at 23 dollars each and pays with a 1000-dollar bill. How much change, in dollars, does Ethan get?
+Noah buys 6 pens at 3 dollars each and pays with a 100-dollar bill. How much change, in dollars, does Noah get?","राम ने 8 सेब खरीदे, हर सेब 14 रुपये का था, और 200 रुपये का नोट दिया। राम को कितने रुपये वापस मिलने चाहिए?
+अनीता ने 8 केले खरीदे, हर केला 14 रुपये का था, और 200 रुपये का नोट दिया। अनीता को कितने रुपये वापस मिलने चाहिए?
+अनीता ने 15 आम खरीदे, हर आम 23 रुपये का था, और 1000 रुपये का नोट दिया। अनीता को कितने रुपये वापस मिलने चाहिए?
+प्रिया ने 6 पेन खरीदे, हर पेन 3 रुपये का था, और 100 रुपये का नोट दिया। प्रिया को कितने रुपये वापस मिलने चाहिए?",88 | 88 | 655 | 82,"8, 14, 200 | 8, 14, 200 | 15, 23, 1000 | 6, 3, 100","Ram bought 8 apples, each apple was 14 rupees, and gave a 200-rupee note. How many rupees should Ram get back? (same pattern for the other objects; classifiers / noun classes checked for each line)",OK,Faithful and natural.,
+lookup:record_line,hi,lookup,lookup:*,0,"Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.","अभिलेख R-9635: 2025-07-02 से उत्पाद L-755 की कीमत 365 है।
+अभिलेख R-4409: 2024-02-14 से उत्पाद J-759 की कीमत 438 है।
+अभिलेख R-5023: 2023-01-24 से उत्पाद N-261 की कीमत 841 है।",,"9635, 2025-07-02, 755, 365 | 4409, 2024-02-14, 759, 438 | 5023, 2023-01-24, 261, 841",Record R-9635: from 2025-07-02 the price of product L-755 is 365.,STYLE,"Meaning faithful; 'अभिलेख' is formal/archival (documents, inscriptions); everyday Hindi would use 'रिकॉर्ड'. Also used in the records label.",रिकॉर्ड R-9635: 2025-07-02 से उत्पाद L-755 की कीमत 365 है।
+lookup:price_on_date:p0,hi,lookup,lookup:price_on_date,0,"Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.
+Record R-8748: from 2025-09-02, the price of product J-759 is 835.
+Record R-2548: from 2025-08-23, the price of product J-759 is 749.
+Record R-7798: from 2025-12-15, the price of product L-755 is 502.
+Record R-3245: from 2024-05-08, the price of product N-261 is 624.
+
+What was the price of product L-755 on 2025-09-05?","अभिलेख R-9635: 2025-07-02 से उत्पाद L-755 की कीमत 365 है।
+अभिलेख R-4409: 2024-02-14 से उत्पाद J-759 की कीमत 438 है।
+अभिलेख R-5023: 2023-01-24 से उत्पाद N-261 की कीमत 841 है।
+अभिलेख R-8748: 2025-09-02 से उत्पाद J-759 की कीमत 835 है।
+अभिलेख R-2548: 2025-08-23 से उत्पाद J-759 की कीमत 749 है।
+अभिलेख R-7798: 2025-12-15 से उत्पाद L-755 की कीमत 502 है।
+अभिलेख R-3245: 2024-05-08 से उत्पाद N-261 की कीमत 624 है।
+
+2025-09-05 को उत्पाद L-755 की कीमत क्या थी?",365,"755, 2025-09-05","(records as above) On 2025-09-05, what was the price of product L-755?",OK,Faithful.,
+lookup:record_on_date:p0,hi,lookup,lookup:record_on_date,0,"Record R-2563: from 2024-02-18, the price of product E-481 is 297.
+Record R-5845: from 2024-10-22, the price of product M-883 is 699.
+Record R-4815: from 2023-09-23, the price of product T-761 is 752.
+Record R-1882: from 2023-04-23, the price of product T-761 is 882.
+Record R-9906: from 2024-09-27, the price of product T-761 is 570.
+Record R-1886: from 2025-05-12, the price of product E-481 is 247.
+Record R-2696: from 2024-08-31, the price of product M-883 is 889.
+
+Which record was in effect for product T-761 on 2025-12-23? Give the record ID.","अभिलेख R-2563: 2024-02-18 से उत्पाद E-481 की कीमत 297 है।
+अभिलेख R-5845: 2024-10-22 से उत्पाद M-883 की कीमत 699 है।
+अभिलेख R-4815: 2023-09-23 से उत्पाद T-761 की कीमत 752 है।
+अभिलेख R-1882: 2023-04-23 से उत्पाद T-761 की कीमत 882 है।
+अभिलेख R-9906: 2024-09-27 से उत्पाद T-761 की कीमत 570 है।
+अभिलेख R-1886: 2025-05-12 से उत्पाद E-481 की कीमत 247 है।
+अभिलेख R-2696: 2024-08-31 से उत्पाद M-883 की कीमत 889 है।
+
+2025-12-23 को उत्पाद T-761 के लिए कौन-सा अभिलेख लागू था? अभिलेख की आईडी बताइए।",R-9906,"761, 2025-12-23","(records as above) On 2025-12-23, which record was applicable for product T-761? Tell the record's ID.",OK,Faithful ('लागू' = in force).,
+instruction:v1,hi,*,-,-,Answer the question.,प्रश्न का उत्तर दीजिए।,,,Answer the question.,OK,Faithful (polite imperative).,
+instruction:final,hi,*,-,-,"Write the final answer after ""####"".","अंतिम उत्तर ""####"" के बाद लिखिए।",,,"Write the final answer after ""####"".",OK,Faithful.,
+instruction:digits,hi,*,-,-,Write numbers with the digits 0-9.,संख्याएँ 0-9 अंकों में लिखिए।,,0-9,Write numbers in 0-9 digits.,STYLE,"Meaning clear, phrasing slightly stiff.",संख्याएँ 0-9 के अंकों में लिखिए।
+instruction:choice,hi,external,-,-,"After ""####"", write only the letter of the correct option (A, B, C or D).","""####"" के बाद केवल सही विकल्प का अक्षर (A, B, C या D) लिखिए।",,,"After ""####"" write only the letter of the correct option (A, B, C or D).",OK,Faithful.,
+instruction:span,hi,external,-,-,"After ""####"", copy the exact words from the passage that answer the question.","""####"" के बाद अनुच्छेद से वे सटीक शब्द लिखिए जो प्रश्न का उत्तर देते हैं।",,,"After ""####"" write those exact words from the paragraph that answer the question.",OK,"Faithful ('write' rather than 'copy', same intent with 'सटीक शब्द').",
+label:question,hi,-,-,-,Question:,प्रश्न:,,,Question:,OK,,
+label:records,hi,-,-,-,Records:,अभिलेख:,,,Records:,STYLE,"Formal/archival word, see lookup:record_line.",रिकॉर्ड:
+label:passage,hi,-,-,-,Passage:,अनुच्छेद:,,,Paragraph/passage:,OK,,
+label:options,hi,-,-,-,Options:,विकल्प:,,,Options:,OK,,

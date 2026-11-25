@@ -1,0 +1,199 @@
+pair_id,source,template_id,task,english_source,translation,gold_answer,meaning,answer_valid,ambiguity,naturalness,currency,proposed_wording,comment,reviewer_id,date
+es-01,template,arithmetic:buy_total:p0,arithmetic,"Liam buys 11 apples. Each apple costs 13 dollars. How many dollars does Liam spend in total?
+Liam buys 8 bananas. Each banana costs 19 dollars. How many dollars does Liam spend in total?
+Emma buys 13 mangoes. Each mango costs 7 dollars. How many dollars does Emma spend in total?
+Olivia buys 14 pens. Each pen costs 23 dollars. How many dollars does Olivia spend in total?","Mateo compra 11 manzanas. Cada manzana cuesta 13 dólares. ¿Cuántos dólares gasta Mateo en total?
+Mateo compra 8 plátanos. Cada plátano cuesta 19 dólares. ¿Cuántos dólares gasta Mateo en total?
+Lucía compra 13 mangos. Cada mango cuesta 7 dólares. ¿Cuántos dólares gasta Lucía en total?
+Sofía compra 14 bolígrafos. Cada bolígrafo cuesta 23 dólares. ¿Cuántos dólares gasta Sofía en total?",143 | 152 | 91 | 322,,,,,,,,,
+es-02,template,arithmetic:remaining:p0,arithmetic,"Olivia has 23 apples. Olivia gives 3 of them to a friend and then buys 15 more. How many apples does Olivia have now?
+Olivia has 52 bananas. Olivia gives 34 of them to a friend and then buys 9 more. How many bananas does Olivia have now?
+Olivia has 28 mangoes. Olivia gives 13 of them to a friend and then buys 2 more. How many mangoes does Olivia have now?
+Liam has 43 pens. Liam gives 13 of them to a friend and then buys 20 more. How many pens does Liam have now?","Sofía tiene 23 manzanas. Le da 3 a un amigo y después compra 15 más. ¿Cuántas manzanas tiene Sofía ahora?
+Sofía tiene 52 plátanos. Le da 34 a un amigo y después compra 9 más. ¿Cuántos plátanos tiene Sofía ahora?
+Sofía tiene 28 mangos. Le da 13 a un amigo y después compra 2 más. ¿Cuántos mangos tiene Sofía ahora?
+Mateo tiene 43 bolígrafos. Le da 13 a un amigo y después compra 20 más. ¿Cuántos bolígrafos tiene Mateo ahora?",35 | 27 | 17 | 50,,,,,,,,,
+es-03,template,arithmetic:rate_time:p0,arithmetic,A train travels 35 kilometers every hour. How many kilometers does it travel in 8 hours?,Un tren recorre 35 kilómetros cada hora. ¿Cuántos kilómetros recorre en 8 horas?,280,,,,,,,,,
+es-04,template,arithmetic:share_equal:p0,arithmetic,"Emma shares 15 apples equally among 5 friends. How many apples does each friend get?
+Emma shares 72 bananas equally among 8 friends. How many bananas does each friend get?
+Emma shares 28 mangoes equally among 7 friends. How many mangoes does each friend get?
+Liam shares 108 pens equally among 9 friends. How many pens does each friend get?","Lucía reparte 15 manzanas en partes iguales entre 5 amigos. ¿Cuántas manzanas recibe cada amigo?
+Lucía reparte 72 plátanos en partes iguales entre 8 amigos. ¿Cuántos plátanos recibe cada amigo?
+Lucía reparte 28 mangos en partes iguales entre 7 amigos. ¿Cuántos mangos recibe cada amigo?
+Mateo reparte 108 bolígrafos en partes iguales entre 9 amigos. ¿Cuántos bolígrafos recibe cada amigo?",3 | 9 | 4 | 12,,,,,,,,,
+es-05,template,arithmetic:percent_off:p0,arithmetic,A jacket costs 280 dollars. It is on sale for 10% off. What is the sale price in dollars?,Una chaqueta cuesta 280 dólares. Tiene un descuento del 10%. ¿Cuál es el precio rebajado en dólares?,252,,,,,,,,,
+es-06,template,arithmetic:change:p0,arithmetic,"Emma buys 8 apples at 14 dollars each and pays with a 200-dollar bill. How much change, in dollars, does Emma get?
+Ethan buys 8 bananas at 14 dollars each and pays with a 200-dollar bill. How much change, in dollars, does Ethan get?
+Ethan buys 15 mangoes at 23 dollars each and pays with a 1000-dollar bill. How much change, in dollars, does Ethan get?
+Noah buys 6 pens at 3 dollars each and pays with a 100-dollar bill. How much change, in dollars, does Noah get?","Lucía compra 8 manzanas; cada manzana cuesta 14 dólares. Paga con un billete de 200 dólares. ¿Cuántos dólares de cambio recibe Lucía?
+Javier compra 8 plátanos; cada plátano cuesta 14 dólares. Paga con un billete de 200 dólares. ¿Cuántos dólares de cambio recibe Javier?
+Javier compra 15 mangos; cada mango cuesta 23 dólares. Paga con un billete de 1000 dólares. ¿Cuántos dólares de cambio recibe Javier?
+Diego compra 6 bolígrafos; cada bolígrafo cuesta 3 dólares. Paga con un billete de 100 dólares. ¿Cuántos dólares de cambio recibe Diego?",88 | 88 | 655 | 82,,,,,,,,,
+es-07,template,lookup:record_line,lookup,"Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.","Registro R-9635: a partir del 2025-07-02, el precio del producto L-755 es 365.
+Registro R-4409: a partir del 2024-02-14, el precio del producto J-759 es 438.
+Registro R-5023: a partir del 2023-01-24, el precio del producto N-261 es 841.",,,,,,,,,,
+es-08,template,lookup:price_on_date:p0,lookup,"Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.
+Record R-8748: from 2025-09-02, the price of product J-759 is 835.
+Record R-2548: from 2025-08-23, the price of product J-759 is 749.
+Record R-7798: from 2025-12-15, the price of product L-755 is 502.
+Record R-3245: from 2024-05-08, the price of product N-261 is 624.
+
+What was the price of product L-755 on 2025-09-05?","Registro R-9635: a partir del 2025-07-02, el precio del producto L-755 es 365.
+Registro R-4409: a partir del 2024-02-14, el precio del producto J-759 es 438.
+Registro R-5023: a partir del 2023-01-24, el precio del producto N-261 es 841.
+Registro R-8748: a partir del 2025-09-02, el precio del producto J-759 es 835.
+Registro R-2548: a partir del 2025-08-23, el precio del producto J-759 es 749.
+Registro R-7798: a partir del 2025-12-15, el precio del producto L-755 es 502.
+Registro R-3245: a partir del 2024-05-08, el precio del producto N-261 es 624.
+
+¿Cuál era el precio del producto L-755 el 2025-09-05?",365,,,,,,,,,
+es-09,template,lookup:record_on_date:p0,lookup,"Record R-2563: from 2024-02-18, the price of product E-481 is 297.
+Record R-5845: from 2024-10-22, the price of product M-883 is 699.
+Record R-4815: from 2023-09-23, the price of product T-761 is 752.
+Record R-1882: from 2023-04-23, the price of product T-761 is 882.
+Record R-9906: from 2024-09-27, the price of product T-761 is 570.
+Record R-1886: from 2025-05-12, the price of product E-481 is 247.
+Record R-2696: from 2024-08-31, the price of product M-883 is 889.
+
+Which record was in effect for product T-761 on 2025-12-23? Give the record ID.","Registro R-2563: a partir del 2024-02-18, el precio del producto E-481 es 297.
+Registro R-5845: a partir del 2024-10-22, el precio del producto M-883 es 699.
+Registro R-4815: a partir del 2023-09-23, el precio del producto T-761 es 752.
+Registro R-1882: a partir del 2023-04-23, el precio del producto T-761 es 882.
+Registro R-9906: a partir del 2024-09-27, el precio del producto T-761 es 570.
+Registro R-1886: a partir del 2025-05-12, el precio del producto E-481 es 247.
+Registro R-2696: a partir del 2024-08-31, el precio del producto M-883 es 889.
+
+¿Qué registro estaba vigente para el producto T-761 el 2025-12-23? Indica el ID del registro.",R-9906,,,,,,,,,
+es-10,template,instruction:v1,*,Answer the question.,Responde a la pregunta.,,,,,,,,,,
+es-11,template,instruction:final,*,"Write the final answer after ""####"".","Escribe la respuesta final después de ""####"".",,,,,,,,,,
+es-12,template,instruction:digits,*,Write numbers with the digits 0-9.,Escribe los números con las cifras 0-9.,,,,,,,,,,
+es-13,template,instruction:choice,external,"After ""####"", write only the letter of the correct option (A, B, C or D).","Después de ""####"", escribe solo la letra de la opción correcta (A, B, C o D).",,,,,,,,,,
+es-14,template,instruction:span,external,"After ""####"", copy the exact words from the passage that answer the question.","Después de ""####"", copia las palabras exactas del texto que responden a la pregunta.",,,,,,,,,,
+es-15,template,label:question,-,Question:,Pregunta:,,,,,,,,,,
+es-16,template,label:records,-,Records:,Registros:,,,,,,,,,,
+es-17,template,label:passage,-,Passage:,Texto:,,,,,,,,,,
+es-18,template,label:options,-,Options:,Opciones:,,,,,,,,,,
+es-19,fix sentence (B2/E2),patch:lookup_rule,lookup,A price stays in effect from the date of its record until a later record for the same product replaces it.,Un precio sigue vigente desde la fecha de su registro hasta que un registro posterior del mismo producto lo sustituya.,,,,,,,,,,
+es-20,fix sentence (B2/E2),patch:lookup_prompt_example,lookup,"Answer the question. Write the final answer after ""####"". Write numbers with the digits 0-9. A price stays in effect from the date of its record until a later record for the same product replaces it.
+
+Records:
+Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.
+Record R-8748: from 2025-09-02, the price of product J-759 is 835.
+Record R-2548: from 2025-08-23, the price of product J-759 is 749.
+Record R-7798: from 2025-12-15, the price of product L-755 is 502.
+Record R-3245: from 2024-05-08, the price of product N-261 is 624.
+
+Question: What was the price of product L-755 on 2025-09-05?","Responde a la pregunta. Escribe la respuesta final después de ""####"". Escribe los números con las cifras 0-9. Un precio sigue vigente desde la fecha de su registro hasta que un registro posterior del mismo producto lo sustituya.
+
+Registros:
+Registro R-9635: a partir del 2025-07-02, el precio del producto L-755 es 365.
+Registro R-4409: a partir del 2024-02-14, el precio del producto J-759 es 438.
+Registro R-5023: a partir del 2023-01-24, el precio del producto N-261 es 841.
+Registro R-8748: a partir del 2025-09-02, el precio del producto J-759 es 835.
+Registro R-2548: a partir del 2025-08-23, el precio del producto J-759 es 749.
+Registro R-7798: a partir del 2025-12-15, el precio del producto L-755 es 502.
+Registro R-3245: a partir del 2024-05-08, el precio del producto N-261 es 624.
+
+Pregunta: ¿Cuál era el precio del producto L-755 el 2025-09-05?",365.0,,,,,,,,,
+es-21,package-4 patch (r4-llama31-p1),patch:future,lookup,"A record does not apply before its start date, so ignore records dated after the date in the question.","Un registro no se aplica antes de su fecha de inicio, así que ignora los registros con fecha posterior a la fecha de la pregunta.",,,,,,,,,,
+es-22,package-4 patch (r4-llama31-p1) in context,patch:future:example,lookup,"Answer the question. Write the final answer after ""####"". A record does not apply before its start date, so ignore records dated after the date in the question.
+
+Records:
+Record R-6362: from 2023-12-05, the price of product P-194 is 856.
+Record R-4690: from 2025-06-02, the price of product E-993 is 83.
+Record R-4332: from 2024-08-08, the price of product T-631 is 91.
+Record R-8912: from 2025-11-05, the price of product P-194 is 659.
+Record R-8137: from 2024-12-13, the price of product P-194 is 801.
+Record R-4740: from 2024-01-02, the price of product E-993 is 918.
+Record R-4630: from 2024-06-07, the price of product T-631 is 888.
+Record R-7947: from 2025-05-27, the price of product E-993 is 664.
+Record R-1955: from 2024-12-09, the price of product T-631 is 559.
+
+Question: Which record was in effect for product E-993 on 2024-11-30? Give the record ID.","Responde a la pregunta. Escribe la respuesta final después de ""####"". Un registro no se aplica antes de su fecha de inicio, así que ignora los registros con fecha posterior a la fecha de la pregunta.
+
+Registros:
+Registro R-6362: a partir del 2023-12-05, el precio del producto P-194 es 856.
+Registro R-4690: a partir del 2025-06-02, el precio del producto E-993 es 83.
+Registro R-4332: a partir del 2024-08-08, el precio del producto T-631 es 91.
+Registro R-8912: a partir del 2025-11-05, el precio del producto P-194 es 659.
+Registro R-8137: a partir del 2024-12-13, el precio del producto P-194 es 801.
+Registro R-4740: a partir del 2024-01-02, el precio del producto E-993 es 918.
+Registro R-4630: a partir del 2024-06-07, el precio del producto T-631 es 888.
+Registro R-7947: a partir del 2025-05-27, el precio del producto E-993 es 664.
+Registro R-1955: a partir del 2024-12-09, el precio del producto T-631 es 559.
+
+Pregunta: ¿Qué registro estaba vigente para el producto E-993 el 2024-11-30? Indica el ID del registro.",R-4740,,,,,,,,,
+es-23,package-4 patch (r4-qwen3-p2),patch:same_line,all,"End your response with one line that contains ""####"" followed by the final answer on that same line.","Termina tu respuesta con una línea que contenga ""####"" seguido de la respuesta final en esa misma línea.",,,,,,,,,,
+es-24,package-4 patch (r4-qwen3-p2) in context,patch:same_line:example,arithmetic,"Answer the question. Write the final answer after ""####"". Write numbers with the digits 0-9. End your response with one line that contains ""####"" followed by the final answer on that same line.
+
+Question: Olivia shares 6 apples equally among 2 friends. How many apples does each friend get?","Responde a la pregunta. Escribe la respuesta final después de ""####"". Escribe los números con las cifras 0-9. Termina tu respuesta con una línea que contenga ""####"" seguido de la respuesta final en esa misma línea.
+
+Pregunta: Sofía reparte 6 manzanas en partes iguales entre 2 amigos. ¿Cuántas manzanas recibe cada amigo?",3,,,,,,,,,
+es-25,package-4 patch (r4-llama31-p2),patch:latest,lookup,"Of the product's records that start on or before the date in the question, the one with the latest start date applies.","De los registros del producto que comienzan en la fecha de la pregunta o antes, se aplica el que tenga la fecha de inicio más reciente.",,,,,,,,,,
+es-26,package-4 patch (r4-llama31-p2) in context,patch:latest:example,lookup,"Answer the question. Write the final answer after ""####"". Of the product's records that start on or before the date in the question, the one with the latest start date applies.
+
+Records:
+Record R-6362: from 2023-12-05, the price of product P-194 is 856.
+Record R-4690: from 2025-06-02, the price of product E-993 is 83.
+Record R-4332: from 2024-08-08, the price of product T-631 is 91.
+Record R-8912: from 2025-11-05, the price of product P-194 is 659.
+Record R-8137: from 2024-12-13, the price of product P-194 is 801.
+Record R-4740: from 2024-01-02, the price of product E-993 is 918.
+Record R-4630: from 2024-06-07, the price of product T-631 is 888.
+Record R-7947: from 2025-05-27, the price of product E-993 is 664.
+Record R-1955: from 2024-12-09, the price of product T-631 is 559.
+
+Question: Which record was in effect for product E-993 on 2024-11-30? Give the record ID.","Responde a la pregunta. Escribe la respuesta final después de ""####"". De los registros del producto que comienzan en la fecha de la pregunta o antes, se aplica el que tenga la fecha de inicio más reciente.
+
+Registros:
+Registro R-6362: a partir del 2023-12-05, el precio del producto P-194 es 856.
+Registro R-4690: a partir del 2025-06-02, el precio del producto E-993 es 83.
+Registro R-4332: a partir del 2024-08-08, el precio del producto T-631 es 91.
+Registro R-8912: a partir del 2025-11-05, el precio del producto P-194 es 659.
+Registro R-8137: a partir del 2024-12-13, el precio del producto P-194 es 801.
+Registro R-4740: a partir del 2024-01-02, el precio del producto E-993 es 918.
+Registro R-4630: a partir del 2024-06-07, el precio del producto T-631 es 888.
+Registro R-7947: a partir del 2025-05-27, el precio del producto E-993 es 664.
+Registro R-1955: a partir del 2024-12-09, el precio del producto T-631 es 559.
+
+Pregunta: ¿Qué registro estaba vigente para el producto E-993 el 2024-11-30? Indica el ID del registro.",R-4740,,,,,,,,,
+es-27,package-4 patch (r4-llama31-p3),patch:product,lookup,Use only the records of the product named in the question.,Usa solo los registros del producto indicado en la pregunta.,,,,,,,,,,
+es-28,package-4 patch (r4-llama31-p3) in context,patch:product:example,lookup,"Answer the question. Write the final answer after ""####"". Use only the records of the product named in the question.
+
+Records:
+Record R-6362: from 2023-12-05, the price of product P-194 is 856.
+Record R-4690: from 2025-06-02, the price of product E-993 is 83.
+Record R-4332: from 2024-08-08, the price of product T-631 is 91.
+Record R-8912: from 2025-11-05, the price of product P-194 is 659.
+Record R-8137: from 2024-12-13, the price of product P-194 is 801.
+Record R-4740: from 2024-01-02, the price of product E-993 is 918.
+Record R-4630: from 2024-06-07, the price of product T-631 is 888.
+Record R-7947: from 2025-05-27, the price of product E-993 is 664.
+Record R-1955: from 2024-12-09, the price of product T-631 is 559.
+
+Question: Which record was in effect for product E-993 on 2024-11-30? Give the record ID.","Responde a la pregunta. Escribe la respuesta final después de ""####"". Usa solo los registros del producto indicado en la pregunta.
+
+Registros:
+Registro R-6362: a partir del 2023-12-05, el precio del producto P-194 es 856.
+Registro R-4690: a partir del 2025-06-02, el precio del producto E-993 es 83.
+Registro R-4332: a partir del 2024-08-08, el precio del producto T-631 es 91.
+Registro R-8912: a partir del 2025-11-05, el precio del producto P-194 es 659.
+Registro R-8137: a partir del 2024-12-13, el precio del producto P-194 es 801.
+Registro R-4740: a partir del 2024-01-02, el precio del producto E-993 es 918.
+Registro R-4630: a partir del 2024-06-07, el precio del producto T-631 es 888.
+Registro R-7947: a partir del 2025-05-27, el precio del producto E-993 es 664.
+Registro R-1955: a partir del 2024-12-09, el precio del producto T-631 es 559.
+
+Pregunta: ¿Qué registro estaba vigente para el producto E-993 el 2024-11-30? Indica el ID del registro.",R-4740,,,,,,,,,
+es-29,package-4 patch (r4-llama31-p4b),patch:no_digit_spaces,all,Write the final answer without spaces between its digits.,Escribe la respuesta final sin espacios entre sus cifras.,,,,,,,,,,
+es-30,package-4 patch (r4-llama31-p4b) in context,patch:no_digit_spaces:example,arithmetic,"Answer the question. Write the final answer after ""####"". Write numbers with the digits 0-9. Write the final answer without spaces between its digits.
+
+Question: Olivia shares 6 apples equally among 2 friends. How many apples does each friend get?","Responde a la pregunta. Escribe la respuesta final después de ""####"". Escribe los números con las cifras 0-9. Escribe la respuesta final sin espacios entre sus cifras.
+
+Pregunta: Sofía reparte 6 manzanas en partes iguales entre 2 amigos. ¿Cuántas manzanas recibe cada amigo?",3,,,,,,,,,

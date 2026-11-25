@@ -1,0 +1,5 @@
+language,n,agreement_5cat,kappa_5cat,agreement_meaning,kappa_meaning,reviewer1_meaning,reviewer2_meaning,reviewer1_counts,reviewer2_counts
+es,18,1.0,,1.0,,0,0,{'OK': 18},{'OK': 18}
+zh,18,0.722,0.091,0.833,0.0,0,3,"{'OK': 15, 'STYLE': 3}","{'OK': 15, 'MEANING': 3}"
+hi,18,0.611,0.016,0.778,0.0,0,4,"{'OK': 14, 'STYLE': 4}","{'OK': 14, 'MEANING': 4}"
+sw,18,0.722,-0.059,0.833,0.0,0,3,"{'OK': 17, 'STYLE': 1}","{'OK': 14, 'MEANING': 3, 'STYLE': 1}"

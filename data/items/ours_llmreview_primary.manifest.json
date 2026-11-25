@@ -1,0 +1,23 @@
+{
+  "file": "ours_llmreview_primary.jsonl",
+  "sha256": "458891482a49a3ddf62d952f7199a61f94e8dad36c42e719de85a2b8596c150a",
+  "n_items": 2000,
+  "generator_version": "1.0",
+  "params": {
+    "validated_from": "results/translation_review/validation/primary",
+    "source_sha256": "3841b32c21474a42d8f6f9752358b1c928914b29695611b8cef96fcf3ae92c8d",
+    "propagate": "template"
+  },
+  "counts": {
+    "arithmetic/en": 200,
+    "arithmetic/es": 200,
+    "arithmetic/zh": 200,
+    "arithmetic/hi": 200,
+    "arithmetic/sw": 200,
+    "lookup/en": 200,
+    "lookup/es": 200,
+    "lookup/zh": 200,
+    "lookup/hi": 200,
+    "lookup/sw": 200
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "responses": 371600,
+ "v22_vs_v21_parse_differs": 2562,
+ "v22_vs_strict_parse_differs": 25248,
+ "v22_vs_v21_by_rule": {
+  "D2a": 1197,
+  "D3": 1104,
+  "D1": 261
+ },
+ "v22_vs_strict_by_rule": {
+  "D3": 18309,
+  "D2a": 4894,
+  "M": 1054,
+  "D4": 583,
+  "D1": 261,
+  "D2b": 147
+ },
+ "letter_option_responses": 20854
+}

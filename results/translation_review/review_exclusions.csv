@@ -1,0 +1,11 @@
+language,template_id,task,invariant,paraphrase,reviewer1,reviewer2,reviewer2_explanation,primary_either,both
+zh,arithmetic:buy_total:p0,arithmetic,arithmetic:buy_total,0,OK,MEANING,The translation changes the currency from dollars to yuan.,True,False
+zh,arithmetic:percent_off:p0,arithmetic,arithmetic:percent_off,0,OK,MEANING,The translation changes the currency from dollars to yuan.,True,False
+zh,arithmetic:change:p0,arithmetic,arithmetic:change,0,STYLE,MEANING,The translation changes the currency from dollars to yuan.,True,False
+hi,arithmetic:buy_total:p0,arithmetic,arithmetic:buy_total,0,OK,MEANING,The translation changes the currency from dollars to rupees.,True,False
+hi,arithmetic:share_equal:p0,arithmetic,arithmetic:share_equal,0,STYLE,MEANING,The passive wording omits Emma and Liam as the people distributing the items.,True,False
+hi,arithmetic:percent_off:p0,arithmetic,arithmetic:percent_off,0,OK,MEANING,The translation changes the currency from dollars to rupees.,True,False
+hi,arithmetic:change:p0,arithmetic,arithmetic:change,0,OK,MEANING,The translation changes the currency from dollars to rupees.,True,False
+sw,arithmetic:buy_total:p0,arithmetic,arithmetic:buy_total,0,OK,MEANING,The translation changes the currency from dollars to shillings.,True,False
+sw,arithmetic:percent_off:p0,arithmetic,arithmetic:percent_off,0,OK,MEANING,The translation changes the currency from dollars to shillings.,True,False
+sw,arithmetic:change:p0,arithmetic,arithmetic:change,0,OK,MEANING,The translation changes the currency from dollars to shillings.,True,False

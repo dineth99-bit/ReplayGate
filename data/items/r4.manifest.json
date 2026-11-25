@@ -1,0 +1,32 @@
+{
+  "file": "r4.jsonl",
+  "sha256": "d67c5482b72226e844398bd25cb6c4eaa2f5c5699a3064c5807b9f878c737545",
+  "n_items": 2000,
+  "generator_version": "1.0",
+  "params": {
+    "seed": 4040,
+    "cases_per_task": 200,
+    "paraphrases": 1,
+    "languages": [
+      "en",
+      "es",
+      "zh",
+      "hi",
+      "sw"
+    ],
+    "id_prefix": "r4-",
+    "exclusions": "results/translation_review/review_exclusions.csv primary_either"
+  },
+  "counts": {
+    "arithmetic/en": 200,
+    "arithmetic/es": 200,
+    "arithmetic/zh": 200,
+    "arithmetic/hi": 200,
+    "arithmetic/sw": 200,
+    "lookup/en": 200,
+    "lookup/es": 200,
+    "lookup/zh": 200,
+    "lookup/hi": 200,
+    "lookup/sw": 200
+  }
+}

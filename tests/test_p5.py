@@ -1,11 +1,10 @@
-"""Revision 4, package 5: size-matched random subsets of the default fixed suite."""
+"""Size-matched random subsets of the default fixed suite."""
 import sys
 from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "phase11"))
-from p5lib import size_matched_subset  # noqa: E402
+from replaygate.analysis.curation import size_matched_subset  # noqa: E402
 from replaygate.analysis.suites import Suite  # noqa: E402
 
 

@@ -3,7 +3,7 @@ recorded price forward and answers 0). One sentence stating the task definition,
 paragraph of lookup items when a config sets "lookup_rule": true.
 
 Written once, before any test run, by the same (non-native) process as the templates in languages.py, and
-reviewed like them (Claude review, then ChatGPT review). It is never edited: a language whose sentence a
+reviewed like them (reviewer 1, then reviewer 2). It is never edited: a language whose sentence a
 reviewer marks MEANING is excluded, as for templates. LOOKUP_RULE_SHA256 freezes the text (tested).
 """
 
@@ -18,9 +18,9 @@ LOOKUP_RULE = {
 LOOKUP_RULE_SHA256 = "7fba3baa22bdf2499650314f95c0673ec327820fe5ac0cb214caedefb48e39c4"
 
 
-# Revision 4, package 4: generic instruction patches (config key "instruction_patches"; tasks/prompts.py).
+# Generic instruction patches (config key "instruction_patches"; tasks/prompts.py).
 # A patch is {"id", "task": "lookup" | "arithmetic" | "all", "text": {language: sentence}}. Its text is frozen by
-# patch_sha256 before its first run (phase11/dev/patches.json) and never edited afterwards.
+# patch_sha256 before its first run (hashes recorded in data/protocol/versions.json) and never edited afterwards.
 PATCH_TASKS = ("lookup", "arithmetic", "all")
 
 

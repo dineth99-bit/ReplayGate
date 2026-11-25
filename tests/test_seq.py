@@ -1,11 +1,10 @@
-"""Revision 4, package 4: sequential gating of a proposal sequence (phase11/seqlib.py) on synthetic outcomes."""
+"""Sequential gating of a proposal sequence (replaygate/analysis/sequential.py) on synthetic outcomes."""
 import sys
 from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "phase11"))
-import seqlib  # noqa: E402
+from replaygate.analysis import sequential as seqlib  # noqa: E402
 
 LANGS = ["en", "es", "zh", "hi", "sw"]
 

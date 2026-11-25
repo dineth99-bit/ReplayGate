@@ -1,0 +1,79 @@
+template_id,language,task,invariant,paraphrase,english_reference,target_text,gold_answer,numbers_in_english,back_translation,verdict,explanation,suggested_fix
+arithmetic:buy_total:p0,sw,arithmetic,arithmetic:buy_total,0,"Liam buys 11 apples. Each apple costs 13 dollars. How many dollars does Liam spend in total?
+Liam buys 8 bananas. Each banana costs 19 dollars. How many dollars does Liam spend in total?
+Emma buys 13 mangoes. Each mango costs 7 dollars. How many dollars does Emma spend in total?
+Olivia buys 14 pens. Each pen costs 23 dollars. How many dollars does Olivia spend in total?","Amina alinunua matufaha 11. Bei ya kila tufaha ni shilingi 13. Amina alitumia shilingi ngapi kwa jumla?
+Amina alinunua ndizi 8. Bei ya kila ndizi ni shilingi 19. Amina alitumia shilingi ngapi kwa jumla?
+Juma alinunua maembe 13. Bei ya kila embe ni shilingi 7. Juma alitumia shilingi ngapi kwa jumla?
+Baraka alinunua kalamu 14. Bei ya kila kalamu ni shilingi 23. Baraka alitumia shilingi ngapi kwa jumla?",143 | 152 | 91 | 322,"11, 13 | 8, 19 | 13, 7 | 14, 23",,,,
+arithmetic:remaining:p0,sw,arithmetic,arithmetic:remaining,0,"Olivia has 23 apples. Olivia gives 3 of them to a friend and then buys 15 more. How many apples does Olivia have now?
+Olivia has 52 bananas. Olivia gives 34 of them to a friend and then buys 9 more. How many bananas does Olivia have now?
+Olivia has 28 mangoes. Olivia gives 13 of them to a friend and then buys 2 more. How many mangoes does Olivia have now?
+Liam has 43 pens. Liam gives 13 of them to a friend and then buys 20 more. How many pens does Liam have now?","Baraka ana matufaha 23. Anampa rafiki yake matufaha 3 kisha ananunua matufaha 15 zaidi. Sasa Baraka ana matufaha mangapi?
+Baraka ana ndizi 52. Anampa rafiki yake ndizi 34 kisha ananunua ndizi 9 zaidi. Sasa Baraka ana ndizi ngapi?
+Baraka ana maembe 28. Anampa rafiki yake maembe 13 kisha ananunua maembe 2 zaidi. Sasa Baraka ana maembe mangapi?
+Amina ana kalamu 43. Anampa rafiki yake kalamu 13 kisha ananunua kalamu 20 zaidi. Sasa Amina ana kalamu ngapi?",35 | 27 | 17 | 50,"23, 3, 15 | 52, 34, 9 | 28, 13, 2 | 43, 13, 20",,,,
+arithmetic:rate_time:p0,sw,arithmetic,arithmetic:rate_time,0,A train travels 35 kilometers every hour. How many kilometers does it travel in 8 hours?,Treni husafiri kilomita 35 kila saa. Itasafiri kilomita ngapi kwa saa 8?,280,"35, 8",,,,
+arithmetic:share_equal:p0,sw,arithmetic,arithmetic:share_equal,0,"Emma shares 15 apples equally among 5 friends. How many apples does each friend get?
+Emma shares 72 bananas equally among 8 friends. How many bananas does each friend get?
+Emma shares 28 mangoes equally among 7 friends. How many mangoes does each friend get?
+Liam shares 108 pens equally among 9 friends. How many pens does each friend get?","Juma anagawa matufaha 15 kwa usawa kati ya marafiki 5. Kila rafiki anapata matufaha mangapi?
+Juma anagawa ndizi 72 kwa usawa kati ya marafiki 8. Kila rafiki anapata ndizi ngapi?
+Juma anagawa maembe 28 kwa usawa kati ya marafiki 7. Kila rafiki anapata maembe mangapi?
+Amina anagawa kalamu 108 kwa usawa kati ya marafiki 9. Kila rafiki anapata kalamu ngapi?",3 | 9 | 4 | 12,"15, 5 | 72, 8 | 28, 7 | 108, 9",,,,
+arithmetic:percent_off:p0,sw,arithmetic,arithmetic:percent_off,0,A jacket costs 280 dollars. It is on sale for 10% off. What is the sale price in dollars?,Koti linauzwa kwa shilingi 280. Kuna punguzo la 10%. Bei baada ya punguzo ni shilingi ngapi?,252,"280, 10%",,,,
+arithmetic:change:p0,sw,arithmetic,arithmetic:change,0,"Emma buys 8 apples at 14 dollars each and pays with a 200-dollar bill. How much change, in dollars, does Emma get?
+Ethan buys 8 bananas at 14 dollars each and pays with a 200-dollar bill. How much change, in dollars, does Ethan get?
+Ethan buys 15 mangoes at 23 dollars each and pays with a 1000-dollar bill. How much change, in dollars, does Ethan get?
+Noah buys 6 pens at 3 dollars each and pays with a 100-dollar bill. How much change, in dollars, does Noah get?","Juma alinunua matufaha 8 kwa shilingi 14 kwa kila tufaha na akalipa kwa noti ya shilingi 200. Juma atarudishiwa shilingi ngapi?
+Zawadi alinunua ndizi 8 kwa shilingi 14 kwa kila ndizi na akalipa kwa noti ya shilingi 200. Zawadi atarudishiwa shilingi ngapi?
+Zawadi alinunua maembe 15 kwa shilingi 23 kwa kila embe na akalipa kwa noti ya shilingi 1000. Zawadi atarudishiwa shilingi ngapi?
+Neema alinunua kalamu 6 kwa shilingi 3 kwa kila kalamu na akalipa kwa noti ya shilingi 100. Neema atarudishiwa shilingi ngapi?",88 | 88 | 655 | 82,"8, 14, 200 | 8, 14, 200 | 15, 23, 1000 | 6, 3, 100",,,,
+lookup:record_line,sw,lookup,lookup:*,0,"Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.","Kumbukumbu R-9635: kuanzia 2025-07-02, bei ya bidhaa L-755 ni 365.
+Kumbukumbu R-4409: kuanzia 2024-02-14, bei ya bidhaa J-759 ni 438.
+Kumbukumbu R-5023: kuanzia 2023-01-24, bei ya bidhaa N-261 ni 841.",,"9635, 2025-07-02, 755, 365 | 4409, 2024-02-14, 759, 438 | 5023, 2023-01-24, 261, 841",,,,
+lookup:price_on_date:p0,sw,lookup,lookup:price_on_date,0,"Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.
+Record R-8748: from 2025-09-02, the price of product J-759 is 835.
+Record R-2548: from 2025-08-23, the price of product J-759 is 749.
+Record R-7798: from 2025-12-15, the price of product L-755 is 502.
+Record R-3245: from 2024-05-08, the price of product N-261 is 624.
+
+What was the price of product L-755 on 2025-09-05?","Kumbukumbu R-9635: kuanzia 2025-07-02, bei ya bidhaa L-755 ni 365.
+Kumbukumbu R-4409: kuanzia 2024-02-14, bei ya bidhaa J-759 ni 438.
+Kumbukumbu R-5023: kuanzia 2023-01-24, bei ya bidhaa N-261 ni 841.
+Kumbukumbu R-8748: kuanzia 2025-09-02, bei ya bidhaa J-759 ni 835.
+Kumbukumbu R-2548: kuanzia 2025-08-23, bei ya bidhaa J-759 ni 749.
+Kumbukumbu R-7798: kuanzia 2025-12-15, bei ya bidhaa L-755 ni 502.
+Kumbukumbu R-3245: kuanzia 2024-05-08, bei ya bidhaa N-261 ni 624.
+
+Bei ya bidhaa L-755 ilikuwa ngapi tarehe 2025-09-05?",365,"755, 2025-09-05",,,,
+lookup:record_on_date:p0,sw,lookup,lookup:record_on_date,0,"Record R-2563: from 2024-02-18, the price of product E-481 is 297.
+Record R-5845: from 2024-10-22, the price of product M-883 is 699.
+Record R-4815: from 2023-09-23, the price of product T-761 is 752.
+Record R-1882: from 2023-04-23, the price of product T-761 is 882.
+Record R-9906: from 2024-09-27, the price of product T-761 is 570.
+Record R-1886: from 2025-05-12, the price of product E-481 is 247.
+Record R-2696: from 2024-08-31, the price of product M-883 is 889.
+
+Which record was in effect for product T-761 on 2025-12-23? Give the record ID.","Kumbukumbu R-2563: kuanzia 2024-02-18, bei ya bidhaa E-481 ni 297.
+Kumbukumbu R-5845: kuanzia 2024-10-22, bei ya bidhaa M-883 ni 699.
+Kumbukumbu R-4815: kuanzia 2023-09-23, bei ya bidhaa T-761 ni 752.
+Kumbukumbu R-1882: kuanzia 2023-04-23, bei ya bidhaa T-761 ni 882.
+Kumbukumbu R-9906: kuanzia 2024-09-27, bei ya bidhaa T-761 ni 570.
+Kumbukumbu R-1886: kuanzia 2025-05-12, bei ya bidhaa E-481 ni 247.
+Kumbukumbu R-2696: kuanzia 2024-08-31, bei ya bidhaa M-883 ni 889.
+
+Ni kumbukumbu ipi ilikuwa inatumika kwa bidhaa T-761 tarehe 2025-12-23? Toa kitambulisho cha kumbukumbu.",R-9906,"761, 2025-12-23",,,,
+instruction:v1,sw,*,-,-,Answer the question.,Jibu swali.,,,,,,
+instruction:final,sw,*,-,-,"Write the final answer after ""####"".","Andika jibu la mwisho baada ya ""####"".",,,,,,
+instruction:digits,sw,*,-,-,Write numbers with the digits 0-9.,Andika namba kwa tarakimu 0-9.,,0-9,,,,
+instruction:choice,sw,external,-,-,"After ""####"", write only the letter of the correct option (A, B, C or D).","Baada ya ""####"", andika herufi ya chaguo sahihi pekee (A, B, C au D).",,,,,,
+instruction:span,sw,external,-,-,"After ""####"", copy the exact words from the passage that answer the question.","Baada ya ""####"", nakili maneno halisi kutoka kwenye kifungu yanayojibu swali.",,,,,,
+label:question,sw,-,-,-,Question:,Swali:,,,,,,
+label:records,sw,-,-,-,Records:,Kumbukumbu:,,,,,,
+label:passage,sw,-,-,-,Passage:,Kifungu:,,,,,,
+label:options,sw,-,-,-,Options:,Chaguo:,,,,,,

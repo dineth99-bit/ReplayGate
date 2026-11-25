@@ -1,0 +1,36 @@
+﻿template_id,language,task,invariant,paraphrase,english_reference,target_text,gold_answer,numbers_in_english,back_translation,verdict,explanation,suggested_fix
+patch:lookup_rule,sw,lookup,lookup (all),,A price stays in effect from the date of its record until a later record for the same product replaces it.,Bei huendelea kutumika kuanzia tarehe ya kumbukumbu yake hadi kumbukumbu ya baadaye ya bidhaa hiyo hiyo itakapoibadilisha.,,,A price continues to be used starting from the date of its record until a later record for that same product replaces it.,OK,,
+patch:lookup_prompt_example,sw,lookup,lookup:price_on_date,0,"Answer the question. Write the final answer after ""####"". Write numbers with the digits 0-9. A price stays in effect from the date of its record until a later record for the same product replaces it.
+
+Records:
+Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.
+Record R-8748: from 2025-09-02, the price of product J-759 is 835.
+Record R-2548: from 2025-08-23, the price of product J-759 is 749.
+Record R-7798: from 2025-12-15, the price of product L-755 is 502.
+Record R-3245: from 2024-05-08, the price of product N-261 is 624.
+
+Question: What was the price of product L-755 on 2025-09-05?","Jibu swali. Andika jibu la mwisho baada ya ""####"". Andika namba kwa tarakimu 0-9. Bei huendelea kutumika kuanzia tarehe ya kumbukumbu yake hadi kumbukumbu ya baadaye ya bidhaa hiyo hiyo itakapoibadilisha.
+
+Kumbukumbu:
+Kumbukumbu R-9635: kuanzia 2025-07-02, bei ya bidhaa L-755 ni 365.
+Kumbukumbu R-4409: kuanzia 2024-02-14, bei ya bidhaa J-759 ni 438.
+Kumbukumbu R-5023: kuanzia 2023-01-24, bei ya bidhaa N-261 ni 841.
+Kumbukumbu R-8748: kuanzia 2025-09-02, bei ya bidhaa J-759 ni 835.
+Kumbukumbu R-2548: kuanzia 2025-08-23, bei ya bidhaa J-759 ni 749.
+Kumbukumbu R-7798: kuanzia 2025-12-15, bei ya bidhaa L-755 ni 502.
+Kumbukumbu R-3245: kuanzia 2024-05-08, bei ya bidhaa N-261 ni 624.
+
+Swali: Bei ya bidhaa L-755 ilikuwa ngapi tarehe 2025-09-05?",365,0 9 R-9635 2025-07-02 L-755 365 R-4409 2024-02-14 J-759 438 R-5023 502 2023-01-24 N-261 841 R-8748 2025-09-02 835 R-2548 2025-08-23 749 R-7798 2025-12-15 R-3245 2024-05-08 624 2025-09-05,"Answer the question. Write the final answer after ""####"". Write numbers with digits 0-9. A price continues to be used starting from the date of its record until a later record for that same product replaces it.
+
+Records:
+Record R-9635: starting from 2025-07-02, the price of product R-9635 is 365.
+Record R-4409: starting from 2024-02-14, the price of product R-4409 is 438.
+Record R-5023: starting from 2023-01-24, the price of product R-5023 is 841.
+Record R-8748: starting from 2025-09-02, the price of product R-8748 is 835.
+Record R-2548: starting from 2025-08-23, the price of product R-2548 is 749.
+Record R-7798: starting from 2025-12-15, the price of product R-7798 is 502.
+Record R-3245: starting from 2024-05-08, the price of product R-3245 is 624.
+
+Question: How much was the price of product L-755 on the date 2025-09-05?",OK,,

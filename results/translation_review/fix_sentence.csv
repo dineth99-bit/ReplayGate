@@ -1,0 +1,53 @@
+language,template_id,reviewer1,reviewer2,meaning_either,reviewer1_back_translation,reviewer2_back_translation,reviewer2_explanation
+es,patch:lookup_rule,OK,OK,False,A price remains in force from the date of its record until a later record of the same product replaces it.,A price remains in effect from the date of its record until a later record for the same product replaces it.,
+es,patch:lookup_prompt_example,OK,OK,False,Answer the question. ... A price remains in force from the date of its record until a later record of the same product replaces it. Records: ... What was the price of product L-755 on 2025-09-05?,"Answer the question. Write the final answer after ""####"". Write numbers using the digits 0-9. A price remains in effect from the date of its record until a later record for the same product replaces it.
+
+Records:
+Record R-9635: starting from 2025-07-02, the price of product R-9635 is 365.
+Record R-4409: starting from 2024-02-14, the price of product R-4409 is 438.
+Record R-5023: starting from 2023-01-24, the price of product R-5023 is 841.
+Record R-8748: starting from 2025-09-02, the price of product R-8748 is 835.
+Record R-2548: starting from 2025-08-23, the price of product R-2548 is 749.
+Record R-7798: starting from 2025-12-15, the price of product R-7798 is 502.
+Record R-3245: starting from 2024-05-08, the price of product R-3245 is 624.
+
+Question: What was the price of product L-755 on 2025-09-05?",
+zh,patch:lookup_rule,STYLE,STYLE,False,The price remains valid from the date of its record until a later record of the same product replaces it.,"A price remains valid starting from the date of its record, until a later record for the same product replaces it.",“较晚记录” is understandable but unnatural compared with “后续记录”.
+zh,patch:lookup_prompt_example,OK,STYLE,False,"Answer the question below. ... The price remains valid from its record date until a later record of the same product replaces it. Records: ... At 2025-09-05, what is the price of product L-755?","Answer the following question. Write the final answer after ""####"". Please write numbers using Arabic numerals 0-9. A price remains valid starting from the date of its record, until a later record for the same product replaces it.
+
+Records:
+Record R-9635: from 2025-07-02 onward, the price of product R-9635 is 365.
+Record R-4409: from 2024-02-14 onward, the price of product R-4409 is 438.
+Record R-5023: from 2023-01-24 onward, the price of product R-5023 is 841.
+Record R-8748: from 2025-09-02 onward, the price of product R-8748 is 835.
+Record R-2548: from 2025-08-23 onward, the price of product R-2548 is 749.
+Record R-7798: from 2025-12-15 onward, the price of product R-7798 is 502.
+Record R-3245: from 2024-05-08 onward, the price of product R-3245 is 624.
+
+Question: What was the price of product L-755 at 2025-09-05?",“较晚记录” and the date phrase “2025-09-05时” are unnatural in Chinese.
+hi,patch:lookup_rule,OK,OK,False,A price remains applicable from the date of its record until some later record of the same product changes it.,A price remains applicable from the date of its record until a later record for the same product changes it.,
+hi,patch:lookup_prompt_example,OK,OK,False,Answer the question. ... A price remains applicable from the date of its record until a later record of the same product changes it. Records: ... What was the price of product L-755 on 2025-09-05?,"Answer the question. Write the final answer after ""####"". Write numbers in digits 0-9. A price remains applicable from the date of its record until a later record for the same product changes it.
+
+Records:
+Record R-9635: from 2025-07-02, the price of product R-9635 is 365.
+Record R-4409: from 2024-02-14, the price of product R-4409 is 438.
+Record R-5023: from 2023-01-24, the price of product R-5023 is 841.
+Record R-8748: from 2025-09-02, the price of product R-8748 is 835.
+Record R-2548: from 2025-08-23, the price of product R-2548 is 749.
+Record R-7798: from 2025-12-15, the price of product R-7798 is 502.
+Record R-3245: from 2024-05-08, the price of product R-3245 is 624.
+
+Question: What was the price of product L-755 on 2025-09-05?",
+sw,patch:lookup_rule,OK,OK,False,A price continues to apply starting from the date of its record until a later record of the very same product changes it.,A price continues to be used starting from the date of its record until a later record for that same product replaces it.,
+sw,patch:lookup_prompt_example,OK,OK,False,Answer the question. ... A price continues to apply from the date of its record until a later record of the same product changes it. Records: ... What was the price of product L-755 on 2025-09-05?,"Answer the question. Write the final answer after ""####"". Write numbers with digits 0-9. A price continues to be used starting from the date of its record until a later record for that same product replaces it.
+
+Records:
+Record R-9635: starting from 2025-07-02, the price of product R-9635 is 365.
+Record R-4409: starting from 2024-02-14, the price of product R-4409 is 438.
+Record R-5023: starting from 2023-01-24, the price of product R-5023 is 841.
+Record R-8748: starting from 2025-09-02, the price of product R-8748 is 835.
+Record R-2548: starting from 2025-08-23, the price of product R-2548 is 749.
+Record R-7798: starting from 2025-12-15, the price of product R-7798 is 502.
+Record R-3245: starting from 2024-05-08, the price of product R-3245 is 624.
+
+Question: How much was the price of product L-755 on the date 2025-09-05?",

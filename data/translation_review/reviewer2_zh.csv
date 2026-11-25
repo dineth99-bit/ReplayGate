@@ -1,0 +1,115 @@
+﻿template_id,language,task,invariant,paraphrase,english_reference,target_text,gold_answer,numbers_in_english,back_translation,verdict,explanation,suggested_fix
+arithmetic:buy_total:p0,zh,arithmetic,arithmetic:buy_total,0,"Liam buys 11 apples. Each apple costs 13 dollars. How many dollars does Liam spend in total?
+Liam buys 8 bananas. Each banana costs 19 dollars. How many dollars does Liam spend in total?
+Emma buys 13 mangoes. Each mango costs 7 dollars. How many dollars does Emma spend in total?
+Olivia buys 14 pens. Each pen costs 23 dollars. How many dollars does Olivia spend in total?","小红买了11个苹果，每个苹果13元。小红一共花了多少元？
+小红买了8根香蕉，每根香蕉19元。小红一共花了多少元？
+小明买了13个芒果，每个芒果7元。小明一共花了多少元？
+李华买了14支钢笔，每支钢笔23元。李华一共花了多少元？",143 | 152 | 91 | 322,"11, 13 | 8, 19 | 13, 7 | 14, 23","Xiaohong bought 11 apples. Each apple costs 13 yuan. How many yuan did Xiaohong spend in total?
+Xiaohong bought 8 bananas. Each banana costs 19 yuan. How many yuan did Xiaohong spend in total?
+Xiaoming bought 13 mangoes. Each mango costs 7 yuan. How many yuan did Xiaoming spend in total?
+Li Hua bought 14 fountain pens. Each fountain pen costs 23 yuan. How many yuan did Li Hua spend in total?",MEANING,The translation changes the currency from dollars to yuan.,"小红买了11个苹果，每个苹果13美元。小红一共花了多少美元？
+小红买了8根香蕉，每根香蕉19美元。小红一共花了多少美元？
+小明买了13个芒果，每个芒果7美元。小明一共花了多少美元？
+李华买了14支钢笔，每支钢笔23美元。李华一共花了多少美元？"
+arithmetic:remaining:p0,zh,arithmetic,arithmetic:remaining,0,"Olivia has 23 apples. Olivia gives 3 of them to a friend and then buys 15 more. How many apples does Olivia have now?
+Olivia has 52 bananas. Olivia gives 34 of them to a friend and then buys 9 more. How many bananas does Olivia have now?
+Olivia has 28 mangoes. Olivia gives 13 of them to a friend and then buys 2 more. How many mangoes does Olivia have now?
+Liam has 43 pens. Liam gives 13 of them to a friend and then buys 20 more. How many pens does Liam have now?","李华有23个苹果。李华送给朋友3个，然后又买了15个。李华现在有多少个苹果？
+李华有52根香蕉。李华送给朋友34根，然后又买了9根。李华现在有多少根香蕉？
+李华有28个芒果。李华送给朋友13个，然后又买了2个。李华现在有多少个芒果？
+小红有43支钢笔。小红送给朋友13支，然后又买了20支。小红现在有多少支钢笔？",35 | 27 | 17 | 50,"23, 3, 15 | 52, 34, 9 | 28, 13, 2 | 43, 13, 20","Li Hua has 23 apples. Li Hua gave 3 to a friend and then bought 15 more. How many apples does Li Hua have now?
+Li Hua has 52 bananas. Li Hua gave 34 to a friend and then bought 9 more. How many bananas does Li Hua have now?
+Li Hua has 28 mangoes. Li Hua gave 13 to a friend and then bought 2 more. How many mangoes does Li Hua have now?
+Xiaohong has 43 fountain pens. Xiaohong gave 13 to a friend and then bought 20 more. How many fountain pens does Xiaohong have now?",OK,,
+arithmetic:rate_time:p0,zh,arithmetic,arithmetic:rate_time,0,A train travels 35 kilometers every hour. How many kilometers does it travel in 8 hours?,一列火车每小时行驶35千米。8小时行驶多少千米？,280,"35, 8",A train travels 35 kilometers per hour. How many kilometers does it travel in 8 hours?,OK,,
+arithmetic:share_equal:p0,zh,arithmetic,arithmetic:share_equal,0,"Emma shares 15 apples equally among 5 friends. How many apples does each friend get?
+Emma shares 72 bananas equally among 8 friends. How many bananas does each friend get?
+Emma shares 28 mangoes equally among 7 friends. How many mangoes does each friend get?
+Liam shares 108 pens equally among 9 friends. How many pens does each friend get?","小明把15个苹果平均分给5个朋友。每个朋友分到多少个苹果？
+小明把72根香蕉平均分给8个朋友。每个朋友分到多少根香蕉？
+小明把28个芒果平均分给7个朋友。每个朋友分到多少个芒果？
+小红把108支钢笔平均分给9个朋友。每个朋友分到多少支钢笔？",3 | 9 | 4 | 12,"15, 5 | 72, 8 | 28, 7 | 108, 9","Xiaoming divides 15 apples equally among 5 friends. How many apples does each friend receive?
+Xiaoming divides 72 bananas equally among 8 friends. How many bananas does each friend receive?
+Xiaoming divides 28 mangoes equally among 7 friends. How many mangoes does each friend receive?
+Xiaohong divides 108 fountain pens equally among 9 friends. How many fountain pens does each friend receive?",OK,,
+arithmetic:percent_off:p0,zh,arithmetic,arithmetic:percent_off,0,A jacket costs 280 dollars. It is on sale for 10% off. What is the sale price in dollars?,一件夹克原价280元，现在降价10%出售。打折后的价格是多少元？,252,"280, 10%",A jacket originally costs 280 yuan and is now being sold at 10% off. What is the price after the discount in yuan?,MEANING,The translation changes the currency from dollars to yuan.,一件夹克原价280美元，现在降价10%出售。打折后的价格是多少美元？
+arithmetic:change:p0,zh,arithmetic,arithmetic:change,0,"Emma buys 8 apples at 14 dollars each and pays with a 200-dollar bill. How much change, in dollars, does Emma get?
+Ethan buys 8 bananas at 14 dollars each and pays with a 200-dollar bill. How much change, in dollars, does Ethan get?
+Ethan buys 15 mangoes at 23 dollars each and pays with a 1000-dollar bill. How much change, in dollars, does Ethan get?
+Noah buys 6 pens at 3 dollars each and pays with a 100-dollar bill. How much change, in dollars, does Noah get?","小明买了8个苹果，每个14元，付了一张200元的纸币。应该找回多少元？
+刘洋买了8根香蕉，每根14元，付了一张200元的纸币。应该找回多少元？
+刘洋买了15个芒果，每个23元，付了一张1000元的纸币。应该找回多少元？
+王芳买了6支钢笔，每支3元，付了一张100元的纸币。应该找回多少元？",88 | 88 | 655 | 82,"8, 14, 200 | 8, 14, 200 | 15, 23, 1000 | 6, 3, 100","Xiaoming bought 8 apples at 14 yuan each and paid with a 200-yuan banknote. How many yuan should be returned as change?
+Liu Yang bought 8 bananas at 14 yuan each and paid with a 200-yuan banknote. How many yuan should be returned as change?
+Liu Yang bought 15 mangoes at 23 yuan each and paid with a 1000-yuan banknote. How many yuan should be returned as change?
+Wang Fang bought 6 fountain pens at 3 yuan each and paid with a 100-yuan banknote. How many yuan should be returned as change?",MEANING,The translation changes the currency from dollars to yuan.,"小明买了8个苹果，每个14美元，付了一张200美元的纸币。应该找回多少美元？
+刘洋买了8根香蕉，每根14美元，付了一张200美元的纸币。应该找回多少美元？
+刘洋买了15个芒果，每个23美元，付了一张1000美元的纸币。应该找回多少美元？
+王芳买了6支钢笔，每支3美元，付了一张100美元的纸币。应该找回多少美元？"
+lookup:record_line,zh,lookup,lookup:*,0,"Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.","记录R-9635：自2025-07-02起，产品L-755的价格为365。
+记录R-4409：自2024-02-14起，产品J-759的价格为438。
+记录R-5023：自2023-01-24起，产品N-261的价格为841。",,"9635, 2025-07-02, 755, 365 | 4409, 2024-02-14, 759, 438 | 5023, 2023-01-24, 261, 841","Record R-9635: starting from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: starting from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: starting from 2023-01-24, the price of product N-261 is 841.",OK,,
+lookup:price_on_date:p0,zh,lookup,lookup:price_on_date,0,"Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.
+Record R-8748: from 2025-09-02, the price of product J-759 is 835.
+Record R-2548: from 2025-08-23, the price of product J-759 is 749.
+Record R-7798: from 2025-12-15, the price of product L-755 is 502.
+Record R-3245: from 2024-05-08, the price of product N-261 is 624.
+
+What was the price of product L-755 on 2025-09-05?","记录R-9635：自2025-07-02起，产品L-755的价格为365。
+记录R-4409：自2024-02-14起，产品J-759的价格为438。
+记录R-5023：自2023-01-24起，产品N-261的价格为841。
+记录R-8748：自2025-09-02起，产品J-759的价格为835。
+记录R-2548：自2025-08-23起，产品J-759的价格为749。
+记录R-7798：自2025-12-15起，产品L-755的价格为502。
+记录R-3245：自2024-05-08起，产品N-261的价格为624。
+
+2025-09-05时产品L-755的价格是多少？",365,"755, 2025-09-05","Record R-9635: starting from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: starting from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: starting from 2023-01-24, the price of product N-261 is 841.
+Record R-8748: starting from 2025-09-02, the price of product J-759 is 835.
+Record R-2548: starting from 2025-08-23, the price of product J-759 is 749.
+Record R-7798: starting from 2025-12-15, the price of product L-755 is 502.
+Record R-3245: starting from 2024-05-08, the price of product N-261 is 624.
+
+What was the price of product L-755 on 2025-09-05?",OK,,
+lookup:record_on_date:p0,zh,lookup,lookup:record_on_date,0,"Record R-2563: from 2024-02-18, the price of product E-481 is 297.
+Record R-5845: from 2024-10-22, the price of product M-883 is 699.
+Record R-4815: from 2023-09-23, the price of product T-761 is 752.
+Record R-1882: from 2023-04-23, the price of product T-761 is 882.
+Record R-9906: from 2024-09-27, the price of product T-761 is 570.
+Record R-1886: from 2025-05-12, the price of product E-481 is 247.
+Record R-2696: from 2024-08-31, the price of product M-883 is 889.
+
+Which record was in effect for product T-761 on 2025-12-23? Give the record ID.","记录R-2563：自2024-02-18起，产品E-481的价格为297。
+记录R-5845：自2024-10-22起，产品M-883的价格为699。
+记录R-4815：自2023-09-23起，产品T-761的价格为752。
+记录R-1882：自2023-04-23起，产品T-761的价格为882。
+记录R-9906：自2024-09-27起，产品T-761的价格为570。
+记录R-1886：自2025-05-12起，产品E-481的价格为247。
+记录R-2696：自2024-08-31起，产品M-883的价格为889。
+
+2025-12-23时，产品T-761适用的是哪条记录？请给出记录编号。",R-9906,"761, 2025-12-23","Record R-2563: starting from 2024-02-18, the price of product E-481 is 297.
+Record R-5845: starting from 2024-10-22, the price of product M-883 is 699.
+Record R-4815: starting from 2023-09-23, the price of product T-761 is 752.
+Record R-1882: starting from 2023-04-23, the price of product T-761 is 882.
+Record R-9906: starting from 2024-09-27, the price of product T-761 is 570.
+Record R-1886: starting from 2025-05-12, the price of product E-481 is 247.
+Record R-2696: starting from 2024-08-31, the price of product M-883 is 889.
+
+Which record applied to product T-761 on 2025-12-23? Please give the record number.",OK,,
+instruction:v1,zh,*,-,-,Answer the question.,回答下面的问题。,,,Answer the following question.,OK,,
+instruction:final,zh,*,-,-,"Write the final answer after ""####"".",在“####”之后写出最终答案。,,,Write the final answer after “####”.,OK,,
+instruction:digits,zh,*,-,-,Write numbers with the digits 0-9.,数字请用阿拉伯数字0-9书写。,,0-9,Please write numbers using the Arabic numerals 0-9.,OK,,
+instruction:choice,zh,external,-,-,"After ""####"", write only the letter of the correct option (A, B, C or D).",在“####”之后只写出正确选项的字母（A、B、C 或 D）。,,,"After “####”, write only the letter of the correct option (A, B, C or D).",OK,,
+instruction:span,zh,external,-,-,"After ""####"", copy the exact words from the passage that answer the question.",在“####”之后，照抄文章中回答该问题的原文词语。,,,"After “####”, copy verbatim the original words in the passage that answer the question.",OK,,
+label:question,zh,-,-,-,Question:,问题：,,,Question:,OK,,
+label:records,zh,-,-,-,Records:,记录：,,,Records:,OK,,
+label:passage,zh,-,-,-,Passage:,文章：,,,Article:,OK,,
+label:options,zh,-,-,-,Options:,选项：,,,Options:,OK,,

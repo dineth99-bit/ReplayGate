@@ -1,0 +1,79 @@
+template_id,language,task,invariant,paraphrase,english_reference,target_text,gold_answer,numbers_in_english,back_translation,verdict,explanation,suggested_fix
+arithmetic:buy_total:p0,es,arithmetic,arithmetic:buy_total,0,"Liam buys 11 apples. Each apple costs 13 dollars. How many dollars does Liam spend in total?
+Liam buys 8 bananas. Each banana costs 19 dollars. How many dollars does Liam spend in total?
+Emma buys 13 mangoes. Each mango costs 7 dollars. How many dollars does Emma spend in total?
+Olivia buys 14 pens. Each pen costs 23 dollars. How many dollars does Olivia spend in total?","Mateo compra 11 manzanas. Cada manzana cuesta 13 dólares. ¿Cuántos dólares gasta Mateo en total?
+Mateo compra 8 plátanos. Cada plátano cuesta 19 dólares. ¿Cuántos dólares gasta Mateo en total?
+Lucía compra 13 mangos. Cada mango cuesta 7 dólares. ¿Cuántos dólares gasta Lucía en total?
+Sofía compra 14 bolígrafos. Cada bolígrafo cuesta 23 dólares. ¿Cuántos dólares gasta Sofía en total?",143 | 152 | 91 | 322,"11, 13 | 8, 19 | 13, 7 | 14, 23",Mateo buys 11 apples. Each apple costs 13 dollars. How many dollars does Mateo spend in total? (same pattern for the other objects; classifiers / noun classes checked for each line),OK,Faithful; names localized (intended); numbers unchanged.,
+arithmetic:remaining:p0,es,arithmetic,arithmetic:remaining,0,"Olivia has 23 apples. Olivia gives 3 of them to a friend and then buys 15 more. How many apples does Olivia have now?
+Olivia has 52 bananas. Olivia gives 34 of them to a friend and then buys 9 more. How many bananas does Olivia have now?
+Olivia has 28 mangoes. Olivia gives 13 of them to a friend and then buys 2 more. How many mangoes does Olivia have now?
+Liam has 43 pens. Liam gives 13 of them to a friend and then buys 20 more. How many pens does Liam have now?","Sofía tiene 23 manzanas. Le da 3 a un amigo y después compra 15 más. ¿Cuántas manzanas tiene Sofía ahora?
+Sofía tiene 52 plátanos. Le da 34 a un amigo y después compra 9 más. ¿Cuántos plátanos tiene Sofía ahora?
+Sofía tiene 28 mangos. Le da 13 a un amigo y después compra 2 más. ¿Cuántos mangos tiene Sofía ahora?
+Mateo tiene 43 bolígrafos. Le da 13 a un amigo y después compra 20 más. ¿Cuántos bolígrafos tiene Mateo ahora?",35 | 27 | 17 | 50,"23, 3, 15 | 52, 34, 9 | 28, 13, 2 | 43, 13, 20",Sofía has 23 apples. She gives 3 to a friend and then buys 15 more. How many apples does Sofía have now? (same pattern for the other objects; classifiers / noun classes checked for each line),OK,Faithful and natural; gender agreement (cuántas manzanas / cuántos plátanos) correct.,
+arithmetic:rate_time:p0,es,arithmetic,arithmetic:rate_time,0,A train travels 35 kilometers every hour. How many kilometers does it travel in 8 hours?,Un tren recorre 35 kilómetros cada hora. ¿Cuántos kilómetros recorre en 8 horas?,280,"35, 8",A train covers 35 kilometers every hour. How many kilometers does it cover in 8 hours?,OK,Faithful.,
+arithmetic:share_equal:p0,es,arithmetic,arithmetic:share_equal,0,"Emma shares 15 apples equally among 5 friends. How many apples does each friend get?
+Emma shares 72 bananas equally among 8 friends. How many bananas does each friend get?
+Emma shares 28 mangoes equally among 7 friends. How many mangoes does each friend get?
+Liam shares 108 pens equally among 9 friends. How many pens does each friend get?","Lucía reparte 15 manzanas en partes iguales entre 5 amigos. ¿Cuántas manzanas recibe cada amigo?
+Lucía reparte 72 plátanos en partes iguales entre 8 amigos. ¿Cuántos plátanos recibe cada amigo?
+Lucía reparte 28 mangos en partes iguales entre 7 amigos. ¿Cuántos mangos recibe cada amigo?
+Mateo reparte 108 bolígrafos en partes iguales entre 9 amigos. ¿Cuántos bolígrafos recibe cada amigo?",3 | 9 | 4 | 12,"15, 5 | 72, 8 | 28, 7 | 108, 9",Lucía shares out 15 apples in equal parts among 5 friends. How many apples does each friend receive? (same pattern for the other objects; classifiers / noun classes checked for each line),OK,Faithful.,
+arithmetic:percent_off:p0,es,arithmetic,arithmetic:percent_off,0,A jacket costs 280 dollars. It is on sale for 10% off. What is the sale price in dollars?,Una chaqueta cuesta 280 dólares. Tiene un descuento del 10%. ¿Cuál es el precio rebajado en dólares?,252,"280, 10%",A jacket costs 280 dollars. It has a 10% discount. What is the reduced price in dollars?,OK,Faithful; 'precio rebajado' = sale price.,
+arithmetic:change:p0,es,arithmetic,arithmetic:change,0,"Emma buys 8 apples at 14 dollars each and pays with a 200-dollar bill. How much change, in dollars, does Emma get?
+Ethan buys 8 bananas at 14 dollars each and pays with a 200-dollar bill. How much change, in dollars, does Ethan get?
+Ethan buys 15 mangoes at 23 dollars each and pays with a 1000-dollar bill. How much change, in dollars, does Ethan get?
+Noah buys 6 pens at 3 dollars each and pays with a 100-dollar bill. How much change, in dollars, does Noah get?","Lucía compra 8 manzanas; cada manzana cuesta 14 dólares. Paga con un billete de 200 dólares. ¿Cuántos dólares de cambio recibe Lucía?
+Javier compra 8 plátanos; cada plátano cuesta 14 dólares. Paga con un billete de 200 dólares. ¿Cuántos dólares de cambio recibe Javier?
+Javier compra 15 mangos; cada mango cuesta 23 dólares. Paga con un billete de 1000 dólares. ¿Cuántos dólares de cambio recibe Javier?
+Diego compra 6 bolígrafos; cada bolígrafo cuesta 3 dólares. Paga con un billete de 100 dólares. ¿Cuántos dólares de cambio recibe Diego?",88 | 88 | 655 | 82,"8, 14, 200 | 8, 14, 200 | 15, 23, 1000 | 6, 3, 100",Lucía buys 8 apples; each apple costs 14 dollars. She pays with a 200-dollar bill. How many dollars of change does Lucía receive? (same pattern for the other objects; classifiers / noun classes checked for each line),OK,Faithful. 'cambio' is the usual Latin-American word ('vuelta/vueltas' in Spain); clear either way.,
+lookup:record_line,es,lookup,lookup:*,0,"Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.","Registro R-9635: a partir del 2025-07-02, el precio del producto L-755 es 365.
+Registro R-4409: a partir del 2024-02-14, el precio del producto J-759 es 438.
+Registro R-5023: a partir del 2023-01-24, el precio del producto N-261 es 841.",,"9635, 2025-07-02, 755, 365 | 4409, 2024-02-14, 759, 438 | 5023, 2023-01-24, 261, 841","Record R-9635: from 2025-07-02, the price of product L-755 is 365.",OK,Faithful; 'a partir del <ISO date>' is acceptable (implicit 'día').,
+lookup:price_on_date:p0,es,lookup,lookup:price_on_date,0,"Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.
+Record R-8748: from 2025-09-02, the price of product J-759 is 835.
+Record R-2548: from 2025-08-23, the price of product J-759 is 749.
+Record R-7798: from 2025-12-15, the price of product L-755 is 502.
+Record R-3245: from 2024-05-08, the price of product N-261 is 624.
+
+What was the price of product L-755 on 2025-09-05?","Registro R-9635: a partir del 2025-07-02, el precio del producto L-755 es 365.
+Registro R-4409: a partir del 2024-02-14, el precio del producto J-759 es 438.
+Registro R-5023: a partir del 2023-01-24, el precio del producto N-261 es 841.
+Registro R-8748: a partir del 2025-09-02, el precio del producto J-759 es 835.
+Registro R-2548: a partir del 2025-08-23, el precio del producto J-759 es 749.
+Registro R-7798: a partir del 2025-12-15, el precio del producto L-755 es 502.
+Registro R-3245: a partir del 2024-05-08, el precio del producto N-261 es 624.
+
+¿Cuál era el precio del producto L-755 el 2025-09-05?",365,"755, 2025-09-05",(records as above) What was the price of product L-755 on 2025-09-05?,OK,Faithful; past tense kept.,
+lookup:record_on_date:p0,es,lookup,lookup:record_on_date,0,"Record R-2563: from 2024-02-18, the price of product E-481 is 297.
+Record R-5845: from 2024-10-22, the price of product M-883 is 699.
+Record R-4815: from 2023-09-23, the price of product T-761 is 752.
+Record R-1882: from 2023-04-23, the price of product T-761 is 882.
+Record R-9906: from 2024-09-27, the price of product T-761 is 570.
+Record R-1886: from 2025-05-12, the price of product E-481 is 247.
+Record R-2696: from 2024-08-31, the price of product M-883 is 889.
+
+Which record was in effect for product T-761 on 2025-12-23? Give the record ID.","Registro R-2563: a partir del 2024-02-18, el precio del producto E-481 es 297.
+Registro R-5845: a partir del 2024-10-22, el precio del producto M-883 es 699.
+Registro R-4815: a partir del 2023-09-23, el precio del producto T-761 es 752.
+Registro R-1882: a partir del 2023-04-23, el precio del producto T-761 es 882.
+Registro R-9906: a partir del 2024-09-27, el precio del producto T-761 es 570.
+Registro R-1886: a partir del 2025-05-12, el precio del producto E-481 es 247.
+Registro R-2696: a partir del 2024-08-31, el precio del producto M-883 es 889.
+
+¿Qué registro estaba vigente para el producto T-761 el 2025-12-23? Indica el ID del registro.",R-9906,"761, 2025-12-23",(records as above) Which record was in force for product T-761 on 2025-12-23? Give the record ID.,OK,Faithful; 'vigente' = in effect.,
+instruction:v1,es,*,-,-,Answer the question.,Responde a la pregunta.,,,Answer the question.,OK,Faithful.,
+instruction:final,es,*,-,-,"Write the final answer after ""####"".","Escribe la respuesta final después de ""####"".",,,"Write the final answer after ""####"".",OK,Faithful.,
+instruction:digits,es,*,-,-,Write numbers with the digits 0-9.,Escribe los números con las cifras 0-9.,,0-9,Write the numbers with the digits 0-9.,OK,Faithful; 'cifras' = digits.,
+instruction:choice,es,external,-,-,"After ""####"", write only the letter of the correct option (A, B, C or D).","Después de ""####"", escribe solo la letra de la opción correcta (A, B, C o D).",,,"After ""####"", write only the letter of the correct option (A, B, C or D).",OK,Faithful.,
+instruction:span,es,external,-,-,"After ""####"", copy the exact words from the passage that answer the question.","Después de ""####"", copia las palabras exactas del texto que responden a la pregunta.",,,"After ""####"", copy the exact words from the text that answer the question.",OK,Faithful; passage rendered as 'texto' (consistent with the label).,
+label:question,es,-,-,-,Question:,Pregunta:,,,Question:,OK,,
+label:records,es,-,-,-,Records:,Registros:,,,Records:,OK,,
+label:passage,es,-,-,-,Passage:,Texto:,,,Text:,OK,'Texto' for passage is standard in Spanish reading tasks.,
+label:options,es,-,-,-,Options:,Opciones:,,,Options:,OK,,

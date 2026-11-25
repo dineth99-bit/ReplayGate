@@ -1,4 +1,4 @@
-"""Revision 3 analysis helpers (phase10/r3lib.py): curated incidents, the gate-pool swap for fresh outcomes, the item
+"""Analysis helpers (replaygate/analysis/robustness.py): curated incidents, the gate-pool swap for fresh outcomes, the item
 split and the matched-budget run. Synthetic banks: tests only."""
 import sys
 from pathlib import Path
@@ -6,9 +6,8 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "phase10"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import r3lib  # noqa: E402
+from replaygate.analysis import robustness as r3lib  # noqa: E402
 from test_revision import _bank, _world  # noqa: E402
 
 from replaygate.analysis.experiments import AnalysisConfig  # noqa: E402

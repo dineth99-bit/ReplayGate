@@ -1,4 +1,4 @@
-"""Revision 4, package 4: generic instruction patches (config key "instruction_patches"), the release
+"""Generic instruction patches (config key "instruction_patches"), the release
 mechanism for the sequential incident-driven fixes. Each patch is {"id", "task", "text": {language: sentence}};
 "task" is "lookup", "arithmetic" or "all". Prompts without the key must stay byte-identical."""
 import pytest
