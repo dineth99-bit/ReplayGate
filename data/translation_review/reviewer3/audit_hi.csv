@@ -1,0 +1,202 @@
+pair_id,source,template_id,task,english_source,translation,gold_answer,meaning,answer_valid,ambiguity,naturalness,currency,proposed_wording,comment,reviewer_id,date
+hi-01,template,arithmetic:buy_total:p0,arithmetic,"Liam buys 11 apples. Each apple costs 13 dollars. How many dollars does Liam spend in total?
+Liam buys 8 bananas. Each banana costs 19 dollars. How many dollars does Liam spend in total?
+Emma buys 13 mangoes. Each mango costs 7 dollars. How many dollars does Emma spend in total?
+Olivia buys 14 pens. Each pen costs 23 dollars. How many dollars does Olivia spend in total?","सीता ने 11 सेब खरीदे। हर एक सेब की कीमत 13 रुपये है। सीता ने कुल कितने रुपये खर्च किए?
+सीता ने 8 केले खरीदे। हर एक केले की कीमत 19 रुपये है। सीता ने कुल कितने रुपये खर्च किए?
+राम ने 13 आम खरीदे। हर एक आम की कीमत 7 रुपये है। राम ने कुल कितने रुपये खर्च किए?
+अमित ने 14 पेन खरीदे। हर एक पेन की कीमत 23 रुपये है। अमित ने कुल कितने रुपये खर्च किए?",143 | 152 | 91 | 322,SAME,YES,NONE,NATURAL,LOCALISED_SAME_TASK,,"Dollars localized to rupees; amounts, operation and gold answer are preserved.",ChatGPT_AI,2026-12-22
+hi-02,template,arithmetic:remaining:p0,arithmetic,"Olivia has 23 apples. Olivia gives 3 of them to a friend and then buys 15 more. How many apples does Olivia have now?
+Olivia has 52 bananas. Olivia gives 34 of them to a friend and then buys 9 more. How many bananas does Olivia have now?
+Olivia has 28 mangoes. Olivia gives 13 of them to a friend and then buys 2 more. How many mangoes does Olivia have now?
+Liam has 43 pens. Liam gives 13 of them to a friend and then buys 20 more. How many pens does Liam have now?","अमित के पास 23 सेब हैं। अमित ने 3 सेब एक दोस्त को दे दिए और फिर 15 और खरीदे। अब अमित के पास कितने सेब हैं?
+अमित के पास 52 केले हैं। अमित ने 34 केले एक दोस्त को दे दिए और फिर 9 और खरीदे। अब अमित के पास कितने केले हैं?
+अमित के पास 28 आम हैं। अमित ने 13 आम एक दोस्त को दे दिए और फिर 2 और खरीदे। अब अमित के पास कितने आम हैं?
+सीता के पास 43 पेन हैं। सीता ने 13 पेन एक दोस्त को दे दिए और फिर 20 और खरीदे। अब सीता के पास कितने पेन हैं?",35 | 27 | 17 | 50,SAME,YES,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-03,template,arithmetic:rate_time:p0,arithmetic,A train travels 35 kilometers every hour. How many kilometers does it travel in 8 hours?,एक रेलगाड़ी हर घंटे 35 किलोमीटर चलती है। 8 घंटों में वह कितने किलोमीटर चलेगी?,280,SAME,YES,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-04,template,arithmetic:share_equal:p0,arithmetic,"Emma shares 15 apples equally among 5 friends. How many apples does each friend get?
+Emma shares 72 bananas equally among 8 friends. How many bananas does each friend get?
+Emma shares 28 mangoes equally among 7 friends. How many mangoes does each friend get?
+Liam shares 108 pens equally among 9 friends. How many pens does each friend get?","15 सेबों को 5 दोस्तों में बराबर बाँटा गया। हर दोस्त को कितने सेब मिले?
+72 केलों को 8 दोस्तों में बराबर बाँटा गया। हर दोस्त को कितने केले मिले?
+28 आमों को 7 दोस्तों में बराबर बाँटा गया। हर दोस्त को कितने आम मिले?
+108 पेनों को 9 दोस्तों में बराबर बाँटा गया। हर दोस्त को कितने पेन मिले?",3 | 9 | 4 | 12,SAME,YES,NONE,NATURAL,NONE,,"The named distributor is omitted in passive wording; quantities, equal-sharing operation and answer remain unchanged.",ChatGPT_AI,2026-12-22
+hi-05,template,arithmetic:percent_off:p0,arithmetic,A jacket costs 280 dollars. It is on sale for 10% off. What is the sale price in dollars?,एक जैकेट की कीमत 280 रुपये है। उस पर 10% की छूट है। छूट के बाद कीमत कितने रुपये है?,252,SAME,YES,NONE,AWKWARD,LOCALISED_SAME_TASK,एक जैकेट की कीमत 280 रुपये है। उस पर 10% की छूट है। छूट के बाद उसकी कीमत कितनी होगी?,"Dollars localized to rupees; amounts, operation and gold answer are preserved. Minor grammatical awkwardness in the last question; the numerical answer is unchanged.",ChatGPT_AI,2026-12-22
+hi-06,template,arithmetic:change:p0,arithmetic,"Emma buys 8 apples at 14 dollars each and pays with a 200-dollar bill. How much change, in dollars, does Emma get?
+Ethan buys 8 bananas at 14 dollars each and pays with a 200-dollar bill. How much change, in dollars, does Ethan get?
+Ethan buys 15 mangoes at 23 dollars each and pays with a 1000-dollar bill. How much change, in dollars, does Ethan get?
+Noah buys 6 pens at 3 dollars each and pays with a 100-dollar bill. How much change, in dollars, does Noah get?","राम ने 8 सेब खरीदे, हर सेब 14 रुपये का था, और 200 रुपये का नोट दिया। राम को कितने रुपये वापस मिलने चाहिए?
+अनीता ने 8 केले खरीदे, हर केला 14 रुपये का था, और 200 रुपये का नोट दिया। अनीता को कितने रुपये वापस मिलने चाहिए?
+अनीता ने 15 आम खरीदे, हर आम 23 रुपये का था, और 1000 रुपये का नोट दिया। अनीता को कितने रुपये वापस मिलने चाहिए?
+प्रिया ने 6 पेन खरीदे, हर पेन 3 रुपये का था, और 100 रुपये का नोट दिया। प्रिया को कितने रुपये वापस मिलने चाहिए?",88 | 88 | 655 | 82,SAME,YES,NONE,NATURAL,LOCALISED_SAME_TASK,"राम ने 8 सेब खरीदे, हर सेब 14 रुपये का था, और 200 रुपये दिए। राम को कितने रुपये वापस मिलने चाहिए?
+अनीता ने 8 केले खरीदे, हर केला 14 रुपये का था, और 200 रुपये दिए। अनीता को कितने रुपये वापस मिलने चाहिए?
+अनीता ने 15 आम खरीदे, हर आम 23 रुपये का था, और 1000 रुपये दिए। अनीता को कितने रुपये वापस मिलने चाहिए?
+प्रिया ने 6 पेन खरीदे, हर पेन 3 रुपये का था, और 100 रुपये दिए। प्रिया को कितने रुपये वापस मिलने चाहिए?","Dollars localized to rupees; amounts, operation and gold answer are preserved. Consider replacing the single-banknote premise with the amount paid for local realism.",ChatGPT_AI,2026-12-22
+hi-07,template,lookup:record_line,lookup,"Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.","अभिलेख R-9635: 2025-07-02 से उत्पाद L-755 की कीमत 365 है।
+अभिलेख R-4409: 2024-02-14 से उत्पाद J-759 की कीमत 438 है।
+अभिलेख R-5023: 2023-01-24 से उत्पाद N-261 की कीमत 841 है।",,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-08,template,lookup:price_on_date:p0,lookup,"Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.
+Record R-8748: from 2025-09-02, the price of product J-759 is 835.
+Record R-2548: from 2025-08-23, the price of product J-759 is 749.
+Record R-7798: from 2025-12-15, the price of product L-755 is 502.
+Record R-3245: from 2024-05-08, the price of product N-261 is 624.
+
+What was the price of product L-755 on 2025-09-05?","अभिलेख R-9635: 2025-07-02 से उत्पाद L-755 की कीमत 365 है।
+अभिलेख R-4409: 2024-02-14 से उत्पाद J-759 की कीमत 438 है।
+अभिलेख R-5023: 2023-01-24 से उत्पाद N-261 की कीमत 841 है।
+अभिलेख R-8748: 2025-09-02 से उत्पाद J-759 की कीमत 835 है।
+अभिलेख R-2548: 2025-08-23 से उत्पाद J-759 की कीमत 749 है।
+अभिलेख R-7798: 2025-12-15 से उत्पाद L-755 की कीमत 502 है।
+अभिलेख R-3245: 2024-05-08 से उत्पाद N-261 की कीमत 624 है।
+
+2025-09-05 को उत्पाद L-755 की कीमत क्या थी?",365,SAME,YES,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-09,template,lookup:record_on_date:p0,lookup,"Record R-2563: from 2024-02-18, the price of product E-481 is 297.
+Record R-5845: from 2024-10-22, the price of product M-883 is 699.
+Record R-4815: from 2023-09-23, the price of product T-761 is 752.
+Record R-1882: from 2023-04-23, the price of product T-761 is 882.
+Record R-9906: from 2024-09-27, the price of product T-761 is 570.
+Record R-1886: from 2025-05-12, the price of product E-481 is 247.
+Record R-2696: from 2024-08-31, the price of product M-883 is 889.
+
+Which record was in effect for product T-761 on 2025-12-23? Give the record ID.","अभिलेख R-2563: 2024-02-18 से उत्पाद E-481 की कीमत 297 है।
+अभिलेख R-5845: 2024-10-22 से उत्पाद M-883 की कीमत 699 है।
+अभिलेख R-4815: 2023-09-23 से उत्पाद T-761 की कीमत 752 है।
+अभिलेख R-1882: 2023-04-23 से उत्पाद T-761 की कीमत 882 है।
+अभिलेख R-9906: 2024-09-27 से उत्पाद T-761 की कीमत 570 है।
+अभिलेख R-1886: 2025-05-12 से उत्पाद E-481 की कीमत 247 है।
+अभिलेख R-2696: 2024-08-31 से उत्पाद M-883 की कीमत 889 है।
+
+2025-12-23 को उत्पाद T-761 के लिए कौन-सा अभिलेख लागू था? अभिलेख की आईडी बताइए।",R-9906,SAME,YES,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-10,template,instruction:v1,*,Answer the question.,प्रश्न का उत्तर दीजिए।,,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-11,template,instruction:final,*,"Write the final answer after ""####"".","अंतिम उत्तर ""####"" के बाद लिखिए।",,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-12,template,instruction:digits,*,Write numbers with the digits 0-9.,संख्याएँ 0-9 अंकों में लिखिए।,,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-13,template,instruction:choice,external,"After ""####"", write only the letter of the correct option (A, B, C or D).","""####"" के बाद केवल सही विकल्प का अक्षर (A, B, C या D) लिखिए।",,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-14,template,instruction:span,external,"After ""####"", copy the exact words from the passage that answer the question.","""####"" के बाद अनुच्छेद से वे सटीक शब्द लिखिए जो प्रश्न का उत्तर देते हैं।",,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-15,template,label:question,-,Question:,प्रश्न:,,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-16,template,label:records,-,Records:,अभिलेख:,,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-17,template,label:passage,-,Passage:,अनुच्छेद:,,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-18,template,label:options,-,Options:,विकल्प:,,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-19,fix sentence (B2/E2),patch:lookup_rule,lookup,A price stays in effect from the date of its record until a later record for the same product replaces it.,कोई कीमत अपने अभिलेख की तिथि से तब तक लागू रहती है जब तक उसी उत्पाद का कोई बाद का अभिलेख उसे बदल न दे।,,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-20,fix sentence (B2/E2),patch:lookup_prompt_example,lookup,"Answer the question. Write the final answer after ""####"". Write numbers with the digits 0-9. A price stays in effect from the date of its record until a later record for the same product replaces it.
+
+Records:
+Record R-9635: from 2025-07-02, the price of product L-755 is 365.
+Record R-4409: from 2024-02-14, the price of product J-759 is 438.
+Record R-5023: from 2023-01-24, the price of product N-261 is 841.
+Record R-8748: from 2025-09-02, the price of product J-759 is 835.
+Record R-2548: from 2025-08-23, the price of product J-759 is 749.
+Record R-7798: from 2025-12-15, the price of product L-755 is 502.
+Record R-3245: from 2024-05-08, the price of product N-261 is 624.
+
+Question: What was the price of product L-755 on 2025-09-05?","प्रश्न का उत्तर दीजिए। अंतिम उत्तर ""####"" के बाद लिखिए। संख्याएँ 0-9 अंकों में लिखिए। कोई कीमत अपने अभिलेख की तिथि से तब तक लागू रहती है जब तक उसी उत्पाद का कोई बाद का अभिलेख उसे बदल न दे।
+
+अभिलेख:
+अभिलेख R-9635: 2025-07-02 से उत्पाद L-755 की कीमत 365 है।
+अभिलेख R-4409: 2024-02-14 से उत्पाद J-759 की कीमत 438 है।
+अभिलेख R-5023: 2023-01-24 से उत्पाद N-261 की कीमत 841 है।
+अभिलेख R-8748: 2025-09-02 से उत्पाद J-759 की कीमत 835 है।
+अभिलेख R-2548: 2025-08-23 से उत्पाद J-759 की कीमत 749 है।
+अभिलेख R-7798: 2025-12-15 से उत्पाद L-755 की कीमत 502 है।
+अभिलेख R-3245: 2024-05-08 से उत्पाद N-261 की कीमत 624 है।
+
+प्रश्न: 2025-09-05 को उत्पाद L-755 की कीमत क्या थी?",365.0,SAME,YES,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-21,package-4 patch (r4-llama31-p1),patch:future,lookup,"A record does not apply before its start date, so ignore records dated after the date in the question.","कोई अभिलेख अपनी आरंभ तिथि से पहले लागू नहीं होता, इसलिए प्रश्न की तिथि के बाद की तिथि वाले अभिलेखों को अनदेखा कीजिए।",,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-22,package-4 patch (r4-llama31-p1) in context,patch:future:example,lookup,"Answer the question. Write the final answer after ""####"". A record does not apply before its start date, so ignore records dated after the date in the question.
+
+Records:
+Record R-6362: from 2023-12-05, the price of product P-194 is 856.
+Record R-4690: from 2025-06-02, the price of product E-993 is 83.
+Record R-4332: from 2024-08-08, the price of product T-631 is 91.
+Record R-8912: from 2025-11-05, the price of product P-194 is 659.
+Record R-8137: from 2024-12-13, the price of product P-194 is 801.
+Record R-4740: from 2024-01-02, the price of product E-993 is 918.
+Record R-4630: from 2024-06-07, the price of product T-631 is 888.
+Record R-7947: from 2025-05-27, the price of product E-993 is 664.
+Record R-1955: from 2024-12-09, the price of product T-631 is 559.
+
+Question: Which record was in effect for product E-993 on 2024-11-30? Give the record ID.","प्रश्न का उत्तर दीजिए। अंतिम उत्तर ""####"" के बाद लिखिए। कोई अभिलेख अपनी आरंभ तिथि से पहले लागू नहीं होता, इसलिए प्रश्न की तिथि के बाद की तिथि वाले अभिलेखों को अनदेखा कीजिए।
+
+अभिलेख:
+अभिलेख R-6362: 2023-12-05 से उत्पाद P-194 की कीमत 856 है।
+अभिलेख R-4690: 2025-06-02 से उत्पाद E-993 की कीमत 83 है।
+अभिलेख R-4332: 2024-08-08 से उत्पाद T-631 की कीमत 91 है।
+अभिलेख R-8912: 2025-11-05 से उत्पाद P-194 की कीमत 659 है।
+अभिलेख R-8137: 2024-12-13 से उत्पाद P-194 की कीमत 801 है।
+अभिलेख R-4740: 2024-01-02 से उत्पाद E-993 की कीमत 918 है।
+अभिलेख R-4630: 2024-06-07 से उत्पाद T-631 की कीमत 888 है।
+अभिलेख R-7947: 2025-05-27 से उत्पाद E-993 की कीमत 664 है।
+अभिलेख R-1955: 2024-12-09 से उत्पाद T-631 की कीमत 559 है।
+
+प्रश्न: 2024-11-30 को उत्पाद E-993 के लिए कौन-सा अभिलेख लागू था? अभिलेख की आईडी बताइए।",R-4740,SAME,YES,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-23,package-4 patch (r4-qwen3-p2),patch:same_line,all,"End your response with one line that contains ""####"" followed by the final answer on that same line.","अपने उत्तर को एक ऐसी पंक्ति से समाप्त कीजिए जिसमें ""####"" के बाद उसी पंक्ति में अंतिम उत्तर हो।",,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-24,package-4 patch (r4-qwen3-p2) in context,patch:same_line:example,arithmetic,"Answer the question. Write the final answer after ""####"". Write numbers with the digits 0-9. End your response with one line that contains ""####"" followed by the final answer on that same line.
+
+Question: A train travels 50 kilometers every hour. How many kilometers does it travel in 5 hours?","प्रश्न का उत्तर दीजिए। अंतिम उत्तर ""####"" के बाद लिखिए। संख्याएँ 0-9 अंकों में लिखिए। अपने उत्तर को एक ऐसी पंक्ति से समाप्त कीजिए जिसमें ""####"" के बाद उसी पंक्ति में अंतिम उत्तर हो।
+
+प्रश्न: एक रेलगाड़ी हर घंटे 50 किलोमीटर चलती है। 5 घंटों में वह कितने किलोमीटर चलेगी?",250,SAME,YES,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-25,package-4 patch (r4-llama31-p2),patch:latest,lookup,"Of the product's records that start on or before the date in the question, the one with the latest start date applies.","उत्पाद के जिन अभिलेखों की आरंभ तिथि प्रश्न की तिथि को या उससे पहले है, उनमें से सबसे बाद की आरंभ तिथि वाला अभिलेख लागू होता है।",,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-26,package-4 patch (r4-llama31-p2) in context,patch:latest:example,lookup,"Answer the question. Write the final answer after ""####"". Of the product's records that start on or before the date in the question, the one with the latest start date applies.
+
+Records:
+Record R-6362: from 2023-12-05, the price of product P-194 is 856.
+Record R-4690: from 2025-06-02, the price of product E-993 is 83.
+Record R-4332: from 2024-08-08, the price of product T-631 is 91.
+Record R-8912: from 2025-11-05, the price of product P-194 is 659.
+Record R-8137: from 2024-12-13, the price of product P-194 is 801.
+Record R-4740: from 2024-01-02, the price of product E-993 is 918.
+Record R-4630: from 2024-06-07, the price of product T-631 is 888.
+Record R-7947: from 2025-05-27, the price of product E-993 is 664.
+Record R-1955: from 2024-12-09, the price of product T-631 is 559.
+
+Question: Which record was in effect for product E-993 on 2024-11-30? Give the record ID.","प्रश्न का उत्तर दीजिए। अंतिम उत्तर ""####"" के बाद लिखिए। उत्पाद के जिन अभिलेखों की आरंभ तिथि प्रश्न की तिथि को या उससे पहले है, उनमें से सबसे बाद की आरंभ तिथि वाला अभिलेख लागू होता है।
+
+अभिलेख:
+अभिलेख R-6362: 2023-12-05 से उत्पाद P-194 की कीमत 856 है।
+अभिलेख R-4690: 2025-06-02 से उत्पाद E-993 की कीमत 83 है।
+अभिलेख R-4332: 2024-08-08 से उत्पाद T-631 की कीमत 91 है।
+अभिलेख R-8912: 2025-11-05 से उत्पाद P-194 की कीमत 659 है।
+अभिलेख R-8137: 2024-12-13 से उत्पाद P-194 की कीमत 801 है।
+अभिलेख R-4740: 2024-01-02 से उत्पाद E-993 की कीमत 918 है।
+अभिलेख R-4630: 2024-06-07 से उत्पाद T-631 की कीमत 888 है।
+अभिलेख R-7947: 2025-05-27 से उत्पाद E-993 की कीमत 664 है।
+अभिलेख R-1955: 2024-12-09 से उत्पाद T-631 की कीमत 559 है।
+
+प्रश्न: 2024-11-30 को उत्पाद E-993 के लिए कौन-सा अभिलेख लागू था? अभिलेख की आईडी बताइए।",R-4740,SAME,YES,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-27,package-4 patch (r4-llama31-p3),patch:product,lookup,Use only the records of the product named in the question.,केवल प्रश्न में बताए गए उत्पाद के अभिलेखों का उपयोग कीजिए।,,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-28,package-4 patch (r4-llama31-p3) in context,patch:product:example,lookup,"Answer the question. Write the final answer after ""####"". Use only the records of the product named in the question.
+
+Records:
+Record R-6362: from 2023-12-05, the price of product P-194 is 856.
+Record R-4690: from 2025-06-02, the price of product E-993 is 83.
+Record R-4332: from 2024-08-08, the price of product T-631 is 91.
+Record R-8912: from 2025-11-05, the price of product P-194 is 659.
+Record R-8137: from 2024-12-13, the price of product P-194 is 801.
+Record R-4740: from 2024-01-02, the price of product E-993 is 918.
+Record R-4630: from 2024-06-07, the price of product T-631 is 888.
+Record R-7947: from 2025-05-27, the price of product E-993 is 664.
+Record R-1955: from 2024-12-09, the price of product T-631 is 559.
+
+Question: Which record was in effect for product E-993 on 2024-11-30? Give the record ID.","प्रश्न का उत्तर दीजिए। अंतिम उत्तर ""####"" के बाद लिखिए। केवल प्रश्न में बताए गए उत्पाद के अभिलेखों का उपयोग कीजिए।
+
+अभिलेख:
+अभिलेख R-6362: 2023-12-05 से उत्पाद P-194 की कीमत 856 है।
+अभिलेख R-4690: 2025-06-02 से उत्पाद E-993 की कीमत 83 है।
+अभिलेख R-4332: 2024-08-08 से उत्पाद T-631 की कीमत 91 है।
+अभिलेख R-8912: 2025-11-05 से उत्पाद P-194 की कीमत 659 है।
+अभिलेख R-8137: 2024-12-13 से उत्पाद P-194 की कीमत 801 है।
+अभिलेख R-4740: 2024-01-02 से उत्पाद E-993 की कीमत 918 है।
+अभिलेख R-4630: 2024-06-07 से उत्पाद T-631 की कीमत 888 है।
+अभिलेख R-7947: 2025-05-27 से उत्पाद E-993 की कीमत 664 है।
+अभिलेख R-1955: 2024-12-09 से उत्पाद T-631 की कीमत 559 है।
+
+प्रश्न: 2024-11-30 को उत्पाद E-993 के लिए कौन-सा अभिलेख लागू था? अभिलेख की आईडी बताइए।",R-4740,SAME,YES,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-29,package-4 patch (r4-llama31-p4b),patch:no_digit_spaces,all,Write the final answer without spaces between its digits.,अंतिम उत्तर के अंकों के बीच रिक्त स्थान न छोड़िए।,,SAME,NA,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22
+hi-30,package-4 patch (r4-llama31-p4b) in context,patch:no_digit_spaces:example,arithmetic,"Answer the question. Write the final answer after ""####"". Write numbers with the digits 0-9. Write the final answer without spaces between its digits.
+
+Question: A train travels 50 kilometers every hour. How many kilometers does it travel in 5 hours?","प्रश्न का उत्तर दीजिए। अंतिम उत्तर ""####"" के बाद लिखिए। संख्याएँ 0-9 अंकों में लिखिए। अंतिम उत्तर के अंकों के बीच रिक्त स्थान न छोड़िए।
+
+प्रश्न: एक रेलगाड़ी हर घंटे 50 किलोमीटर चलती है। 5 घंटों में वह कितने किलोमीटर चलेगी?",250,SAME,YES,NONE,NATURAL,NONE,,,ChatGPT_AI,2026-12-22

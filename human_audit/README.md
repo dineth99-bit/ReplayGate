@@ -3,6 +3,9 @@
 This is the bilingual human audit of the non-English text described in Appendix C. It is prepared but has not
 been carried out yet.
 
+An LLM (Reviewer 3 in Appendix C) filled in the same sheets on 2026-12-22. Its answers are in
+`data/translation_review/reviewer3/`; they are an LLM review and do not count as this audit.
+
 ## Who reviews
 
 - **Per language** (Spanish, Chinese, Hindi, Swahili): two people who are fluent in English and native or
@@ -62,7 +65,7 @@ Run every command from the repository root.
 5. Run `python human_audit/ingest.py`. It writes `AUDIT_RESULT.md` and `AUDIT_RESULT.csv`, with one outcome per
    pair:
    - **keep**: no flag;
-   - **reword**: flagged by both reviewers;
+   - **reword**: flagged by both reviewers, or by the only one if there is no second review;
    - **disputed**: flagged by one reviewer only; the analysis is reported both ways.
 
 ## After the audit
@@ -81,4 +84,4 @@ excluded, as in the LLM review.
 | `make_packets.py` | Builds the Excel packets, and converts returned Excel files to CSV (`--ingest`). |
 | `audit_rules.py` | The allowed values and the flag rule. |
 | `second_review.py` | Draws Reviewer 2's sample. |
-| `ingest.py` | Validates the entries, combines the two reviews, computes agreement and writes the results. |
+| `ingest.py` | Validates the entries, combines the reviews, computes agreement and writes the results; `--dir` reads the sheets of another folder. |

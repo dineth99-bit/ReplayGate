@@ -1,7 +1,8 @@
 """Localized resources for rendering structured cases.
 
-Every non-English string here was written by a non-native author and MUST be checked by
-native speakers before results in that language are reported (see `export-validation`).
+The non-English strings were drafted with an LLM by a non-native author and reviewed by three LLMs
+(data/translation_review/, Appendix C). No native speaker has checked them; human_audit/ holds the
+sheets for such a check, and `export-validation` writes review sheets for new strings.
 Templates avoid constructions that need gender or noun-class agreement with names;
 where agreement with an object is unavoidable, the object entry carries the agreeing form
 (Spanish "cuantos", Swahili "ngapi", Hindi oblique forms "sg_obl"/"pl_obl" before postpositions).

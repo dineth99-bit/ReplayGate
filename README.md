@@ -35,12 +35,12 @@ experiments/             one folder per analysis; each script states its inputs 
   second_fix/              the second incident fix
   label_validation/        validation of uncertain truth labels with new truth-only runs
   sequential/              Q3: the sequential incident-driven fix experiment
-  translation_review/      the two LLM reviews of the non-English templates
+  translation_review/      comparison of the first two LLM reviews of the non-English templates
 data/
   items/                   frozen item files with SHA-256 manifests (r4*: the fresh cases of Q3)
   banks/                   graded outcome banks (.npz), primary and strict grading
   protocol/                protocol table, frozen splits, sequential-fix versions, label-validation set
-  translation_review/      review packets and both reviews (templates and the fix sentence)
+  translation_review/      review packets and the three LLM reviews of the non-English text
   grading_audit/           hand audit of the answer parser
   raw/                     graded raw responses (sqlite); separate archive, see below
 configs/                 model configurations: weight files and hashes, engine build, server flags, request settings

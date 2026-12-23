@@ -10,7 +10,8 @@ import pandas as pd
 from audit_rules import FIELDS, flagged
 
 lang = sys.argv[1]
-d = pd.read_csv(Path(__file__).parent / f"completed/audit_{lang}.csv", dtype=str).fillna("")
+d = pd.read_csv(Path(__file__).parent / f"completed/audit_{lang}.csv", dtype=str,
+                keep_default_na=False).fillna("")     # "NA" is an answer, not a blank
 f = d.apply(flagged, axis=1)
 acc = d.index[~f].to_numpy()
 rng = np.random.default_rng([4041, ["es", "zh", "hi", "sw"].index(lang)])
