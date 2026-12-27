@@ -1,0 +1,139 @@
+{
+ "config": {
+  "name": "default",
+  "seed": 0,
+  "alpha": 0.05,
+  "harm": {
+   "overall": 0.01,
+   "language": 0.02
+  },
+  "datasets": [
+   "ours",
+   "belebele",
+   "mgsm",
+   "global_mmlu",
+   "xquad"
+  ],
+  "replicates": {
+   "unchanged": 100,
+   "release": 200,
+   "levels": 60,
+   "sequences": 200
+  },
+  "gates": [
+   "always-ship",
+   "all-pass",
+   "recorded-drop",
+   "sample-drop",
+   "language-drop",
+   "recorded-test",
+   "replay",
+   {
+    "gate": "replay",
+    "label": "replay x3",
+    "params": {
+     "repeats": 3
+    }
+   },
+   "representative",
+   "balanced",
+   "per-language",
+   "language+recurrence",
+   "stratified"
+  ],
+  "releases": {
+   "english_share": 0.8,
+   "budgets": [
+    50,
+    100,
+    250,
+    500,
+    1000,
+    2000,
+    4000,
+    8000
+   ]
+  },
+  "traffic": {
+   "english_shares": [
+    0.95,
+    0.6,
+    0.2
+   ],
+   "budgets": [
+    250,
+    1000,
+    4000
+   ]
+  },
+  "levels": {
+   "alphas": [
+    0.001,
+    0.005,
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.7,
+    0.9
+   ],
+   "budgets": [
+    250,
+    1000,
+    4000
+   ]
+  },
+  "sequences": {
+   "length": 20,
+   "budget": 4000
+  }
+ },
+ "gates": [
+  "always-ship",
+  "all-pass",
+  "recorded-drop",
+  "sample-drop",
+  "language-drop",
+  "recorded-test",
+  "replay",
+  {
+   "gate": "replay",
+   "label": "replay x3",
+   "params": {
+    "repeats": 3
+   }
+  },
+  "representative",
+  "balanced",
+  "per-language",
+  "language+recurrence",
+  "stratified"
+ ],
+ "tracks": [
+  "releases",
+  "traffic",
+  "levels",
+  "sequences"
+ ],
+ "quick": false,
+ "grading": "primary",
+ "datasets": [
+  "ours",
+  "belebele",
+  "mgsm",
+  "global_mmlu",
+  "xquad"
+ ],
+ "replicates": {
+  "unchanged": 100,
+  "release": 200,
+  "levels": 60,
+  "sequences": 200
+ },
+ "replaygate": "1.0.0",
+ "numpy": "2.5.3",
+ "pandas": "3.0.6",
+ "python": "3.12.3"
+}

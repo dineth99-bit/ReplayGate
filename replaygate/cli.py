@@ -10,6 +10,7 @@
   sim-bank           simulated bank with the same format (dry runs, planning, tests)
   analyze            all experiments, tables, figures, summary.md      [cheap, offline]
   analyze-suite      the same analysis on several banks + a cross-dataset comparison
+  benchmark          compare release gates, including your own, on the stored outcomes [cheap, offline]
 """
 from __future__ import annotations
 
@@ -249,9 +250,19 @@ def cmd_analyze_suite(a):
     print(f"\n{len(cd)} headline rows; see {a.out}/cross_dataset.md and fig_cross_dataset.png")
 
 
+def cmd_benchmark(a):
+    from .benchmark.main import run
+    run(a)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="replaygate")
     sub = ap.add_subparsers(dest="cmd", required=True)
+
+    from .benchmark.main import add_arguments
+    p = sub.add_parser("benchmark", help="compare release gates, including your own, on the stored outcomes")
+    add_arguments(p)
+    p.set_defaults(fn=cmd_benchmark)
 
     p = sub.add_parser("make-items")
     p.add_argument("--tasks", default="arithmetic,lookup")

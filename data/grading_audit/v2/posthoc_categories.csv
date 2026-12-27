@@ -1,0 +1,41 @@
+id,category,meaning
+A0080,span_in_sentence,The response gives a text span inside a sentence or behind a label; the program compares the whole text
+A0160,span_in_sentence,The response gives a text span inside a sentence or behind a label; the program compares the whole text
+A0214,span_in_sentence,The response gives a text span inside a sentence or behind a label; the program compares the whole text
+A0588,span_in_sentence,The response gives a text span inside a sentence or behind a label; the program compares the whole text
+A0832,span_in_sentence,The response gives a text span inside a sentence or behind a label; the program compares the whole text
+A0968,span_in_sentence,The response gives a text span inside a sentence or behind a label; the program compares the whole text
+A0148,span_in_sentence,The response gives a text span inside a sentence or behind a label; the program compares the whole text
+A0166,span_in_sentence,The response gives a text span inside a sentence or behind a label; the program compares the whole text
+A0454,marker_not_final,"The text after the marker is not the conclusion: working follows the marker, or a later line corrects it"
+A0521,marker_not_final,"The text after the marker is not the conclusion: working follows the marker, or a later line corrects it"
+A0529,marker_not_final,"The text after the marker is not the conclusion: working follows the marker, or a later line corrects it"
+A0582,marker_not_final,"The text after the marker is not the conclusion: working follows the marker, or a later line corrects it"
+A0501,marker_not_final,"The text after the marker is not the conclusion: working follows the marker, or a later line corrects it"
+A0206,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0223,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0142,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0484,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0493,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0926,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0606,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0741,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0956,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0983,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0370,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0302,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0147,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0863,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0950,unmarked,"No marker, often because the response is cut off: the program takes the last value in the text, a reader the stated conclusion (or none)"
+A0088,declined,The response says that the answer cannot be determined; the program takes a value from the working
+A0383,declined,The response says that the answer cannot be determined; the program takes a value from the working
+A0833,declined,The response says that the answer cannot be determined; the program takes a value from the working
+A0844,declined,The response says that the answer cannot be determined; the program takes a value from the working
+A0774,declined,The response says that the answer cannot be determined; the program takes a value from the working
+A0115,declined,The response says that the answer cannot be determined; the program takes a value from the working
+A0453,parser_defect,"The program misreads a marked answer: digits with spaces, a Chinese numeral inside a word, or #### used as a heading"
+A0732,parser_defect,"The program misreads a marked answer: digits with spaces, a Chinese numeral inside a word, or #### used as a heading"
+A0034,parser_defect,"The program misreads a marked answer: digits with spaces, a Chinese numeral inside a word, or #### used as a heading"
+A0294,parser_defect,"The program misreads a marked answer: digits with spaces, a Chinese numeral inside a word, or #### used as a heading"
+A0627,parser_defect,"The program misreads a marked answer: digits with spaces, a Chinese numeral inside a word, or #### used as a heading"
+A0069,parser_defect,"The program misreads a marked answer: digits with spaces, a Chinese numeral inside a word, or #### used as a heading"

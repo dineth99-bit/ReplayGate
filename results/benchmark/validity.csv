@@ -1,0 +1,105 @@
+gate,budget,false_block,false_block_lo,false_block_hi,n_unchanged,decision_error,valid,strictly_valid,highest_dataset_rate,highest_dataset,best_if_valid,best_if_strictly_valid
+all-pass,50,0.978824,0.97554,0.981675,8500,0.496111,False,False,0.998947,ours,replay,replay
+all-pass,100,0.993765,0.991854,0.99523,8500,0.5,False,False,1,ours,replay x3,replay x3
+all-pass,250,0.994353,0.992521,0.995738,8500,0.5,False,False,1,ours,replay,replay
+all-pass,500,0.994,0.99212,0.995433,8500,0.5,False,False,1,mgsm,replay x3,replay
+all-pass,1000,0.993765,0.991854,0.99523,8500,0.5,False,False,1,mgsm,balanced,balanced
+all-pass,2000,0.994118,0.992254,0.995535,8500,0.5,False,False,1,mgsm,balanced,balanced
+all-pass,4000,0.993412,0.991455,0.994923,8500,0.5,False,False,1,ours,stratified,stratified
+all-pass,8000,0.993647,0.991721,0.995127,8500,0.5,False,False,0.999474,ours,stratified,stratified
+always-ship,50,0,0,0.000451749,8500,0.5,True,True,0,belebele,replay,replay
+always-ship,100,0,0,0.000451749,8500,0.5,True,True,0,belebele,replay x3,replay x3
+always-ship,250,0,0,0.000451749,8500,0.5,True,True,0,belebele,replay,replay
+always-ship,500,0,0,0.000451749,8500,0.5,True,True,0,belebele,replay x3,replay
+always-ship,1000,0,0,0.000451749,8500,0.5,True,True,0,belebele,balanced,balanced
+always-ship,2000,0,0,0.000451749,8500,0.5,True,True,0,belebele,balanced,balanced
+always-ship,4000,0,0,0.000451749,8500,0.5,True,True,0,belebele,stratified,stratified
+always-ship,8000,0,0,0.000451749,8500,0.5,True,True,0,belebele,stratified,stratified
+balanced,50,0.00388235,0.00276585,0.0054471,8500,0.459825,True,True,0.00533333,global_mmlu,replay,replay
+balanced,100,0.0103529,0.0084114,0.0127369,8500,0.408152,True,True,0.0136842,ours,replay x3,replay x3
+balanced,250,0.0215294,0.0186531,0.024838,8500,0.334822,True,True,0.0305263,ours,replay,replay
+balanced,500,0.0288235,0.0254739,0.0325988,8500,0.276816,True,True,0.036,mgsm,replay x3,replay
+balanced,1000,0.0382353,0.0343627,0.0425251,8500,0.227771,True,True,0.0453333,global_mmlu,balanced,balanced
+balanced,2000,0.0370588,0.0332474,0.0412885,8500,0.205929,True,True,0.0473333,global_mmlu,balanced,balanced
+balanced,4000,0.0383529,0.0344743,0.0426487,8500,0.204708,True,True,0.0446667,global_mmlu,stratified,stratified
+balanced,8000,0.0365882,0.0328016,0.0407935,8500,0.204049,True,True,0.0426667,mgsm,stratified,stratified
+language+recurrence,50,0.00247059,0.00161653,0.00377416,8500,0.477927,True,True,0.006,mgsm,replay,replay
+language+recurrence,100,0.00435294,0.00315981,0.00599389,8500,0.405328,True,True,0.00789474,ours,replay x3,replay x3
+language+recurrence,250,0.00517647,0.00385847,0.00694154,8500,0.320734,True,True,0.0113333,mgsm,replay,replay
+language+recurrence,500,0.00929412,0.00746428,0.0115673,8500,0.269811,True,True,0.014,mgsm,replay x3,replay
+language+recurrence,1000,0.0181176,0.0154921,0.0211785,8500,0.234363,True,True,0.0313333,mgsm,balanced,balanced
+language+recurrence,2000,0.0294118,0.026027,0.0332217,8500,0.212635,True,True,0.0433333,mgsm,balanced,balanced
+language+recurrence,4000,0.0318824,0.0283537,0.0358339,8500,0.195926,True,True,0.0433333,mgsm,stratified,stratified
+language+recurrence,8000,0.0355294,0.0317992,0.0396793,8500,0.185919,True,True,0.05,ours,stratified,stratified
+language-drop,50,0.516941,0.506312,0.527555,8500,0.333743,False,False,0.576,mgsm,replay,replay
+language-drop,100,0.657412,0.647254,0.667428,8500,0.320759,False,False,0.708421,ours,replay x3,replay x3
+language-drop,250,0.755176,0.745921,0.764201,8500,0.322176,False,False,0.816316,ours,replay,replay
+language-drop,500,0.808,0.799488,0.816234,8500,0.321962,False,False,0.856842,ours,replay x3,replay
+language-drop,1000,0.714,0.704298,0.723508,8500,0.261517,False,False,0.784,global_mmlu,balanced,balanced
+language-drop,2000,0.634941,0.624647,0.645113,8500,0.22911,False,False,0.684667,global_mmlu,balanced,balanced
+language-drop,4000,0.571882,0.561333,0.582367,8500,0.205231,False,False,0.620667,global_mmlu,stratified,stratified
+language-drop,8000,0.482118,0.471505,0.492746,8500,0.181414,False,False,0.551333,global_mmlu,stratified,stratified
+per-language,50,0.00517647,0.00385847,0.00694154,8500,0.475865,True,True,0.008,global_mmlu,replay,replay
+per-language,100,0.00447059,0.00325894,0.00612994,8500,0.464138,True,True,0.00733333,global_mmlu,replay x3,replay x3
+per-language,250,0.00929412,0.00746428,0.0115673,8500,0.397233,True,True,0.0173333,mgsm,replay,replay
+per-language,500,0.0144706,0.0121423,0.0172376,8500,0.330527,True,True,0.0213333,mgsm,replay x3,replay
+per-language,1000,0.0261176,0.0229352,0.0297282,8500,0.272984,True,True,0.0353333,mgsm,balanced,balanced
+per-language,2000,0.0288235,0.0254739,0.0325988,8500,0.229747,True,True,0.0421053,ours,balanced,balanced
+per-language,4000,0.0391765,0.0352557,0.0435136,8500,0.201528,True,True,0.0531579,ours,stratified,stratified
+per-language,8000,0.0385882,0.0346975,0.0428958,8500,0.184815,True,True,0.0553333,mgsm,stratified,stratified
+recorded-drop,50,0.981294,0.978189,0.983965,8500,0.496944,False,False,1,ours,replay,replay
+recorded-drop,100,0.990235,0.987912,0.992116,8500,0.5,False,False,1,ours,replay x3,replay x3
+recorded-drop,250,0.991765,0.989609,0.993476,8500,0.5,False,False,1,ours,replay,replay
+recorded-drop,500,0.990471,0.988172,0.992326,8500,0.5,False,False,1,mgsm,replay x3,replay
+recorded-drop,1000,0.992118,0.990003,0.993788,8500,0.5,False,False,1,mgsm,balanced,balanced
+recorded-drop,2000,0.990235,0.987912,0.992116,8500,0.5,False,False,1,mgsm,balanced,balanced
+recorded-drop,4000,0.991529,0.989347,0.993268,8500,0.5,False,False,1,mgsm,stratified,stratified
+recorded-drop,8000,0.990471,0.988172,0.992326,8500,0.5,False,False,1,ours,stratified,stratified
+recorded-test,50,0.719294,0.709644,0.728746,8500,0.407286,False,False,0.937895,ours,replay,replay
+recorded-test,100,0.85,0.842251,0.857433,8500,0.474605,False,False,0.976842,ours,replay x3,replay x3
+recorded-test,250,0.859765,0.85222,0.866984,8500,0.484359,False,False,0.978947,ours,replay,replay
+recorded-test,500,0.859765,0.85222,0.866984,8500,0.482105,False,False,0.979474,ours,replay x3,replay
+recorded-test,1000,0.861529,0.854023,0.868709,8500,0.482785,False,False,0.980526,ours,balanced,balanced
+recorded-test,2000,0.860353,0.852821,0.867559,8500,0.482938,False,False,0.975789,ours,balanced,balanced
+recorded-test,4000,0.862471,0.854985,0.869629,8500,0.48334,False,False,0.976842,ours,stratified,stratified
+recorded-test,8000,0.861882,0.854384,0.869054,8500,0.482073,False,False,0.98,ours,stratified,stratified
+replay,50,0.00976471,0.00788446,0.0120879,8500,0.35328,True,True,0.018,mgsm,replay,replay
+replay,100,0.0155294,0.0131112,0.0183854,8500,0.304402,True,True,0.0194737,ours,replay x3,replay x3
+replay,250,0.0238824,0.0208451,0.0273497,8500,0.269402,True,True,0.03,ours,replay,replay
+replay,500,0.0242353,0.0211747,0.0277258,8500,0.263636,True,True,0.0336842,ours,replay x3,replay
+replay,1000,0.0236471,0.0206256,0.027099,8500,0.262311,True,True,0.0310526,ours,balanced,balanced
+replay,2000,0.0251765,0.0220543,0.0287276,8500,0.266731,True,True,0.036,mgsm,balanced,balanced
+replay,4000,0.0263529,0.0231556,0.0299782,8500,0.264619,True,True,0.0373684,ours,stratified,stratified
+replay,8000,0.0257647,0.0226047,0.0293531,8500,0.264687,True,True,0.034,mgsm,stratified,stratified
+replay x3,50,0.0101176,0.00820041,0.0124775,8500,0.355598,True,True,0.0152632,ours,replay,replay
+replay x3,100,0.0189412,0.016253,0.022064,8500,0.298885,True,True,0.038,mgsm,replay x3,replay x3
+replay x3,250,0.0332941,0.029686,0.0373239,8500,0.269872,True,True,0.044,mgsm,replay,replay
+replay x3,500,0.0482353,0.0438808,0.052998,8500,0.255096,True,False,0.0583333,xquad,replay x3,replay
+replay x3,1000,0.0484706,0.0441055,0.0532437,8500,0.254754,True,False,0.0527778,xquad,balanced,balanced
+replay x3,2000,0.0495294,0.0451168,0.054349,8500,0.257824,True,False,0.0586667,mgsm,balanced,balanced
+replay x3,4000,0.0478824,0.0435438,0.0526294,8500,0.252176,True,False,0.058,mgsm,stratified,stratified
+replay x3,8000,0.0508235,0.0463538,0.0556991,8500,0.256677,True,False,0.0566667,global_mmlu,stratified,stratified
+representative,50,0.0242353,0.0211747,0.0277258,8500,0.431218,True,True,0.0321053,ours,replay,replay
+representative,100,0.0435294,0.0393939,0.0480774,8500,0.398508,True,True,0.0522222,xquad,replay x3,replay x3
+representative,250,0.0461176,0.0418601,0.0507853,8500,0.349801,True,False,0.0544444,xquad,replay,replay
+representative,500,0.0465882,0.0423089,0.0512772,8500,0.319167,True,False,0.0516667,xquad,replay x3,replay
+representative,1000,0.0464706,0.0421967,0.0511542,8500,0.295118,True,False,0.05,global_mmlu,balanced,balanced
+representative,2000,0.048,0.0436561,0.0527522,8500,0.280798,True,False,0.0633333,global_mmlu,balanced,balanced
+representative,4000,0.0447059,0.0405144,0.0493087,8500,0.270114,True,True,0.0513333,mgsm,stratified,stratified
+representative,8000,0.0494118,0.0450044,0.0542262,8500,0.265648,True,False,0.0578947,ours,stratified,stratified
+sample-drop,50,0.340471,0.330471,0.350615,8500,0.326581,False,False,0.381111,xquad,replay,replay
+sample-drop,100,0.386706,0.376406,0.397108,8500,0.297468,False,False,0.416316,ours,replay x3,replay x3
+sample-drop,250,0.312471,0.302704,0.322407,8500,0.261795,False,False,0.353333,xquad,replay,replay
+sample-drop,500,0.303647,0.293962,0.31351,8500,0.23839,False,False,0.348333,xquad,replay x3,replay
+sample-drop,1000,0.272471,0.26311,0.282037,8500,0.22422,False,False,0.347222,xquad,balanced,balanced
+sample-drop,2000,0.235412,0.226513,0.244549,8500,0.214131,False,False,0.302222,xquad,balanced,balanced
+sample-drop,4000,0.210941,0.202399,0.219744,8500,0.20896,False,False,0.292778,xquad,stratified,stratified
+sample-drop,8000,0.191059,0.182841,0.199555,8500,0.209726,False,False,0.275556,xquad,stratified,stratified
+stratified,50,0.00470588,0.00345792,0.00640134,8500,0.477407,True,True,0.00866667,mgsm,replay,replay
+stratified,100,0.00470588,0.00345792,0.00640134,8500,0.408024,True,True,0.00733333,mgsm,replay x3,replay x3
+stratified,250,0.00752941,0.00590113,0.00960264,8500,0.321777,True,True,0.014,mgsm,replay,replay
+stratified,500,0.0128235,0.0106421,0.0154451,8500,0.268689,True,True,0.0206667,mgsm,replay x3,replay
+stratified,1000,0.02,0.0172333,0.0232003,8500,0.234441,True,True,0.026,global_mmlu,balanced,balanced
+stratified,2000,0.0228235,0.0198576,0.0262205,8500,0.209501,True,True,0.0266667,xquad,balanced,balanced
+stratified,4000,0.0294118,0.026027,0.0332217,8500,0.189476,True,True,0.0366667,mgsm,stratified,stratified
+stratified,8000,0.0317647,0.0282428,0.0357097,8500,0.179825,True,True,0.0405263,ours,stratified,stratified

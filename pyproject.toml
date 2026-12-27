@@ -4,13 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "replaygate"
-version = "0.2.0"
-description = "Failure-derived test sets and LLM release decisions: selection bias, estimands, multilingual coverage"
+version = "1.0.0"
+description = "A benchmark for LLM release gates: false blocks, missed regressions and evaluation cost, replayed from stored outcomes"
+readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0", "matplotlib>=3.7"]
 
 [project.optional-dependencies]
 test = ["pytest"]
+tables = ["pyarrow>=14"]
 
 [project.scripts]
 replaygate = "replaygate.cli:main"

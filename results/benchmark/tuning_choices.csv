@@ -1,0 +1,121 @@
+held_out_by,held_out,budget,what,choice,error_elsewhere,releases_chosen_on,harmless_chosen_on,releases_scored,suite_share,repeats,replay_alpha,check
+dataset,belebele,250,tuned,replay x3,0.24809,83,20,22,,,,
+dataset,belebele,250,best reference gate,replay x3,0.24809,83,20,22,,,,
+dataset,belebele,500,tuned,share0.5_x3_alpha0.75_check,0.226344,83,20,22,0.5,3,0.75,True
+dataset,belebele,500,best reference gate,replay,0.244707,83,20,22,,,,
+dataset,belebele,1000,tuned,share0.75_x3_alpha0.75_check,0.195838,83,20,22,0.75,3,0.75,True
+dataset,belebele,1000,best reference gate,language+recurrence,0.226131,83,20,22,,,,
+dataset,belebele,2000,tuned,share0.5_x3_alpha0.5_check,0.169921,83,20,22,0.5,3,0.5,True
+dataset,belebele,2000,best reference gate,language+recurrence,0.205188,83,20,22,,,,
+dataset,belebele,4000,tuned,share0.75_x3_alpha0.75_check,0.150883,83,20,22,0.75,3,0.75,True
+dataset,belebele,4000,best reference gate,stratified,0.186473,83,20,22,,,,
+dataset,global_mmlu,250,tuned,share0.75_x1_alpha0.75_check,0.26523,86,23,19,0.75,1,0.75,True
+dataset,global_mmlu,250,best reference gate,replay,0.271183,86,23,19,,,,
+dataset,global_mmlu,500,tuned,share0.75_x3_alpha0.75_check,0.227558,86,23,19,0.75,3,0.75,True
+dataset,global_mmlu,500,best reference gate,language+recurrence,0.262453,86,23,19,,,,
+dataset,global_mmlu,1000,tuned,share0.5_x3_alpha0.5_check,0.192547,86,23,19,0.5,3,0.5,True
+dataset,global_mmlu,1000,best reference gate,balanced,0.217534,86,23,19,,,,
+dataset,global_mmlu,2000,tuned,share0.25_x3_alpha0.75_check,0.160813,86,23,19,0.25,3,0.75,True
+dataset,global_mmlu,2000,best reference gate,balanced,0.191813,86,23,19,,,,
+dataset,global_mmlu,4000,tuned,share0.25_x3_alpha0.5_check,0.136456,86,23,19,0.25,3,0.5,True
+dataset,global_mmlu,4000,best reference gate,stratified,0.166084,86,23,19,,,,
+dataset,mgsm,250,tuned,share0.75_x1_alpha0.75_check,0.257798,86,23,19,0.75,1,0.75,True
+dataset,mgsm,250,best reference gate,replay,0.262957,86,23,19,,,,
+dataset,mgsm,500,tuned,share0.75_x3_alpha0.75_check,0.222899,86,23,19,0.75,3,0.75,True
+dataset,mgsm,500,best reference gate,replay,0.252001,86,23,19,,,,
+dataset,mgsm,1000,tuned,share0.75_x1_alpha0.75_check,0.195782,86,23,19,0.75,1,0.75,True
+dataset,mgsm,1000,best reference gate,balanced,0.241598,86,23,19,,,,
+dataset,mgsm,2000,tuned,share0.5_x3_alpha0.75_check,0.167089,86,23,19,0.5,3,0.75,True
+dataset,mgsm,2000,best reference gate,stratified,0.217577,86,23,19,,,,
+dataset,mgsm,4000,tuned,share0.25_x3_alpha0.5_check,0.143142,86,23,19,0.25,3,0.5,True
+dataset,mgsm,4000,best reference gate,stratified,0.191951,86,23,19,,,,
+dataset,ours,250,tuned,share0.75_x1_alpha0.75_check,0.263861,82,21,23,0.75,1,0.75,True
+dataset,ours,250,best reference gate,replay x3,0.271346,82,21,23,,,,
+dataset,ours,500,tuned,share0.5_x3_alpha0.75_check,0.222975,82,21,23,0.5,3,0.75,True
+dataset,ours,500,best reference gate,stratified,0.261666,82,21,23,,,,
+dataset,ours,1000,tuned,share0.75_x1_alpha0.75_check,0.1885,82,21,23,0.75,1,0.75,True
+dataset,ours,1000,best reference gate,balanced,0.225366,82,21,23,,,,
+dataset,ours,2000,tuned,share0.5_x3_alpha0.75_check,0.162339,82,21,23,0.5,3,0.75,True
+dataset,ours,2000,best reference gate,balanced,0.213222,82,21,23,,,,
+dataset,ours,4000,tuned,share0.75_x3_alpha0.75_check,0.146995,82,21,23,0.75,3,0.75,True
+dataset,ours,4000,best reference gate,stratified,0.204381,82,21,23,,,,
+dataset,xquad,250,tuned,share0.75_x1_alpha0.75_check,0.278615,83,21,22,0.75,1,0.75,True
+dataset,xquad,250,best reference gate,replay x3,0.282728,83,21,22,,,,
+dataset,xquad,500,tuned,share0.75_x1_alpha0.5_check,0.236852,83,21,22,0.75,1,0.5,True
+dataset,xquad,500,best reference gate,replay x3,0.265951,83,21,22,,,,
+dataset,xquad,1000,tuned,share0.75_x1_alpha0.75_check,0.191878,83,21,22,0.75,1,0.75,True
+dataset,xquad,1000,best reference gate,balanced,0.226114,83,21,22,,,,
+dataset,xquad,2000,tuned,share0.5_x3_alpha0.5_check,0.158833,83,21,22,0.5,3,0.5,True
+dataset,xquad,2000,best reference gate,balanced,0.199198,83,21,22,,,,
+dataset,xquad,4000,tuned,share0.25_x3_alpha0.5_check,0.135378,83,21,22,0.25,3,0.5,True
+dataset,xquad,4000,best reference gate,stratified,0.188081,83,21,22,,,,
+group,gemma3-12b,250,tuned,share0.75_x1_alpha0.75_check,0.312115,72,20,33,0.75,1,0.75,True
+group,gemma3-12b,250,best reference gate,replay x3,0.322861,72,20,33,,,,
+group,gemma3-12b,500,tuned,share0.75_x1_alpha0.5_check,0.275649,72,20,33,0.75,1,0.5,True
+group,gemma3-12b,500,best reference gate,balanced,0.297067,72,20,33,,,,
+group,gemma3-12b,1000,tuned,share0.75_x1_alpha0.75_check,0.228822,72,20,33,0.75,1,0.75,True
+group,gemma3-12b,1000,best reference gate,balanced,0.251202,72,20,33,,,,
+group,gemma3-12b,2000,tuned,share0.25_x3_alpha0.5_check,0.196442,72,20,33,0.25,3,0.5,True
+group,gemma3-12b,2000,best reference gate,balanced,0.228606,72,20,33,,,,
+group,gemma3-12b,4000,tuned,share0.25_x3_alpha0.5_check,0.173053,72,20,33,0.25,3,0.5,True
+group,gemma3-12b,4000,best reference gate,stratified,0.222909,72,20,33,,,,
+group,llama31-8b,250,tuned,share0.75_x1_alpha0.75_check,0.234737,77,20,28,0.75,1,0.75,True
+group,llama31-8b,250,best reference gate,replay,0.247264,77,20,28,,,,
+group,llama31-8b,500,tuned,share0.75_x1_alpha0.5_check,0.194134,77,20,28,0.75,1,0.5,True
+group,llama31-8b,500,best reference gate,stratified,0.233487,77,20,28,,,,
+group,llama31-8b,1000,tuned,share0.75_x1_alpha0.75_check,0.155751,77,20,28,0.75,1,0.75,True
+group,llama31-8b,1000,best reference gate,stratified,0.200269,77,20,28,,,,
+group,llama31-8b,2000,tuned,share0.5_x3_alpha0.5_check,0.126661,77,20,28,0.5,3,0.5,True
+group,llama31-8b,2000,best reference gate,balanced,0.178525,77,20,28,,,,
+group,llama31-8b,4000,tuned,share0.75_x3_alpha0.75_check,0.104128,77,20,28,0.75,3,0.75,True
+group,llama31-8b,4000,best reference gate,stratified,0.157593,77,20,28,,,,
+group,qwen3-30b-a3b,250,tuned,share0.75_x1_alpha0.75_check,0.272652,95,26,10,0.75,1,0.75,True
+group,qwen3-30b-a3b,250,best reference gate,replay x3,0.277836,95,26,10,,,,
+group,qwen3-30b-a3b,500,tuned,share0.75_x1_alpha0.5_check,0.235239,95,26,10,0.75,1,0.5,True
+group,qwen3-30b-a3b,500,best reference gate,stratified,0.26852,95,26,10,,,,
+group,qwen3-30b-a3b,1000,tuned,share0.75_x1_alpha0.75_check,0.198171,95,26,10,0.75,1,0.75,True
+group,qwen3-30b-a3b,1000,best reference gate,balanced,0.230285,95,26,10,,,,
+group,qwen3-30b-a3b,2000,tuned,share0.25_x3_alpha0.75_check,0.17029,95,26,10,0.25,3,0.75,True
+group,qwen3-30b-a3b,2000,best reference gate,balanced,0.206825,95,26,10,,,,
+group,qwen3-30b-a3b,4000,tuned,share0.75_x3_alpha0.75_check,0.146899,95,26,10,0.75,3,0.75,True
+group,qwen3-30b-a3b,4000,best reference gate,stratified,0.187594,95,26,10,,,,
+group,qwen3-8b,250,tuned,replay x3,0.20747,71,15,34,,,,
+group,qwen3-8b,250,best reference gate,replay x3,0.20747,71,15,34,,,,
+group,qwen3-8b,500,tuned,replay x3,0.185536,71,15,34,,,,
+group,qwen3-8b,500,best reference gate,replay x3,0.185536,71,15,34,,,,
+group,qwen3-8b,1000,tuned,share0.75_x3_alpha0.75_check,0.17843,71,15,34,0.75,3,0.75,True
+group,qwen3-8b,1000,best reference gate,replay,0.19971,71,15,34,,,,
+group,qwen3-8b,2000,tuned,share0.25_x3_alpha0.75_check,0.16183,71,15,34,0.25,3,0.75,True
+group,qwen3-8b,2000,best reference gate,replay x3,0.191399,71,15,34,,,,
+group,qwen3-8b,4000,tuned,share0.25_x3_alpha0.5_check,0.145305,71,15,34,0.25,3,0.5,True
+group,qwen3-8b,4000,best reference gate,stratified,0.175372,71,15,34,,,,
+family,gemma3,250,tuned,share0.75_x1_alpha0.75_check,0.316593,62,16,33,0.75,1,0.75,True
+family,gemma3,250,best reference gate,replay x3,0.325781,62,16,33,,,,
+family,gemma3,500,tuned,share0.5_x3_alpha0.75_check,0.277276,62,16,33,0.5,3,0.75,True
+family,gemma3,500,best reference gate,balanced,0.280486,62,16,33,,,,
+family,gemma3,1000,tuned,share0.75_x1_alpha0.75_check,0.226885,62,16,33,0.75,1,0.75,True
+family,gemma3,1000,best reference gate,balanced,0.237296,62,16,33,,,,
+family,gemma3,2000,tuned,share0.25_x3_alpha0.5_check,0.193716,62,16,33,0.25,3,0.5,True
+family,gemma3,2000,best reference gate,balanced,0.214606,62,16,33,,,,
+family,gemma3,4000,tuned,share0.5_x3_alpha0.25_check,0.165829,62,16,33,0.5,3,0.25,True
+family,gemma3,4000,best reference gate,per-language,0.210887,62,16,33,,,,
+family,llama3,250,tuned,share0.75_x1_alpha0.75_check,0.258883,67,20,28,0.75,1,0.75,True
+family,llama3,250,best reference gate,replay,0.266961,67,20,28,,,,
+family,llama3,500,tuned,share0.75_x1_alpha0.5_check,0.219082,67,20,28,0.75,1,0.5,True
+family,llama3,500,best reference gate,replay,0.257061,67,20,28,,,,
+family,llama3,1000,tuned,share0.75_x1_alpha0.75_check,0.179249,67,20,28,0.75,1,0.75,True
+family,llama3,1000,best reference gate,balanced,0.228019,67,20,28,,,,
+family,llama3,2000,tuned,share0.5_x3_alpha0.5_check,0.145698,67,20,28,0.5,3,0.5,True
+family,llama3,2000,best reference gate,balanced,0.201682,67,20,28,,,,
+family,llama3,4000,tuned,share0.75_x3_alpha0.75_check,0.120366,67,20,28,0.75,3,0.75,True
+family,llama3,4000,best reference gate,stratified,0.181483,67,20,28,,,,
+family,qwen3,250,tuned,replay x3,0.210377,51,12,44,,,,
+family,qwen3,250,best reference gate,replay x3,0.210377,51,12,44,,,,
+family,qwen3,500,tuned,replay x3,0.189143,51,12,44,,,,
+family,qwen3,500,best reference gate,replay x3,0.189143,51,12,44,,,,
+family,qwen3,1000,tuned,share0.75_x3_alpha0.75_check,0.17492,51,12,44,0.75,3,0.75,True
+family,qwen3,1000,best reference gate,replay x3,0.190064,51,12,44,,,,
+family,qwen3,2000,tuned,share0.25_x3_alpha0.75_check,0.160497,51,12,44,0.25,3,0.75,True
+family,qwen3,2000,best reference gate,balanced,0.196434,51,12,44,,,,
+family,qwen3,4000,tuned,share0.25_x3_alpha0.5_check,0.147516,51,12,44,0.25,3,0.5,True
+family,qwen3,4000,best reference gate,stratified,0.18117,51,12,44,,,,

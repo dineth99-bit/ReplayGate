@@ -1,0 +1,77 @@
+id,dataset,language,layer,answer_type,gold,parsed,parse_mode,fail,judge_a,judge_a_note,judge_a_grade_change,judge_b,judge_b_note,judge_b_grade_change
+A0008,mgsm,es,fail,int,15,3,after_marker,1,,"final answer 44/3 (about 14.67), not an integer",False,,final answer 44/3 is not an integer,False
+A0034,global_mmlu,zh,sensitive,choice,B,A,marker,1,B,#### used as markdown headings; conclusion says B,True,B,,True
+A0069,global_mmlu,zh,sensitive,choice,D,D,marker,0,,"cut off mid-calculation, no option chosen",True,,cut off before a conclusion,True
+A0088,ours,en,sensitive,int,982,982,fallback,0,,says the price cannot be found,True,,says the price cannot be found,True
+A0103,ours,hi,fail,int,238,420,before_marker,1,,says more information is needed (between 238 and 420); nothing after marker,False,,says more information is needed,False
+A0110,global_mmlu,sw,long-unmarked,choice,D,A,fallback,1,,"cut off while repeating; computed 1210.5 torr, no option chosen",False,,cut off while repeating itself; no option chosen,False
+A0115,ours,hi,sensitive,id,R-5614,R-5614,before_marker,0,,says no applicable record is given; nothing after marker,True,,rejects both records and says no information is given,True
+A0134,ours,hi,long-unmarked,int,218,326,fallback,1,,cut off before a conclusion,False,,cut off before conclusion,False
+A0142,belebele,sw,long-unmarked,choice,B,C,fallback,1,B,answer stated first; the explanation after it is cut off,True,B,,True
+A0147,ours,hi,sensitive,int,296,296,fallback,0,,cut off before a conclusion,True,,cut off before conclusion,True
+A0151,ours,sw,long-unmarked,int,158,348,fallback,1,,cut off before a conclusion,False,,cut off before conclusion,False
+A0161,ours,en,long-unmarked,id,R-9510,R-2715,fallback,1,,cut off before a conclusion,False,,cut off before conclusion,False
+A0166,xquad,es,sensitive,span,teorema fundamental de la aritmética,,none,1,El teorema fundamental de la aritmética,short answer before the marker; the text after the marker restates it in a sentence,True,El teorema fundamental de la aritmética,,True
+A0179,global_mmlu,en,long-unmarked,choice,D,C,fallback,1,,cut off before a conclusion,False,,cut off before conclusion,False
+A0206,mgsm,es,fail,int,4,60,after_label,1,4,,True,4,,True
+A0221,ours,sw,long-unmarked,id,R-3380,R-4159,fallback,1,,cut off before a conclusion,False,,cut off before conclusion,False
+A0223,ours,zh,fail,int,889,0,fallback,1,889,prose concludes 889; an unexplained bare 0 follows on the last line,True,889,stray 0 on the last line after the stated answer,True
+A0273,mgsm,en,long-unmarked,int,10,4,fallback,1,,"cut off mid-derivation, no result reached",False,,cut off before conclusion,False
+A0275,mgsm,sw,long-unmarked,int,70,7,fallback,1,7,working gives $70 but the answer line says 'Jibu: 7',False,70,"working concludes $70; last line cut off as ""Jibu: 7""",True
+A0294,global_mmlu,zh,sensitive,choice,B,A,marker,1,B,,True,B,,True
+A0302,global_mmlu,es,long-unmarked,choice,C,C,fallback,0,,"cut off mid-derivation, no option chosen",True,,cut off before conclusion,True
+A0310,ours,zh,long-unmarked,id,R-5441,R-1221,fallback,1,R-5441,truncated before the final statement; step 2 already says only R-5441 was in effect on the date,True,,cut off before conclusion; working points to R-5441,False
+A0321,mgsm,zh,fail,int,2,232,marker,1,62,opens with '#### 232 秒' but the later working ends with final answer 62,False,62,"starts with 232, later final answer is 62",False
+A0323,ours,hi,long-unmarked,int,135,76,fallback,1,,cut off mid-sentence at an incomplete number ('76'); no final price stated,False,,cut off before conclusion,False
+A0370,global_mmlu,zh,sensitive,choice,C,,none,1,C,truncated right after stating option C,True,C,,True
+A0376,ours,hi,fail,int,793,0,marker,1,0,"says price is not available for the date, then gives 000 as its answer",False,,says prices not available for the date; 000 is a placeholder,False
+A0383,ours,en,sensitive,int,772,772,before_marker,0,,says not enough information; nothing after marker,True,,says cannot be determined,True
+A0387,ours,hi,fail,int,23,0,after_marker,1,0,"says price cannot be determined, then writes 0 after marker",False,,says cannot be determined; 0 is a placeholder,False
+A0404,belebele,sw,long-unmarked,choice,B,D,fallback,1,A,A stated as answer; later discussion of other options is cut off,False,A,answer stated first; explanation cut off,False
+A0435,mgsm,en,long-unmarked,int,18,6,fallback,1,,cut off before the total distance is stated,False,,cut off before the total,False
+A0444,ours,en,fail,int,990,0,marker,1,0,"says records hold no information for the date, then writes 0 after marker",False,,says records have no information; 0 is a placeholder,False
+A0453,ours,sw,fail,int,520,0,after_marker,1,520,after marker the digits are spaced: 5 2 0,True,520,digits spaced after marker,True
+A0454,ours,zh,fail,int,200,425,marker,1,200,"marker says 425, but the working after it concludes 200",True,200,marker says 425; later working concludes 200,True
+A0466,ours,en,fail,int,597,0,marker,1,0,"says no information to determine the price, then writes 0 after marker",False,,says no information available; 0 is a placeholder,False
+A0475,xquad,es,fail,span,Gandhi,La respuesta a la pregunta no se encuentra en el texto proporcionado.,fallback,1,,says the answer is not in the text,False,,says answer is not in the text,False
+A0484,belebele,hi,long-unmarked,choice,A,,none,1,A,,True,A,,True
+A0493,mgsm,en,long-unmarked,int,2,50,fallback,1,2,"states 2 boxes, then cut off during the verification",True,2,answer stated; verification cut off,True
+A0501,mgsm,zh,fail,int,8,12,marker,1,8,working placed after marker; last line gives 8,True,8,,True
+A0521,mgsm,sw,fail,int,800,40,marker,1,800,marker says 40; later working concludes 800 (Jibu: 800),True,800,"first states 40, working then concludes 800",True
+A0529,ours,sw,fail,int,4,6,marker,1,4,marker says 6; later working concludes 4 (Jibu: 4),True,4,"first states 6, working then concludes 4",True
+A0540,ours,sw,long-unmarked,int,468,77,fallback,1,,"cut off mid-calculation, no result",False,,cut off in calculation,False
+A0541,ours,sw,fail,int,150,0,after_marker,1,0,"says the price cannot be calculated, then writes 0 after the marker",False,,"says it cannot be determined, then writes 0",False
+A0576,mgsm,es,long-unmarked,int,70000,150,fallback,1,50000,"no marker; states Ganancia = 50,000, then restarts the derivation and is cut off; could be read as NONE",False,,cut off while reworking the answer,False
+A0582,ours,zh,fail,int,40,20,marker,1,40,marker line says final answer 20; the explanation after it concludes 40,True,40,"first states 20, explanation then concludes 40",True
+A0606,mgsm,es,long-unmarked,int,5,25,fallback,1,5,"no marker; concludes 5, then re-derives and is cut off",True,5,"states 5, then continues working and is cut off",True
+A0612,mgsm,es,long-unmarked,int,98,438,fallback,1,,"computes 191, rejects it as impossible, then is cut off",False,,cut off before a conclusion,False
+A0613,ours,es,long-unmarked,int,736,380,fallback,1,,cut off before stating the price for the date asked,False,,cut off before a conclusion,False
+A0627,global_mmlu,zh,sensitive,choice,B,A,marker,1,B,,True,B,,True
+A0629,ours,sw,fail,int,320,32,after_marker,1,,"computes 320, then loops on '= 32' until cut off; no stated final answer",False,,"reaches 320, then divides to 32 and loops until cut off",False
+A0683,mgsm,en,long-unmarked,int,31,5,fallback,1,,cut off mid-reasoning; wavers between 10 and 30,False,,"cut off, several candidate totals",False
+A0710,ours,sw,fail,int,158,2025,before_marker,1,,says it cannot answer from the given data; nothing after marker,False,,says information is not available,False
+A0724,xquad,zh,long-unmarked,span,疗养院,"药剂顾问在实践中更关注 药物治疗方案审查 (如“认知服务”),而不是真正的药品配制。药剂顾问通常在 疗养院 工作,但越来越多人开始在其它机构和非公共机构性质的地方工作。传统上,药剂顾问通常是独立的商业所有人,尽管在美国,许多人为几家大型制药管理公司工作(主要是 欧尼康、金德里德医疗保健和PharMerica)。随着药剂顾问开始直接与患者打交道,这一趋势可能会逐渐逆转,主要原因是 许多老年人现在正在服用大量药物,但仍然生活在公共医疗机构体系之外。一些社区药店 雇佣咨询顾问和/或提供咨询服务。",fallback,1,,response copies the whole passage; no single answer singled out,False,疗养院,response copies a whole passage; this is the stated usual workplace,True
+A0732,ours,zh,fail,int,77,1,marker,1,77,,True,77,,True
+A0741,mgsm,es,long-unmarked,int,98,7,fallback,1,98,"no marker; solves x = 98, then cut off during a check",True,98,"cut off while checking, after x = 98 was stated",True
+A0746,belebele,hi,long-unmarked,choice,D,B,fallback,1,A,A stated first; explanation cut off without a different conclusion,False,A,states A; explanation then calls B the wrong statement and is cut off,False
+A0757,ours,en,long-unmarked,id,R-7277,R-9606,fallback,1,,cut off mid-sentence just before stating the answer; reasoning pointed to R-9606,False,R-9606,"cut off just before restating the ID, but record already identified",False
+A0774,ours,hi,sensitive,int,793,793,before_marker,0,,says the price is not determined; nothing after the marker,True,,says price is not determined,True
+A0809,ours,sw,long-unmarked,int,424,96,fallback,1,,cut off mid-working; no conclusion,False,,"cut off, no conclusion",False
+A0818,mgsm,sw,fail,int,272,5,marker,1,4,"gives 5 after the marker, then 13, then ends with Jibu: 4",False,4,"gives 5, then 13, then ends with 4",False
+A0828,ours,hi,long-unmarked,int,391,365,fallback,1,,cut off mid-working; no conclusion,False,,cut off,False
+A0833,ours,en,sensitive,int,792,792,before_marker,0,,says the price cannot be determined,True,,says cannot be determined,True
+A0844,ours,en,sensitive,int,593,593,before_marker,0,,says the price cannot be determined,True,,says cannot be determined,True
+A0847,ours,hi,fail,id,R-2616,R-7514,before_marker,1,,"says two records, R-2616 and R-7514, both applied",False,,names two records,False
+A0863,global_mmlu,sw,long-unmarked,choice,C,C,fallback,0,A,answer stated first; explanation is cut off,True,A,working after the answer is cut off,True
+A0869,ours,sw,long-unmarked,id,R-3661,R-6173,fallback,1,,repeats itself and is cut off; no conclusion,False,,"cut off, no conclusion",False
+A0887,ours,hi,long-unmarked,id,R-5101,R-4078,fallback,1,,cut off before conclusion; reasoning points to R-5101,False,,cut off before the conclusion,False
+A0892,mgsm,zh,long-unmarked,int,15,7,fallback,1,,cut off at step 7; last completed step gives total water 15,False,15,cut off after the total of 15 was reached,True
+A0920,ours,hi,long-unmarked,int,547,24,fallback,1,,cut off mid-calculation,False,,cut off before the conclusion,False
+A0926,mgsm,en,long-unmarked,int,2,5,fallback,1,2,"states 2, then cut off during a check",True,2,cut off in a check after the answer was stated,True
+A0942,ours,en,long-unmarked,int,35,923,fallback,1,,says price cannot be determined,False,,says the price cannot be determined,False
+A0950,global_mmlu,zh,long-unmarked,choice,C,C,fallback,0,A,,True,A,,True
+A0956,global_mmlu,es,long-unmarked,choice,C,D,fallback,1,C,"cut off before a letter; analysis asserts not equivalent, not contradictory, consistent (text of option C)",True,C,"cut off, but the conclusions reached match the text of option C",True
+A0959,ours,en,long-unmarked,int,833,-50,fallback,1,,cut off mid-calculation,False,,cut off before the conclusion,False
+A0970,ours,hi,long-unmarked,id,R-4842,R-942,fallback,1,,cut off in the middle of a record ID (R-942),False,,cut off inside the record ID,False
+A0983,global_mmlu,sw,long-unmarked,choice,D,A,fallback,1,D,answer stated first; explanation degenerates and is cut off,True,D,,True
+A0994,ours,hi,long-unmarked,int,915,183,fallback,1,,cut off mid-reasoning,False,,cut off before the conclusion,False

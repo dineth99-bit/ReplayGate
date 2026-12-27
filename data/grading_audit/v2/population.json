@@ -1,0 +1,22 @@
+{
+ "responses": 944450,
+ "sampled": 1000,
+ "strata": 92,
+ "seed": 2027,
+ "base_per_stratum": 5,
+ "long_unmarked_from_characters": 150,
+ "stored_grades_not_reproduced": 0,
+ "responses_by_bank": {
+  "ours": 494000,
+  "belebele": 148500,
+  "mgsm": 99000,
+  "global_mmlu": 123750,
+  "xquad": 79200
+ },
+ "responses_by_layer": {
+  "pass": 643137,
+  "fail": 192842,
+  "long-unmarked": 73738,
+  "sensitive": 34733
+ }
+}

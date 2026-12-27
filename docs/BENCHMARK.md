@@ -1,0 +1,340 @@
+# The ReplayGate benchmark: guide
+
+Most benchmarks ask how good a model is. ReplayGate asks how good a **release decision** is. A *release gate* gets a
+deployed model version (the baseline) and a version that may replace it (the candidate), runs some tests and either
+blocks the candidate or lets it ship. ReplayGate replays such decisions from stored model outcomes and scores them
+against separate runs that the gate never sees. It needs no GPU and makes no model calls.
+
+**Terms.** A *transition* is a baseline with one change (quantization, another model, a smaller model, a weaker
+retriever or a prompt fix) on one dataset. An *unchanged pair* is a configuration against itself. The *reference runs*
+are the stored runs that no gate can see; the change of the failure rate that they show is the *reference estimate*,
+and a transition is *harmful under the benchmark's thresholds* if this estimate exceeds them. The reference estimate is
+an estimate, not ground truth. Only the model responses are real: traffic, production failures and decisions are
+replayed from the bank, and no configuration was deployed to users. File names, columns and options keep two older
+words: `release` means a transition (`releases.csv`, `kind = release`, the track `releases`), and `truth` means the
+reference runs (`--truth-only-from`).
+
+- [Quick start](#quick-start)
+- [How the benchmark is built](#how-the-benchmark-is-built)
+- [What a gate can see and do](#what-a-gate-can-see-and-do)
+- [Tracks](#tracks)
+- [Scores](#scores)
+- [Add your gate](#add-your-gate)
+- [Output files](#output-files)
+- [Reference gates](#reference-gates)
+- [Use your own models](#use-your-own-models)
+- [Rules for reporting results](#rules-for-reporting-results)
+- [Reproducibility](#reproducibility)
+
+## Quick start
+
+```bash
+pip install -e .
+python -m replaygate benchmark --gate examples/simple_gate.py:SimpleGate --quick   # a new gate, few replicates: seconds
+python -m replaygate benchmark --gate examples/simple_gate.py:SimpleGate           # the same with all replicates
+python -m replaygate benchmark                                                     # all 13 reference gates
+```
+
+The first two commands run only the new gate and rank it next to the released results of the reference gates. Their
+output goes to `results/benchmark_custom/`. The last one runs every reference gate again (one to two minutes with 24 to
+44 processes) and rewrites `results/benchmark/`. No other command writes to that folder unless you name it with `--out`.
+`python -m replaygate.benchmark` is the same command.
+
+There is no separate demo data: the whole outcome bank is about 1 MB.
+
+| Option | Meaning |
+|---|---|
+| `--gate FILE.py:CLASS` | your gate; repeat the option for several gates |
+| `--config FILE` | your copy of `configs/benchmark/default.json` |
+| `--bank FILE.npz` | outcomes of your own models, instead of the released ones |
+| `--quick` | 20 replicates per transition, for a first look |
+| `--tracks releases,traffic` | only some [tracks](#tracks) |
+| `--jobs N` | processes (default: all cores but two) |
+| `--out FOLDER` | output folder. The files of an earlier run in it are replaced |
+| `--strict-grading` | outcomes of the strict grader |
+| `--reference FOLDER` | other reference results than `results/benchmark/` |
+
+## How the benchmark is built
+
+```
+ outcome bank: 944,450 graded responses, 19 configurations, 5 datasets, 5 languages
+ every configuration answered every item 10 or 12 times; the runs are split by their index
+        |                          |                               |
+   suite runs                  gate runs                     reference runs
+   past failures,              all that a gate               hidden from every gate
+   replay suites               can request                   (their change = reference estimate)
+        |                          |                               |
+        +-----------> release gate <                               |
+                      fixed budget of model calls                  |
+                      decides: block or ship ------------------> score: was the decision right?
+```
+
+One replicate of a decision has four steps. (1) 4,000 queries are drawn by traffic weight and answered with the suite
+runs of an earlier version; its wrong answers are the production failures. (2) The failures that the baseline passes in
+one verification run become the replay suite. (3) The gate requests runs; each request returns a stored gate run and is
+charged to the budget. (4) The gate blocks or ships, and the reference estimate scores the decision. Every gate sees
+the same 105 transitions and 85 unchanged pairs at the same budgets.
+
+## What a gate can see and do
+
+A gate is a class with a `name` and a method `decide(ctx)`. The context `ctx` offers what a team would have in practice:
+
+| Call | Result | Cost |
+|---|---|---|
+| `ctx.suite("fixed")` | replay suite of bugs that an earlier version had and the baseline passed when they were checked: `.items`, `.recorded` (True = failed when it was recorded). It never holds bugs of the candidate itself | free |
+| `ctx.suite("unfixed")` | replay suite of failures of the baseline itself, as they occurred | free |
+| `ctx.sample(n, language=None, exclude=None)` | `n` test items (integer ids), drawn with replacement by traffic weight. `language` is a code like `"sw"` or a position in `ctx.languages`; `exclude` holds items to leave out | free |
+| `ctx.items(language=None)` | all test items that can be sampled | free |
+| `ctx.run("baseline", items)`, `ctx.run("candidate", items)` | True where the answer is wrong. Each run is one of the two or three stored gate runs of the item, drawn at random | 1 call per item |
+| `ctx.run_pair(items)` | both versions on the same items | 2 calls per item |
+| `ctx.languages`, `ctx.traffic` | the language codes, and a dictionary with their traffic shares | free |
+| `ctx.language_of(items)`, `ctx.task_of(items)` | for each item the position of its language in `ctx.languages` (a number, not a code) and the number of its task | free |
+| `ctx.weight(items)` | the traffic weight of each item | free |
+| `ctx.alpha` | the error level this decision has to respect | |
+| `ctx.budget`, `ctx.calls_left`, `ctx.pairs_left(default)` | the call budget, what is left of it, and how many paired runs that pays for | |
+| `ctx.release_index`, `ctx.rng` | position of this decision in a sequence; a seeded random generator | |
+
+The harness counts the calls, for both versions together. A gate that asks for more than the budget allows raises
+`BudgetExceeded`; a refused request costs nothing. The reference runs, the reference estimate of the change and the
+names of the models are not available through the context.
+
+**Three statistical traps.**
+
+- *Repeated items.* `ctx.sample` can return an item more than once, and the bank stores only two or three gate runs per
+  item. Repeated units of an item are therefore not independent evidence. A test that treats them as independent blocks
+  about 20% of unchanged pairs at a level of 5%. Use `tools.clustered_test(difference, items)`, a one-sided t-test that
+  treats all runs of an item as one cluster.
+- *Several stages.* A second stage draws from the same stored runs as the first one. If the first stage picks what the second
+  one tests, for example the language that looks worst, the second test is not independent, and at the full level it blocks
+  too often. Either divide the level by the number of things the first stage could pick, or test new items in the second
+  stage: `ctx.sample(n, language, exclude=first_items)`.
+- *Few items.* A clustered test needs enough distinct items to estimate a variance. With two items that are both newly wrong
+  it returns p = 0. If you have fewer than about ten, use each item once and take `tools.mcnemar(base, cand)`, an exact test.
+
+## Tracks
+
+| Track | What happens | What it shows |
+|---|---|---|
+| `releases` | *Unchanged pairs*: a configuration against itself, 100 replicates each; its two arms use disjoint sets of stored runs. *Transitions*: 105 pairs of configurations, 78 harmful and 27 harmless under the default thresholds, 200 replicates each. Eight call budgets from 50 to 8,000. | the decision error of a gate at equal cost |
+| `traffic` | the same with 95%, 60% and 20% English traffic instead of 80%, at 250, 1,000 and 4,000 calls | whether the ranking depends on the traffic |
+| `levels` | the same at ten error levels from 0.1% to 90%, 60 replicates each | how well a gate tells harmful transitions from others, whatever error level a team prefers |
+| `sequences` | *20 unchanged pairs in a row*, with a constant error level and with an error budget spent over the sequence. *Two development histories*: a base model and five prompt changes proposed one after another; each gate keeps its own last shipped version. | errors that add up; small, realistic changes |
+
+A replicate draws a new production window, builds new suites from it, and lets the gate draw its own items and runs.
+Every gate sees the same transitions, suites and stored outcomes.
+
+Choose tracks with `--tracks releases,sequences`. All settings are in `configs/benchmark/default.json`. To change one, copy
+the file and pass the copy with `--config`:
+
+- **Datasets and harm.** `datasets` may name fewer datasets, and `harm` holds the thresholds above which a transition counts as
+  harmful. With `--gate`, the stored decisions of the reference gates are scored again under your choice, so the comparison
+  stays fair. Certified scores exist for the default thresholds only. A gate that uses thresholds itself, like
+  `examples/replay_check.py`, has to get the same values through its own parameters.
+- **Error level, traffic mix and budgets.** There are no stored results for other values. List the reference gates that you
+  want to compare with under `gates`, next to your own, and run without `--gate`.
+
+## Scores
+
+Lower is better for all of them. A transition is **harmful** if its failure rate, estimated from the reference runs,
+rises by more than 1 point overall (weighted by traffic) or by more than 2 points in some language. Every other
+transition is **harmless**. These thresholds are a choice: set your own under `harm` in a copy of the configuration file.
+Harmful and harmless are therefore labels under the benchmark's thresholds, and they rest on an estimate: 58 of the 105
+transitions have a label that is certain at the 95% level (`data/benchmark/labels.csv`).
+
+| Score | Column | Meaning |
+|---|---|---|
+| Unchanged blocked | `false_block` | share of unchanged pairs that are blocked. **A gate is valid unless this rate is shown to exceed the error level** (its whole 95% Wilson interval lies above it). Only valid gates are ranked. Valid means "not shown to exceed 5%", which is weaker than "at most 5%". A gate is *strictly valid* if the whole interval lies at or below the error level; the leaderboard puts a star behind valid gates for which this is open, and `validity.csv` lists both criteria at every budget. |
+| Harmful shipped | `shipped_harm` | share of harmful transitions that ship: the missed regressions |
+| Harmless blocked | `blocked_harmless` | share of harmless transitions that are blocked: the false blocks |
+| Decision error | `decision_error` | the mean of the last two, a balanced error rate: the chance of an error if harmful and harmless transitions are equally likely. **The ranking uses this score.** Always report the two rates as well. |
+| Decision error, certified | `decision_error_certified` | the same over the 58 transitions whose label is certain (`data/benchmark/labels.csv`) |
+| Mix-ups | `mixup_harmless` | how often a gate finds more evidence against a harmless transition than against a harmful one (1 − AUC over the error levels; 50% = coin flip). `mixup_unchanged` compares harmful transitions with unchanged pairs. In `separation.csv` |
+| Missed non-English regressions | `miss_nonen` | share of regressions in a non-English language that ship, averaged over languages |
+| Worst language | `miss_worst` | the same for the language in which the gate misses most |
+| Missed, certified | `miss_certified` | `miss_nonen` over the regressions whose 95% interval lies above the 2-point threshold |
+| Hidden harm shipped | `shipped_hidden` | share of the 23 transitions that ship although a non-English language gets worse, while the average and English do not. `shipped_hidden_certified`: those with a certified regression |
+| Calls | `calls`, `max_calls` | mean and largest number of model calls per decision |
+
+If harmful transitions are rarer or more common than one in two, or if one kind of error costs more, weight the two
+rates differently. `experiments/benchmark/sensitivity.py` does this for the reference gates (`weights.csv`), and
+`experiments/benchmark/case_study.py` for the example gate, with paired intervals (`tuning_costs.csv`).
+
+The 105 transitions are not independent: they share 19 configurations. Intervals for the scores therefore come from a
+bootstrap over candidate configurations, not over transitions. All gates share the bootstrap draws, so differences between gates can be
+computed as paired differences (`metrics.differences`).
+
+Building a suite also costs calls: one verification run of the baseline for each incident. These calls are paid once per
+suite, not per decision. They are reported separately in `decisions.csv` (`suite_setup_calls`, about 200 on average).
+
+## Add your gate
+
+1. Write a class. This is a complete gate with one setting:
+
+   ```python
+   # my_gate.py
+   from replaygate.benchmark import Decision, Gate
+   from replaygate.benchmark.tools import clustered_test
+
+   class MyGate(Gate):
+       name = "my-gate"
+
+       def __init__(self, strictness=1.0):
+           self.strictness = strictness                          # above 1: blocks more, and is no longer valid
+
+       def decide(self, ctx):
+           items = ctx.sample(ctx.pairs_left(default=1000))      # as many as the budget pays for
+           base, cand = ctx.run_pair(items)                      # True = wrong answer
+           p = clustered_test(cand.astype(float) - base, items)  # small if the candidate is worse
+           return Decision(p <= self.strictness * ctx.alpha, f"p = {p:.3f}")       # True = block
+   ```
+
+2. Run it: `python -m replaygate benchmark --gate my_gate.py:MyGate --quick`. Look first at the unchanged pairs it
+   blocks. If they are above the error level, the other scores mean little.
+3. Run it without `--quick` for the numbers you report. The leaderboard has a line with the difference between your gate and
+   the best valid reference gate. `differences.csv` has the differences to every reference gate, for every score and budget.
+
+**Compare several settings.** List them in a copy of the configuration file, each with its own label, and run
+`python -m replaygate benchmark --config my_config.json`:
+
+```json
+"gates": ["replay", {"gate": "my_gate.py:MyGate", "label": "my gate"},
+          {"gate": "my_gate.py:MyGate", "label": "my gate, strict", "params": {"strictness": 0.2}}]
+```
+
+**Look at a single decision.** This helps to find errors. The text of a `Decision` is only for this purpose and is not stored:
+
+```python
+from my_gate import MyGate
+from replaygate.benchmark.world import Scenario, load_world, releases
+
+world = load_world("belebele")
+release = releases(world, "release")[0]                          # a transition; "unchanged" lists the unchanged pairs
+ctx = Scenario(world, release, [0]).context("my-gate", alpha=0.05, budget=1000)
+print(release.name, MyGate().decide(ctx), ctx.calls)
+```
+
+`examples/simple_gate.py` is a minimal gate with a parameter. `examples/replay_check.py` is a gate that was developed with
+this benchmark: replay raises the alarm, and a multilingual sample checks for harm. Useful tests are in
+`replaygate/benchmark/tools.py`. If your gate is a rule that ignores `ctx.alpha`, set `uses_alpha = False`.
+
+## Output files
+
+Rates and changes are shares: 0.02 is 2% or 2 points. Columns that end in `_lo` and `_hi` are the ends of a 95% interval.
+
+| File | One row per | Columns |
+|---|---|---|
+| `leaderboard.md` | | the ranking at 250, 1,000 and 4,000 calls |
+| `releases.csv` | transition | `group` (family of the baseline), `pair` (baseline -> candidate), `change` (kind of change), `incident_source` (models whose failures fill the suites), `d_pop` and `d_<language>` (reference estimate of the change of the failure rate), `harmful`, and `c_pop`, `c_<language>`: is the change certainly above the threshold (`regression`), certainly below (`absence`) or `uncertain`? |
+| `decisions.csv` | transition or unchanged pair, gate, budget and traffic mix | `kind` (`unchanged`, or `release` for a transition), `n` (replicates), `blocks` (how many of them the gate blocked), `calls` (mean), `max_calls`, `suite_tests` (mean size of the replay suite), `suite_setup_calls` |
+| `scores.csv` | gate, budget and traffic mix | the scores of the table above; `miss_es`, `miss_zh`, `miss_hi`, `miss_sw`: missed regressions in one language (`hi` is Hindi); `n_unchanged` (decisions on unchanged pairs), `n_releases` (transitions), `replicates` |
+| `differences.csv` | two gates at the same budget, and score | `diff` = `first` minus `second`, with a paired interval. If the interval contains 0, the difference may be chance |
+| `tradeoff.csv` | gate, budget and error level `alpha` | `shipped_harm`, `blocked_harmless`, `false_block` |
+| `separation.csv` | gate and budget | `mixup_harmless`, `mixup_unchanged` |
+| `sequences.csv` | gate and `schedule` | `constant`: every decision at the full level; `spent`: levels that sum to it. `any_false_block`: share of sequences with at least one false block; `lowest_dataset`, `highest_dataset`: the same in the dataset where it is lowest or highest |
+| `histories.csv` | development history and gate | `releases` (`all` five proposals, or only those that the developers `adopted`). Here `shipped_harm`, `blocked_harmless` and `ships` are mean numbers of proposals, not shares |
+| `histories_by_proposal.csv` | proposal and gate | `block_rate`; `harmful`: how often the proposal was harmful, compared with the version that the gate had shipped before |
+| `run.json` | | settings, tracks and versions: of the benchmark (`replaygate`), Python, numpy and pandas |
+
+To compare your own settings with each other at another traffic mix or budget, use the function behind `differences.csv`:
+
+```python
+import pandas as pd
+from replaygate.benchmark.metrics import differences, load_labels
+
+d = pd.read_csv("results/benchmark_custom/decisions.csv").query("traffic == 'english-60'")
+print(differences(d, load_labels(traffic=0.60), [(("my gate", 1000), ("my gate, strict", 4000))]))
+```
+
+## Reference gates
+
+| Name | Decision rule | Runs |
+|---|---|---|
+| `always-ship` | never blocks | nothing |
+| `all-pass` | block if any test of the suite that passed when it was recorded fails now | candidate |
+| `recorded-drop` | block if the failure rate on the suite is more than 1 point above the recorded one | candidate |
+| `recorded-test` | exact McNemar test against the recorded outcomes | candidate |
+| `sample-drop` | block if the measured failure rate on a traffic sample rises by more than 1 point | both |
+| `language-drop` | block if the measured failure rate of any language rises by more than 2 points | both |
+| `replay` | exact McNemar test, both versions rerun on the suite of fixed bugs | both |
+| `replay x3` | the same with every test run up to three times and an item-clustered test | both |
+| `representative` | item-clustered test of the mean change on a traffic sample | both |
+| `balanced` | a fixed multilingual test set: the same number of distinct items per language, each run once, and one exact McNemar test | both |
+| `per-language` | one item-clustered test per language, at α divided by the number of languages; every language gets a minimum share of the sample | both |
+| `language+recurrence` | the per-language tests plus a replay test, under one error budget | both |
+| `stratified` | the same plus a test of the overall change | both |
+
+Without a budget, sampling gates use 2,000 paired runs and suite gates the whole suite (at most 300 tests). `replay`,
+`recorded-test` and `balanced` use every item once, so they stop spending when their tests are used up.
+
+**Where the replay suites come from.** The bugs are failures of an earlier version, here a smaller model of the same
+family, that the baseline passes in a verification run. In 20 of the 105 transitions the candidate is that very model. Its own
+bugs would then fill the suite that judges it, and replay would win by construction. In these transitions the bugs come from
+the main models of the other families instead, one of them drawn in every replicate. `results/benchmark/returns.csv` has
+the case that was taken out: a team that goes back to the earlier version. There, replay catches everything.
+
+## Use your own models
+
+The benchmark also runs on an outcome bank of your own model versions, in any languages:
+
+1. Describe the versions in a configuration file like `configs/main/ours.json`. A `groups` entry names a baseline and its
+   candidates. Collect responses and export the bank; the README explains both steps:
+
+   ```bash
+   python -m replaygate build-bank --items items.jsonl --configs my_models.json --runs 8 --db my.sqlite
+   python -m replaygate export-bank --db my.sqlite --items items.jsonl --configs my_models.json --out my_bank.npz
+   ```
+
+2. Run the gates on it: `python -m replaygate benchmark --bank my_bank.npz`. Add `--gate` to include your own gate.
+3. If a language is not one of en, es, zh, hi and sw, give all traffic shares in a copy of the configuration file, for
+   example `"releases": {"traffic": {"en": 0.9, "te": 0.1}, "budgets": [250, 1000, 4000]}` and
+   `"traffic": {"mixes": [{"en": 0.5, "te": 0.5}], "budgets": [1000]}`. A language without a share is an error.
+
+Every item needs at least three sampled runs. More are better: with 8 runs, 2 select incidents, 3 are seen by gates and 3
+are reference runs. Runs that you add later can go to the reference runs only (`export-bank --truth-only-from 8`). Certified
+scores need interval labels and stay empty for your own bank.
+
+The scores average over transitions, so the number of transitions counts more than the number of items. The command
+says how many of your transitions are harmful and how many harmless, and `releases.csv` lists them. With fewer than about ten of
+one kind, a difference between two gates can come from one or two transitions.
+
+To try the steps without a model server, make a simulated bank:
+`python -m replaygate sim-bank --cases 60 --runs 8 --out my_bank.npz`. It has 14 transitions, and only one of them is harmless, so
+it is good for a test run and not for a comparison of gates.
+
+## Rules for reporting results
+
+1. **Report both kinds of error**, harmful shipped and harmless blocked, and the share of unchanged pairs that are
+   blocked, with its interval. Say if a gate is not valid, or valid but not strictly valid. A gate that blocks everything
+   misses nothing.
+2. **Compare gates at equal call budgets**, and count the calls of both versions.
+3. **Do not use the reference runs, the labels or the model names** inside a gate. They are public, so nothing stops you
+   technically.
+4. **Tune on some data and report other data.** `experiments/benchmark/case_study.py` shows two ways: it chooses settings
+   on four datasets and scores them on the fifth, and it chooses them without one model family and scores them on the
+   transitions of that family. Both test the choice of settings. Neither is an independent test of a gate whose idea came
+   from results on this benchmark: that needs models or items that played no part in its design.
+5. **Say which version of the bank you used.** `data/DATA_CARD.md` gives its size and checksums.
+
+6. **Do not describe the transitions as production releases.** They are pairs of model configurations whose decisions
+   are replayed from stored responses.
+
+**The leaderboard.** `LEADERBOARD.md` in the root of the repository lists the reference gates and every submitted gate.
+To add yours, run it with the released settings into a folder of its own and rebuild the file:
+
+```bash
+python -m replaygate benchmark --gate my_gate.py:MyGate --out results/gates/my_gate
+python reproduction/leaderboard.py
+```
+
+Then open a pull request with the gate, the folder and the new `LEADERBOARD.md`. A run is deterministic, so we repeat it
+and compare the files before we list it. A run is listed only if it uses the released settings in full (no `--quick`)
+and the same major version of the benchmark; `run.json` records both.
+
+## Reproducibility
+
+Every random stream is derived from the seed, the dataset, the transition, the replicate, the gate's name and the budget. A
+result therefore does not depend on which other gates run or on the number of processes, and a rerun gives identical
+files. Renaming a gate changes its random draws, and with them its scores by a few tenths of a point. The same holds for two
+labels of one gate, so differences of that size mean nothing.
+
+`reproduction/README.md` lists the scripts behind every table and figure of the benchmark paper.

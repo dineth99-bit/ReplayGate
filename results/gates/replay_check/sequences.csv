@@ -1,0 +1,3 @@
+gate,schedule,any_false_block,lo,hi,sequences,lowest_dataset,highest_dataset
+replay + check,constant,0.473,0.442217,0.503989,1000,0.35,0.585
+replay + check,spent,0.027,0.0186213,0.038999,1000,0.015,0.04

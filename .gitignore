@@ -23,3 +23,5 @@ results/label_validation/queue_*.txt
 human_audit/completed/*
 !human_audit/completed/.gitkeep
 results/label_validation/VALIDATION_SET.rebuilt.json
+# your own benchmark runs
+results/benchmark_custom/
