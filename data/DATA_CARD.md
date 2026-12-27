@@ -137,7 +137,7 @@ values, and `results/benchmark/public_only.csv` the scores of the gates without 
 ## Translation quality
 
 - The public datasets come with their own translations. We did not check them.
-- The non-English templates of our benchmark were drafted with a language model by an author who does not speak these
+- The non-English templates of our benchmark were drafted with a language model by the author, who does not speak these
   languages natively. **No human speaker has audited them.** Three reviews by language models exist
   (`translation_review/`).
 - The first two reviews decided which templates to leave out: 10 templates (333 items) for which at least one reviewer

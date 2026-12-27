@@ -473,9 +473,9 @@ If you use ReplayGate, please cite this repository and its version. [CITATION.cf
 machine-readable form.
 
 ```bibtex
-@misc{replaygate,
+@misc{jayakody2026replaygate,
   title        = {{ReplayGate}: A Benchmark for Reliable Multilingual {LLM} Release Decisions},
-  author       = {{The ReplayGate authors}},
+  author       = {Jayakody, Dineth},
   year         = {2026},
   note         = {Version 1.0.0},
   howpublished = {\url{https://github.com/dineth99-bit/ReplayGate}}
