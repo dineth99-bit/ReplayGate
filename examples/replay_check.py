@@ -4,7 +4,7 @@ A replay suite detects change with few calls, but it cannot tell harm from impro
 items that the deployed version passes. This gate blocks on a replay alarm only if a sample with equal shares per
 language also measures harm, that is a rise of more than 1 point overall or 2 points in a language (the benchmark's
 definition of harm; use your own). A clear regression in one language blocks without an alarm. The two paths share the
-error level, so an unchanged model is blocked at most alpha of the time.
+error level: if each test keeps to its own level, the probability to block an unchanged model is at most alpha (union bound).
 
 The idea came from results on this benchmark, so scores on it are optimistic. results/benchmark/tuning_heldout.csv has
 scores on datasets that played no part in choosing the settings.

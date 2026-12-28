@@ -30,7 +30,9 @@ its freeze time.
 
 **Raw responses.** Four steps read the graded raw responses rather than the `.npz` banks: the independently
 collected gate runs, the second incident fix, the validation of uncertain labels and the sequential-fix
-experiment (Q3). They are in a separate archive, `ReplayGate-raw-responses.zip` (242 MB, 2.4 million responses
+experiment (Q3). They are in a separate file of the release `v1.0.0`,
+[ReplayGate-raw-responses.zip](https://github.com/dineth99-bit/ReplayGate/releases/download/v1.0.0/ReplayGate-raw-responses.zip)
+(242 MB, 2.4 million responses
 with raw text, grades, seeds and request settings). Unzip it at the repository root; it creates `data/raw/`.
 Without it these steps are skipped and the released result files of those steps are used downstream.
 

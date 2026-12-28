@@ -13,7 +13,7 @@ configuration was deployed to users, and the 105 transitions are pairs of model 
 | Items | 4,500 items in five datasets; 4,167 are used after the translation review (862,199 of the responses answer them) |
 | Languages | English, Spanish, Chinese, Hindi, Swahili (MGSM without Hindi, XQuAD without Swahili) |
 | Transitions | 105 pairs of a deployed configuration and a candidate; 78 are harmful under the benchmark's thresholds (more than 1 point worse overall or 2 points in a language, by the reference runs) |
-| Size | 1.2 MB as `.npz` banks, 0.25 MB as one parquet file; raw responses 242 MB (1.5 GB unpacked), in a separate archive |
+| Size | 1.2 MB as `.npz` banks, 0.25 MB as one parquet file; raw responses 242 MB (1.5 GB unpacked), a separate file of the release `v1.0.0` |
 | Licences | see [Licences](#licences); they differ by dataset |
 
 ## Files
@@ -30,7 +30,7 @@ configuration was deployed to users, and the 105 transitions are pairs of model 
 | `benchmark/labels.csv` | 95% intervals of the reference estimates and their class: regression, absence or uncertain |
 | `grading_audit/v2/` | audit of the grader on 1,000 responses: protocol, sample, packets, judgments and results |
 | `items/*.jsonl` | the item texts, prompt parts and answers, with SHA-256 manifests |
-| `raw/` (separate archive) | the response texts with grades, seeds and request settings |
+| `raw/` (separate file of the release: [ReplayGate-raw-responses.zip](https://github.com/dineth99-bit/ReplayGate/releases/download/v1.0.0/ReplayGate-raw-responses.zip)) | the response texts with grades, seeds and request settings |
 
 `scripts/export_tables.py` writes the open tables from the banks. `banks/SHA256SUMS` lists checksums. A few more banks in
 `banks/` (`bank_ours_all*`, `bank_ours_r3*`) hold sensitivity variants used by the analyses in `experiments/`.

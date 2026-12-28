@@ -25,7 +25,7 @@ number of processes (default: all cores but two); the results do not depend on i
 
 Files without a folder are in `results/benchmark/`. Step 7 makes no model calls: it scores the judgments that are stored
 under `data/grading_audit/v2/judgments/`. The sample of the audit was drawn from the raw responses
-(`grading_audit.py sample --raw data/raw`), which are in the separate archive.
+(`grading_audit.py sample --raw data/raw`), which are a separate file of the release (see below).
 
 `reproduction/generated/numbers.csv` lists every number that the text can quote, with its source file and how it is
 computed.
@@ -78,5 +78,6 @@ does it.
 ## Where the data come from
 
 The outcome banks in `data/banks/` are the starting point. They were exported from the graded raw responses, which are in a
-separate archive (`ReplayGate-raw-responses.zip`, 242 MB; see the README). `experiments/benchmark/export_extra_banks.py`
+separate file of the release `v1.0.0` (`ReplayGate-raw-responses.zip`, 242 MB; the main README has the link and the
+command that rebuilds a bank). `experiments/benchmark/export_extra_banks.py`
 rebuilds two of the banks from it, and `scripts/export_tables.py` rebuilds the open tables.

@@ -180,9 +180,11 @@ three columns are at 4,000 model calls per decision.
   and harmless transitions that are blocked (false blocks). A gate that always ships and a gate that always blocks both
   score 50%. Bold marks the lowest decision error of a valid gate at each budget.
 - **Valid** gates are ranked. A gate is valid unless it is shown to block unchanged pairs more often than the error
-  level. Valid therefore means "not shown to exceed 5%", which is weaker than "shown to stay within 5%". Under the
-  stricter reading, replay x3 and representative each fail at 5 of 8 budgets, and the best reference gate changes at one
-  budget (500 calls). `results/benchmark/validity.csv` has both checks for every gate and budget.
+  level. Valid therefore means "not shown to exceed 5%", which is weaker than "shown to stay within 5%". The paper
+  says *empirically valid*: it is a result on the unchanged pairs of this bank, not a guarantee for other models or
+  traffic. Under the stricter reading, replay x3 and representative each fail at 5 of 8 budgets, and the best
+  reference gate changes at one budget (500 calls). `results/benchmark/validity.csv` has both checks for every gate
+  and budget.
 - **Submitted** marks a gate that is not a reference gate. *replay + check* is the example gate of the paper's case study
   ([examples/replay_check.py](examples/replay_check.py)). Its decision error minus that of the best valid reference gate
   at the same budget is -4.5 points with 4,000 calls (95% interval -8.9 to -1.5), -2.9 points with 1,000 calls (-7.3 to
@@ -348,9 +350,16 @@ false fails and 0.4% false passes. No person checked the grades or the translati
 provider.
 
 **Raw responses.** Everything that the benchmark needs is in this repository (about 50 MB). The response texts behind the
-outcome banks are in a separate archive, `ReplayGate-raw-responses.zip` (242 MB): 2.4 million responses with grades,
-seeds and request settings. They are needed only to rebuild the banks or to audit the grader. The archive is deposited
-with the archived release of this version, and its DOI will be listed here.
+outcome banks are a separate download of the release `v1.0.0`:
+[ReplayGate-raw-responses.zip](https://github.com/dineth99-bit/ReplayGate/releases/download/v1.0.0/ReplayGate-raw-responses.zip)
+(242 MB, 1.5 GB unpacked) holds 2.4 million responses with grades, seeds and request settings. They are needed only to
+rebuild the banks or to audit the grader. Unzip the file at the repository root, which creates `data/raw/`. For example,
+this command rebuilds the bank of Belebele:
+
+```bash
+python -m replaygate export-bank --db data/raw/bank_belebele.sqlite --items data/items/belebele.jsonl \
+       --configs configs/main/belebele.json --out bank_belebele.npz
+```
 
 <details>
 <summary><b>Collecting new model responses (GPU)</b></summary>

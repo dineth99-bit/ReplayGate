@@ -31,6 +31,8 @@ n-harmless-cert,8,data/benchmark/labels.csv,harmless transitions whose changes a
 n-resp,"944,450","data/tables/outcomes.parquet, items.csv",stored responses of the five main banks
 n-resp-used,"862,199","data/tables/outcomes.parquet, items.csv",stored responses to the items that the benchmark uses
 n-resp-out,"82,251","data/tables/outcomes.parquet, items.csv",stored responses to the items of excluded templates
+n-resp-t0,"78,950","data/tables/outcomes.parquet, items.csv","stored responses at temperature 0, which no replay uses"
+n-resp-replay,"789,576","data/tables/outcomes.parquet, items.csv",stored responses at temperature 0.7 to the items that the benchmark uses: the three pools of the replays
 n-config,19,"data/tables/outcomes.parquet, items.csv",distinct configurations
 n-items,"4,500","data/tables/outcomes.parquet, items.csv",items
 n-items-used,"4,167","data/tables/outcomes.parquet, items.csv",items after the template exclusions
