@@ -1,25 +1,25 @@
 gate,schedule,any_false_block,lo,hi,sequences,lowest_dataset,highest_dataset
 all-pass,constant,1,0.996173,1,1000,1,1
 all-pass,spent,1,0.996173,1,1000,1,1
-balanced,constant,0.519,0.488019,0.549836,1000,0.455,0.58
-balanced,spent,0.036,0.0261154,0.0494359,1000,0.01,0.055
-language+recurrence,constant,0.443,0.412488,0.473948,1000,0.26,0.57
-language+recurrence,spent,0.031,0.0219239,0.0436658,1000,0.03,0.035
-language-drop,constant,0.999,0.994357,0.999823,1000,0.995,1
-language-drop,spent,0.999,0.994357,0.999823,1000,0.995,1
-per-language,constant,0.458,0.427339,0.488983,1000,0.26,0.565
+balanced,constant,0.516,0.485024,0.546854,1000,0.45,0.565
+balanced,spent,0.033,0.0235928,0.0459815,1000,0.01,0.05
+language+recurrence,constant,0.435,0.404579,0.465918,1000,0.255,0.58
+language+recurrence,spent,0.023,0.0153742,0.0342767,1000,0.01,0.03
+language-drop,constant,1,0.996173,1,1000,1,1
+language-drop,spent,1,0.996173,1,1000,1,1
+per-language,constant,0.46,0.429321,0.490985,1000,0.275,0.555
 per-language,spent,0.031,0.0219239,0.0436658,1000,0.015,0.07
 recorded-drop,constant,1,0.996173,1,1000,1,1
 recorded-drop,spent,1,0.996173,1,1000,1,1
-recorded-test,constant,0.978,0.966914,0.985427,1000,0.89,1
-recorded-test,spent,0.881,0.859459,0.899625,1000,0.57,0.985
-replay,constant,0.367,0.337688,0.39733,1000,0.225,0.47
-replay,spent,0.026,0.0178038,0.0378241,1000,0.015,0.035
-replay x3,constant,0.624,0.593557,0.653494,1000,0.545,0.68
-replay x3,spent,0.039,0.0286588,0.0528696,1000,0.02,0.05
-representative,constant,0.53,0.49901,0.560761,1000,0.405,0.63
-representative,spent,0.045,0.0337993,0.0596831,1000,0.015,0.07
-sample-drop,constant,0.942,0.92575,0.954867,1000,0.83,1
-sample-drop,spent,0.942,0.92575,0.954867,1000,0.83,1
-stratified,constant,0.399,0.369091,0.429682,1000,0.285,0.47
-stratified,spent,0.027,0.0186213,0.038999,1000,0.01,0.055
+recorded-test,constant,0.977,0.965723,0.984626,1000,0.885,1
+recorded-test,spent,0.842,0.81809,0.863293,1000,0.38,0.98
+replay,constant,0.364,0.334751,0.39429,1000,0.21,0.465
+replay,spent,0.023,0.0153742,0.0342767,1000,0.015,0.035
+replay x3,constant,0.636,0.60571,0.665249,1000,0.585,0.66
+replay x3,spent,0.038,0.0278088,0.0517272,1000,0.02,0.055
+representative,constant,0.54,0.509015,0.570679,1000,0.425,0.66
+representative,spent,0.04,0.0295108,0.0540099,1000,0.015,0.07
+sample-drop,constant,0.941,0.924639,0.953986,1000,0.82,1
+sample-drop,spent,0.941,0.924639,0.953986,1000,0.82,1
+stratified,constant,0.391,0.361227,0.421607,1000,0.225,0.48
+stratified,spent,0.018,0.0114156,0.0282735,1000,0.01,0.035

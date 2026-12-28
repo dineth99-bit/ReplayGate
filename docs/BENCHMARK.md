@@ -98,6 +98,22 @@ The harness counts the calls, for both versions together. A gate that asks for m
 `BudgetExceeded`; a refused request costs nothing. The reference runs, the reference estimate of the change and the
 names of the models are not available through the context.
 
+**Large budgets run out of new responses.** Each version has three stored gate runs per item on our dataset and two on a
+public one. The two versions of a transition together hold 10,002 different responses on our dataset, 3,000 on Belebele
+and on Global-MMLU, 2,400 on MGSM-Rev2 and 1,600 on XQuAD. Requests beyond that return responses that the gate has already
+seen, and a sample by traffic weight repeats them much earlier. This is the share of the calls of the `stratified` gate
+that return a response for the second time or more often (`repeated_responses.csv` has all gates and budgets):
+
+| Calls per decision | Ours | Belebele | Global-MMLU | MGSM-Rev2 | XQuAD |
+|---|---|---|---|---|---|
+| 250 | 1% | 4% | 4% | 5% | 8% |
+| 1,000 | 6% | 21% | 20% | 25% | 34% |
+| 4,000 | 24% | 54% | 54% | 60% | 69% |
+| 8,000 | 40% | 69% | 69% | 74% | 81% |
+
+The tests of the reference gates treat repeated responses as clusters, so they stay valid. But a budget of 4,000 or 8,000
+calls says how a gate decides with a limited test set. It does not say what 4,000 or 8,000 new responses would bring.
+
 **Three statistical traps.**
 
 - *Repeated items.* `ctx.sample` can return an item more than once, and the bank stores only two or three gate runs per
@@ -115,7 +131,7 @@ names of the models are not available through the context.
 
 | Track | What happens | What it shows |
 |---|---|---|
-| `releases` | *Unchanged pairs*: a configuration against itself, 100 replicates each; its two arms use disjoint sets of stored runs. *Transitions*: 105 pairs of configurations, 78 harmful and 27 harmless under the default thresholds, 200 replicates each. Eight call budgets from 50 to 8,000. | the decision error of a gate at equal cost |
+| `releases` | *Unchanged pairs*: a configuration against itself, 100 replicates each; its two arms use disjoint sets of stored runs. *Transitions*: 105 pairs of configurations, 74 harmful and 31 harmless under the default thresholds, 200 replicates each. Eight call budgets from 50 to 8,000. | the decision error of a gate at equal cost |
 | `traffic` | the same with 95%, 60% and 20% English traffic instead of 80%, at 250, 1,000 and 4,000 calls | whether the ranking depends on the traffic |
 | `levels` | the same at ten error levels from 0.1% to 90%, 60 replicates each | how well a gate tells harmful transitions from others, whatever error level a team prefers |
 | `sequences` | *20 unchanged pairs in a row*, with a constant error level and with an error budget spent over the sequence. *Two development histories*: a base model and five prompt changes proposed one after another; each gate keeps its own last shipped version. | errors that add up; small, realistic changes |
@@ -138,8 +154,14 @@ the file and pass the copy with `--config`:
 Lower is better for all of them. A transition is **harmful** if its failure rate, estimated from the reference runs,
 rises by more than 1 point overall (weighted by traffic) or by more than 2 points in some language. Every other
 transition is **harmless**. These thresholds are a choice: set your own under `harm` in a copy of the configuration file.
-Harmful and harmless are therefore labels under the benchmark's thresholds, and they rest on an estimate: 58 of the 105
+Harmful and harmless are therefore labels under the benchmark's thresholds, and they rest on an estimate: 57 of the 105
 transitions have a label that is certain at the 95% level (`data/benchmark/labels.csv`).
+
+**Read two numbers.** A configuration that is compared with itself is labelled harmful in 15% of the cases, between 3% on
+our dataset and 27% on XQuAD (`label_noise.csv`). A part of the decision error is therefore noise of the labels. The
+leaderboard shows the decision error on all transitions and, next to it, on the 57 with a certain label. For the
+stratified gate at 4,000 calls these are 17.7% and 2.5%. The first number contains errors of the labels. The second one
+covers only the clearer and therefore easier cases. Neither replaces the other, so report both.
 
 | Score | Column | Meaning |
 |---|---|---|
@@ -147,12 +169,12 @@ transitions have a label that is certain at the 95% level (`data/benchmark/label
 | Harmful shipped | `shipped_harm` | share of harmful transitions that ship: the missed regressions |
 | Harmless blocked | `blocked_harmless` | share of harmless transitions that are blocked: the false blocks |
 | Decision error | `decision_error` | the mean of the last two, a balanced error rate: the chance of an error if harmful and harmless transitions are equally likely. **The ranking uses this score.** Always report the two rates as well. |
-| Decision error, certified | `decision_error_certified` | the same over the 58 transitions whose label is certain (`data/benchmark/labels.csv`) |
+| Decision error, certified | `decision_error_certified` | the same over the 57 transitions whose label is certain (`data/benchmark/labels.csv`) |
 | Mix-ups | `mixup_harmless` | how often a gate finds more evidence against a harmless transition than against a harmful one (1 − AUC over the error levels; 50% = coin flip). `mixup_unchanged` compares harmful transitions with unchanged pairs. In `separation.csv` |
 | Missed non-English regressions | `miss_nonen` | share of regressions in a non-English language that ship, averaged over languages |
 | Worst language | `miss_worst` | the same for the language in which the gate misses most |
 | Missed, certified | `miss_certified` | `miss_nonen` over the regressions whose 95% interval lies above the 2-point threshold |
-| Hidden harm shipped | `shipped_hidden` | share of the 23 transitions that ship although a non-English language gets worse, while the average and English do not. `shipped_hidden_certified`: those with a certified regression |
+| Hidden harm shipped | `shipped_hidden` | share of the 21 transitions that ship although a non-English language gets worse, while the average and English do not. `shipped_hidden_certified`: those with a certified regression |
 | Calls | `calls`, `max_calls` | mean and largest number of model calls per decision |
 
 If harmful transitions are rarer or more common than one in two, or if one kind of error costs more, weight the two
@@ -165,6 +187,42 @@ computed as paired differences (`metrics.differences`).
 
 Building a suite also costs calls: one verification run of the baseline for each incident. These calls are paid once per
 suite, not per decision. They are reported separately in `decisions.csv` (`suite_setup_calls`, about 200 on average).
+
+### Questions that the gate never saw
+
+In the tracks above, a gate samples the same questions that define the label. It never sees the reference runs, but a
+gate can gain from the fixed questions if it repeats all of them and counts only the variation between runs as noise.
+`experiments/benchmark/unseen_questions.py` measures this. It splits the questions into two random halves, lets every gate
+work with one half, and scores the same decisions with the labels of this half and with those of the other half. The
+decision error, over four splits and both directions:
+
+| Gate | 250 calls: same questions | unseen | 1,000 calls: same questions | unseen | 4,000 calls: same questions | unseen |
+|---|---|---|---|---|---|---|
+| replay | 28.6 | 30.4 | 28.7 | 30.1 | 28.6 | 30.4 |
+| representative | 36.4 | 36.9 | 32.4 | 33.1 | 30.8 | 31.6 |
+| balanced | 34.3 | 34.5 | 27.4 | 27.9 | 26.9 | 27.2 |
+| per-language | 41.5 | 41.7 | 31.1 | 31.6 | 24.9 | 26.0 |
+| language+recurrence | 33.3 | 33.7 | 26.8 | 27.6 | 23.0 | 24.2 |
+| stratified | 33.5 | 33.8 | 26.9 | 27.4 | 23.1 | 24.1 |
+| replay + check (submitted) | 29.5 | 30.7 | 22.3 | 24.6 | 18.3 | 21.7 |
+| fixed questions (written for this test) | 42.9 | 43.0 | 23.5 | 25.3 | 14.4 | 18.7 |
+
+Compare the two columns of a budget, not the levels with the leaderboard: the label of a half rests on half as many
+questions, so all errors are higher. The label is the same in both halves for 84% to 90% of the transitions.
+
+- The order of the reference gates mostly stays the same, and each of them loses at most 1.8 points.
+- `replay + check` loses more (3.4 points at 4,000 calls). It is still ahead of `stratified` in all four splits, but the lead
+  shrinks from 4.8 to 2.3 points, and the interval of the second value includes zero (-0.2 to 4.5).
+- `FixedQuestions` has the lowest error at 4,000 calls, also on unseen questions. In the setting of the leaderboard, with
+  all questions, it reaches 11.9%, and `replay + check` 13.2%. It loses 4.3 points on unseen questions, so a part of its
+  lead comes from the design of the benchmark. The other part is real: repeating a balanced set of questions is a good
+  way to spend a large budget.
+
+If your gate treats the questions as fixed, or if it was tuned here, run the same test for it and report both columns:
+
+```bash
+python experiments/benchmark/unseen_questions.py --gate my_gate.py:MyGate --out results/benchmark_custom
+```
 
 ## Add your gate
 
@@ -235,6 +293,17 @@ Rates and changes are shares: 0.02 is 2% or 2 points. Columns that end in `_lo` 
 | `histories_by_proposal.csv` | proposal and gate | `block_rate`; `harmful`: how often the proposal was harmful, compared with the version that the gate had shipped before |
 | `run.json` | | settings, tracks and versions: of the benchmark (`replaygate`), Python, numpy and pandas |
 
+`results/benchmark/` holds more files that a run of your own gate does not write. Among them:
+
+| File | Content |
+|---|---|
+| `validity.csv` | both checks of the unchanged pairs for every gate and budget |
+| `label_noise.csv` | how often the rule for harm calls a configuration harmful that is compared with itself |
+| `label_check.csv` | the least certain labels, checked with 24 new runs per item |
+| `repeated_responses.csv` | how many different responses each gate sees at each budget |
+| `unseen_questions.csv`, `unseen_questions_splits.csv`, `unseen_questions_differences.csv` | the scores with labels from questions that the gate never saw |
+| `pool_resampled_aa_summary.csv` | how often a test that ignores repeated items blocks unchanged pairs |
+
 To compare your own settings with each other at another traffic mix or budget, use the function behind `differences.csv`:
 
 ```python
@@ -265,6 +334,9 @@ print(differences(d, load_labels(traffic=0.60), [(("my gate", 1000), ("my gate, 
 
 Without a budget, sampling gates use 2,000 paired runs and suite gates the whole suite (at most 300 tests). `replay`,
 `recorded-test` and `balanced` use every item once, so they stop spending when their tests are used up.
+
+`experiments/benchmark/unseen_questions.py` holds one more gate, `FixedQuestions`. It is not a reference gate: it is
+written to gain from the fact that the questions of the benchmark are fixed (see [below](#questions-that-the-gate-never-saw)).
 
 **Where the replay suites come from.** The bugs are failures of an earlier version, here a smaller model of the same
 family, that the baseline passes in a verification run. In 20 of the 105 transitions the candidate is that very model. Its own
@@ -306,16 +378,19 @@ it is good for a test run and not for a comparison of gates.
 1. **Report both kinds of error**, harmful shipped and harmless blocked, and the share of unchanged pairs that are
    blocked, with its interval. Say if a gate is not valid, or valid but not strictly valid. A gate that blocks everything
    misses nothing.
-2. **Compare gates at equal call budgets**, and count the calls of both versions.
-3. **Do not use the reference runs, the labels or the model names** inside a gate. They are public, so nothing stops you
+2. **Report the decision error on the certain labels next to the one on all transitions.** The leaderboard has both.
+3. **Compare gates at equal call budgets**, and count the calls of both versions. Above 1,000 calls, say
+   that the bank returns many responses more than once.
+4. **Do not use the reference runs, the labels or the model names** inside a gate. They are public, so nothing stops you
    technically.
-4. **Tune on some data and report other data.** `experiments/benchmark/case_study.py` shows two ways: it chooses settings
+5. **Tune on some data and report other data.** `experiments/benchmark/case_study.py` shows two ways: it chooses settings
    on four datasets and scores them on the fifth, and it chooses them without one model family and scores them on the
    transitions of that family. Both test the choice of settings. Neither is an independent test of a gate whose idea came
    from results on this benchmark: that needs models or items that played no part in its design.
-5. **Say which version of the bank you used.** `data/DATA_CARD.md` gives its size and checksums.
-
-6. **Do not describe the transitions as production releases.** They are pairs of model configurations whose decisions
+   `experiments/benchmark/unseen_questions.py --gate` gives a partial answer for the questions.
+6. **Say which version of the bank you used.** `data/DATA_CARD.md` gives its size and checksums. Scores of version 1 and
+   of version 2 are not comparable, because the grader changed.
+7. **Do not describe the transitions as production releases.** They are pairs of model configurations whose decisions
    are replayed from stored responses.
 
 **The leaderboard.** `LEADERBOARD.md` in the root of the repository lists the reference gates and every submitted gate.

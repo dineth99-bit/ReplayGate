@@ -141,7 +141,7 @@ def test_the_table_in_the_readme_matches_the_results():
     assert head[0] == "Gate" and len(shown) == 14 and listed == sorted([*reference.index.unique("gate"), *submitted.index.unique("gate")])
     for name, *cells in shown:
         s, gate = (submitted if name.endswith("(submitted)") else reference), name.split(" (")[0]
-        want = [s.loc[(gate, b), "decision_error"] for b in (250, 1000, 4000)] + [s.loc[(gate, 4000), c] for c in ("shipped_harm", "blocked_harmless", "false_block")]
+        want = [s.loc[(gate, b), "decision_error"] for b in (250, 1000, 4000)] + [s.loc[(gate, 4000), c] for c in ("decision_error_certified", "shipped_harm", "blocked_harmless", "false_block")]
         assert cells == [f"{100 * w:.1f}" for w in want], name
         assert all((s.loc[(gate, b), "false_block_lo"] > 0.05) == name.endswith("(not valid)") for b in (250, 1000, 4000)), name
 
@@ -222,12 +222,29 @@ def test_no_candidate_is_judged_by_a_suite_of_its_own_bugs():
     assert own == 20
 
 
-def test_labels_match_the_release_table_of_the_paper():
-    lab = load_labels(("ours",))
-    old = pd.read_csv(ROOT / "results/matched/ours/truth.csv").query("mode == 't'").set_index("pair")
-    new = lab.set_index("pair")
-    for q in ("d_pop", "d_en", "d_es", "d_zh", "d_hi", "d_sw"):
-        assert np.allclose(new[q], old[q].reindex(new.index), atol=1e-9)
+def test_labels_follow_from_the_open_table():
+    """The reference estimates, computed in another way: from the released parquet file and not from the banks."""
+    pytest.importorskip("pyarrow")
+    pairs = pd.read_csv(ROOT / "data/tables/release_pairs.csv").set_index(["dataset", "pair"])
+    items = pd.read_csv(ROOT / "data/tables/items.csv").query("used").set_index(["dataset", "item_id"])
+    out = pd.read_parquet(ROOT / "data/tables/outcomes.parquet").query("pool == 'truth'")
+    rate = out.astype({"dataset": str, "configuration": str, "item_id": str}).groupby(["dataset", "item_id", "configuration"])["wrong"].mean().unstack()
+    rate = rate.join(items[["language", "traffic_weight"]], how="inner")
+    lab = load_labels().set_index(["dataset", "pair"])
+    for (ds, pair), r in lab.iterrows():
+        x, (base, cand) = rate.loc[ds], pair.split("->")
+        d, w = x[cand] - x[base], x["traffic_weight"]
+        want = {"d_pop": (d * w).sum() / w.sum()} | {f"d_{l}": (d[i] * w[i]).sum() / w[i].sum() for l, i in x.groupby("language").groups.items()}
+        for q, v in want.items():
+            assert r[q] == pytest.approx(v, abs=1e-9) and pairs.loc[(ds, pair), q] == pytest.approx(v, abs=1e-6), (ds, pair, q)
+        assert r["harmful"] == (want.pop("d_pop") > 0.01 or max(want.values()) > 0.02)
+
+
+def test_labels_are_close_to_those_of_the_study():
+    """The study used an earlier grader, so its labels differ a little; the pools, weights and items are the same."""
+    new = load_labels(("ours",)).set_index("pair")
+    old = pd.read_csv(ROOT / "results/matched/ours/truth.csv").query("mode == 't'").set_index("pair").reindex(new.index)
+    assert (new["d_pop"] - old["d_pop"]).abs().max() < 0.012 and new["d_pop"].corr(old["d_pop"]) > 0.99
 
 
 def test_traffic_changes_the_overall_label_but_not_the_language_labels():
@@ -254,16 +271,18 @@ def test_the_reference_gates_reproduce_the_published_comparison():
             assert abs(new.loc[g, "miss_nonen"] - old.loc[o, "nonen_miss"]) < 0.04, (g, new.loc[g, "miss_nonen"], old.loc[o, "nonen_miss"])
 
 
-def test_development_histories_match_the_published_labels():
+def test_development_histories_are_close_to_the_published_labels():
+    """The study used an earlier grader. One proposal is now a regression, in Hindi, and was not then."""
     old = pd.read_csv(ROOT / "results/sequential/R4_proposals.csv").set_index("proposal")
+    changed = []
     for model in ("qwen3", "llama31"):
         h = History(model)
         for k, v in enumerate(h.versions):
             if v in old.index:
                 parent = h.versions.index(old.loc[v, "parent"])
-                d = h.data.delta(k, parent)
-                assert d["d_pop"] == pytest.approx(old.loc[v, "d_pop"], abs=1e-9)
-                assert h.data.is_regression(k, parent) == old.loc[v, "regression_vs_parent"]
+                assert h.data.delta(k, parent)["d_pop"] == pytest.approx(old.loc[v, "d_pop"], abs=0.003)
+                changed += [v] if h.data.is_regression(k, parent) != old.loc[v, "regression_vs_parent"] else []
+    assert changed == ["r4-llama31-p3"]
 
 
 def test_separately_collected_runs_replace_only_what_gates_see():
@@ -444,7 +463,7 @@ def test_the_history_labels_follow_the_thresholds():
     from replaygate.benchmark.runner import _history_chunk
     strict, loose = (pd.DataFrame(_history_chunk(Settings(gates=[], n_sequences=1, eps=e, eps_lang=l), "llama31", "always-ship", False))
                      for e, l in ((0.01, 0.02), (0.5, 0.5)))
-    assert strict["harmful"].sum() == 3 and not loose["harmful"].any()
+    assert strict["harmful"].sum() == 4 and not loose["harmful"].any()
 
 
 def test_only_the_plain_command_writes_to_the_reference_results(tmp_path):

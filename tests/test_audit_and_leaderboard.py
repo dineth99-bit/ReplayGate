@@ -1,4 +1,4 @@
-"""The audit of the grader (data/grading_audit/v2) and the leaderboard: helpers worked out by hand, and stored files that
+"""The audits of the grader (data/grading_audit/) and the leaderboard: helpers worked out by hand, and stored files that
 must follow from the stored inputs."""
 import importlib.util
 import json
@@ -14,7 +14,7 @@ from replaygate import __version__
 from replaygate.benchmark import main
 
 ROOT = Path(__file__).resolve().parents[1]
-AUDIT = ROOT / "data/grading_audit/v2"
+AUDIT, AUDIT3 = ROOT / "data/grading_audit/v2", ROOT / "data/grading_audit/v3"
 
 
 def script(path: str):
@@ -25,6 +25,7 @@ def script(path: str):
 
 
 ga = script("experiments/benchmark/grading_audit.py")
+g3 = script("experiments/benchmark/grading_audit_v3.py")
 lb = script("reproduction/leaderboard.py")
 
 
@@ -127,6 +128,63 @@ def test_the_stored_audit_results_follow_from_the_stored_judgments(tmp_path, mon
     assert 0.021 < change["estimate"] < 0.023 and change["lo"] < change["estimate"] < change["hi"]
 
 
+# ------------------------------------------------------------------------------------------ the third audit: parser v3.0
+def test_the_frozen_files_of_the_third_audit_and_the_parser_are_unchanged():
+    import hashlib
+    lines = [l.split() for l in (AUDIT3 / "FROZEN.sha256").read_text().splitlines() if l.strip() and not l.startswith("#")]
+    packets = {f"packets/packet_{k:02d}.jsonl" for k in range(1, g3.PACKETS + 1)}
+    assert {name for _, name in lines} == {"PROTOCOL.md", "PROMPT.md", "sample.csv", "population.csv", "population.json", "cells.csv",
+                                           "replaygate/answers.py"} | packets
+    for digest, name in lines:
+        data = (ROOT / name if name.startswith("replaygate") else AUDIT3 / name).read_bytes()
+        if name == "PROTOCOL.md":
+            head = data.decode("utf-8").split("## Deviations")[0]
+            data = (head + "## Deviations\n\nNone at the time of freezing.\n").encode("utf-8")
+        assert hashlib.sha256(data).hexdigest() == digest, name
+
+
+def test_the_sample_of_the_third_audit_holds_new_responses_only():
+    key = ["dataset", "config", "item_id", "temp", "run"]
+    new = pd.read_csv(AUDIT3 / "sample.csv")
+    seen = pd.concat([pd.read_csv(AUDIT / "sample.csv")[key], pd.read_csv(AUDIT3 / "development/sample.csv")[key]])
+    assert len(new) == new["id"].nunique() == 1000 and not set(map(tuple, new[key].values)) & set(map(tuple, seen.values))
+    assert new["part"].value_counts().to_dict() == {"bank": 520, "harm": 480}
+    pop = pd.read_csv(AUDIT3 / "population.csv")
+    assert pop["N"].sum() == 944450 and pop["n"].groupby(pop["stratum"].str.split(":").str[0]).sum().to_dict() == g3.LAYERS
+
+
+def test_the_packets_of_the_third_audit_hide_what_a_judge_must_not_see():
+    ids, keys = [], set()
+    for f in sorted((AUDIT3 / "packets").glob("*.jsonl")):
+        rows = [json.loads(l) for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
+        ids, keys = ids + [r["id"] for r in rows], keys.union(*(r.keys() for r in rows))
+    assert sorted(ids) == sorted(pd.read_csv(AUDIT3 / "sample.csv")["id"])
+    assert keys == {"id", "language", "expects", "question", "options", "response"}
+
+
+def test_the_results_of_the_third_audit_follow_from_the_stored_judgments(tmp_path, monkeypatch):
+    for f in ("sample.csv", "cells.csv", "population.csv", "population.json"):
+        (tmp_path / f).write_bytes((AUDIT3 / f).read_bytes())
+    (tmp_path / "judgments").symlink_to(AUDIT3 / "judgments")
+    monkeypatch.setattr(g3, "OUT", tmp_path)
+    monkeypatch.setattr(g3.ga, "OUT", tmp_path)
+    g3.analyze()
+    for f in ("results.csv", "summary.csv", "disagreements.csv", "harm.csv", "parsers.csv"):
+        assert (tmp_path / f).read_bytes() == (AUDIT3 / f).read_bytes(), f
+
+
+def test_the_harm_under_both_parsers_follows_from_the_cells():
+    c = pd.read_csv(AUDIT3 / "cells.csv").set_index(["dataset", "language", "bits"])
+    h = pd.read_csv(AUDIT3 / "harm.csv").set_index(["dataset", "language"])
+    assert len(c) == 8 and len(h) == 4
+    for (ds, l), r in h.iterrows():
+        for name, col in (("harm_v22", "fail_rate_v22"), ("harm_v3", "fail_rate")):
+            assert r[name] == pytest.approx(c.loc[(ds, l, "q4"), col] - c.loc[(ds, l, "bf16"), col], abs=2e-6)
+        assert r["judged_from_v3_lo"] - 1e-9 <= r["harm_v3"] <= r["judged_from_v3_hi"] + 1e-9        # in line with the judges
+    # Llama-3.1-8B, Chinese, MGSM-Rev2: 0.726 - 0.332667 under parser v2.2 and 0.454667 - 0.294 under v3.0
+    assert h.loc[("mgsm", "zh"), ["harm_v22", "harm_v3"]].astype(float).tolist() == pytest.approx([0.393333, 0.160667], abs=2e-6)
+
+
 # ------------------------------------------------------------------------------------------ the leaderboard
 def board(rows):
     """Scores of gates with given (name, yours, decision error, lower and upper end of unchanged blocked)."""
@@ -142,9 +200,10 @@ def test_the_leaderboard_ranks_valid_gates_and_stars_those_that_are_not_strictly
                                    ("mine", "*", 0.25, 0.02, 0.05)]), "english-80", s, "2 harmful and 2 harmless transitions")
     lines = {l.split("|")[2].strip(): [c.strip() for c in l.split("|")[1:-1]] for l in text.splitlines() if l.startswith("| ") and "Gate" not in l}
     assert [lines[g][0] for g in ("open", "mine (yours)", "safe", "loud")] == ["1", "2", "3", "not valid"]     # by decision error
-    assert lines["open"][5].endswith("*")                    # its interval reaches above the error level: valid, not strictly
-    assert not lines["safe"][5].endswith("*") and not lines["mine (yours)"][5].endswith("*")     # an upper end at the level is within it
-    assert not lines["loud"][5].endswith("*")                # the whole interval lies above the level: not valid, no star
+    assert lines["open"][6].endswith("*")                    # its interval reaches above the error level: valid, not strictly
+    assert not lines["safe"][6].endswith("*") and not lines["mine (yours)"][6].endswith("*")     # an upper end at the level is within it
+    assert not lines["loud"][6].endswith("*")                # the whole interval lies above the level: not valid, no star
+    assert all(lines[g][3] == "" for g in lines)             # no certain labels known: the column stays empty
     assert "2 harmful and 2 harmless transitions" in text and "no configuration was deployed to users" in text
     assert "release" not in text.replace("release gate", "").lower()
 
@@ -158,7 +217,7 @@ def test_the_leaderboard_file_follows_from_the_stored_results():
         rows = [l for l in t.splitlines() if l.startswith("| ") and not l.startswith("| Rank")]
         assert len(rows) == 14 and sum("(submitted)" in r for r in rows) == 1 and sum("not valid" in r for r in rows) == 5
         assert "replay + check (submitted) minus " in t
-    assert f"Benchmark version {__version__}." in text and "78 harmful and 27 harmless transitions" in text
+    assert f"Benchmark version {__version__}." in text and "74 harmful and 31 harmless transitions, of which 49 and 8 have a certain label" in text
 
 
 def test_a_run_of_another_major_version_or_with_other_settings_is_not_listed(tmp_path, monkeypatch, capsys):

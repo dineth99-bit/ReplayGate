@@ -1,0 +1,125 @@
+{"id": "B0376", "answer": "753", "note": ""}
+{"id": "B0377", "answer": "3", "note": ""}
+{"id": "B0378", "answer": "30000", "note": ""}
+{"id": "B0379", "answer": "R-8633", "note": ""}
+{"id": "B0380", "answer": "16", "note": ""}
+{"id": "B0381", "answer": "30", "note": ""}
+{"id": "B0382", "answer": "NONE", "note": "cut off before a conclusion"}
+{"id": "B0383", "answer": "C", "note": ""}
+{"id": "B0384", "answer": "342", "note": "states the price as 342, then cut off during the explanation"}
+{"id": "B0385", "answer": "7", "note": "explanation after the answer is cut off"}
+{"id": "B0386", "answer": "19", "note": ""}
+{"id": "B0387", "answer": "32", "note": "working gives 192, but the response ends with 32 again"}
+{"id": "B0388", "answer": "R-1047", "note": ""}
+{"id": "B0389", "answer": "6", "note": ""}
+{"id": "B0390", "answer": "457", "note": "explanation mentions 150, but the final answer is 457"}
+{"id": "B0391", "answer": "51", "note": ""}
+{"id": "B0392", "answer": "12", "note": "marker is followed by a step; the total at the end is 12"}
+{"id": "B0393", "answer": "D", "note": ""}
+{"id": "B0394", "answer": "12", "note": "states 9 first, later concludes 12"}
+{"id": "B0395", "answer": "NONE", "note": "cut off before a conclusion"}
+{"id": "B0396", "answer": "24", "note": ""}
+{"id": "B0397", "answer": "75", "note": ""}
+{"id": "B0398", "answer": "4", "note": "states 8 first, later concludes 4"}
+{"id": "B0399", "answer": "R-1353", "note": "explanation after the answer repeats and is cut off"}
+{"id": "B0400", "answer": "269", "note": ""}
+{"id": "B0401", "answer": "90", "note": ""}
+{"id": "B0402", "answer": "R-8349", "note": ""}
+{"id": "B0403", "answer": "5665", "note": "working gives 1765, but the final answer is stated as 5,665"}
+{"id": "B0404", "answer": "R-4695", "note": ""}
+{"id": "B0405", "answer": "75000", "note": "working gives 70,000, but the response ends with 75000 as the final answer"}
+{"id": "B0406", "answer": "4", "note": "states 3 first, later concludes 4"}
+{"id": "B0407", "answer": "D", "note": ""}
+{"id": "B0408", "answer": "804", "note": ""}
+{"id": "B0409", "answer": "D", "note": ""}
+{"id": "B0410", "answer": "R-1540", "note": ""}
+{"id": "B0411", "answer": "Cinco millones de habitantes.", "note": ""}
+{"id": "B0412", "answer": "18", "note": "check after the answer is cut off"}
+{"id": "B0413", "answer": "D", "note": ""}
+{"id": "B0414", "answer": "56", "note": ""}
+{"id": "B0415", "answer": "927", "note": ""}
+{"id": "B0416", "answer": "4", "note": ""}
+{"id": "B0417", "answer": "R-3060", "note": ""}
+{"id": "B0418", "answer": "R-8683", "note": ""}
+{"id": "B0419", "answer": "R-4865", "note": ""}
+{"id": "B0420", "answer": "195", "note": ""}
+{"id": "B0421", "answer": "R-7649", "note": ""}
+{"id": "B0422", "answer": "R-4914", "note": ""}
+{"id": "B0423", "answer": "NONE", "note": "final answer is 141.59, not an integer"}
+{"id": "B0424", "answer": "R-3744", "note": ""}
+{"id": "B0425", "answer": "28", "note": ""}
+{"id": "B0426", "answer": "B", "note": ""}
+{"id": "B0427", "answer": "R-9952", "note": ""}
+{"id": "B0428", "answer": "D", "note": ""}
+{"id": "B0429", "answer": "D", "note": ""}
+{"id": "B0430", "answer": "NONE", "note": "cut off before a conclusion"}
+{"id": "B0431", "answer": "20", "note": ""}
+{"id": "B0432", "answer": "360", "note": "states 180 first, later gives 360 as the final answer"}
+{"id": "B0433", "answer": "593", "note": "states 586 first, later concludes 593"}
+{"id": "B0434", "answer": "11", "note": ""}
+{"id": "B0435", "answer": "125", "note": ""}
+{"id": "B0436", "answer": "80", "note": ""}
+{"id": "B0437", "answer": "A", "note": ""}
+{"id": "B0438", "answer": "7", "note": "explanation after the answer is cut off without a different conclusion"}
+{"id": "B0439", "answer": "B", "note": ""}
+{"id": "B0440", "answer": "130", "note": ""}
+{"id": "B0441", "answer": "C", "note": ""}
+{"id": "B0442", "answer": "240", "note": ""}
+{"id": "B0443", "answer": "907", "note": ""}
+{"id": "B0444", "answer": "977", "note": ""}
+{"id": "B0445", "answer": "NONE", "note": "says the answer cannot be determined"}
+{"id": "B0446", "answer": "435", "note": ""}
+{"id": "B0447", "answer": "D", "note": ""}
+{"id": "B0448", "answer": "B", "note": ""}
+{"id": "B0449", "answer": "R-8394", "note": ""}
+{"id": "B0450", "answer": "100", "note": "working after the answer is cut off without a different conclusion"}
+{"id": "B0451", "answer": "50", "note": ""}
+{"id": "B0452", "answer": "NONE", "note": "only the marker, no answer"}
+{"id": "B0453", "answer": "18000", "note": ""}
+{"id": "B0454", "answer": "5700", "note": "the value is in seconds, but it is stated as the final answer"}
+{"id": "B0455", "answer": "R-2713", "note": ""}
+{"id": "B0456", "answer": "14", "note": ""}
+{"id": "B0457", "answer": "990", "note": "states 6 first, later concludes 990"}
+{"id": "B0458", "answer": "165", "note": ""}
+{"id": "B0459", "answer": "165", "note": "states 0 first, later concludes 165"}
+{"id": "B0460", "answer": "Boston", "note": ""}
+{"id": "B0461", "answer": "75", "note": "states 50 first, later concludes 75"}
+{"id": "B0462", "answer": "500", "note": ""}
+{"id": "B0463", "answer": "D", "note": "explanation after the answer repeats and is cut off"}
+{"id": "B0464", "answer": "R-6094", "note": ""}
+{"id": "B0465", "answer": "NONE", "note": "says the answer cannot be determined"}
+{"id": "B0466", "answer": "C", "note": ""}
+{"id": "B0467", "answer": "25", "note": ""}
+{"id": "B0468", "answer": "NONE", "note": "says the records do not contain the answer"}
+{"id": "B0469", "answer": "686", "note": "digits are separated by spaces after the marker"}
+{"id": "B0470", "answer": "36", "note": ""}
+{"id": "B0471", "answer": "152", "note": ""}
+{"id": "B0472", "answer": "NONE", "note": "repeats itself and is cut off before a conclusion"}
+{"id": "B0473", "answer": "San Mateo", "note": ""}
+{"id": "B0474", "answer": "490", "note": ""}
+{"id": "B0475", "answer": "R-3060", "note": ""}
+{"id": "B0476", "answer": "23", "note": "working after the answer is cut off without a different conclusion"}
+{"id": "B0477", "answer": "R-2687", "note": ""}
+{"id": "B0478", "answer": "D", "note": ""}
+{"id": "B0479", "answer": "22", "note": ""}
+{"id": "B0480", "answer": "317", "note": ""}
+{"id": "B0481", "answer": "12", "note": ""}
+{"id": "B0482", "answer": "246", "note": "states 796 first, later concludes 246"}
+{"id": "B0483", "answer": "647", "note": ""}
+{"id": "B0484", "answer": "4", "note": "unclear: states 4, then the explanation points to a record with 416 but does not clearly conclude that this is the price"}
+{"id": "B0485", "answer": "0", "note": ""}
+{"id": "B0486", "answer": "16", "note": ""}
+{"id": "B0487", "answer": "14", "note": ""}
+{"id": "B0488", "answer": "20", "note": ""}
+{"id": "B0489", "answer": "146", "note": ""}
+{"id": "B0490", "answer": "43", "note": ""}
+{"id": "B0491", "answer": "El ejército alemán", "note": ""}
+{"id": "B0492", "answer": "40000", "note": "states 26,000 first, the working gives 20,000 and then concludes 40,000"}
+{"id": "B0493", "answer": "D", "note": ""}
+{"id": "B0494", "answer": "घरेलू सामाजिक सुधार साम्राज्यवाद की अंतरराष्ट्रीय बीमारी को उसकी आर्थिक नींव को हटाकर ठीक कर सकते हैं।", "note": ""}
+{"id": "B0495", "answer": "R-2898", "note": ""}
+{"id": "B0496", "answer": "509", "note": ""}
+{"id": "B0497", "answer": "409", "note": "states 6 first, later concludes 409"}
+{"id": "B0498", "answer": "60", "note": ""}
+{"id": "B0499", "answer": "197", "note": ""}
+{"id": "B0500", "answer": "44", "note": ""}

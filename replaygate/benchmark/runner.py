@@ -41,6 +41,7 @@ class Settings:
     jobs: int = 0                  # processes; 0 = all cores but two
     grading: str = "primary"
     fresh_runs: bool = False       # our benchmark only: gates see runs that were collected separately
+    half: tuple | None = None      # gates see only one half of the questions (world.half_of_questions)
     returns: bool = False          # only transitions that go back to the earlier version, judged by a suite of its own bugs
     traffic: dict = field(default_factory=lambda: {"english-80": 0.80})
     eps: float = EPS               # a transition is harmful if it is worse by more than this overall
@@ -60,7 +61,7 @@ def _decision_chunk(s: Settings, dataset: str, traffic: str, kind: str, index: i
                     alphas: tuple = ()) -> list[dict]:
     """All replicates of one transition (or one unchanged pair), at the level of the settings or at every level in
     `alphas`. A replicate draws the same suites, items and outcomes at every level."""
-    world = load_fresh_world() if s.fresh_runs else load_world(dataset, grading=s.grading)
+    world = load_fresh_world() if s.fresh_runs else load_world(dataset, grading=s.grading, half=s.half)
     world, dataset = with_mix(world, traffic_mix(s.traffic[traffic])), dataset_name(dataset)
     rel = releases(world, kind)[index]
     gates = [make_gate(g) for g in specs]

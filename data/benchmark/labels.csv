@@ -1,590 +1,590 @@
 dataset,pair,quantity,estimate,ci_low,ci_high,source,class
-ours,qwen3-8b-bf16->qwen3-8b-q8,d_pop,0.004864285714,-0.0067536979166666,0.0072596354166666,24 new runs,absence
-ours,qwen3-8b-bf16->qwen3-8b-q8,d_en,0.006428571429,-0.009642857143,0.0235803571424499,items+runs bootstrap,uncertain
-ours,qwen3-8b-bf16->qwen3-8b-q8,d_es,0.002857142857,-0.0088567708333333,0.0065651041666666,24 new runs,absence
-ours,qwen3-8b-bf16->qwen3-8b-q8,d_zh,0.001071428571,-0.0046875,0.0066666666666666,24 new runs,absence
-ours,qwen3-8b-bf16->qwen3-8b-q8,d_hi,-0.008214285714,-0.0185442708333333,0.0019817708333333,24 new runs,absence
-ours,qwen3-8b-bf16->qwen3-8b-q8,d_sw,-0.012142857143,-0.03499057811325,0.0101542090797999,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->qwen3-8b-q4,d_pop,-0.038685714286,-0.0539024479166666,-0.030886875,24 new runs,absence
+ours,qwen3-8b-bf16->qwen3-8b-q8,d_pop,0.004857142857,-0.0066253124999999975,0.007385260416666662,24 new runs,absence
+ours,qwen3-8b-bf16->qwen3-8b-q8,d_en,0.006428571429,-0.009642857143,0.023580357142449992,items+runs bootstrap,uncertain
+ours,qwen3-8b-bf16->qwen3-8b-q8,d_es,0.001785714286,-0.009583333333333336,0.005833333333333335,24 new runs,absence
+ours,qwen3-8b-bf16->qwen3-8b-q8,d_zh,0.000714285714,-0.0046927083333333335,0.006874999999999999,24 new runs,absence
+ours,qwen3-8b-bf16->qwen3-8b-q8,d_hi,-0.006428571429,-0.018958333333333337,0.0015651041666666654,24 new runs,absence
+ours,qwen3-8b-bf16->qwen3-8b-q8,d_sw,-0.010714285714,-0.032079509051824995,0.010349817420999984,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->qwen3-8b-q4,d_pop,-0.039664285714,-0.05486687499999998,-0.03213927083333333,24 new runs,absence
 ours,qwen3-8b-bf16->qwen3-8b-q4,d_en,-0.053214285714,-0.075,-0.033571428571,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->qwen3-8b-q4,d_es,0.0225,0.0032265625,0.0290651041666666,24 new runs,uncertain
-ours,qwen3-8b-bf16->qwen3-8b-q4,d_zh,-0.003214285714,-0.0136484375,0.0004166666666666,24 new runs,absence
-ours,qwen3-8b-bf16->qwen3-8b-q4,d_hi,-0.031785714286,-0.05454820825765,-0.010952482731625,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->qwen3-8b-q4,d_sw,0.1775,0.1438411458333333,0.2177213541666667,24 new runs,regression
-ours,qwen3-8b-bf16->qwen3-4b-bf16,d_pop,-0.01395,-0.030647799381525,0.0026849333990749,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->qwen3-8b-q4,d_es,0.024642857143,0.0035364583333333346,0.0295859375,24 new runs,uncertain
+ours,qwen3-8b-bf16->qwen3-8b-q4,d_zh,-0.003571428571,-0.013750000000000002,0.0004166666666666662,24 new runs,absence
+ours,qwen3-8b-bf16->qwen3-8b-q4,d_hi,-0.031428571429,-0.05411070191495,-0.009421297272125002,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->qwen3-8b-q4,d_sw,0.120357142857,0.09197656250000003,0.15969531250000002,24 new runs,regression
+ours,qwen3-8b-bf16->qwen3-4b-bf16,d_pop,-0.01425,-0.030984469436324998,0.002498468435275,items+runs bootstrap,absence
 ours,qwen3-8b-bf16->qwen3-4b-bf16,d_en,-0.020357142857,-0.041071428571,-0.000357142857,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->qwen3-4b-bf16,d_es,-0.033571428571,-0.052142857143,-0.016071428571,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->qwen3-4b-bf16,d_zh,0.006428571429,-0.006940013869575,0.020156459217075,items+runs bootstrap,uncertain
-ours,qwen3-8b-bf16->qwen3-4b-bf16,d_hi,0.048214285714,0.021598390599775,0.075180180808525,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->qwen3-4b-bf16,d_sw,0.135357142857,0.0781630587983,0.2007464333697499,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->qwen3-8b-k2,d_pop,0.16245,0.13483077342015,0.1911412076827,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->qwen3-8b-k2,d_en,0.187142857143,0.1542767857145749,0.22180357142885,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->qwen3-8b-k2,d_es,0.095714285714,0.067491071428575,0.129285714286,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->qwen3-8b-k2,d_zh,0.091428571429,0.0632873440051249,0.1222500259293749,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->qwen3-8b-k2,d_hi,-0.004285714286,-0.0212499999999999,0.0384453124999999,24 new runs,uncertain
-ours,qwen3-8b-bf16->qwen3-8b-k2,d_sw,-0.011785714286,-0.050200836059475,0.0222044914562249,items+runs bootstrap,uncertain
-ours,qwen3-8b-bf16->gemma3-12b-bf16,d_pop,0.067356289979,0.0461535923397999,0.08921494915635,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->gemma3-12b-bf16,d_en,0.068928571429,0.04248214285715,0.096428571429,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->gemma3-12b-bf16,d_es,0.102857142857,0.068214285714,0.138214285714,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->gemma3-12b-bf16,d_zh,0.062142857143,0.04170937864215,0.084765217931425,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->gemma3-12b-bf16,d_hi,0.099264392324,0.067642302801225,0.129537908621175,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->gemma3-12b-bf16,d_sw,-0.185714285714,-0.233220611070225,-0.140760028806025,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->llama31-8b-bf16,d_pop,0.084600959488,0.06421967132975,0.106721051375525,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->llama31-8b-bf16,d_en,0.082857142857,0.057142857143,0.109642857143,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->llama31-8b-bf16,d_es,0.052857142857,0.029633928571575,0.0760803571424499,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->llama31-8b-bf16,d_zh,0.153214285714,0.1249798097631,0.186114140313,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->llama31-8b-bf16,d_hi,0.116273987207,0.084276776965375,0.1514831414978,items+runs bootstrap,regression
-ours,qwen3-8b-bf16->llama31-8b-bf16,d_sw,0.012142857143,-0.0117760416666666,0.0590677083333333,24 new runs,uncertain
-ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_pop,-0.023592857143,-0.0410330020814,-0.007462064760025,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_en,-0.026785714286,-0.049285714286,-0.006785714286,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_es,-0.016071428571,-0.036785714286,0.001428571429,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_zh,0.026785714286,0.00933626047475,0.0433721259823999,items+runs bootstrap,uncertain
-ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_hi,-0.003214285714,-0.0048958333333333,0.0377135416666666,24 new runs,uncertain
-ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_sw,-0.117857142857,-0.16193577535205,-0.0727679046575,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,d_pop,-0.056371428571,-0.078401206338525,-0.036546229991075,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->qwen3-4b-bf16,d_es,-0.035714285714,-0.053928571429,-0.0175,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->qwen3-4b-bf16,d_zh,0.006428571429,-0.0067865667626499995,0.02041073356265,items+runs bootstrap,uncertain
+ours,qwen3-8b-bf16->qwen3-4b-bf16,d_hi,0.050357142857,0.02259624817265,0.077534809949425,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->qwen3-4b-bf16,d_sw,0.124642857143,0.06695080778279999,0.18959559052037497,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->qwen3-8b-k2,d_pop,0.16195,0.134528360258575,0.1905612502552,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->qwen3-8b-k2,d_en,0.187142857143,0.15427678571457498,0.22180357142885,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->qwen3-8b-k2,d_es,0.095357142857,0.066428571429,0.12858928571387498,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->qwen3-8b-k2,d_zh,0.091785714286,0.06383095572957499,0.12271553259745,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->qwen3-8b-k2,d_hi,-0.005,-0.022216145833333326,0.036671875,24 new runs,uncertain
+ours,qwen3-8b-bf16->qwen3-8b-k2,d_sw,-0.035,-0.071428571429,-0.001812793163,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->gemma3-12b-bf16,d_pop,0.066920575693,0.045572878945200006,0.088822814068175,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->gemma3-12b-bf16,d_en,0.068928571429,0.042482142857150004,0.096428571429,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->gemma3-12b-bf16,d_es,0.100714285714,0.066062499999575,0.136428571429,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->gemma3-12b-bf16,d_zh,0.0625,0.042184525190375,0.084765217931425,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->gemma3-12b-bf16,d_hi,0.096407249467,0.065468767562175,0.126452895371925,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->gemma3-12b-bf16,d_sw,-0.194285714286,-0.241574668096725,-0.148410439256275,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->llama31-8b-bf16,d_pop,0.083648294243,0.0629397174997,0.10583991806135,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->llama31-8b-bf16,d_en,0.084642857143,0.058919642857550004,0.112142857143,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->llama31-8b-bf16,d_es,0.050714285714,0.026071428571,0.074285714286,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->llama31-8b-bf16,d_zh,0.148928571429,0.120208510693875,0.180667070861475,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->llama31-8b-bf16,d_hi,0.07210021322,0.045163286726425,0.100760811200175,items+runs bootstrap,regression
+ours,qwen3-8b-bf16->llama31-8b-bf16,d_sw,0.002857142857,-0.02041927083333333,0.051161458333333326,24 new runs,uncertain
+ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_pop,-0.021242857143,-0.038219467278925,-0.00522608863182501,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_en,-0.023571428571,-0.046071428571,-0.003571428571,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_es,-0.018214285714,-0.038937500000425,-0.000357142857,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_zh,0.03,0.012759655196349999,0.04701638845185,items+runs bootstrap,uncertain
+ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_hi,-0.005,-0.007606770833333333,0.0342734375,24 new runs,uncertain
+ours,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_sw,-0.126428571429,-0.170991938581925,-0.083331881532775,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,d_pop,-0.056771428571,-0.07871336270095,-0.03686676656785,items+runs bootstrap,absence
 ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,d_en,-0.066428571429,-0.093928571429,-0.0425,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,d_es,-0.023214285714,-0.038571428571,-0.007857142857,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,d_zh,0.000714285714,-0.0141666666666666,0.0008359374999999,24 new runs,absence
-ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,d_hi,-0.035357142857,-0.0611301689068249,-0.010249333715975,items+runs bootstrap,absence
-ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,d_sw,0.0,-0.0195833333333333,0.0181276041666666,24 new runs,absence
-ours,gemma3-12b-bf16->gemma3-12b-q8,d_pop,0.003371855011,-0.0034548274253731,0.0093911536069651,24 new runs,absence
-ours,gemma3-12b-bf16->gemma3-12b-q8,d_en,0.003571428571,-0.0042734375,0.0119791666666666,24 new runs,absence
-ours,gemma3-12b-bf16->gemma3-12b-q8,d_es,0.000714285714,-0.0020833333333333,0.0088541666666666,24 new runs,absence
-ours,gemma3-12b-bf16->gemma3-12b-q8,d_zh,0.006785714286,-0.0137526041666666,0.0030208333333333,24 new runs,absence
-ours,gemma3-12b-bf16->gemma3-12b-q8,d_hi,-0.002489339019,-0.0138332167288557,0.0048943952114427,24 new runs,absence
-ours,gemma3-12b-bf16->gemma3-12b-q8,d_sw,0.0075,-0.0039485616283,0.0191999588193499,items+runs bootstrap,absence
-ours,gemma3-12b-bf16->gemma3-12b-q4,d_pop,0.001743710021,-0.0080050116604477,0.0148717871579601,24 new runs,uncertain
-ours,gemma3-12b-bf16->gemma3-12b-q4,d_en,0.006428571429,-0.0045885416666666,0.024484375,24 new runs,uncertain
+ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,d_es,-0.025714285714,-0.041437500000425,-0.009642857143,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,d_zh,0.000714285714,-0.014374999999999999,0.0007317708333333317,24 new runs,absence
+ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,d_hi,-0.037857142857,-0.0630910896235,-0.0129910589875,items+runs bootstrap,absence
+ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,d_sw,-0.005,-0.021354166666666667,0.015315104166666666,24 new runs,absence
+ours,gemma3-12b-bf16->gemma3-12b-q8,d_pop,0.003371855011,-0.003601668998756217,0.009377726990049745,24 new runs,absence
+ours,gemma3-12b-bf16->gemma3-12b-q8,d_en,0.003571428571,-0.004375,0.01197916666666667,24 new runs,absence
+ours,gemma3-12b-bf16->gemma3-12b-q8,d_es,0.000714285714,-0.0020833333333333324,0.008854166666666668,24 new runs,absence
+ours,gemma3-12b-bf16->gemma3-12b-q8,d_zh,0.006785714286,-0.013752604166666668,0.0030208333333333324,24 new runs,absence
+ours,gemma3-12b-bf16->gemma3-12b-q8,d_hi,-0.002489339019,-0.013835820895522388,0.0046787157960199,24 new runs,absence
+ours,gemma3-12b-bf16->gemma3-12b-q8,d_sw,0.0075,-0.0039485616283,0.019199958819349997,items+runs bootstrap,absence
+ours,gemma3-12b-bf16->gemma3-12b-q4,d_pop,0.001757995736,-0.007992199160447758,0.014863922574626856,24 new runs,uncertain
+ours,gemma3-12b-bf16->gemma3-12b-q4,d_en,0.006428571429,-0.004588541666666667,0.024484375000000003,24 new runs,uncertain
 ours,gemma3-12b-bf16->gemma3-12b-q4,d_es,-0.011071428571,-0.02537499999985,0.004285714286,items+runs bootstrap,absence
-ours,gemma3-12b-bf16->gemma3-12b-q4,d_zh,-0.017857142857,-0.0389301673572249,0.0062756044503749,items+runs bootstrap,absence
-ours,gemma3-12b-bf16->gemma3-12b-q4,d_hi,-0.02605010661,-0.0476189488392,-0.00775787812175,items+runs bootstrap,absence
+ours,gemma3-12b-bf16->gemma3-12b-q4,d_zh,-0.017857142857,-0.038930167357224994,0.006275604450374983,items+runs bootstrap,absence
+ours,gemma3-12b-bf16->gemma3-12b-q4,d_hi,-0.025692963753,-0.046852417430700004,-0.007757878121750001,items+runs bootstrap,absence
 ours,gemma3-12b-bf16->gemma3-12b-q4,d_sw,-0.02,-0.043905844750875,0.003625815809,items+runs bootstrap,absence
-ours,gemma3-12b-bf16->gemma3-12b-qat,d_pop,-0.0174391258,-0.035797174003525,0.0001987357547999,items+runs bootstrap,absence
-ours,gemma3-12b-bf16->gemma3-12b-qat,d_en,-0.026071428571,-0.048928571429,-0.003928571429,items+runs bootstrap,absence
+ours,gemma3-12b-bf16->gemma3-12b-qat,d_pop,-0.017724840085,-0.036127942356075,-7.497589087500695e-05,items+runs bootstrap,absence
+ours,gemma3-12b-bf16->gemma3-12b-qat,d_en,-0.026428571429,-0.049285714286,-0.004285714286,items+runs bootstrap,absence
 ours,gemma3-12b-bf16->gemma3-12b-qat,d_es,0.006785714286,-0.008214285714,0.021071428571,items+runs bootstrap,uncertain
-ours,gemma3-12b-bf16->gemma3-12b-qat,d_zh,0.019642857143,-0.0020859375,0.0231276041666666,24 new runs,uncertain
+ours,gemma3-12b-bf16->gemma3-12b-qat,d_zh,0.019642857143,-0.0020859375000000014,0.023127604166666673,24 new runs,uncertain
 ours,gemma3-12b-bf16->gemma3-12b-qat,d_hi,0.034557569296,0.0116716709788,0.0582165700122,items+runs bootstrap,uncertain
-ours,gemma3-12b-bf16->gemma3-12b-qat,d_sw,0.015714285714,-0.0079192708333333,0.0336692708333333,24 new runs,uncertain
-ours,gemma3-12b-bf16->gemma3-4b-bf16,d_pop,0.130743710021,0.106366773678375,0.15679362552455,items+runs bootstrap,regression
+ours,gemma3-12b-bf16->gemma3-12b-qat,d_sw,0.015714285714,-0.007919270833333335,0.03366927083333333,24 new runs,uncertain
+ours,gemma3-12b-bf16->gemma3-4b-bf16,d_pop,0.13132228145,0.10694493285945,0.157381191111675,items+runs bootstrap,regression
 ours,gemma3-12b-bf16->gemma3-4b-bf16,d_en,0.140357142857,0.10998214285715,0.172857142857,items+runs bootstrap,regression
-ours,gemma3-12b-bf16->gemma3-4b-bf16,d_es,0.075357142857,0.038571428571,0.1093035714288499,items+runs bootstrap,regression
-ours,gemma3-12b-bf16->gemma3-4b-bf16,d_zh,0.134285714286,0.09988912363835,0.1720777988880499,items+runs bootstrap,regression
-ours,gemma3-12b-bf16->gemma3-4b-bf16,d_hi,0.01144989339,-0.0160968205845771,0.0421156327736318,24 new runs,uncertain
-ours,gemma3-12b-bf16->gemma3-4b-bf16,d_sw,0.195714285714,0.15215278016055,0.24016163211295,items+runs bootstrap,regression
-ours,gemma3-12b-bf16->gemma3-12b-k2,d_pop,0.075264712154,0.049610341361925,0.1022001766448499,items+runs bootstrap,regression
-ours,gemma3-12b-bf16->gemma3-12b-k2,d_en,0.0875,0.05641964285755,0.1200089285714249,items+runs bootstrap,regression
-ours,gemma3-12b-bf16->gemma3-12b-k2,d_es,0.020714285714,-0.0093802083333333,0.0561484375,24 new runs,uncertain
-ours,gemma3-12b-bf16->gemma3-12b-k2,d_zh,0.062857142857,0.032409872530775,0.095481291228425,items+runs bootstrap,regression
-ours,gemma3-12b-bf16->gemma3-12b-k2,d_hi,-0.016060767591,-0.047226961848725,0.0146793914999999,items+runs bootstrap,absence
-ours,gemma3-12b-bf16->gemma3-12b-k2,d_sw,0.023928571429,-0.0126119791666666,0.0523958333333333,24 new runs,uncertain
-ours,gemma3-12b-bf16->qwen3-8b-bf16,d_pop,-0.067356289979,-0.08849000785155,-0.04579538883975,items+runs bootstrap,absence
-ours,gemma3-12b-bf16->qwen3-8b-bf16,d_en,-0.068928571429,-0.095,-0.041062499999575,items+runs bootstrap,absence
-ours,gemma3-12b-bf16->qwen3-8b-bf16,d_es,-0.102857142857,-0.1382499999997249,-0.068928571429,items+runs bootstrap,absence
-ours,gemma3-12b-bf16->qwen3-8b-bf16,d_zh,-0.062142857143,-0.084853767520175,-0.041314001150925,items+runs bootstrap,absence
-ours,gemma3-12b-bf16->qwen3-8b-bf16,d_hi,-0.099264392324,-0.131815303675425,-0.068721345382175,items+runs bootstrap,absence
-ours,gemma3-12b-bf16->qwen3-8b-bf16,d_sw,0.185714285714,0.1380006763581749,0.230966153152625,items+runs bootstrap,regression
-ours,gemma3-12b-bf16->llama31-8b-bf16,d_pop,0.01724466951,-0.0025422583138499,0.0371478350735749,items+runs bootstrap,uncertain
-ours,gemma3-12b-bf16->llama31-8b-bf16,d_en,0.013928571429,-0.0065651041666666,0.035421875,24 new runs,uncertain
-ours,gemma3-12b-bf16->llama31-8b-bf16,d_es,-0.05,-0.081428571429,-0.016410714286125,items+runs bootstrap,absence
-ours,gemma3-12b-bf16->llama31-8b-bf16,d_zh,0.091071428571,0.0644953913065,0.119913022530225,items+runs bootstrap,regression
-ours,gemma3-12b-bf16->llama31-8b-bf16,d_hi,0.017009594883,-0.0233959888059701,0.0282534592661691,24 new runs,uncertain
-ours,gemma3-12b-bf16->llama31-8b-bf16,d_sw,0.197857142857,0.15653066327245,0.2409060852858249,items+runs bootstrap,regression
-ours,llama31-8b-bf16->llama31-8b-q8,d_pop,0.005621215352,-0.0094288743781094,0.0090919986007462,24 new runs,absence
-ours,llama31-8b-bf16->llama31-8b-q8,d_en,0.006428571429,-0.0117708333333333,0.0116666666666666,24 new runs,absence
-ours,llama31-8b-bf16->llama31-8b-q8,d_es,0.000714285714,-0.0125026041666666,0.0077109375,24 new runs,absence
-ours,llama31-8b-bf16->llama31-8b-q8,d_zh,0.013928571429,-0.0071901041666666,0.0142734375,24 new runs,absence
-ours,llama31-8b-bf16->llama31-8b-q8,d_hi,-0.006791044776,-0.0191890935945273,0.0114871346393034,24 new runs,absence
-ours,llama31-8b-bf16->llama31-8b-q8,d_sw,-0.007142857143,-0.0243854166666666,0.0069843749999999,24 new runs,absence
-ours,llama31-8b-bf16->llama31-8b-q4,d_pop,0.005710341151,-0.0103054197761194,0.0081001204912935,24 new runs,absence
-ours,llama31-8b-bf16->llama31-8b-q4,d_en,0.002142857143,-0.0204166666666666,0.0034401041666666,24 new runs,absence
-ours,llama31-8b-bf16->llama31-8b-q4,d_es,0.016428571429,0.0044791666666666,0.0264609375,24 new runs,uncertain
-ours,llama31-8b-bf16->llama31-8b-q4,d_zh,0.062857142857,0.034650451141525,0.0912725796226249,items+runs bootstrap,regression
-ours,llama31-8b-bf16->llama31-8b-q4,d_hi,-0.008848614072,-0.0007887904228855,0.0324624922263681,24 new runs,uncertain
-ours,llama31-8b-bf16->llama31-8b-q4,d_sw,-0.036785714286,-0.061687082667525,-0.011610118185025,items+runs bootstrap,absence
-ours,llama31-8b-bf16->llama32-3b-bf16,d_pop,0.13141652452,0.109711980709375,0.1549385599891,items+runs bootstrap,regression
-ours,llama31-8b-bf16->llama32-3b-bf16,d_en,0.108571428571,0.08212500000015,0.137508928571425,items+runs bootstrap,regression
-ours,llama31-8b-bf16->llama32-3b-bf16,d_es,0.235357142857,0.205,0.26751785714285,items+runs bootstrap,regression
-ours,llama31-8b-bf16->llama32-3b-bf16,d_zh,0.251428571429,0.20744982910265,0.29726961730635,items+runs bootstrap,regression
-ours,llama31-8b-bf16->llama32-3b-bf16,d_hi,0.214520255864,0.17009940958795,0.257104186868975,items+runs bootstrap,regression
-ours,llama31-8b-bf16->llama32-3b-bf16,d_sw,0.103214285714,0.059870607334,0.1468057044853,items+runs bootstrap,regression
-ours,llama31-8b-bf16->llama31-8b-k2,d_pop,0.040239339019,0.017753868817625,0.0616203292355499,items+runs bootstrap,regression
-ours,llama31-8b-bf16->llama31-8b-k2,d_en,0.045714285714,0.017857142857,0.073214285714,items+runs bootstrap,uncertain
-ours,llama31-8b-bf16->llama31-8b-k2,d_es,0.022142857143,-0.0001067708333333,0.0505286458333333,24 new runs,uncertain
-ours,llama31-8b-bf16->llama31-8b-k2,d_zh,0.013571428571,-0.0127109375,0.0463567708333333,24 new runs,uncertain
-ours,llama31-8b-bf16->llama31-8b-k2,d_hi,0.005804904051,-0.0023787702114427,0.0466887826492537,24 new runs,uncertain
-ours,llama31-8b-bf16->llama31-8b-k2,d_sw,0.0425,0.011075637853525,0.0714330024818,items+runs bootstrap,uncertain
-ours,llama31-8b-bf16->qwen3-8b-bf16,d_pop,-0.084600959488,-0.107835662446075,-0.063204055406875,items+runs bootstrap,absence
-ours,llama31-8b-bf16->qwen3-8b-bf16,d_en,-0.082857142857,-0.111428571429,-0.056428571429,items+runs bootstrap,absence
-ours,llama31-8b-bf16->qwen3-8b-bf16,d_es,-0.052857142857,-0.074294642857425,-0.029991071428575,items+runs bootstrap,absence
-ours,llama31-8b-bf16->qwen3-8b-bf16,d_zh,-0.153214285714,-0.186700767263,-0.12507728972685,items+runs bootstrap,absence
-ours,llama31-8b-bf16->qwen3-8b-bf16,d_hi,-0.116273987207,-0.14810941474665,-0.085629156417925,items+runs bootstrap,absence
-ours,llama31-8b-bf16->qwen3-8b-bf16,d_sw,-0.012142857143,-0.0550550246658749,0.0305711082409749,items+runs bootstrap,uncertain
-ours,llama31-8b-bf16->gemma3-12b-bf16,d_pop,-0.01724466951,-0.0374172444531,0.0045348075404249,items+runs bootstrap,absence
-ours,llama31-8b-bf16->gemma3-12b-bf16,d_en,-0.013928571429,-0.038214285714,0.0128660714284249,items+runs bootstrap,absence
-ours,llama31-8b-bf16->gemma3-12b-bf16,d_es,0.05,0.018214285714,0.0817946428574249,items+runs bootstrap,uncertain
-ours,llama31-8b-bf16->gemma3-12b-bf16,d_zh,-0.091071428571,-0.1193532095694999,-0.062583422246575,items+runs bootstrap,absence
-ours,llama31-8b-bf16->gemma3-12b-bf16,d_hi,-0.017009594883,-0.0550553067746499,0.0178194737102499,items+runs bootstrap,absence
-ours,llama31-8b-bf16->gemma3-12b-bf16,d_sw,-0.197857142857,-0.243877150483125,-0.155675985070125,items+runs bootstrap,absence
-ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_pop,0.042121428571,0.025255786495625,0.057757516043075,items+runs bootstrap,regression
-ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_en,0.043571428571,0.022857142857,0.063571428571,items+runs bootstrap,regression
+ours,gemma3-12b-bf16->gemma3-4b-bf16,d_es,0.079285714286,0.043196428571150004,0.11358035714244999,items+runs bootstrap,regression
+ours,gemma3-12b-bf16->gemma3-4b-bf16,d_zh,0.134285714286,0.09988912363835,0.17207779888804997,items+runs bootstrap,regression
+ours,gemma3-12b-bf16->gemma3-4b-bf16,d_hi,0.020021321962,-0.007981537624378116,0.04834534359452736,24 new runs,uncertain
+ours,gemma3-12b-bf16->gemma3-4b-bf16,d_sw,0.191785714286,0.148758408472525,0.23669798777315,items+runs bootstrap,regression
+ours,gemma3-12b-bf16->gemma3-12b-k2,d_pop,0.075264712154,0.049610341361925,0.10220017664484998,items+runs bootstrap,regression
+ours,gemma3-12b-bf16->gemma3-12b-k2,d_en,0.0875,0.05641964285755,0.12000892857142499,items+runs bootstrap,regression
+ours,gemma3-12b-bf16->gemma3-12b-k2,d_es,0.020714285714,-0.009380208333333336,0.05614843750000002,24 new runs,uncertain
+ours,gemma3-12b-bf16->gemma3-12b-k2,d_zh,0.062857142857,0.032409872530775,0.09548129122842501,items+runs bootstrap,regression
+ours,gemma3-12b-bf16->gemma3-12b-k2,d_hi,-0.016060767591,-0.047226961848725,0.014679391499999993,items+runs bootstrap,absence
+ours,gemma3-12b-bf16->gemma3-12b-k2,d_sw,0.023928571429,-0.01261197916666666,0.052395833333333336,24 new runs,uncertain
+ours,gemma3-12b-bf16->qwen3-8b-bf16,d_pop,-0.066920575693,-0.08801171045705,-0.045397986182175,items+runs bootstrap,absence
+ours,gemma3-12b-bf16->qwen3-8b-bf16,d_en,-0.068928571429,-0.095,-0.04106249999957501,items+runs bootstrap,absence
+ours,gemma3-12b-bf16->qwen3-8b-bf16,d_es,-0.100714285714,-0.136473214286125,-0.066071428571,items+runs bootstrap,absence
+ours,gemma3-12b-bf16->qwen3-8b-bf16,d_zh,-0.0625,-0.085497835498,-0.041909765082425006,items+runs bootstrap,absence
+ours,gemma3-12b-bf16->qwen3-8b-bf16,d_hi,-0.096407249467,-0.12823216219442501,-0.065544824146725,items+runs bootstrap,absence
+ours,gemma3-12b-bf16->qwen3-8b-bf16,d_sw,0.194285714286,0.14769138320105,0.23916039034617498,items+runs bootstrap,regression
+ours,gemma3-12b-bf16->llama31-8b-bf16,d_pop,0.01672771855,-0.003013799641249999,0.03669274862057499,items+runs bootstrap,uncertain
+ours,gemma3-12b-bf16->llama31-8b-bf16,d_en,0.015714285714,-0.0033333333333333335,0.03792447916666667,24 new runs,uncertain
+ours,gemma3-12b-bf16->llama31-8b-bf16,d_es,-0.05,-0.081785714286,-0.01641071428612502,items+runs bootstrap,absence
+ours,gemma3-12b-bf16->llama31-8b-bf16,d_zh,0.086428571429,0.059459153614175,0.11414033057635001,items+runs bootstrap,regression
+ours,gemma3-12b-bf16->llama31-8b-bf16,d_hi,-0.024307036247,-0.051883628731343286,-0.0012056514303482601,24 new runs,absence
+ours,gemma3-12b-bf16->llama31-8b-bf16,d_sw,0.197142857143,0.15650714493717502,0.24031125415245,items+runs bootstrap,regression
+ours,llama31-8b-bf16->llama31-8b-q8,d_pop,0.00477750533,-0.010123826181592037,0.008770995802238803,24 new runs,absence
+ours,llama31-8b-bf16->llama31-8b-q8,d_en,0.006071428571,-0.011979166666666671,0.011466145833333328,24 new runs,absence
+ours,llama31-8b-bf16->llama31-8b-q8,d_es,-0.001071428571,-0.012187500000000002,0.007916666666666669,24 new runs,absence
+ours,llama31-8b-bf16->llama31-8b-q8,d_zh,0.003214285714,-0.008132812500000001,0.012708333333333334,24 new runs,absence
+ours,llama31-8b-bf16->llama31-8b-q8,d_hi,-0.001455223881,-0.021967039800995024,0.004878342661691539,24 new runs,absence
+ours,llama31-8b-bf16->llama31-8b-q8,d_sw,-0.006428571429,-0.025625000000000002,0.005940104166666667,24 new runs,absence
+ours,llama31-8b-bf16->llama31-8b-q4,d_pop,0.002600639659,-0.013919075715174126,0.0044705076181591995,24 new runs,absence
+ours,llama31-8b-bf16->llama31-8b-q4,d_en,0.001785714286,-0.021041666666666667,0.003124999999999999,24 new runs,absence
+ours,llama31-8b-bf16->llama31-8b-q4,d_es,0.016071428571,0.0031250000000000006,0.02490104166666667,24 new runs,uncertain
+ours,llama31-8b-bf16->llama31-8b-q4,d_zh,0.009642857143,-0.011704536696975,0.030687830688,items+runs bootstrap,uncertain
+ours,llama31-8b-bf16->llama31-8b-q4,d_hi,0.000730277186,-0.006650808457711442,0.022928132773631836,24 new runs,uncertain
+ours,llama31-8b-bf16->llama31-8b-q4,d_sw,-0.036071428571,-0.06097139485245,-0.010925588489300008,items+runs bootstrap,absence
+ours,llama31-8b-bf16->llama32-3b-bf16,d_pop,0.142618763326,0.120950086644025,0.16738744325015,items+runs bootstrap,regression
+ours,llama31-8b-bf16->llama32-3b-bf16,d_en,0.123571428571,0.096062499999575,0.153214285714,items+runs bootstrap,regression
+ours,llama31-8b-bf16->llama32-3b-bf16,d_es,0.216071428571,0.18533928571415,0.248928571429,items+runs bootstrap,regression
+ours,llama31-8b-bf16->llama32-3b-bf16,d_zh,0.233571428571,0.192887915806475,0.27753102901515,items+runs bootstrap,regression
+ours,llama31-8b-bf16->llama32-3b-bf16,d_hi,0.264754797441,0.22427201140082498,0.3065119108101,items+runs bootstrap,regression
+ours,llama31-8b-bf16->llama32-3b-bf16,d_sw,0.093571428571,0.050768035363,0.1381924021028,items+runs bootstrap,regression
+ours,llama31-8b-bf16->llama31-8b-k2,d_pop,0.039900639659,0.017592703299075002,0.061496558859624996,items+runs bootstrap,regression
+ours,llama31-8b-bf16->llama31-8b-k2,d_en,0.043928571429,0.016776785714575002,0.071437500000425,items+runs bootstrap,uncertain
+ours,llama31-8b-bf16->llama31-8b-k2,d_es,0.022142857143,-0.0007291666666666649,0.05041927083333335,24 new runs,uncertain
+ours,llama31-8b-bf16->llama31-8b-k2,d_zh,0.013571428571,-0.009908854166666668,0.04792447916666667,24 new runs,uncertain
+ours,llama31-8b-bf16->llama31-8b-k2,d_hi,0.032873134328,0.007400925062189057,0.057813199626865666,24 new runs,uncertain
+ours,llama31-8b-bf16->llama31-8b-k2,d_sw,0.042857142857,0.012066862022700001,0.072128937782375,items+runs bootstrap,uncertain
+ours,llama31-8b-bf16->qwen3-8b-bf16,d_pop,-0.083648294243,-0.10702466136795,-0.06239671273575,items+runs bootstrap,absence
+ours,llama31-8b-bf16->qwen3-8b-bf16,d_en,-0.084642857143,-0.11322321428542499,-0.0575,items+runs bootstrap,absence
+ours,llama31-8b-bf16->qwen3-8b-bf16,d_es,-0.050714285714,-0.0725,-0.027142857143,items+runs bootstrap,absence
+ours,llama31-8b-bf16->qwen3-8b-bf16,d_zh,-0.148928571429,-0.1816642212765,-0.12026909105282502,items+runs bootstrap,absence
+ours,llama31-8b-bf16->qwen3-8b-bf16,d_hi,-0.07210021322,-0.10031504785275,-0.04223623437490001,items+runs bootstrap,absence
+ours,llama31-8b-bf16->qwen3-8b-bf16,d_sw,-0.002857142857,-0.04633686582965,0.0409728853599,items+runs bootstrap,uncertain
+ours,llama31-8b-bf16->gemma3-12b-bf16,d_pop,-0.01672771855,-0.03727649901655,0.005057510500474993,items+runs bootstrap,absence
+ours,llama31-8b-bf16->gemma3-12b-bf16,d_en,-0.015714285714,-0.040008928571425004,0.011437500000424993,items+runs bootstrap,absence
+ours,llama31-8b-bf16->gemma3-12b-bf16,d_es,0.05,0.018562499999575002,0.08180357142884997,items+runs bootstrap,uncertain
+ours,llama31-8b-bf16->gemma3-12b-bf16,d_zh,-0.086428571429,-0.11516493899125001,-0.05807620137675001,items+runs bootstrap,absence
+ours,llama31-8b-bf16->gemma3-12b-bf16,d_hi,0.024307036247,-0.009876411067925,0.05685262613784999,items+runs bootstrap,uncertain
+ours,llama31-8b-bf16->gemma3-12b-bf16,d_sw,-0.197142857143,-0.242934096671025,-0.15471949377267502,items+runs bootstrap,absence
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_pop,0.044271428571,0.027447944312450002,0.060816006137525,items+runs bootstrap,regression
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_en,0.046428571429,0.025357142857,0.066785714286,items+runs bootstrap,regression
 ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_es,0.0325,0.017142857143,0.048214285714,items+runs bootstrap,uncertain
-ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_zh,0.036071428571,0.018314567206175,0.054697280912,items+runs bootstrap,uncertain
-ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_hi,0.042857142857,0.019535168949675,0.0681034111933999,items+runs bootstrap,uncertain
-ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_sw,0.039285714286,0.014995705244125,0.0660237314229,items+runs bootstrap,uncertain
-ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_pop,0.023592857143,0.0069860292646999,0.0401607524455,items+runs bootstrap,uncertain
-ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_en,0.026785714286,0.0279140625,0.0615677083333333,24 new runs,regression
-ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_es,0.016071428571,-0.0081276041666666,0.0235442708333333,24 new runs,uncertain
-ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_zh,-0.026785714286,-0.0437034421739249,-0.010307911314425,items+runs bootstrap,absence
-ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_hi,0.003214285714,-0.039484375,0.0055260416666666,24 new runs,absence
-ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_sw,0.117857142857,0.07571567571755,0.1638988787370749,items+runs bootstrap,regression
-belebele,qwen3-8b-bf16->qwen3-8b-q8,d_pop,-0.0024,-0.0147834722222222,0.0039118055555555,24 new runs,absence
-belebele,qwen3-8b-bf16->qwen3-8b-q8,d_en,-0.004444444444,-0.0183333333333333,0.0055624999999999,24 new runs,absence
-belebele,qwen3-8b-bf16->qwen3-8b-q8,d_es,0.008888888889,-0.006666666667,0.026666666667,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->qwen3-8b-q8,d_zh,0.0,-0.0155555555555555,0.0044444444444444,24 new runs,absence
-belebele,qwen3-8b-bf16->qwen3-8b-q8,d_hi,0.014444444444,-0.0211180555555555,0.0147291666666666,24 new runs,absence
-belebele,qwen3-8b-bf16->qwen3-8b-q8,d_sw,-0.006666666667,-0.0274999999999999,0.0124999999999999,24 new runs,absence
-belebele,qwen3-8b-bf16->qwen3-8b-q4,d_pop,-0.025577777778,-0.054348333333,0.0041844444446749,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->qwen3-8b-q4,d_en,-0.024444444444,-0.062222222222,0.0111388888887749,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->qwen3-8b-q4,d_es,-0.08,-0.131111111111,-0.037750000000225,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->qwen3-8b-q4,d_zh,0.004444444444,-0.0383541666666666,0.0277847222222222,24 new runs,uncertain
-belebele,qwen3-8b-bf16->qwen3-8b-q4,d_hi,0.01,-0.0205625,0.0497222222222222,24 new runs,uncertain
-belebele,qwen3-8b-bf16->qwen3-8b-q4,d_sw,-0.014444444444,-0.0536180555555555,0.0183472222222222,24 new runs,absence
-belebele,qwen3-8b-bf16->qwen3-4b-bf16,d_pop,0.007266666667,-0.0399238888888889,0.0578984722222222,24 new runs,uncertain
-belebele,qwen3-8b-bf16->qwen3-4b-bf16,d_en,0.013333333333,-0.045583333333775,0.073333333333,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->qwen3-4b-bf16,d_es,-0.045555555556,-0.124444444444,0.027777777778,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->qwen3-4b-bf16,d_zh,0.002222222222,-0.0447222222222222,0.0583402777777777,24 new runs,uncertain
-belebele,qwen3-8b-bf16->qwen3-4b-bf16,d_hi,-0.018888888889,-0.103333333333,0.062222222222,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->qwen3-4b-bf16,d_sw,0.043333333333,-0.0311388888887749,0.116666666667,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->qwen3-8b-k2,d_pop,0.078977777778,0.02983777777735,0.1269149999999,items+runs bootstrap,regression
-belebele,qwen3-8b-bf16->qwen3-8b-k2,d_en,0.083333333333,0.022222222222,0.141111111111,items+runs bootstrap,regression
-belebele,qwen3-8b-bf16->qwen3-8b-k2,d_es,0.073333333333,0.023305555555225,0.127777777778,items+runs bootstrap,regression
-belebele,qwen3-8b-bf16->qwen3-8b-k2,d_zh,0.078888888889,0.017750000000225,0.14,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->qwen3-8b-k2,d_hi,0.051111111111,-0.012222222222,0.1200277777777749,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->qwen3-8b-k2,d_sw,-0.016666666667,-0.08672222222255,0.056666666667,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->gemma3-12b-bf16,d_pop,-0.107422222222,-0.1503355555562,-0.06464277777735,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->gemma3-12b-bf16,d_en,-0.1,-0.151138888888775,-0.047777777778,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->gemma3-12b-bf16,d_es,-0.145555555556,-0.206666666667,-0.086666666667,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->gemma3-12b-bf16,d_zh,-0.036666666667,-0.091138888888775,0.017777777778,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->gemma3-12b-bf16,d_hi,-0.175555555556,-0.245555555556,-0.107777777778,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->gemma3-12b-bf16,d_sw,-0.327777777778,-0.405555555556,-0.252222222222,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->llama31-8b-bf16,d_pop,0.048555555556,0.004057777777125,0.0915466666673249,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->llama31-8b-bf16,d_en,0.051111111111,-0.002222222222,0.105555555556,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->llama31-8b-bf16,d_es,0.001111111111,-0.0472499999999999,0.0786319444444444,24 new runs,uncertain
-belebele,qwen3-8b-bf16->llama31-8b-bf16,d_zh,0.105555555556,0.048888888889,0.164444444444,items+runs bootstrap,regression
-belebele,qwen3-8b-bf16->llama31-8b-bf16,d_hi,0.043333333333,-0.02,0.1066944444447749,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->llama31-8b-bf16,d_sw,-0.024444444444,-0.102249999999775,0.0533611111107749,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_pop,-0.074555555556,-0.1273388888887749,-0.027839444444,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_en,-0.062222222222,-0.1244722222218,-0.004416666666225,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_es,-0.171111111111,-0.241138888888775,-0.104416666666225,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_zh,-0.043333333333,-0.106666666667,0.021111111111,items+runs bootstrap,uncertain
-belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_hi,-0.158888888889,-0.234444444444,-0.085555555556,items+runs bootstrap,absence
-belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_sw,-0.106666666667,-0.188888888889,-0.031083333333225,items+runs bootstrap,absence
-belebele,gemma3-12b-bf16->gemma3-12b-q8,d_pop,-0.002888888889,-0.0040611111111111,0.0101736111111111,24 new runs,uncertain
-belebele,gemma3-12b-bf16->gemma3-12b-q8,d_en,-0.003333333333,-0.0050069444444444,0.0119444444444444,24 new runs,absence
-belebele,gemma3-12b-bf16->gemma3-12b-q8,d_es,-0.001111111111,-0.0022291666666666,0.0205555555555555,24 new runs,uncertain
-belebele,gemma3-12b-bf16->gemma3-12b-q8,d_zh,-0.001111111111,-0.0108333333333333,0.0024999999999999,24 new runs,absence
-belebele,gemma3-12b-bf16->gemma3-12b-q8,d_hi,-0.003333333333,-0.0111111111111111,0.0027847222222222,24 new runs,absence
-belebele,gemma3-12b-bf16->gemma3-12b-q8,d_sw,0.003333333333,-0.0133402777777777,0.0052847222222222,24 new runs,absence
-belebele,gemma3-12b-bf16->gemma3-12b-q4,d_pop,0.034133333333,0.012441666666225,0.0580122222224499,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->gemma3-12b-q4,d_en,0.037777777778,0.011111111111,0.067777777778,items+runs bootstrap,uncertain
-belebele,gemma3-12b-bf16->gemma3-12b-q4,d_es,0.02,-0.0019513888888888,0.0447222222222222,24 new runs,uncertain
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_zh,0.033571428571,0.01591119654155,0.051333526986925,items+runs bootstrap,uncertain
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_hi,0.0425,0.019861849564075,0.06769556405955,items+runs bootstrap,uncertain
+ours,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_sw,0.040714285714,0.01691143125915,0.067785176841525,items+runs bootstrap,uncertain
+ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_pop,0.021242857143,0.004831758521925,0.03819506871005,items+runs bootstrap,uncertain
+ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_en,0.023571428571,0.02353645833333334,0.05812500000000002,24 new runs,regression
+ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_es,0.018214285714,-0.005218750000000002,0.026979166666666672,24 new runs,uncertain
+ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_zh,-0.03,-0.04725843186635,-0.012754641013199999,items+runs bootstrap,absence
+ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_hi,0.005,-0.03657552083333335,0.008140624999999986,24 new runs,absence
+ours,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_sw,0.126428571429,0.08307323435985,0.172726325224725,items+runs bootstrap,regression
+belebele,qwen3-8b-bf16->qwen3-8b-q8,d_pop,-0.004466666667,-0.01632333333333333,0.00040569444444444426,24 new runs,absence
+belebele,qwen3-8b-bf16->qwen3-8b-q8,d_en,-0.006666666667,-0.01972222222222221,-0.000833333333333333,24 new runs,absence
+belebele,qwen3-8b-bf16->qwen3-8b-q8,d_es,0.008888888889,-0.005583333333774998,0.025555555556,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->qwen3-8b-q8,d_zh,0.001111111111,-0.014722222222222216,0.005277777777777777,24 new runs,absence
+belebele,qwen3-8b-bf16->qwen3-8b-q8,d_hi,0.005555555556,-0.017506944444444443,0.010833333333333328,24 new runs,absence
+belebele,qwen3-8b-bf16->qwen3-8b-q8,d_sw,-0.006666666667,-0.021958333333333326,0.011395833333333324,24 new runs,absence
+belebele,qwen3-8b-bf16->qwen3-8b-q4,d_pop,-0.028911111111,-0.058077222221575,-0.0009533333328000021,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->qwen3-8b-q4,d_en,-0.028888888889,-0.065555555556,0.005555555556,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->qwen3-8b-q4,d_es,-0.081111111111,-0.131111111111,-0.038888888889,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->qwen3-8b-q4,d_zh,0.008888888889,-0.033611111111111105,0.030840277777777765,24 new runs,uncertain
+belebele,qwen3-8b-bf16->qwen3-8b-q4,d_hi,0.01,-0.018611111111111106,0.04805555555555554,24 new runs,uncertain
+belebele,qwen3-8b-bf16->qwen3-8b-q4,d_sw,-0.012222222222,-0.05502777777777776,0.022777777777777772,24 new runs,uncertain
+belebele,qwen3-8b-bf16->qwen3-4b-bf16,d_pop,-0.028155555556,-0.07312944444444447,0.015694861111111104,24 new runs,uncertain
+belebele,qwen3-8b-bf16->qwen3-4b-bf16,d_en,-0.03,-0.084444444444,0.024472222221799973,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->qwen3-4b-bf16,d_es,-0.057777777778,-0.136694444444775,0.010083333333324925,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->qwen3-4b-bf16,d_zh,0.007777777778,-0.03862499999999999,0.06611805555555554,24 new runs,uncertain
+belebele,qwen3-8b-bf16->qwen3-4b-bf16,d_hi,-0.028888888889,-0.113361111110775,0.054472222221799975,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->qwen3-4b-bf16,d_sw,0.057777777778,-0.016694444444774997,0.13336111111077495,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->qwen3-8b-k2,d_pop,0.081022222222,0.032216666666450004,0.127734999999675,items+runs bootstrap,regression
+belebele,qwen3-8b-bf16->qwen3-8b-k2,d_en,0.085555555556,0.024444444444,0.14005555555554997,items+runs bootstrap,regression
+belebele,qwen3-8b-bf16->qwen3-8b-k2,d_es,0.074444444444,0.024444444444,0.12780555555577497,items+runs bootstrap,regression
+belebele,qwen3-8b-bf16->qwen3-8b-k2,d_zh,0.08,0.017777777778,0.14113888888877496,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->qwen3-8b-k2,d_hi,0.05,-0.016666666667,0.11669444444477498,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->qwen3-8b-k2,d_sw,-0.008888888889,-0.08,0.066666666667,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->gemma3-12b-bf16,d_pop,-0.1052,-0.149162777777225,-0.062548888889325,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->gemma3-12b-bf16,d_en,-0.097777777778,-0.151138888888775,-0.046666666667,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->gemma3-12b-bf16,d_es,-0.144444444444,-0.205583333333775,-0.085555555556,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->gemma3-12b-bf16,d_zh,-0.03,-0.084444444444,0.026666666667,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->gemma3-12b-bf16,d_hi,-0.185555555556,-0.262222222222,-0.10997222222222502,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->gemma3-12b-bf16,d_sw,-0.31,-0.387805555555775,-0.23663888888922505,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->llama31-8b-bf16,d_pop,0.048288888889,0.0037933333333500002,0.0897633333328,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->llama31-8b-bf16,d_en,0.05,-0.004444444444,0.102222222222,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->llama31-8b-bf16,d_es,0.002222222222,-0.05001388888888888,0.07777777777777777,24 new runs,uncertain
+belebele,qwen3-8b-bf16->llama31-8b-bf16,d_zh,0.115555555556,0.062222222222,0.173333333333,items+runs bootstrap,regression
+belebele,qwen3-8b-bf16->llama31-8b-bf16,d_hi,0.032222222222,-0.026666666667,0.09780555555577497,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->llama31-8b-bf16,d_sw,-0.005555555556,-0.082249999999775,0.07672222222254996,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_pop,-0.0812,-0.132082222221575,-0.035106666666550004,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_en,-0.07,-0.133333333333,-0.011111111111,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_es,-0.176666666667,-0.247777777778,-0.11108333333322502,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_zh,-0.042222222222,-0.105555555556,0.022249999999774978,items+runs bootstrap,uncertain
+belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_hi,-0.168888888889,-0.247805555555775,-0.091111111111,items+runs bootstrap,absence
+belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_sw,-0.088888888889,-0.166694444444775,-0.014416666666225026,items+runs bootstrap,absence
+belebele,gemma3-12b-bf16->gemma3-12b-q8,d_pop,-0.002,-0.004916944444444444,0.009207499999999997,24 new runs,absence
+belebele,gemma3-12b-bf16->gemma3-12b-q8,d_en,-0.002222222222,-0.006118055555555555,0.01083333333333333,24 new runs,absence
+belebele,gemma3-12b-bf16->gemma3-12b-q8,d_es,-0.001111111111,-0.0022291666666666666,0.02055555555555555,24 new runs,uncertain
+belebele,gemma3-12b-bf16->gemma3-12b-q8,d_zh,-0.001111111111,-0.01083333333333333,0.002499999999999999,24 new runs,absence
+belebele,gemma3-12b-bf16->gemma3-12b-q8,d_hi,-0.003333333333,-0.011111111111111108,0.0027847222222222153,24 new runs,absence
+belebele,gemma3-12b-bf16->gemma3-12b-q8,d_sw,0.003333333333,-0.013340277777777779,0.005284722222222214,24 new runs,absence
+belebele,gemma3-12b-bf16->gemma3-12b-q4,d_pop,0.035022222222,0.013562222222425,0.059666666667,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->gemma3-12b-q4,d_en,0.038888888889,0.011111111111,0.068888888889,items+runs bootstrap,uncertain
+belebele,gemma3-12b-bf16->gemma3-12b-q4,d_es,0.02,-0.0025069444444444423,0.04472222222222221,24 new runs,uncertain
 belebele,gemma3-12b-bf16->gemma3-12b-q4,d_zh,0.015555555556,-0.016666666667,0.048888888889,items+runs bootstrap,uncertain
 belebele,gemma3-12b-bf16->gemma3-12b-q4,d_hi,0.031111111111,0.004444444444,0.065555555556,items+runs bootstrap,uncertain
-belebele,gemma3-12b-bf16->gemma3-12b-q4,d_sw,0.006666666667,-0.0236180555555555,0.029173611111111,24 new runs,uncertain
-belebele,gemma3-12b-bf16->gemma3-12b-qat,d_pop,0.038733333333,0.014244444444975,0.0688066666666499,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->gemma3-12b-qat,d_en,0.044444444444,0.014444444444,0.0822499999997749,items+runs bootstrap,uncertain
-belebele,gemma3-12b-bf16->gemma3-12b-qat,d_es,0.025555555556,-0.0149999999999999,0.0519444444444444,24 new runs,uncertain
-belebele,gemma3-12b-bf16->gemma3-12b-qat,d_zh,0.016666666667,-0.0216736111111111,0.0597430555555555,24 new runs,uncertain
-belebele,gemma3-12b-bf16->gemma3-12b-qat,d_hi,0.015555555556,-0.0047222222222222,0.0513888888888888,24 new runs,uncertain
-belebele,gemma3-12b-bf16->gemma3-12b-qat,d_sw,-0.024444444444,-0.054444444444,0.0011388888887749,items+runs bootstrap,absence
-belebele,gemma3-12b-bf16->gemma3-4b-bf16,d_pop,0.143,0.0959938888889,0.191139444444125,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->gemma3-4b-bf16,d_en,0.14,0.078888888889,0.201111111111,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->gemma3-12b-q4,d_sw,0.006666666667,-0.023618055555555552,0.0291736111111111,24 new runs,uncertain
+belebele,gemma3-12b-bf16->gemma3-12b-qat,d_pop,0.039622222222,0.015131111111775,0.06956444444509997,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->gemma3-12b-qat,d_en,0.045555555556,0.014444444444,0.083333333333,items+runs bootstrap,uncertain
+belebele,gemma3-12b-bf16->gemma3-12b-qat,d_es,0.025555555556,-0.014999999999999996,0.05194444444444444,24 new runs,uncertain
+belebele,gemma3-12b-bf16->gemma3-12b-qat,d_zh,0.016666666667,-0.02167361111111111,0.05974305555555552,24 new runs,uncertain
+belebele,gemma3-12b-bf16->gemma3-12b-qat,d_hi,0.015555555556,-0.004722222222222223,0.05138888888888888,24 new runs,uncertain
+belebele,gemma3-12b-bf16->gemma3-12b-qat,d_sw,-0.024444444444,-0.054444444444,0.0011388888887749746,items+runs bootstrap,absence
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,d_pop,0.143822222222,0.09592888888855,0.1923783333328,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,d_en,0.141111111111,0.08,0.202222222222,items+runs bootstrap,regression
 belebele,gemma3-12b-bf16->gemma3-4b-bf16,d_es,0.176666666667,0.103305555555225,0.252222222222,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->gemma3-4b-bf16,d_zh,0.136666666667,0.0677500000002249,0.206666666667,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->gemma3-4b-bf16,d_hi,0.126666666667,0.056638888889225,0.195555555556,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,d_zh,0.135555555556,0.065555555556,0.206666666667,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->gemma3-4b-bf16,d_hi,0.126666666667,0.056638888889225004,0.195555555556,items+runs bootstrap,regression
 belebele,gemma3-12b-bf16->gemma3-4b-bf16,d_sw,0.18,0.097777777778,0.2623055555553499,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->gemma3-12b-k2,d_pop,0.117711111111,0.07076333333355,0.16666722222255,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->gemma3-12b-k2,d_en,0.123333333333,0.065555555556,0.1833611111107749,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->gemma3-12b-k2,d_es,0.086666666667,0.031111111111,0.1444722222217999,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->gemma3-12b-k2,d_pop,0.117888888889,0.07120111111090001,0.166692222222325,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->gemma3-12b-k2,d_en,0.123333333333,0.065555555556,0.18336111111077497,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->gemma3-12b-k2,d_es,0.088888888889,0.03438888888845001,0.147777777778,items+runs bootstrap,regression
 belebele,gemma3-12b-bf16->gemma3-12b-k2,d_zh,0.1,0.036638888889225,0.166666666667,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->gemma3-12b-k2,d_hi,0.091111111111,0.026666666667,0.1522499999997749,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->gemma3-12b-k2,d_hi,0.091111111111,0.026666666667,0.15224999999977495,items+runs bootstrap,regression
 belebele,gemma3-12b-bf16->gemma3-12b-k2,d_sw,0.123333333333,0.067777777778,0.182222222222,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->qwen3-8b-bf16,d_pop,0.107422222222,0.063777777777,0.152702222222325,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->qwen3-8b-bf16,d_en,0.1,0.044444444444,0.156666666667,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->qwen3-8b-bf16,d_es,0.145555555556,0.084416666666225,0.207777777778,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->qwen3-8b-bf16,d_zh,0.036666666667,-0.02,0.09,items+runs bootstrap,uncertain
-belebele,gemma3-12b-bf16->qwen3-8b-bf16,d_hi,0.175555555556,0.103333333333,0.2511666666665499,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->qwen3-8b-bf16,d_sw,0.327777777778,0.252194444444225,0.403333333333,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->llama31-8b-bf16,d_pop,0.155977777778,0.10885611111045,0.202007222222225,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->llama31-8b-bf16,d_en,0.151111111111,0.093333333333,0.2078333333335499,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->llama31-8b-bf16,d_es,0.146666666667,0.083305555555225,0.215555555556,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->llama31-8b-bf16,d_zh,0.142222222222,0.082222222222,0.207777777778,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->llama31-8b-bf16,d_hi,0.218888888889,0.149972222222225,0.288888888889,items+runs bootstrap,regression
-belebele,gemma3-12b-bf16->llama31-8b-bf16,d_sw,0.303333333333,0.227777777778,0.3766944444447749,items+runs bootstrap,regression
-belebele,llama31-8b-bf16->llama31-8b-q8,d_pop,-0.000822222222,-0.0205026388888888,0.0022474999999999,24 new runs,absence
-belebele,llama31-8b-bf16->llama31-8b-q8,d_en,-0.001111111111,-0.0263888888888888,0.0038888888888888,24 new runs,absence
-belebele,llama31-8b-bf16->llama31-8b-q8,d_es,0.002222222222,-0.0124999999999999,0.0136111111111111,24 new runs,absence
-belebele,llama31-8b-bf16->llama31-8b-q8,d_zh,-0.005555555556,-0.0283333333333333,0.0044444444444444,24 new runs,absence
-belebele,llama31-8b-bf16->llama31-8b-q8,d_hi,-0.01,-0.0186111111111111,0.0205624999999999,24 new runs,uncertain
-belebele,llama31-8b-bf16->llama31-8b-q8,d_sw,0.031111111111,-0.0141736111111111,0.0216736111111111,24 new runs,uncertain
-belebele,llama31-8b-bf16->llama31-8b-q4,d_pop,0.016266666667,-0.0065447222222222,0.0254523611111111,24 new runs,uncertain
-belebele,llama31-8b-bf16->llama31-8b-q4,d_en,0.018888888889,-0.0099999999999999,0.0327847222222222,24 new runs,uncertain
-belebele,llama31-8b-bf16->llama31-8b-q4,d_es,-0.005555555556,-0.0327847222222222,0.0161180555555555,24 new runs,absence
-belebele,llama31-8b-bf16->llama31-8b-q4,d_zh,0.003333333333,-0.0252847222222222,0.0152777777777777,24 new runs,absence
-belebele,llama31-8b-bf16->llama31-8b-q4,d_hi,0.02,-0.0002847222222222,0.0558402777777777,24 new runs,uncertain
-belebele,llama31-8b-bf16->llama31-8b-q4,d_sw,0.03,-0.0105555555555555,0.0497291666666666,24 new runs,uncertain
-belebele,llama31-8b-bf16->llama32-3b-bf16,d_pop,0.080377777778,0.036227222221775,0.1247350000006499,items+runs bootstrap,regression
-belebele,llama31-8b-bf16->llama32-3b-bf16,d_en,0.07,0.017777777778,0.124444444444,items+runs bootstrap,uncertain
-belebele,llama31-8b-bf16->llama32-3b-bf16,d_es,0.147777777778,0.087777777778,0.2122499999997749,items+runs bootstrap,regression
-belebele,llama31-8b-bf16->llama32-3b-bf16,d_zh,0.076666666667,0.022222222222,0.1355833333337749,items+runs bootstrap,regression
-belebele,llama31-8b-bf16->llama32-3b-bf16,d_hi,0.126666666667,0.063333333333,0.186666666667,items+runs bootstrap,regression
-belebele,llama31-8b-bf16->llama32-3b-bf16,d_sw,0.144444444444,0.068888888889,0.217777777778,items+runs bootstrap,regression
-belebele,llama31-8b-bf16->llama31-8b-k2,d_pop,0.077288888889,0.036261666667,0.1215983333335499,items+runs bootstrap,regression
-belebele,llama31-8b-bf16->llama31-8b-k2,d_en,0.08,0.03,0.1355833333337749,items+runs bootstrap,regression
-belebele,llama31-8b-bf16->llama31-8b-k2,d_es,0.08,0.021111111111,0.132222222222,items+runs bootstrap,regression
-belebele,llama31-8b-bf16->llama31-8b-k2,d_zh,0.068888888889,0.012194444444225,0.13,items+runs bootstrap,uncertain
-belebele,llama31-8b-bf16->llama31-8b-k2,d_hi,0.043333333333,-0.0022499999997749,0.0900277777777749,items+runs bootstrap,uncertain
-belebele,llama31-8b-bf16->llama31-8b-k2,d_sw,0.051111111111,-0.007777777778,0.1078055555557749,items+runs bootstrap,uncertain
-belebele,llama31-8b-bf16->qwen3-8b-bf16,d_pop,-0.048555555556,-0.0898806944444444,-0.0125438888888888,24 new runs,absence
-belebele,llama31-8b-bf16->qwen3-8b-bf16,d_en,-0.051111111111,-0.106694444444775,0.003333333333,items+runs bootstrap,absence
-belebele,llama31-8b-bf16->qwen3-8b-bf16,d_es,-0.001111111111,-0.079736111111111,0.045298611111111,24 new runs,uncertain
-belebele,llama31-8b-bf16->qwen3-8b-bf16,d_zh,-0.105555555556,-0.163361111110775,-0.045555555556,items+runs bootstrap,absence
-belebele,llama31-8b-bf16->qwen3-8b-bf16,d_hi,-0.043333333333,-0.104444444444,0.023333333333,items+runs bootstrap,uncertain
-belebele,llama31-8b-bf16->qwen3-8b-bf16,d_sw,0.024444444444,-0.0708472222222222,0.0681319444444443,24 new runs,uncertain
-belebele,llama31-8b-bf16->gemma3-12b-bf16,d_pop,-0.155977777778,-0.198291111111225,-0.112844444444775,items+runs bootstrap,absence
-belebele,llama31-8b-bf16->gemma3-12b-bf16,d_en,-0.151111111111,-0.2044722222218,-0.096666666667,items+runs bootstrap,absence
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,d_pop,0.1052,0.06139055555555,0.1527355555562,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,d_en,0.097777777778,0.042222222222,0.154444444444,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,d_es,0.144444444444,0.084416666666225,0.207777777778,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,d_zh,0.03,-0.026722222222549996,0.083333333333,items+runs bootstrap,uncertain
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,d_hi,0.185555555556,0.111111111111,0.26780555555577495,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->qwen3-8b-bf16,d_sw,0.31,0.233305555555225,0.39,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->llama31-8b-bf16,d_pop,0.153488888889,0.107192222222225,0.199579444444675,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->llama31-8b-bf16,d_en,0.147777777778,0.09108333333322499,0.203333333333,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->llama31-8b-bf16,d_es,0.146666666667,0.083305555555225,0.214444444444,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->llama31-8b-bf16,d_zh,0.145555555556,0.087750000000225,0.21,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->llama31-8b-bf16,d_hi,0.217777777778,0.147750000000225,0.286694444444775,items+runs bootstrap,regression
+belebele,gemma3-12b-bf16->llama31-8b-bf16,d_sw,0.304444444444,0.228888888889,0.37780555555577494,items+runs bootstrap,regression
+belebele,llama31-8b-bf16->llama31-8b-q8,d_pop,-0.003777777778,-0.021695138888888892,0.0007359722222222188,24 new runs,absence
+belebele,llama31-8b-bf16->llama31-8b-q8,d_en,-0.004444444444,-0.028055555555555542,0.0019444444444444433,24 new runs,absence
+belebele,llama31-8b-bf16->llama31-8b-q8,d_es,0.002222222222,-0.01333333333333333,0.012777777777777773,24 new runs,absence
+belebele,llama31-8b-bf16->llama31-8b-q8,d_zh,-0.01,-0.02779166666666666,0.004166666666666664,24 new runs,absence
+belebele,llama31-8b-bf16->llama31-8b-q8,d_hi,-0.008888888889,-0.01833333333333333,0.020840277777777767,24 new runs,uncertain
+belebele,llama31-8b-bf16->llama31-8b-q8,d_sw,0.027777777778,-0.013895833333333335,0.021388888888888888,24 new runs,uncertain
+belebele,llama31-8b-bf16->llama31-8b-q4,d_pop,0.020533333333,-0.005669444444444438,0.029581805555555545,24 new runs,uncertain
+belebele,llama31-8b-bf16->llama31-8b-q4,d_en,0.024444444444,-0.008333333333333328,0.03806249999999999,24 new runs,uncertain
+belebele,llama31-8b-bf16->llama31-8b-q4,d_es,-0.005555555556,-0.03416666666666666,0.015013888888888877,24 new runs,absence
+belebele,llama31-8b-bf16->llama31-8b-q4,d_zh,0.0,-0.026111111111111102,0.014729166666666656,24 new runs,absence
+belebele,llama31-8b-bf16->llama31-8b-q4,d_hi,0.021111111111,-0.0002847222222222246,0.05556249999999998,24 new runs,uncertain
+belebele,llama31-8b-bf16->llama31-8b-q4,d_sw,0.028888888889,-0.010562499999999999,0.049729166666666665,24 new runs,uncertain
+belebele,llama31-8b-bf16->llama32-3b-bf16,d_pop,0.082866666667,0.038997222222225,0.12632388888877497,items+runs bootstrap,regression
+belebele,llama31-8b-bf16->llama32-3b-bf16,d_en,0.073333333333,0.021111111111,0.126666666667,items+runs bootstrap,regression
+belebele,llama31-8b-bf16->llama32-3b-bf16,d_es,0.147777777778,0.086666666667,0.213333333333,items+runs bootstrap,regression
+belebele,llama31-8b-bf16->llama32-3b-bf16,d_zh,0.073333333333,0.02,0.133333333333,items+runs bootstrap,uncertain
+belebele,llama31-8b-bf16->llama32-3b-bf16,d_hi,0.127777777778,0.06663888888922499,0.18783333333354996,items+runs bootstrap,regression
+belebele,llama31-8b-bf16->llama32-3b-bf16,d_sw,0.143333333333,0.066666666667,0.21558333333377497,items+runs bootstrap,regression
+belebele,llama31-8b-bf16->llama31-8b-k2,d_pop,0.078711111111,0.036887777777875,0.12236777777722499,items+runs bootstrap,regression
+belebele,llama31-8b-bf16->llama31-8b-k2,d_en,0.082222222222,0.03219444444422501,0.14,items+runs bootstrap,regression
+belebele,llama31-8b-bf16->llama31-8b-k2,d_es,0.078888888889,0.022222222222,0.131111111111,items+runs bootstrap,regression
+belebele,llama31-8b-bf16->llama31-8b-k2,d_zh,0.064444444444,0.006666666667,0.125555555556,items+runs bootstrap,uncertain
+belebele,llama31-8b-bf16->llama31-8b-k2,d_hi,0.044444444444,-0.0011388888887749983,0.09113888888877497,items+runs bootstrap,uncertain
+belebele,llama31-8b-bf16->llama31-8b-k2,d_sw,0.048888888889,-0.01,0.107777777778,items+runs bootstrap,uncertain
+belebele,llama31-8b-bf16->qwen3-8b-bf16,d_pop,-0.048288888889,-0.08806666666666665,-0.010078888888888906,24 new runs,absence
+belebele,llama31-8b-bf16->qwen3-8b-bf16,d_en,-0.05,-0.1044722222218,0.004444444444,items+runs bootstrap,absence
+belebele,llama31-8b-bf16->qwen3-8b-bf16,d_es,-0.002222222222,-0.07806249999999998,0.047506944444444435,24 new runs,uncertain
+belebele,llama31-8b-bf16->qwen3-8b-bf16,d_zh,-0.115555555556,-0.17336111111077498,-0.057777777778,items+runs bootstrap,absence
+belebele,llama31-8b-bf16->qwen3-8b-bf16,d_hi,-0.032222222222,-0.0944722222218,0.033333333333,items+runs bootstrap,uncertain
+belebele,llama31-8b-bf16->qwen3-8b-bf16,d_sw,0.005555555556,-0.08809027777777775,0.05972222222222221,24 new runs,uncertain
+belebele,llama31-8b-bf16->gemma3-12b-bf16,d_pop,-0.153488888889,-0.19711499999989998,-0.109993333333325,items+runs bootstrap,absence
+belebele,llama31-8b-bf16->gemma3-12b-bf16,d_en,-0.147777777778,-0.203333333333,-0.09330555555522502,items+runs bootstrap,absence
 belebele,llama31-8b-bf16->gemma3-12b-bf16,d_es,-0.146666666667,-0.208888888889,-0.083333333333,items+runs bootstrap,absence
-belebele,llama31-8b-bf16->gemma3-12b-bf16,d_zh,-0.142222222222,-0.21,-0.077777777778,items+runs bootstrap,absence
-belebele,llama31-8b-bf16->gemma3-12b-bf16,d_hi,-0.218888888889,-0.291138888888775,-0.147777777778,items+runs bootstrap,absence
-belebele,llama31-8b-bf16->gemma3-12b-bf16,d_sw,-0.303333333333,-0.378916666666775,-0.228888888889,items+runs bootstrap,absence
-belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_pop,-0.012111111111,-0.037716111111,0.0128222222222249,items+runs bootstrap,uncertain
-belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_en,-0.015555555556,-0.047777777778,0.015555555556,items+runs bootstrap,absence
-belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_es,0.006666666667,-0.0091736111111111,0.0247222222222222,24 new runs,uncertain
-belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_zh,0.014444444444,-0.005555555556,0.037777777778,items+runs bootstrap,uncertain
-belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_hi,-0.013333333333,-0.045583333333775,0.0144722222217999,items+runs bootstrap,absence
+belebele,llama31-8b-bf16->gemma3-12b-bf16,d_zh,-0.145555555556,-0.21224999999977498,-0.081111111111,items+runs bootstrap,absence
+belebele,llama31-8b-bf16->gemma3-12b-bf16,d_hi,-0.217777777778,-0.29,-0.14775000000022503,items+runs bootstrap,absence
+belebele,llama31-8b-bf16->gemma3-12b-bf16,d_sw,-0.304444444444,-0.380027777777775,-0.231111111111,items+runs bootstrap,absence
+belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_pop,-0.010311111111,-0.034091111111225,0.012734999999675,items+runs bootstrap,uncertain
+belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_en,-0.013333333333,-0.043333333333,0.014444444444,items+runs bootstrap,absence
+belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_es,0.007777777778,-0.009173611111111112,0.01999999999999999,24 new runs,absence
+belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_zh,0.013333333333,-0.006666666667,0.036666666667,items+runs bootstrap,uncertain
+belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_hi,-0.013333333333,-0.045583333333775,0.014472222221799976,items+runs bootstrap,absence
 belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_sw,-0.026666666667,-0.064444444444,0.011111111111,items+runs bootstrap,absence
-belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_pop,0.074555555556,0.02723111111165,0.122644999999575,items+runs bootstrap,regression
-belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_en,0.062222222222,0.003333333333,0.1211388888887749,items+runs bootstrap,uncertain
-belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_es,0.171111111111,0.108861111111225,0.2411388888887749,items+runs bootstrap,regression
-belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_zh,0.043333333333,-0.022222222222,0.111111111111,items+runs bootstrap,uncertain
-belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_hi,0.158888888889,0.077777777778,0.231111111111,items+runs bootstrap,regression
-belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_sw,0.106666666667,0.031083333333225,0.1844722222217999,items+runs bootstrap,regression
-mgsm,qwen3-8b-bf16->qwen3-8b-q8,d_pop,-0.004305555556,-0.0063900462962962,0.0134785879629629,24 new runs,uncertain
-mgsm,qwen3-8b-bf16->qwen3-8b-q8,d_en,-0.005555555556,-0.0077777777777777,0.0169513888888888,24 new runs,absence
-mgsm,qwen3-8b-bf16->qwen3-8b-q8,d_es,0.002222222222,-0.0124999999999999,0.0111111111111111,24 new runs,absence
-mgsm,qwen3-8b-bf16->qwen3-8b-q8,d_zh,0.0,-0.0174999999999999,0.007236111111111,24 new runs,absence
-mgsm,qwen3-8b-bf16->qwen3-8b-q8,d_sw,0.006666666667,-0.0383333333333333,0.0075069444444444,24 new runs,absence
-mgsm,qwen3-8b-bf16->qwen3-8b-q4,d_pop,-0.007060185185,-0.0104743923611111,0.0212760416666666,24 new runs,uncertain
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_pop,0.0812,0.035955555555775,0.12803055555534998,items+runs bootstrap,regression
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_en,0.07,0.013277777777450003,0.128888888889,items+runs bootstrap,uncertain
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_es,0.176666666667,0.1155277777782,0.246666666667,items+runs bootstrap,regression
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_zh,0.042222222222,-0.022222222222,0.11002777777777498,items+runs bootstrap,uncertain
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_hi,0.168888888889,0.086638888889225,0.247777777778,items+runs bootstrap,regression
+belebele,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_sw,0.088888888889,0.005527777778200001,0.16561111111154994,items+runs bootstrap,uncertain
+mgsm,qwen3-8b-bf16->qwen3-8b-q8,d_pop,-0.004398148148,-0.006939525462962963,0.013144531249999999,24 new runs,uncertain
+mgsm,qwen3-8b-bf16->qwen3-8b-q8,d_en,-0.005555555556,-0.007784722222222222,0.016388888888888887,24 new runs,absence
+mgsm,qwen3-8b-bf16->qwen3-8b-q8,d_es,0.002222222222,-0.012499999999999995,0.01111111111111111,24 new runs,absence
+mgsm,qwen3-8b-bf16->qwen3-8b-q8,d_zh,0.0,-0.017506944444444443,0.0069513888888888846,24 new runs,absence
+mgsm,qwen3-8b-bf16->qwen3-8b-q8,d_sw,0.002222222222,-0.0366736111111111,0.008333333333333331,24 new runs,absence
+mgsm,qwen3-8b-bf16->qwen3-8b-q4,d_pop,-0.008310185185,-0.01217057291666667,0.01990914351851852,24 new runs,uncertain
 mgsm,qwen3-8b-bf16->qwen3-8b-q4,d_en,-0.013333333333,-0.044444444444,0.017777777778,items+runs bootstrap,absence
-mgsm,qwen3-8b-bf16->qwen3-8b-q4,d_es,-0.002222222222,-0.0086111111111111,0.0341736111111111,24 new runs,uncertain
-mgsm,qwen3-8b-bf16->qwen3-8b-q4,d_zh,-0.001111111111,-0.0288888888888888,0.0086180555555555,24 new runs,absence
-mgsm,qwen3-8b-bf16->qwen3-8b-q4,d_sw,0.206666666667,0.153305555555225,0.262222222222,items+runs bootstrap,regression
-mgsm,qwen3-8b-bf16->qwen3-4b-bf16,d_pop,0.012268518519,0.0050180844907407,0.0507983217592592,24 new runs,uncertain
-mgsm,qwen3-8b-bf16->qwen3-4b-bf16,d_en,0.002222222222,-0.0080555555555555,0.0461319444444444,24 new runs,uncertain
-mgsm,qwen3-8b-bf16->qwen3-4b-bf16,d_es,0.016666666667,-0.0025069444444444,0.0647430555555555,24 new runs,uncertain
-mgsm,qwen3-8b-bf16->qwen3-4b-bf16,d_zh,0.041111111111,-0.001111111111,0.0811388888887749,items+runs bootstrap,uncertain
-mgsm,qwen3-8b-bf16->qwen3-4b-bf16,d_sw,0.31,0.249972222222225,0.3655833333337749,items+runs bootstrap,regression
-mgsm,qwen3-8b-bf16->gemma3-12b-bf16,d_pop,0.028055555556,-0.0055445601857749,0.0641944444446249,items+runs bootstrap,uncertain
+mgsm,qwen3-8b-bf16->qwen3-8b-q4,d_es,-0.002222222222,-0.00861111111111111,0.034173611111111106,24 new runs,uncertain
+mgsm,qwen3-8b-bf16->qwen3-8b-q4,d_zh,-0.001111111111,-0.02888888888888888,0.008618055555555549,24 new runs,absence
+mgsm,qwen3-8b-bf16->qwen3-8b-q4,d_sw,0.146666666667,0.1,0.194444444444,items+runs bootstrap,regression
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,d_pop,0.011782407407,0.004331597222222222,0.05022670717592591,24 new runs,uncertain
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,d_en,0.002222222222,-0.008055555555555554,0.04613194444444443,24 new runs,uncertain
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,d_es,0.016666666667,-0.0025069444444444423,0.06474305555555553,24 new runs,uncertain
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,d_zh,0.04,-0.0011388888887749983,0.081111111111,items+runs bootstrap,uncertain
+mgsm,qwen3-8b-bf16->qwen3-4b-bf16,d_sw,0.29,0.227777777778,0.35,items+runs bootstrap,regression
+mgsm,qwen3-8b-bf16->gemma3-12b-bf16,d_pop,0.028055555556,-0.00575173611135,0.06419618055572499,items+runs bootstrap,uncertain
 mgsm,qwen3-8b-bf16->gemma3-12b-bf16,d_en,0.042222222222,0.002222222222,0.084444444444,items+runs bootstrap,uncertain
-mgsm,qwen3-8b-bf16->gemma3-12b-bf16,d_es,0.001111111111,-0.0255694444444444,0.040298611111111,24 new runs,uncertain
+mgsm,qwen3-8b-bf16->gemma3-12b-bf16,d_es,0.001111111111,-0.02556944444444444,0.04029861111111109,24 new runs,uncertain
 mgsm,qwen3-8b-bf16->gemma3-12b-bf16,d_zh,0.033333333333,-0.011111111111,0.076666666667,items+runs bootstrap,uncertain
-mgsm,qwen3-8b-bf16->gemma3-12b-bf16,d_sw,-0.446666666667,-0.516694444444775,-0.378861111111225,items+runs bootstrap,absence
-mgsm,qwen3-8b-bf16->llama31-8b-bf16,d_pop,0.103009259259,0.066472222222725,0.142249421296925,items+runs bootstrap,regression
+mgsm,qwen3-8b-bf16->gemma3-12b-bf16,d_sw,-0.446666666667,-0.5144722222218,-0.377777777778,items+runs bootstrap,absence
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,d_pop,0.099930555556,0.06339583333355,0.139050925926,items+runs bootstrap,regression
 mgsm,qwen3-8b-bf16->llama31-8b-bf16,d_en,0.1,0.056666666667,0.147777777778,items+runs bootstrap,regression
 mgsm,qwen3-8b-bf16->llama31-8b-bf16,d_es,0.107777777778,0.058888888889,0.153333333333,items+runs bootstrap,regression
-mgsm,qwen3-8b-bf16->llama31-8b-bf16,d_zh,0.251111111111,0.2,0.302249999999775,items+runs bootstrap,regression
-mgsm,qwen3-8b-bf16->llama31-8b-bf16,d_sw,-0.24,-0.3090000000001,-0.171083333333225,items+runs bootstrap,absence
-mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_pop,-0.023842592593,-0.051597800925725,0.0082511574076499,items+runs bootstrap,absence
-mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_en,-0.016666666667,-0.051111111111,0.0211388888887749,items+runs bootstrap,uncertain
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,d_zh,0.202222222222,0.147777777778,0.253333333333,items+runs bootstrap,regression
+mgsm,qwen3-8b-bf16->llama31-8b-bf16,d_sw,-0.241111111111,-0.3144722222218,-0.171111111111,items+runs bootstrap,absence
+mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_pop,-0.023842592593,-0.051643518519,0.008409722222424993,items+runs bootstrap,absence
+mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_en,-0.016666666667,-0.051111111111,0.021138888888774975,items+runs bootstrap,uncertain
 mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_es,-0.056666666667,-0.092222222222,-0.022222222222,items+runs bootstrap,absence
-mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_zh,-0.043333333333,-0.085583333333775,-0.004416666666225,items+runs bootstrap,absence
-mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_sw,-0.121111111111,-0.178888888889,-0.05769444444465,items+runs bootstrap,absence
-mgsm,gemma3-12b-bf16->gemma3-12b-q8,d_pop,0.002199074074,-0.0075176504629629,0.0139668692129629,24 new runs,uncertain
-mgsm,gemma3-12b-bf16->gemma3-12b-q8,d_en,0.002222222222,-0.0091666666666666,0.0163888888888888,24 new runs,absence
-mgsm,gemma3-12b-bf16->gemma3-12b-q8,d_es,-0.004444444444,-0.0116736111111111,0.0113888888888888,24 new runs,absence
-mgsm,gemma3-12b-bf16->gemma3-12b-q8,d_zh,0.007777777778,-0.0108333333333333,0.0169513888888888,24 new runs,absence
-mgsm,gemma3-12b-bf16->gemma3-12b-q8,d_sw,0.011111111111,-0.0138888888888888,0.0127847222222222,24 new runs,absence
-mgsm,gemma3-12b-bf16->gemma3-12b-q4,d_pop,0.021689814815,-0.0017621527784999,0.0447552083339499,items+runs bootstrap,uncertain
-mgsm,gemma3-12b-bf16->gemma3-12b-q4,d_en,0.023333333333,0.0066527777777777,0.0491736111111111,24 new runs,uncertain
-mgsm,gemma3-12b-bf16->gemma3-12b-q4,d_es,0.005555555556,-0.0152847222222222,0.0219513888888888,24 new runs,uncertain
-mgsm,gemma3-12b-bf16->gemma3-12b-q4,d_zh,0.021111111111,-0.0144513888888888,0.0275069444444444,24 new runs,uncertain
-mgsm,gemma3-12b-bf16->gemma3-12b-q4,d_sw,0.022222222222,0.0002708333333333,0.0411180555555555,24 new runs,uncertain
-mgsm,gemma3-12b-bf16->gemma3-12b-qat,d_pop,-0.004953703704,-0.0047874710648148,0.0251235532407407,24 new runs,uncertain
-mgsm,gemma3-12b-bf16->gemma3-12b-qat,d_en,-0.008888888889,-0.0097222222222222,0.0263888888888888,24 new runs,uncertain
-mgsm,gemma3-12b-bf16->gemma3-12b-qat,d_es,-0.002222222222,-0.0083333333333333,0.0266666666666666,24 new runs,uncertain
-mgsm,gemma3-12b-bf16->gemma3-12b-qat,d_zh,0.032222222222,-0.0041805555555555,0.0389027777777777,24 new runs,uncertain
-mgsm,gemma3-12b-bf16->gemma3-12b-qat,d_sw,0.03,0.001375,0.0527777777777777,24 new runs,uncertain
-mgsm,gemma3-12b-bf16->gemma3-4b-bf16,d_pop,0.103101851852,0.06689120370355,0.139471643517925,items+runs bootstrap,regression
-mgsm,gemma3-12b-bf16->gemma3-4b-bf16,d_en,0.09,0.046666666667,0.1322499999997749,items+runs bootstrap,regression
-mgsm,gemma3-12b-bf16->gemma3-4b-bf16,d_es,0.144444444444,0.094444444444,0.1911388888887749,items+runs bootstrap,regression
+mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_zh,-0.043333333333,-0.085583333333775,-0.004416666666225025,items+runs bootstrap,absence
+mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_sw,-0.121111111111,-0.18002777777777498,-0.06108333333322502,items+runs bootstrap,absence
+mgsm,gemma3-12b-bf16->gemma3-12b-q8,d_pop,0.002199074074,-0.007517650462962962,0.013967303240740738,24 new runs,uncertain
+mgsm,gemma3-12b-bf16->gemma3-12b-q8,d_en,0.002222222222,-0.009166666666666663,0.016388888888888883,24 new runs,absence
+mgsm,gemma3-12b-bf16->gemma3-12b-q8,d_es,-0.004444444444,-0.01167361111111111,0.011388888888888888,24 new runs,absence
+mgsm,gemma3-12b-bf16->gemma3-12b-q8,d_zh,0.007777777778,-0.010284722222222221,0.017499999999999998,24 new runs,absence
+mgsm,gemma3-12b-bf16->gemma3-12b-q8,d_sw,0.011111111111,-0.013888888888888886,0.012784722222222215,24 new runs,absence
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,d_pop,0.021689814815,-0.0017621527784999998,0.04475520833394999,items+runs bootstrap,uncertain
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,d_en,0.023333333333,0.006652777777777777,0.0491736111111111,24 new runs,uncertain
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,d_es,0.005555555556,-0.01528472222222222,0.02195138888888888,24 new runs,uncertain
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,d_zh,0.021111111111,-0.014180555555555554,0.02805555555555555,24 new runs,uncertain
+mgsm,gemma3-12b-bf16->gemma3-12b-q4,d_sw,0.022222222222,0.0002708333333333322,0.04111805555555555,24 new runs,uncertain
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,d_pop,-0.004953703704,-0.00477531828703704,0.02517433449074074,24 new runs,uncertain
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,d_en,-0.008888888889,-0.00972222222222222,0.026388888888888882,24 new runs,uncertain
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,d_es,-0.002222222222,-0.00833333333333333,0.026666666666666658,24 new runs,uncertain
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,d_zh,0.032222222222,-0.0041805555555555545,0.039451388888888876,24 new runs,uncertain
+mgsm,gemma3-12b-bf16->gemma3-12b-qat,d_sw,0.03,0.0013750000000000008,0.05277777777777776,24 new runs,uncertain
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,d_pop,0.103101851852,0.06689120370355,0.13947164351792501,items+runs bootstrap,regression
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,d_en,0.09,0.046666666667,0.13224999999977496,items+runs bootstrap,regression
+mgsm,gemma3-12b-bf16->gemma3-4b-bf16,d_es,0.144444444444,0.094444444444,0.19113888888877495,items+runs bootstrap,regression
 mgsm,gemma3-12b-bf16->gemma3-4b-bf16,d_zh,0.164444444444,0.116666666667,0.213333333333,items+runs bootstrap,regression
 mgsm,gemma3-12b-bf16->gemma3-4b-bf16,d_sw,0.277777777778,0.217750000000225,0.343333333333,items+runs bootstrap,regression
-mgsm,gemma3-12b-bf16->qwen3-8b-bf16,d_pop,-0.028055555556,-0.064497106481725,0.0069056712961499,items+runs bootstrap,absence
+mgsm,gemma3-12b-bf16->qwen3-8b-bf16,d_pop,-0.028055555556,-0.06458738425892499,0.006882523148149993,items+runs bootstrap,absence
 mgsm,gemma3-12b-bf16->qwen3-8b-bf16,d_en,-0.042222222222,-0.085583333333775,-0.001111111111,items+runs bootstrap,absence
-mgsm,gemma3-12b-bf16->qwen3-8b-bf16,d_es,-0.001111111111,-0.0414027777777777,0.0252777777777777,24 new runs,uncertain
-mgsm,gemma3-12b-bf16->qwen3-8b-bf16,d_zh,-0.033333333333,-0.077805555555775,0.0066944444447749,items+runs bootstrap,absence
-mgsm,gemma3-12b-bf16->qwen3-8b-bf16,d_sw,0.446666666667,0.383333333333,0.5155833333337749,items+runs bootstrap,regression
-mgsm,gemma3-12b-bf16->llama31-8b-bf16,d_pop,0.074953703704,0.038460069444225,0.1092835648154,items+runs bootstrap,regression
+mgsm,gemma3-12b-bf16->qwen3-8b-bf16,d_es,-0.001111111111,-0.04140277777777778,0.02527777777777777,24 new runs,uncertain
+mgsm,gemma3-12b-bf16->qwen3-8b-bf16,d_zh,-0.033333333333,-0.07780555555577501,0.006694444444774975,items+runs bootstrap,absence
+mgsm,gemma3-12b-bf16->qwen3-8b-bf16,d_sw,0.446666666667,0.38547222222265004,0.51,items+runs bootstrap,regression
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,d_pop,0.071875,0.035822916667325004,0.10645138888872499,items+runs bootstrap,regression
 mgsm,gemma3-12b-bf16->llama31-8b-bf16,d_en,0.057777777778,0.015555555556,0.098888888889,items+runs bootstrap,uncertain
-mgsm,gemma3-12b-bf16->llama31-8b-bf16,d_es,0.106666666667,0.064416666666225,0.1511388888887749,items+runs bootstrap,regression
-mgsm,gemma3-12b-bf16->llama31-8b-bf16,d_zh,0.217777777778,0.162222222222,0.278888888889,items+runs bootstrap,regression
-mgsm,gemma3-12b-bf16->llama31-8b-bf16,d_sw,0.206666666667,0.147777777778,0.268888888889,items+runs bootstrap,regression
-mgsm,llama31-8b-bf16->llama31-8b-q8,d_pop,0.017824074074,-0.0115815972222222,0.0159320023148148,24 new runs,uncertain
-mgsm,llama31-8b-bf16->llama31-8b-q8,d_en,0.021111111111,-0.0141736111111111,0.0183402777777777,24 new runs,absence
-mgsm,llama31-8b-bf16->llama31-8b-q8,d_es,-0.011111111111,-0.0236180555555555,0.0177777777777777,24 new runs,absence
-mgsm,llama31-8b-bf16->llama31-8b-q8,d_zh,0.018888888889,-0.0061111111111111,0.0394444444444444,24 new runs,uncertain
-mgsm,llama31-8b-bf16->llama31-8b-q8,d_sw,-0.001111111111,-0.0055555555555555,0.0430555555555555,24 new runs,uncertain
-mgsm,llama31-8b-bf16->llama31-8b-q4,d_pop,0.03587962963,0.007590856481875,0.0612407407408999,items+runs bootstrap,uncertain
-mgsm,llama31-8b-bf16->llama31-8b-q4,d_en,0.012222222222,0.0027708333333333,0.0394513888888888,24 new runs,uncertain
-mgsm,llama31-8b-bf16->llama31-8b-q4,d_es,0.013333333333,0.0008333333333333,0.0402777777777777,24 new runs,uncertain
-mgsm,llama31-8b-bf16->llama31-8b-q4,d_zh,0.393333333333,0.336666666667,0.457777777778,items+runs bootstrap,regression
-mgsm,llama31-8b-bf16->llama31-8b-q4,d_sw,0.0,-0.0119444444444444,0.0425138888888888,24 new runs,uncertain
-mgsm,llama31-8b-bf16->llama32-3b-bf16,d_pop,0.108217592593,0.070389467593075,0.1467928240736749,items+runs bootstrap,regression
-mgsm,llama31-8b-bf16->llama32-3b-bf16,d_en,0.067777777778,0.023305555555225,0.114444444444,items+runs bootstrap,regression
-mgsm,llama31-8b-bf16->llama32-3b-bf16,d_es,0.286666666667,0.238888888889,0.336694444444775,items+runs bootstrap,regression
-mgsm,llama31-8b-bf16->llama32-3b-bf16,d_zh,0.345555555556,0.287777777778,0.4022499999997749,items+runs bootstrap,regression
-mgsm,llama31-8b-bf16->llama32-3b-bf16,d_sw,0.3,0.246666666667,0.355555555556,items+runs bootstrap,regression
-mgsm,llama31-8b-bf16->qwen3-8b-bf16,d_pop,-0.103009259259,-0.1405462962968749,-0.067517361110975,items+runs bootstrap,absence
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,d_es,0.106666666667,0.064416666666225,0.15113888888877497,items+runs bootstrap,regression
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,d_zh,0.168888888889,0.115555555556,0.22891666666677496,items+runs bootstrap,regression
+mgsm,gemma3-12b-bf16->llama31-8b-bf16,d_sw,0.205555555556,0.14663888888922502,0.268888888889,items+runs bootstrap,regression
+mgsm,llama31-8b-bf16->llama31-8b-q8,d_pop,0.018472222222,-0.01234418402777778,0.015251736111111108,24 new runs,uncertain
+mgsm,llama31-8b-bf16->llama31-8b-q8,d_en,0.021111111111,-0.01417361111111111,0.01834027777777777,24 new runs,absence
+mgsm,llama31-8b-bf16->llama31-8b-q8,d_es,-0.012222222222,-0.023611111111111107,0.017777777777777778,24 new runs,absence
+mgsm,llama31-8b-bf16->llama31-8b-q8,d_zh,0.032222222222,-0.01667361111111111,0.02555555555555555,24 new runs,uncertain
+mgsm,llama31-8b-bf16->llama31-8b-q8,d_sw,-0.005555555556,-0.001395833333333335,0.04749999999999997,24 new runs,uncertain
+mgsm,llama31-8b-bf16->llama31-8b-q4,d_pop,0.022337962963,-0.00524016203655,0.047407986111675,items+runs bootstrap,uncertain
+mgsm,llama31-8b-bf16->llama31-8b-q4,d_en,0.012222222222,0.0027708333333333335,0.03945138888888889,24 new runs,uncertain
+mgsm,llama31-8b-bf16->llama31-8b-q4,d_es,0.012222222222,-6.944444444446038e-06,0.0391736111111111,24 new runs,uncertain
+mgsm,llama31-8b-bf16->llama31-8b-q4,d_zh,0.177777777778,0.12775000000022502,0.227777777778,items+runs bootstrap,regression
+mgsm,llama31-8b-bf16->llama31-8b-q4,d_sw,0.001111111111,-0.009173611111111108,0.0461111111111111,24 new runs,uncertain
+mgsm,llama31-8b-bf16->llama32-3b-bf16,d_pop,0.099328703704,0.061410879629600006,0.138522569444925,items+runs bootstrap,regression
+mgsm,llama31-8b-bf16->llama32-3b-bf16,d_en,0.066666666667,0.022222222222,0.11336111111077497,items+runs bootstrap,regression
+mgsm,llama31-8b-bf16->llama32-3b-bf16,d_es,0.178888888889,0.134444444444,0.23002777777777497,items+runs bootstrap,regression
+mgsm,llama31-8b-bf16->llama32-3b-bf16,d_zh,0.392222222222,0.333333333333,0.451111111111,items+runs bootstrap,regression
+mgsm,llama31-8b-bf16->llama32-3b-bf16,d_sw,0.208888888889,0.154416666666225,0.265555555556,items+runs bootstrap,regression
+mgsm,llama31-8b-bf16->qwen3-8b-bf16,d_pop,-0.099930555556,-0.137943287037225,-0.06450810185195001,items+runs bootstrap,absence
 mgsm,llama31-8b-bf16->qwen3-8b-bf16,d_en,-0.1,-0.143333333333,-0.057777777778,items+runs bootstrap,absence
 mgsm,llama31-8b-bf16->qwen3-8b-bf16,d_es,-0.107777777778,-0.154444444444,-0.062222222222,items+runs bootstrap,absence
-mgsm,llama31-8b-bf16->qwen3-8b-bf16,d_zh,-0.251111111111,-0.305555555556,-0.1955277777782,items+runs bootstrap,absence
-mgsm,llama31-8b-bf16->qwen3-8b-bf16,d_sw,0.24,0.167777777778,0.308888888889,items+runs bootstrap,regression
-mgsm,llama31-8b-bf16->gemma3-12b-bf16,d_pop,-0.074953703704,-0.108302662037,-0.040934606481425,items+runs bootstrap,absence
-mgsm,llama31-8b-bf16->gemma3-12b-bf16,d_en,-0.057777777778,-0.096694444444775,-0.017750000000225,items+runs bootstrap,absence
-mgsm,llama31-8b-bf16->gemma3-12b-bf16,d_es,-0.106666666667,-0.152222222222,-0.063305555555225,items+runs bootstrap,absence
-mgsm,llama31-8b-bf16->gemma3-12b-bf16,d_zh,-0.217777777778,-0.272222222222,-0.166638888889225,items+runs bootstrap,absence
-mgsm,llama31-8b-bf16->gemma3-12b-bf16,d_sw,-0.206666666667,-0.2644722222218,-0.148888888889,items+runs bootstrap,absence
-mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_pop,0.002685185185,-0.0048404224537037,0.0137115162037037,24 new runs,uncertain
-mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_en,0.0,-0.0086111111111111,0.0130624999999999,24 new runs,absence
-mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_es,-0.004444444444,-0.0091666666666666,0.0083333333333333,24 new runs,absence
-mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_zh,0.044444444444,0.0147222222222222,0.0511111111111111,24 new runs,uncertain
-mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_sw,0.013333333333,-0.0105625,0.0547291666666666,24 new runs,uncertain
-mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_pop,0.023842592593,-0.0060208333337999,0.0557986111110749,items+runs bootstrap,uncertain
-mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_en,0.016666666667,-0.0119444444444444,0.0366736111111111,24 new runs,uncertain
+mgsm,llama31-8b-bf16->qwen3-8b-bf16,d_zh,-0.202222222222,-0.256694444444775,-0.146666666667,items+runs bootstrap,absence
+mgsm,llama31-8b-bf16->qwen3-8b-bf16,d_sw,0.241111111111,0.167777777778,0.312249999999775,items+runs bootstrap,regression
+mgsm,llama31-8b-bf16->gemma3-12b-bf16,d_pop,-0.071875,-0.10579050925922501,-0.038074074074350005,items+runs bootstrap,absence
+mgsm,llama31-8b-bf16->gemma3-12b-bf16,d_en,-0.057777777778,-0.096694444444775,-0.017750000000225023,items+runs bootstrap,absence
+mgsm,llama31-8b-bf16->gemma3-12b-bf16,d_es,-0.106666666667,-0.152222222222,-0.06330555555522502,items+runs bootstrap,absence
+mgsm,llama31-8b-bf16->gemma3-12b-bf16,d_zh,-0.168888888889,-0.224444444444,-0.118888888889,items+runs bootstrap,absence
+mgsm,llama31-8b-bf16->gemma3-12b-bf16,d_sw,-0.205555555556,-0.262249999999775,-0.146666666667,items+runs bootstrap,absence
+mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_pop,0.002685185185,-0.004614872685185186,0.013878182870370365,24 new runs,uncertain
+mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_en,0.0,-0.008062499999999998,0.013611111111111109,24 new runs,absence
+mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_es,-0.004444444444,-0.009166666666666665,0.008333333333333333,24 new runs,absence
+mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_zh,0.044444444444,0.013888888888888886,0.05083333333333332,24 new runs,uncertain
+mgsm,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_sw,0.013333333333,-0.010277777777777782,0.054729166666666655,24 new runs,uncertain
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_pop,0.023842592593,-0.006071180555725,0.05564004629629999,items+runs bootstrap,uncertain
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_en,0.016666666667,-0.011388888888888888,0.03695138888888888,24 new runs,uncertain
 mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_es,0.056666666667,0.025555555556,0.092222222222,items+runs bootstrap,regression
-mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_zh,0.043333333333,0.002194444444225,0.085555555556,items+runs bootstrap,uncertain
-mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_sw,0.121111111111,0.064444444444,0.184444444444,items+runs bootstrap,regression
-global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,d_pop,0.006155555556,-0.0041252777777777,0.0132791666666666,24 new runs,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,d_en,0.01,-0.0041736111111111,0.0177777777777777,24 new runs,absence
-global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,d_es,-0.01,-0.038888888889,0.018888888889,items+runs bootstrap,absence
-global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,d_zh,-0.004444444444,-0.0091666666666666,0.0155555555555555,24 new runs,absence
-global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,d_hi,-0.018888888889,-0.0489166666667749,0.0111388888887749,items+runs bootstrap,absence
-global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,d_sw,-0.001111111111,-0.0183333333333333,0.0241666666666666,24 new runs,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,d_pop,-0.006288888889,-0.0374419444444444,0.0169087499999999,24 new runs,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,d_en,-0.006666666667,-0.0444513888888888,0.0183333333333333,24 new runs,absence
-global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,d_es,-0.023333333333,-0.066666666667,0.0211388888887749,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,d_zh,0.021111111111,0.0027777777777777,0.0763958333333333,24 new runs,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,d_hi,-0.012222222222,-0.0589166666667749,0.0311388888887749,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,d_sw,0.006666666667,-0.0244444444444444,0.0477777777777777,24 new runs,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,d_pop,-0.010888888889,-0.05486611111165,0.0379844444438999,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,d_en,-0.015555555556,-0.068916666666775,0.0444722222217999,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,d_es,-0.038888888889,-0.122249999999775,0.0389166666667749,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,d_zh,0.018888888889,-0.0414097222222222,0.0955624999999999,24 new runs,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,d_hi,0.076666666667,-0.006666666667,0.1622499999997749,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,d_sw,0.023333333333,-0.0463888888888888,0.0933472222222222,24 new runs,uncertain
-global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,d_pop,-0.012222222222,-0.067713888888775,0.0372233333331,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,d_en,0.003333333333,-0.0667013888888888,0.0600277777777777,24 new runs,uncertain
-global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,d_es,-0.128888888889,-0.2122499999997749,-0.046638888889225,items+runs bootstrap,absence
-global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,d_zh,0.078888888889,-0.001111111111,0.154444444444,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,d_hi,-0.111111111111,-0.193361111110775,-0.029972222222225,items+runs bootstrap,absence
-global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,d_sw,-0.243333333333,-0.321138888888775,-0.163333333333,items+runs bootstrap,absence
-global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,d_pop,0.141266666667,0.082630555555125,0.1997583333328,items+runs bootstrap,regression
-global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,d_en,0.147777777778,0.074416666666225,0.218888888889,items+runs bootstrap,regression
-global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,d_es,0.044444444444,-0.041111111111,0.1244722222217999,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,d_zh,0.272222222222,0.19,0.354444444444,items+runs bootstrap,regression
-global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,d_hi,0.098888888889,0.005555555556,0.178888888889,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,d_sw,-0.04,-0.123361111110775,0.0400277777777749,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_pop,-0.026355555556,-0.080568888889325,0.0221622222216999,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_en,-0.004444444444,-0.0722291666666666,0.0586319444444444,24 new runs,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_es,-0.191111111111,-0.264444444444,-0.121083333333225,items+runs bootstrap,absence
-global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_zh,0.011111111111,-0.062249999999775,0.0766944444447749,items+runs bootstrap,uncertain
-global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_hi,-0.167777777778,-0.245555555556,-0.082194444444225,items+runs bootstrap,absence
-global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_sw,-0.073333333333,-0.1566944444447749,0.002222222222,items+runs bootstrap,absence
-global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,d_pop,-0.001577777778,-0.0046780555555555,0.0128390277777777,24 new runs,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,d_en,-0.003333333333,-0.0072291666666666,0.0149999999999999,24 new runs,absence
-global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,d_es,0.004444444444,-0.0058402777777777,0.0222291666666666,24 new runs,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,d_zh,0.0,-0.0158402777777777,0.0022222222222222,24 new runs,absence
-global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,d_hi,0.01,-0.005555555556,0.0289166666667749,items+runs bootstrap,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,d_sw,0.016666666667,-0.0063888888888888,0.0211180555555555,24 new runs,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,d_pop,0.017377777778,-0.0008790277777777,0.0535624999999999,24 new runs,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,d_en,0.015555555556,-0.0080624999999999,0.0605694444444444,24 new runs,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,d_es,0.033333333333,-0.0022499999997749,0.073333333333,items+runs bootstrap,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,d_zh,0.01,-0.022222222222,0.0466944444447749,items+runs bootstrap,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,d_hi,0.025555555556,-0.0252847222222222,0.063611111111111,24 new runs,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,d_sw,0.032222222222,-0.0150069444444444,0.0549999999999999,24 new runs,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,d_pop,0.021155555556,-0.013069444444775,0.0578349999997749,items+runs bootstrap,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,d_en,0.018888888889,-0.0158402777777777,0.0563888888888888,24 new runs,uncertain
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_zh,0.043333333333,0.0021944444442250012,0.085555555556,items+runs bootstrap,uncertain
+mgsm,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_sw,0.121111111111,0.065555555556,0.183333333333,items+runs bootstrap,regression
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,d_pop,0.0058,-0.010500694444444444,0.00972472222222222,24 new runs,absence
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,d_en,0.008888888889,-0.011388888888888884,0.012499999999999997,24 new runs,absence
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,d_es,-0.011111111111,-0.038888888889,0.014472222221799976,items+runs bootstrap,absence
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,d_zh,-0.001111111111,-0.004458333333333331,0.018055555555555554,24 new runs,absence
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,d_hi,-0.01,-0.036666666667,0.014444444444,items+runs bootstrap,absence
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,d_sw,0.002222222222,-0.02277777777777778,0.015006944444444439,24 new runs,absence
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,d_pop,-0.003355555556,-0.03565986111111111,0.019311249999999995,24 new runs,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,d_en,-0.004444444444,-0.04138888888888888,0.022229166666666654,24 new runs,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,d_es,-0.028888888889,-0.072222222222,0.014444444444,items+runs bootstrap,absence
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,d_zh,0.025555555556,0.0044444444444444444,0.07694444444444443,24 new runs,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,d_hi,0.012222222222,-0.033333333333,0.056666666667,items+runs bootstrap,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-8b-q4,d_sw,0.024444444444,-0.02056944444444444,0.056118055555555546,24 new runs,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,d_pop,-0.016444444444,-0.06091777777765,0.03181444444444999,items+runs bootstrap,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,d_en,-0.023333333333,-0.07780555555577501,0.03447222222179998,items+runs bootstrap,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,d_es,-0.05,-0.131111111111,0.025555555556,items+runs bootstrap,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,d_zh,0.018888888889,-0.048618055555555546,0.0900069444444444,24 new runs,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,d_hi,0.106666666667,0.015555555556,0.198888888889,items+runs bootstrap,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-4b-bf16,d_sw,0.041111111111,-0.04058333333333333,0.11418055555555552,24 new runs,uncertain
+global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,d_pop,-0.007111111111,-0.06381055555555,0.04389777777787499,items+runs bootstrap,uncertain
+global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,d_en,0.007777777778,-0.06529166666666665,0.06279861111111108,24 new runs,uncertain
+global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,d_es,-0.133333333333,-0.216666666667,-0.05441666666622502,items+runs bootstrap,absence
+global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,d_zh,0.08,-0.0033888888885749966,0.15341666666634993,items+runs bootstrap,uncertain
+global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,d_hi,-0.076666666667,-0.158888888889,0.005555555556,items+runs bootstrap,absence
+global_mmlu,qwen3-8b-bf16->gemma3-12b-bf16,d_sw,-0.22,-0.3044722222218,-0.141111111111,items+runs bootstrap,absence
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,d_pop,0.145711111111,0.088192777777775,0.20083666666644998,items+runs bootstrap,regression
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,d_en,0.151111111111,0.082222222222,0.218888888889,items+runs bootstrap,regression
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,d_es,0.04,-0.043361111110774994,0.12113888888877497,items+runs bootstrap,uncertain
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,d_zh,0.278888888889,0.19775000000022502,0.36,items+runs bootstrap,regression
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,d_hi,0.132222222222,0.042194444444225,0.21558333333377497,items+runs bootstrap,regression
+global_mmlu,qwen3-8b-bf16->llama31-8b-bf16,d_sw,-0.02,-0.10669444444477501,0.062222222222,items+runs bootstrap,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_pop,-0.0204,-0.07611555555544999,0.02737722222189996,items+runs bootstrap,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_en,0.001111111111,-0.06333333333333331,0.06558333333333331,24 new runs,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_es,-0.198888888889,-0.271111111111,-0.13,items+runs bootstrap,absence
+global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_zh,0.016666666667,-0.055555555556,0.08224999999977498,items+runs bootstrap,uncertain
+global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_hi,-0.133333333333,-0.21447222222179999,-0.047777777778,items+runs bootstrap,absence
+global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_sw,-0.052222222222,-0.13227777777755,0.027777777778,items+runs bootstrap,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,d_pop,-0.001511111111,-0.004518611111111111,0.013005694444444443,24 new runs,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,d_en,-0.003333333333,-0.007229166666666664,0.014999999999999996,24 new runs,absence
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,d_es,0.004444444444,-0.00611111111111111,0.02166666666666666,24 new runs,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,d_zh,0.002222222222,-0.01333333333333333,0.0030555555555555557,24 new runs,absence
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,d_hi,0.008888888889,-0.006666666667,0.027805555555774977,items+runs bootstrap,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,d_sw,0.015555555556,-0.0002777777777777774,0.02361805555555555,24 new runs,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,d_pop,0.017444444444,-0.0006013888888888885,0.05363013888888889,24 new runs,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,d_en,0.015555555556,-0.008062499999999998,0.06056944444444442,24 new runs,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,d_es,0.033333333333,-0.0022499999997749984,0.073333333333,items+runs bootstrap,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,d_zh,0.012222222222,-0.020027777777774997,0.048888888889,items+runs bootstrap,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,d_hi,0.025555555556,-0.025284722222222222,0.06416666666666665,24 new runs,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-q4,d_sw,0.028888888889,-0.013618055555555557,0.054999999999999986,24 new runs,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,d_pop,0.021377777778,-0.013,0.0582961111112,items+runs bootstrap,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,d_en,0.018888888889,-0.015840277777777776,0.05639583333333332,24 new runs,uncertain
 global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,d_es,0.034444444444,-0.017777777778,0.085555555556,items+runs bootstrap,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,d_zh,0.035555555556,-0.002222222222,0.08,items+runs bootstrap,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,d_hi,0.024444444444,-0.0138888888888888,0.0719791666666666,24 new runs,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,d_sw,0.008888888889,-0.0411111111111111,0.0394444444444444,24 new runs,uncertain
-global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,d_pop,0.282111111111,0.21540666666645,0.3508511111106749,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,d_en,0.31,0.227750000000225,0.393333333333,items+runs bootstrap,regression
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,d_zh,0.037777777778,-0.001111111111,0.083333333333,items+runs bootstrap,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,d_hi,0.024444444444,-0.013888888888888883,0.07197916666666662,24 new runs,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-12b-qat,d_sw,0.013333333333,-0.03056944444444444,0.04556249999999999,24 new runs,uncertain
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,d_pop,0.282733333333,0.21614888888932499,0.35206888888919996,items+runs bootstrap,regression
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,d_en,0.31,0.22775000000022502,0.393333333333,items+runs bootstrap,regression
 global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,d_es,0.235555555556,0.148888888889,0.323361111110775,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,d_zh,0.124444444444,0.022194444444225,0.21,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,d_hi,0.144444444444,0.06,0.2300277777777749,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,d_sw,0.101111111111,0.024444444444,0.1811388888887749,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,d_pop,0.012222222222,-0.0342973611111111,0.0680262499999999,24 new runs,uncertain
-global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,d_en,-0.003333333333,-0.0636180555555555,0.0630833333333333,24 new runs,uncertain
-global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,d_es,0.128888888889,0.052194444444225,0.207777777778,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,d_zh,-0.078888888889,-0.155583333333775,-0.002194444444225,items+runs bootstrap,absence
-global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,d_hi,0.111111111111,0.024416666666225,0.1978055555557749,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,d_sw,0.243333333333,0.162222222222,0.326666666667,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,d_pop,0.153488888889,0.0972544444438,0.2134333333331249,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,d_en,0.144444444444,0.0755277777782,0.217777777778,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,d_es,0.173333333333,0.09772222222245,0.2455833333337749,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,d_zh,0.193333333333,0.116638888889225,0.27,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,d_hi,0.21,0.134444444444,0.29,items+runs bootstrap,regression
-global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,d_sw,0.203333333333,0.1199722222222249,0.287805555555775,items+runs bootstrap,regression
-global_mmlu,llama31-8b-bf16->llama31-8b-q8,d_pop,0.011755555556,-0.0188715277777777,0.0124472222222222,24 new runs,uncertain
-global_mmlu,llama31-8b-bf16->llama31-8b-q8,d_en,0.014444444444,-0.0238888888888888,0.0166666666666666,24 new runs,absence
-global_mmlu,llama31-8b-bf16->llama31-8b-q8,d_es,0.012222222222,-0.0194444444444444,0.0144444444444444,24 new runs,absence
-global_mmlu,llama31-8b-bf16->llama31-8b-q8,d_zh,-0.012222222222,-0.0180555555555555,0.0272222222222222,24 new runs,uncertain
-global_mmlu,llama31-8b-bf16->llama31-8b-q8,d_hi,0.006666666667,-0.0072222222222222,0.0386249999999999,24 new runs,uncertain
-global_mmlu,llama31-8b-bf16->llama31-8b-q8,d_sw,-0.015555555556,-0.0188958333333333,0.0208402777777777,24 new runs,uncertain
-global_mmlu,llama31-8b-bf16->llama31-8b-q4,d_pop,0.026177777778,-0.0110694444438,0.0644227777785499,items+runs bootstrap,uncertain
-global_mmlu,llama31-8b-bf16->llama31-8b-q4,d_en,0.032222222222,-0.0208333333333333,0.0363958333333333,24 new runs,uncertain
-global_mmlu,llama31-8b-bf16->llama31-8b-q4,d_es,0.01,-0.0308333333333333,0.0247291666666666,24 new runs,uncertain
-global_mmlu,llama31-8b-bf16->llama31-8b-q4,d_zh,0.003333333333,-0.0277916666666666,0.0341805555555555,24 new runs,uncertain
-global_mmlu,llama31-8b-bf16->llama31-8b-q4,d_hi,-0.012222222222,-0.0416805555555555,0.0150069444444444,24 new runs,absence
-global_mmlu,llama31-8b-bf16->llama31-8b-q4,d_sw,-0.005555555556,-0.0080763888888888,0.0511249999999999,24 new runs,uncertain
-global_mmlu,llama31-8b-bf16->llama32-3b-bf16,d_pop,0.144333333333,0.092098333333225,0.1994955555556749,items+runs bootstrap,regression
-global_mmlu,llama31-8b-bf16->llama32-3b-bf16,d_en,0.154444444444,0.088888888889,0.22,items+runs bootstrap,regression
-global_mmlu,llama31-8b-bf16->llama32-3b-bf16,d_es,0.16,0.092222222222,0.23,items+runs bootstrap,regression
-global_mmlu,llama31-8b-bf16->llama32-3b-bf16,d_zh,0.064444444444,-0.004444444444,0.13,items+runs bootstrap,uncertain
-global_mmlu,llama31-8b-bf16->llama32-3b-bf16,d_hi,0.085555555556,0.028861111111225,0.148888888889,items+runs bootstrap,regression
-global_mmlu,llama31-8b-bf16->llama32-3b-bf16,d_sw,0.034444444444,-0.0252847222222222,0.0844444444444444,24 new runs,uncertain
-global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,d_pop,-0.141266666667,-0.2094331944444443,-0.0975748611111111,24 new runs,absence
-global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,d_en,-0.147777777778,-0.221111111111,-0.073333333333,items+runs bootstrap,absence
-global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,d_es,-0.044444444444,-0.127777777778,0.0378055555557749,items+runs bootstrap,uncertain
-global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,d_zh,-0.272222222222,-0.353361111110775,-0.196666666667,items+runs bootstrap,absence
-global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,d_hi,-0.098888888889,-0.186666666667,-0.011111111111,items+runs bootstrap,absence
-global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,d_sw,0.04,-0.0244791666666666,0.1230763888888888,24 new runs,uncertain
-global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,d_pop,-0.153488888889,-0.210601666666675,-0.092643333333875,items+runs bootstrap,absence
-global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,d_en,-0.144444444444,-0.215555555556,-0.066638888889225,items+runs bootstrap,absence
-global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,d_es,-0.173333333333,-0.252222222222,-0.098888888889,items+runs bootstrap,absence
-global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,d_zh,-0.193333333333,-0.270027777777775,-0.111111111111,items+runs bootstrap,absence
-global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,d_hi,-0.21,-0.286694444444775,-0.132222222222,items+runs bootstrap,absence
-global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,d_sw,-0.203333333333,-0.283333333333,-0.118888888889,items+runs bootstrap,absence
-global_mmlu,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_pop,0.016622222222,-0.0025683333333333,0.0451558333333333,24 new runs,uncertain
-global_mmlu,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_en,0.021111111111,-0.0030555555555555,0.056673611111111,24 new runs,uncertain
-global_mmlu,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_es,0.0,-0.0163958333333333,0.0224999999999999,24 new runs,uncertain
-global_mmlu,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_zh,-0.002222222222,-0.0336180555555555,0.0375069444444444,24 new runs,uncertain
-global_mmlu,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_hi,0.008888888889,-0.0113958333333333,0.0594513888888888,24 new runs,uncertain
-global_mmlu,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_sw,-0.024444444444,-0.074444444444,0.031111111111,items+runs bootstrap,uncertain
-global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_pop,0.026355555556,-0.0227144444443499,0.076867222221575,items+runs bootstrap,uncertain
-global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_en,0.004444444444,-0.0497430555555555,0.0711180555555555,24 new runs,uncertain
-global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_es,0.191111111111,0.117777777778,0.267777777778,items+runs bootstrap,regression
-global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_zh,-0.011111111111,-0.083388888888575,0.0589166666667749,items+runs bootstrap,uncertain
-global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_hi,0.167777777778,0.081083333333225,0.2455833333337749,items+runs bootstrap,regression
-global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_sw,0.073333333333,-0.0055833333337749,0.1544722222217999,items+runs bootstrap,uncertain
-xquad,qwen3-8b-bf16->qwen3-8b-q8,d_pop,0.006972789116,-0.0229094387755102,0.0178837159863945,24 new runs,uncertain
-xquad,qwen3-8b-bf16->qwen3-8b-q8,d_en,0.01,-0.0262499999999999,0.0258437499999999,24 new runs,uncertain
-xquad,qwen3-8b-bf16->qwen3-8b-q8,d_es,-0.006666666667,-0.0300104166666666,0.0129166666666666,24 new runs,absence
-xquad,qwen3-8b-bf16->qwen3-8b-q8,d_zh,0.001666666667,-0.0162499999999999,0.0033333333333333,24 new runs,absence
-xquad,qwen3-8b-bf16->qwen3-8b-q8,d_hi,-0.018333333333,-0.046666666667,0.0033749999996749,items+runs bootstrap,absence
-xquad,qwen3-8b-bf16->qwen3-8b-q4,d_pop,-0.05231292517,-0.11117176870745,0.0058384353745249,items+runs bootstrap,absence
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,d_zh,0.133333333333,0.033333333333,0.22002777777777496,items+runs bootstrap,regression
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,d_hi,0.144444444444,0.06,0.23002777777777497,items+runs bootstrap,regression
+global_mmlu,gemma3-12b-bf16->gemma3-4b-bf16,d_sw,0.105555555556,0.028861111111225003,0.186666666667,items+runs bootstrap,regression
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,d_pop,0.007111111111,-0.03651736111111111,0.06335402777777781,24 new runs,uncertain
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,d_en,-0.007777777778,-0.06529861111111109,0.06057638888888886,24 new runs,uncertain
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,d_es,0.133333333333,0.059972222222225,0.21336111111077496,items+runs bootstrap,regression
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,d_zh,-0.08,-0.154444444444,-0.003305555555225025,items+runs bootstrap,absence
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,d_hi,0.076666666667,-0.006694444444774999,0.16,items+runs bootstrap,uncertain
+global_mmlu,gemma3-12b-bf16->qwen3-8b-bf16,d_sw,0.22,0.141083333333225,0.302222222222,items+runs bootstrap,regression
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,d_pop,0.152822222222,0.09652333333397499,0.21166722222255,items+runs bootstrap,regression
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,d_en,0.143333333333,0.074444444444,0.21558333333377497,items+runs bootstrap,regression
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,d_es,0.173333333333,0.096666666667,0.24669444444477495,items+runs bootstrap,regression
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,d_zh,0.198888888889,0.12219444444422499,0.28,items+runs bootstrap,regression
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,d_hi,0.208888888889,0.133333333333,0.28891666666677496,items+runs bootstrap,regression
+global_mmlu,gemma3-12b-bf16->llama31-8b-bf16,d_sw,0.2,0.117777777778,0.280027777777775,items+runs bootstrap,regression
+global_mmlu,llama31-8b-bf16->llama31-8b-q8,d_pop,0.0076,-0.018718611111111106,0.011232777777777774,24 new runs,uncertain
+global_mmlu,llama31-8b-bf16->llama31-8b-q8,d_en,0.01,-0.024173611111111108,0.014729166666666656,24 new runs,absence
+global_mmlu,llama31-8b-bf16->llama31-8b-q8,d_es,0.006666666667,-0.01917361111111111,0.015277777777777774,24 new runs,absence
+global_mmlu,llama31-8b-bf16->llama31-8b-q8,d_zh,-0.011111111111,-0.018055555555555547,0.026944444444444434,24 new runs,uncertain
+global_mmlu,llama31-8b-bf16->llama31-8b-q8,d_hi,0.002222222222,-0.007777777777777774,0.03750694444444444,24 new runs,uncertain
+global_mmlu,llama31-8b-bf16->llama31-8b-q8,d_sw,-0.017777777778,-0.021395833333333333,0.019729166666666652,24 new runs,absence
+global_mmlu,llama31-8b-bf16->llama31-8b-q4,d_pop,0.0248,-0.013402222222225,0.0613800000002,items+runs bootstrap,uncertain
+global_mmlu,llama31-8b-bf16->llama31-8b-q4,d_en,0.031111111111,-0.01972222222222221,0.03750694444444443,24 new runs,uncertain
+global_mmlu,llama31-8b-bf16->llama31-8b-q4,d_es,0.006666666667,-0.031111111111111103,0.02334027777777777,24 new runs,uncertain
+global_mmlu,llama31-8b-bf16->llama31-8b-q4,d_zh,0.002222222222,-0.027499999999999997,0.033902777777777754,24 new runs,uncertain
+global_mmlu,llama31-8b-bf16->llama31-8b-q4,d_hi,-0.014444444444,-0.04056249999999999,0.0161111111111111,24 new runs,absence
+global_mmlu,llama31-8b-bf16->llama31-8b-q4,d_sw,-0.008888888889,-0.012777777777777775,0.048340277777777774,24 new runs,uncertain
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,d_pop,0.143466666667,0.09068833333342499,0.19774000000065,items+runs bootstrap,regression
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,d_en,0.153333333333,0.088888888889,0.218888888889,items+runs bootstrap,regression
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,d_es,0.158888888889,0.092222222222,0.22780555555577497,items+runs bootstrap,regression
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,d_zh,0.065555555556,-0.003333333333,0.131111111111,items+runs bootstrap,uncertain
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,d_hi,0.086666666667,0.03216666666645001,0.14891666666677497,items+runs bootstrap,regression
+global_mmlu,llama31-8b-bf16->llama32-3b-bf16,d_sw,0.034444444444,-0.02195833333333333,0.08722916666666666,24 new runs,uncertain
+global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,d_pop,-0.145711111111,-0.20913541666666663,-0.10093749999999997,24 new runs,absence
+global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,d_en,-0.151111111111,-0.222249999999775,-0.078888888889,items+runs bootstrap,absence
+global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,d_es,-0.04,-0.122249999999775,0.04,items+runs bootstrap,uncertain
+global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,d_zh,-0.278888888889,-0.36,-0.204444444444,items+runs bootstrap,absence
+global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,d_hi,-0.132222222222,-0.22,-0.043333333333,items+runs bootstrap,absence
+global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,d_sw,0.02,-0.042506944444444444,0.10583333333333332,24 new runs,uncertain
+global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,d_pop,-0.152822222222,-0.2084983333329,-0.09294111111057501,items+runs bootstrap,absence
+global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,d_en,-0.143333333333,-0.213333333333,-0.06663888888922502,items+runs bootstrap,absence
+global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,d_es,-0.173333333333,-0.251111111111,-0.09997222222222503,items+runs bootstrap,absence
+global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,d_zh,-0.198888888889,-0.27669444444477503,-0.118888888889,items+runs bootstrap,absence
+global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,d_hi,-0.208888888889,-0.285583333333775,-0.132222222222,items+runs bootstrap,absence
+global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,d_sw,-0.2,-0.278888888889,-0.11775000000022502,items+runs bootstrap,absence
+global_mmlu,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_pop,0.0146,-0.003541388888888888,0.04424472222222221,24 new runs,uncertain
+global_mmlu,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_en,0.018888888889,-0.004166666666666666,0.054999999999999986,24 new runs,uncertain
+global_mmlu,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_es,-0.002222222222,-0.018611111111111106,0.021944444444444437,24 new runs,uncertain
+global_mmlu,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_zh,-0.002222222222,-0.03361805555555555,0.03750694444444443,24 new runs,uncertain
+global_mmlu,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_hi,0.007777777778,-0.011395833333333332,0.05945138888888887,24 new runs,uncertain
+global_mmlu,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_sw,-0.025555555556,-0.07558333333377501,0.031111111111,items+runs bootstrap,uncertain
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_pop,0.0204,-0.029378333333775,0.0693149999999,items+runs bootstrap,uncertain
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_en,-0.001111111111,-0.05418055555555555,0.06501388888888887,24 new runs,uncertain
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_es,0.198888888889,0.127777777778,0.27336111111077493,items+runs bootstrap,regression
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_zh,-0.016666666667,-0.09,0.053333333333,items+runs bootstrap,uncertain
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_hi,0.133333333333,0.04658333333365,0.213333333333,items+runs bootstrap,regression
+global_mmlu,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_sw,0.052222222222,-0.026694444444774996,0.13669444444477497,items+runs bootstrap,uncertain
+xquad,qwen3-8b-bf16->qwen3-8b-q8,d_pop,0.006972789116,-0.022909438775510205,0.01788371598639456,24 new runs,uncertain
+xquad,qwen3-8b-bf16->qwen3-8b-q8,d_en,0.01,-0.026249999999999996,0.02584374999999998,24 new runs,uncertain
+xquad,qwen3-8b-bf16->qwen3-8b-q8,d_es,-0.006666666667,-0.030010416666666654,0.012916666666666661,24 new runs,absence
+xquad,qwen3-8b-bf16->qwen3-8b-q8,d_zh,0.001666666667,-0.016249999999999997,0.003333333333333333,24 new runs,absence
+xquad,qwen3-8b-bf16->qwen3-8b-q8,d_hi,-0.018333333333,-0.046666666667,0.0033749999996749622,items+runs bootstrap,absence
+xquad,qwen3-8b-bf16->qwen3-8b-q4,d_pop,-0.05231292517,-0.11117176870745,0.00583843537452498,items+runs bootstrap,absence
 xquad,qwen3-8b-bf16->qwen3-8b-q4,d_en,-0.065,-0.136666666667,0.006666666667,items+runs bootstrap,absence
-xquad,qwen3-8b-bf16->qwen3-8b-q4,d_es,-0.01,-0.0658333333333333,0.0320937499999999,24 new runs,uncertain
+xquad,qwen3-8b-bf16->qwen3-8b-q4,d_es,-0.01,-0.06583333333333331,0.03209374999999998,24 new runs,uncertain
 xquad,qwen3-8b-bf16->qwen3-8b-q4,d_zh,0.01,-0.023374999999675,0.043333333333,items+runs bootstrap,uncertain
-xquad,qwen3-8b-bf16->qwen3-8b-q4,d_hi,0.023333333333,-0.0175104166666666,0.0675104166666666,24 new runs,uncertain
-xquad,qwen3-8b-bf16->qwen3-4b-bf16,d_pop,0.320544217687,0.2352661564630249,0.4053205782312999,items+runs bootstrap,regression
+xquad,qwen3-8b-bf16->qwen3-8b-q4,d_hi,0.023333333333,-0.017510416666666664,0.06751041666666663,24 new runs,uncertain
+xquad,qwen3-8b-bf16->qwen3-4b-bf16,d_pop,0.320544217687,0.23526615646302498,0.40532057823129997,items+runs bootstrap,regression
 xquad,qwen3-8b-bf16->qwen3-4b-bf16,d_en,0.361666666667,0.25829166666635,0.468333333333,items+runs bootstrap,regression
 xquad,qwen3-8b-bf16->qwen3-4b-bf16,d_es,0.17,0.081666666667,0.258374999999675,items+runs bootstrap,regression
 xquad,qwen3-8b-bf16->qwen3-4b-bf16,d_zh,0.036666666667,-0.025041666666675,0.098333333333,items+runs bootstrap,uncertain
 xquad,qwen3-8b-bf16->qwen3-4b-bf16,d_hi,0.225,0.13158333333365,0.323333333333,items+runs bootstrap,regression
-xquad,qwen3-8b-bf16->qwen3-8b-k2,d_pop,0.071836734694,0.0165527210881,0.1335238095242499,items+runs bootstrap,regression
+xquad,qwen3-8b-bf16->qwen3-8b-k2,d_pop,0.071836734694,0.016552721088100002,0.13352380952424997,items+runs bootstrap,regression
 xquad,qwen3-8b-bf16->qwen3-8b-k2,d_en,0.075,0.006666666667,0.148333333333,items+runs bootstrap,uncertain
-xquad,qwen3-8b-bf16->qwen3-8b-k2,d_es,0.003333333333,-0.0450104166666666,0.0683437499999999,24 new runs,uncertain
-xquad,qwen3-8b-bf16->qwen3-8b-k2,d_zh,0.07,0.01,0.1367083333336499,items+runs bootstrap,uncertain
+xquad,qwen3-8b-bf16->qwen3-8b-k2,d_es,0.003333333333,-0.04501041666666666,0.06834374999999998,24 new runs,uncertain
+xquad,qwen3-8b-bf16->qwen3-8b-k2,d_zh,0.07,0.01,0.13670833333364996,items+runs bootstrap,uncertain
 xquad,qwen3-8b-bf16->qwen3-8b-k2,d_hi,0.148333333333,0.076666666667,0.223333333333,items+runs bootstrap,regression
 xquad,qwen3-8b-bf16->gemma3-12b-bf16,d_pop,0.125918367347,0.038493197279375,0.211946428571225,items+runs bootstrap,regression
 xquad,qwen3-8b-bf16->gemma3-12b-bf16,d_en,0.151666666667,0.04329166666635,0.255041666666675,items+runs bootstrap,regression
-xquad,qwen3-8b-bf16->gemma3-12b-bf16,d_es,0.046666666667,-0.038333333333,0.1333749999996749,items+runs bootstrap,uncertain
+xquad,qwen3-8b-bf16->gemma3-12b-bf16,d_es,0.046666666667,-0.038333333333,0.13337499999967495,items+runs bootstrap,uncertain
 xquad,qwen3-8b-bf16->gemma3-12b-bf16,d_zh,-0.01,-0.075,0.05,items+runs bootstrap,uncertain
-xquad,qwen3-8b-bf16->gemma3-12b-bf16,d_hi,-0.026666666667,-0.098374999999675,0.0483749999996749,items+runs bootstrap,uncertain
-xquad,qwen3-8b-bf16->llama31-8b-bf16,d_pop,0.046360544218,-0.031170918367325,0.1165467687075749,items+runs bootstrap,uncertain
+xquad,qwen3-8b-bf16->gemma3-12b-bf16,d_hi,-0.026666666667,-0.098374999999675,0.04837499999967496,items+runs bootstrap,uncertain
+xquad,qwen3-8b-bf16->llama31-8b-bf16,d_pop,0.046360544218,-0.031170918367325,0.11654676870757498,items+runs bootstrap,uncertain
 xquad,qwen3-8b-bf16->llama31-8b-bf16,d_en,0.045,-0.048374999999675,0.131666666667,items+runs bootstrap,uncertain
 xquad,qwen3-8b-bf16->llama31-8b-bf16,d_es,0.051666666667,-0.031666666667,0.136666666667,items+runs bootstrap,uncertain
-xquad,qwen3-8b-bf16->llama31-8b-bf16,d_zh,-0.005,-0.0645833333333333,0.0533437499999999,24 new runs,uncertain
+xquad,qwen3-8b-bf16->llama31-8b-bf16,d_zh,-0.005,-0.06458333333333331,0.05334374999999998,24 new runs,uncertain
 xquad,qwen3-8b-bf16->llama31-8b-bf16,d_hi,0.14,0.061625000000325,0.223333333333,items+runs bootstrap,regression
 xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_pop,-0.088367346939,-0.161000000000175,-0.021630952380725,items+runs bootstrap,absence
 xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_en,-0.095,-0.181666666667,-0.015,items+runs bootstrap,absence
-xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_es,-0.096666666667,-0.178374999999675,-0.021625000000325,items+runs bootstrap,absence
-xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_zh,-0.043333333333,-0.121666666667,0.0267083333336499,items+runs bootstrap,uncertain
-xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_hi,-0.006666666667,-0.0720833333333333,0.0696249999999999,24 new runs,uncertain
-xquad,gemma3-12b-bf16->gemma3-12b-q8,d_pop,-0.019217687075,-0.047756802721275,0.0045680272106499,items+runs bootstrap,absence
-xquad,gemma3-12b-bf16->gemma3-12b-q8,d_en,-0.021666666667,-0.056666666667,0.0067083333336499,items+runs bootstrap,absence
+xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_es,-0.096666666667,-0.178374999999675,-0.02162500000032504,items+runs bootstrap,absence
+xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_zh,-0.043333333333,-0.121666666667,0.026708333333649963,items+runs bootstrap,uncertain
+xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,d_hi,-0.006666666667,-0.07208333333333329,0.06962499999999996,24 new runs,uncertain
+xquad,gemma3-12b-bf16->gemma3-12b-q8,d_pop,-0.019217687075,-0.047756802721275006,0.00456802721064999,items+runs bootstrap,absence
+xquad,gemma3-12b-bf16->gemma3-12b-q8,d_en,-0.021666666667,-0.056666666667,0.006708333333649962,items+runs bootstrap,absence
 xquad,gemma3-12b-bf16->gemma3-12b-q8,d_es,-0.016666666667,-0.053333333333,0.016666666667,items+runs bootstrap,absence
 xquad,gemma3-12b-bf16->gemma3-12b-q8,d_zh,-0.008333333333,-0.028333333333,0.006666666667,items+runs bootstrap,absence
-xquad,gemma3-12b-bf16->gemma3-12b-q8,d_hi,0.008333333333,-0.0195833333333333,0.0062499999999999,24 new runs,absence
-xquad,gemma3-12b-bf16->gemma3-12b-q4,d_pop,0.038197278912,-0.0132380952381,0.0916071428573499,items+runs bootstrap,uncertain
-xquad,gemma3-12b-bf16->gemma3-12b-q4,d_en,0.046666666667,-0.018333333333,0.1117083333336499,items+runs bootstrap,uncertain
-xquad,gemma3-12b-bf16->gemma3-12b-q4,d_es,0.023333333333,-0.0137499999999999,0.0733437499999999,24 new runs,uncertain
-xquad,gemma3-12b-bf16->gemma3-12b-q4,d_zh,-0.015,-0.0400416666666749,0.003333333333,items+runs bootstrap,absence
+xquad,gemma3-12b-bf16->gemma3-12b-q8,d_hi,0.008333333333,-0.019583333333333328,0.0062499999999999995,24 new runs,absence
+xquad,gemma3-12b-bf16->gemma3-12b-q4,d_pop,0.038197278912,-0.0132380952381,0.09160714285734999,items+runs bootstrap,uncertain
+xquad,gemma3-12b-bf16->gemma3-12b-q4,d_en,0.046666666667,-0.018333333333,0.11170833333364996,items+runs bootstrap,uncertain
+xquad,gemma3-12b-bf16->gemma3-12b-q4,d_es,0.023333333333,-0.013749999999999993,0.07334374999999997,24 new runs,uncertain
+xquad,gemma3-12b-bf16->gemma3-12b-q4,d_zh,-0.015,-0.040041666666674997,0.003333333333,items+runs bootstrap,absence
 xquad,gemma3-12b-bf16->gemma3-12b-q4,d_hi,-0.021666666667,-0.068333333333,0.023333333333,items+runs bootstrap,uncertain
-xquad,gemma3-12b-bf16->gemma3-12b-qat,d_pop,-0.069591836735,-0.1401045918364,-0.010967687075,items+runs bootstrap,absence
+xquad,gemma3-12b-bf16->gemma3-12b-qat,d_pop,-0.069591836735,-0.1401045918364,-0.010967687075000017,items+runs bootstrap,absence
 xquad,gemma3-12b-bf16->gemma3-12b-qat,d_en,-0.073333333333,-0.158333333333,0.001666666667,items+runs bootstrap,absence
 xquad,gemma3-12b-bf16->gemma3-12b-qat,d_es,-0.096666666667,-0.160083333333325,-0.031666666667,items+runs bootstrap,absence
 xquad,gemma3-12b-bf16->gemma3-12b-qat,d_zh,-0.036666666667,-0.083333333333,0.008333333333,items+runs bootstrap,absence
-xquad,gemma3-12b-bf16->gemma3-12b-qat,d_hi,0.01,-0.0241770833333333,0.0479270833333333,24 new runs,uncertain
-xquad,gemma3-12b-bf16->gemma3-4b-bf16,d_pop,0.028197278912,-0.0551794217685,0.1101454081624999,items+runs bootstrap,uncertain
-xquad,gemma3-12b-bf16->gemma3-4b-bf16,d_en,0.025,-0.0612604166666666,0.1342187499999999,24 new runs,uncertain
-xquad,gemma3-12b-bf16->gemma3-4b-bf16,d_es,-0.021666666667,-0.095,0.0617083333336499,items+runs bootstrap,uncertain
-xquad,gemma3-12b-bf16->gemma3-4b-bf16,d_zh,-0.001666666667,-0.0687499999999999,0.0562499999999999,24 new runs,uncertain
+xquad,gemma3-12b-bf16->gemma3-12b-qat,d_hi,0.01,-0.02417708333333333,0.04792708333333332,24 new runs,uncertain
+xquad,gemma3-12b-bf16->gemma3-4b-bf16,d_pop,0.028197278912,-0.0551794217685,0.11014540816249999,items+runs bootstrap,uncertain
+xquad,gemma3-12b-bf16->gemma3-4b-bf16,d_en,0.025,-0.06126041666666666,0.13421874999999991,24 new runs,uncertain
+xquad,gemma3-12b-bf16->gemma3-4b-bf16,d_es,-0.021666666667,-0.095,0.06170833333364996,items+runs bootstrap,uncertain
+xquad,gemma3-12b-bf16->gemma3-4b-bf16,d_zh,-0.001666666667,-0.06874999999999998,0.05624999999999998,24 new runs,uncertain
 xquad,gemma3-12b-bf16->gemma3-4b-bf16,d_hi,0.236666666667,0.156666666667,0.320041666666675,items+runs bootstrap,regression
 xquad,gemma3-12b-bf16->gemma3-12b-k2,d_pop,0.061224489796,-0.0077984693875,0.12680612244855,items+runs bootstrap,uncertain
-xquad,gemma3-12b-bf16->gemma3-12b-k2,d_en,0.066666666667,-0.0150416666666749,0.1467083333336499,items+runs bootstrap,uncertain
-xquad,gemma3-12b-bf16->gemma3-12b-k2,d_es,0.018333333333,-0.0517187499999999,0.0941874999999999,24 new runs,uncertain
-xquad,gemma3-12b-bf16->gemma3-12b-k2,d_zh,0.043333333333,-0.02,0.1133749999996749,items+runs bootstrap,uncertain
-xquad,gemma3-12b-bf16->gemma3-12b-k2,d_hi,0.065,-0.005,0.1383749999996749,items+runs bootstrap,uncertain
-xquad,gemma3-12b-bf16->qwen3-8b-bf16,d_pop,-0.125918367347,-0.218850340136075,-0.0361513605442,items+runs bootstrap,absence
-xquad,gemma3-12b-bf16->qwen3-8b-bf16,d_en,-0.151666666667,-0.26670833333365,-0.04329166666635,items+runs bootstrap,absence
+xquad,gemma3-12b-bf16->gemma3-12b-k2,d_en,0.066666666667,-0.015041666666674997,0.14670833333364997,items+runs bootstrap,uncertain
+xquad,gemma3-12b-bf16->gemma3-12b-k2,d_es,0.018333333333,-0.05171874999999997,0.09418749999999997,24 new runs,uncertain
+xquad,gemma3-12b-bf16->gemma3-12b-k2,d_zh,0.043333333333,-0.02,0.11337499999967496,items+runs bootstrap,uncertain
+xquad,gemma3-12b-bf16->gemma3-12b-k2,d_hi,0.065,-0.005,0.13837499999967495,items+runs bootstrap,uncertain
+xquad,gemma3-12b-bf16->qwen3-8b-bf16,d_pop,-0.125918367347,-0.21885034013607502,-0.036151360544200005,items+runs bootstrap,absence
+xquad,gemma3-12b-bf16->qwen3-8b-bf16,d_en,-0.151666666667,-0.26670833333365,-0.04329166666635004,items+runs bootstrap,absence
 xquad,gemma3-12b-bf16->qwen3-8b-bf16,d_es,-0.046666666667,-0.135,0.033333333333,items+runs bootstrap,uncertain
 xquad,gemma3-12b-bf16->qwen3-8b-bf16,d_zh,0.01,-0.05,0.075,items+runs bootstrap,uncertain
-xquad,gemma3-12b-bf16->qwen3-8b-bf16,d_hi,0.026666666667,-0.0470937499999999,0.0958854166666666,24 new runs,uncertain
-xquad,gemma3-12b-bf16->llama31-8b-bf16,d_pop,-0.079557823129,-0.1607551020401,-0.001095238095625,items+runs bootstrap,absence
+xquad,gemma3-12b-bf16->qwen3-8b-bf16,d_hi,0.026666666667,-0.04709375,0.0958854166666666,24 new runs,uncertain
+xquad,gemma3-12b-bf16->llama31-8b-bf16,d_pop,-0.079557823129,-0.16075510204010002,-0.0010952380956250247,items+runs bootstrap,absence
 xquad,gemma3-12b-bf16->llama31-8b-bf16,d_en,-0.106666666667,-0.206666666667,-0.008333333333,items+runs bootstrap,absence
-xquad,gemma3-12b-bf16->llama31-8b-bf16,d_es,0.005,-0.0758437499999999,0.0591666666666666,24 new runs,uncertain
-xquad,gemma3-12b-bf16->llama31-8b-bf16,d_zh,0.005,-0.0521354166666666,0.0595937499999999,24 new runs,uncertain
+xquad,gemma3-12b-bf16->llama31-8b-bf16,d_es,0.005,-0.07584374999999999,0.05916666666666665,24 new runs,uncertain
+xquad,gemma3-12b-bf16->llama31-8b-bf16,d_zh,0.005,-0.052135416666666656,0.05959374999999998,24 new runs,uncertain
 xquad,gemma3-12b-bf16->llama31-8b-bf16,d_hi,0.166666666667,0.1,0.238333333333,items+runs bootstrap,regression
-xquad,llama31-8b-bf16->llama31-8b-q8,d_pop,0.001734693878,-0.0084891581632653,0.0382259778911564,24 new runs,uncertain
-xquad,llama31-8b-bf16->llama31-8b-q8,d_en,0.003333333333,-0.0091666666666666,0.0479166666666666,24 new runs,uncertain
-xquad,llama31-8b-bf16->llama31-8b-q8,d_es,-0.013333333333,-0.0108333333333333,0.0404270833333333,24 new runs,uncertain
-xquad,llama31-8b-bf16->llama31-8b-q8,d_zh,0.008333333333,-0.0129166666666666,0.0224999999999999,24 new runs,uncertain
-xquad,llama31-8b-bf16->llama31-8b-q8,d_hi,-0.01,-0.0354166666666666,0.0133333333333333,24 new runs,absence
-xquad,llama31-8b-bf16->llama31-8b-q4,d_pop,0.01806122449,-0.0047285289115646,0.0676602891156462,24 new runs,uncertain
-xquad,llama31-8b-bf16->llama31-8b-q4,d_en,0.025,-0.0058333333333333,0.0812499999999999,24 new runs,uncertain
+xquad,llama31-8b-bf16->llama31-8b-q8,d_pop,0.001734693878,-0.008489158163265311,0.038225977891156455,24 new runs,uncertain
+xquad,llama31-8b-bf16->llama31-8b-q8,d_en,0.003333333333,-0.00916666666666666,0.04791666666666665,24 new runs,uncertain
+xquad,llama31-8b-bf16->llama31-8b-q8,d_es,-0.013333333333,-0.010833333333333328,0.040427083333333315,24 new runs,uncertain
+xquad,llama31-8b-bf16->llama31-8b-q8,d_zh,0.008333333333,-0.012916666666666665,0.022499999999999996,24 new runs,uncertain
+xquad,llama31-8b-bf16->llama31-8b-q8,d_hi,-0.01,-0.03541666666666665,0.013333333333333326,24 new runs,absence
+xquad,llama31-8b-bf16->llama31-8b-q4,d_pop,0.01806122449,-0.004728528911564622,0.06766028911564625,24 new runs,uncertain
+xquad,llama31-8b-bf16->llama31-8b-q4,d_en,0.025,-0.005833333333333328,0.08124999999999998,24 new runs,uncertain
 xquad,llama31-8b-bf16->llama31-8b-q4,d_es,-0.085,-0.148374999999675,-0.03,items+runs bootstrap,absence
-xquad,llama31-8b-bf16->llama31-8b-q4,d_zh,0.025,-0.0079166666666666,0.0454374999999999,24 new runs,uncertain
-xquad,llama31-8b-bf16->llama31-8b-q4,d_hi,0.075,0.014958333333325,0.14,items+runs bootstrap,uncertain
-xquad,llama31-8b-bf16->llama32-3b-bf16,d_pop,-0.016054421769,-0.0658312074829932,0.0749170918367347,24 new runs,uncertain
-xquad,llama31-8b-bf16->llama32-3b-bf16,d_en,-0.046666666667,-0.138333333333,0.0484166666663499,items+runs bootstrap,uncertain
-xquad,llama31-8b-bf16->llama32-3b-bf16,d_es,0.116666666667,0.028333333333,0.2033749999996749,items+runs bootstrap,regression
+xquad,llama31-8b-bf16->llama31-8b-q4,d_zh,0.025,-0.007916666666666664,0.04543749999999998,24 new runs,uncertain
+xquad,llama31-8b-bf16->llama31-8b-q4,d_hi,0.075,0.014958333333325002,0.14,items+runs bootstrap,uncertain
+xquad,llama31-8b-bf16->llama32-3b-bf16,d_pop,-0.016054421769,-0.0658312074829932,0.07491709183673471,24 new runs,uncertain
+xquad,llama31-8b-bf16->llama32-3b-bf16,d_en,-0.046666666667,-0.138333333333,0.048416666666349924,items+runs bootstrap,uncertain
+xquad,llama31-8b-bf16->llama32-3b-bf16,d_es,0.116666666667,0.028333333333,0.20337499999967495,items+runs bootstrap,regression
 xquad,llama31-8b-bf16->llama32-3b-bf16,d_zh,0.133333333333,0.055,0.208333333333,items+runs bootstrap,regression
 xquad,llama31-8b-bf16->llama32-3b-bf16,d_hi,0.106666666667,0.038333333333,0.173333333333,items+runs bootstrap,regression
-xquad,llama31-8b-bf16->llama31-8b-k2,d_pop,0.080816326531,0.0239702380954999,0.137108843537,items+runs bootstrap,regression
-xquad,llama31-8b-bf16->llama31-8b-k2,d_en,0.091666666667,0.024958333333325,0.16,items+runs bootstrap,regression
-xquad,llama31-8b-bf16->llama31-8b-k2,d_es,-0.015,-0.0454166666666666,0.0691770833333333,24 new runs,uncertain
+xquad,llama31-8b-bf16->llama31-8b-k2,d_pop,0.080816326531,0.023970238095499998,0.137108843537,items+runs bootstrap,regression
+xquad,llama31-8b-bf16->llama31-8b-k2,d_en,0.091666666667,0.024958333333325002,0.16,items+runs bootstrap,regression
+xquad,llama31-8b-bf16->llama31-8b-k2,d_es,-0.015,-0.04541666666666665,0.0691770833333333,24 new runs,uncertain
 xquad,llama31-8b-bf16->llama31-8b-k2,d_zh,0.106666666667,0.04329166666635,0.171666666667,items+runs bootstrap,regression
-xquad,llama31-8b-bf16->llama31-8b-k2,d_hi,0.016666666667,-0.0150208333333333,0.1025104166666666,24 new runs,uncertain
-xquad,llama31-8b-bf16->qwen3-8b-bf16,d_pop,-0.046360544218,-0.121258503401,0.0305110544221249,items+runs bootstrap,uncertain
-xquad,llama31-8b-bf16->qwen3-8b-bf16,d_en,-0.045,-0.1333749999996749,0.0467083333336499,items+runs bootstrap,uncertain
-xquad,llama31-8b-bf16->qwen3-8b-bf16,d_es,-0.051666666667,-0.138333333333,0.0267083333336499,items+runs bootstrap,uncertain
-xquad,llama31-8b-bf16->qwen3-8b-bf16,d_zh,0.005,-0.0529270833333333,0.0620937499999999,24 new runs,uncertain
-xquad,llama31-8b-bf16->qwen3-8b-bf16,d_hi,-0.14,-0.220041666666675,-0.06329166666635,items+runs bootstrap,absence
+xquad,llama31-8b-bf16->llama31-8b-k2,d_hi,0.016666666667,-0.015020833333333336,0.10251041666666662,24 new runs,uncertain
+xquad,llama31-8b-bf16->qwen3-8b-bf16,d_pop,-0.046360544218,-0.121258503401,0.030511054422124997,items+runs bootstrap,uncertain
+xquad,llama31-8b-bf16->qwen3-8b-bf16,d_en,-0.045,-0.13337499999967498,0.04670833333364996,items+runs bootstrap,uncertain
+xquad,llama31-8b-bf16->qwen3-8b-bf16,d_es,-0.051666666667,-0.138333333333,0.026708333333649963,items+runs bootstrap,uncertain
+xquad,llama31-8b-bf16->qwen3-8b-bf16,d_zh,0.005,-0.05292708333333332,0.062093749999999975,24 new runs,uncertain
+xquad,llama31-8b-bf16->qwen3-8b-bf16,d_hi,-0.14,-0.220041666666675,-0.06329166666635003,items+runs bootstrap,absence
 xquad,llama31-8b-bf16->gemma3-12b-bf16,d_pop,0.079557823129,-1.9557823124998885e-05,0.158334183674125,items+runs bootstrap,uncertain
-xquad,llama31-8b-bf16->gemma3-12b-bf16,d_en,0.106666666667,0.011625000000325,0.2017083333336499,items+runs bootstrap,uncertain
-xquad,llama31-8b-bf16->gemma3-12b-bf16,d_es,-0.005,-0.0575208333333333,0.0725104166666666,24 new runs,uncertain
-xquad,llama31-8b-bf16->gemma3-12b-bf16,d_zh,-0.005,-0.0587604166666666,0.0529166666666666,24 new runs,uncertain
+xquad,llama31-8b-bf16->gemma3-12b-bf16,d_en,0.106666666667,0.011625000000325002,0.20170833333364996,items+runs bootstrap,uncertain
+xquad,llama31-8b-bf16->gemma3-12b-bf16,d_es,-0.005,-0.05752083333333333,0.07251041666666662,24 new runs,uncertain
+xquad,llama31-8b-bf16->gemma3-12b-bf16,d_zh,-0.005,-0.05876041666666664,0.05291666666666666,24 new runs,uncertain
 xquad,llama31-8b-bf16->gemma3-12b-bf16,d_hi,-0.166666666667,-0.235,-0.095,items+runs bootstrap,absence
-xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_pop,0.032551020408,-0.01395323129225,0.0840238095236249,items+runs bootstrap,uncertain
-xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_en,0.031666666667,-0.0108645833333333,0.1104270833333332,24 new runs,uncertain
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_pop,0.032551020408,-0.01395323129225,0.08402380952362498,items+runs bootstrap,uncertain
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_en,0.031666666667,-0.01086458333333332,0.11042708333333329,24 new runs,uncertain
 xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_es,0.051666666667,0.003333333333,0.1,items+runs bootstrap,uncertain
-xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_zh,0.015,-0.0145937499999999,0.0858437499999999,24 new runs,uncertain
+xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_zh,0.015,-0.014593749999999996,0.08584374999999995,24 new runs,uncertain
 xquad,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,d_hi,0.038333333333,0.005,0.076666666667,items+runs bootstrap,uncertain
-xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_pop,0.088367346939,0.02050170067965,0.1539608843544249,items+runs bootstrap,regression
-xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_en,0.095,0.011625000000325,0.1750416666666749,items+runs bootstrap,uncertain
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_pop,0.088367346939,0.02050170067965,0.15396088435442498,items+runs bootstrap,regression
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_en,0.095,0.011625000000325002,0.17504166666667495,items+runs bootstrap,uncertain
 xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_es,0.096666666667,0.02,0.176666666667,items+runs bootstrap,uncertain
-xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_zh,0.043333333333,-0.0267083333336499,0.115,items+runs bootstrap,uncertain
-xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_hi,0.006666666667,-0.0720937499999999,0.0749999999999999,24 new runs,uncertain
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_zh,0.043333333333,-0.026708333333649997,0.115,items+runs bootstrap,uncertain
+xquad,qwen3-30b-a3b-q8->qwen3-8b-bf16,d_hi,0.006666666667,-0.07209374999999998,0.07499999999999998,24 new runs,uncertain

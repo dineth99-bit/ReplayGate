@@ -13,16 +13,24 @@ the same tests. This page maps every table and figure of the study to its script
 - *Error level.* The study gives the stratified gate 2.5% per decision, because it spends 5% over a sequence. The benchmark
   gives every gate the same 5%.
 - *Budgets.* The study uses fixed numbers of paired runs, the benchmark call budgets.
+- *Grader.* The result files of the study were computed with parser v2.2, the grader of version 1.0.0. The benchmark uses
+  parser v3.0 since version 2.0.0, and the outcome banks in `data/banks/` hold its grades. The study was not run again. The
+  correction matters most for 4-bit weights in Chinese and Swahili on questions with a number as the answer
+  ([data card](../data/DATA_CARD.md#grading)): the study overstates the harm of quantization there.
 
 ## Reproducing the study
 
+Use the tag `v1.0.0`, whose banks hold the grades of the study:
+
 ```bash
+git checkout v1.0.0
 bash scripts/reproduce_all.sh          # about 80 minutes on 64 CPU cores; logs in logs/
 git diff --stat                        # compare the regenerated files with the released ones
 ```
 
-The script runs every analysis in dependency order and overwrites the released result files. With the released
-seeds every regenerated result table is byte-identical to the released one; only run metadata changes (the
+On the current version the same script runs too, but it gives other numbers, because the grades differ. It runs every
+analysis in dependency order and overwrites the released result files. On the tag `v1.0.0`, with the released
+seeds, every regenerated result table is byte-identical to the released one; only run metadata changes (the
 timestamps in `analysis_manifest.json` files and in the metadata of the re-exported `data/banks/bank_ours_r3*.npz`,
 whose outcome arrays are identical). The frozen label-validation set is rebuilt to
 `results/label_validation/VALIDATION_SET.rebuilt.json`, identical to `data/protocol/VALIDATION_SET.json` except for
@@ -30,7 +38,8 @@ its freeze time.
 
 **Raw responses.** Four steps read the graded raw responses rather than the `.npz` banks: the independently
 collected gate runs, the second incident fix, the validation of uncertain labels and the sequential-fix
-experiment (Q3). They are in a separate file of the release `v1.0.0`,
+experiment (Q3). They are in a separate file of the release `v1.0.0` (the release `v2.0.0` has the same responses with the
+new grades),
 [ReplayGate-raw-responses.zip](https://github.com/dineth99-bit/ReplayGate/releases/download/v1.0.0/ReplayGate-raw-responses.zip)
 (242 MB, 2.4 million responses
 with raw text, grades, seeds and request settings). Unzip it at the repository root; it creates `data/raw/`.

@@ -1,18 +1,5 @@
-"""Parser v2 (refined after a hand-check of pilot responses): locate the LAST '####'.
-
-* its line (text after the marker up to the end of that line) has a candidate -> the first
-  candidate on that line; if the line has '=', the first candidate after the last '='
-* its line has no candidate and ends in ':' (a label) -> the first non-blank line after it
-* its line is blank (whitespace / punctuation / markup only):
-  - text after the marker: a bare candidate on the first non-blank line after it -> that one;
-    else the LAST candidate after the marker; no candidate after it -> no answer
-  - nothing after the marker: the LAST candidate in the last sentence before the marker;
-    if that sentence has none -> no answer
-* its line has only non-candidate text -> no answer (fail)
-* no marker -> unchanged: the v1 rule (last candidate)
-Choice: same structure; off the marker line only capital A-D count. Span: marker line, else the
-first non-blank line after, else the last non-blank line before.
-"""
+"""The grading parser (v3): the final answer is the last answer that a response states. The rule is written out at the top of
+replaygate/answers.py. The first groups of cases come from parser v2; where v3 differs, a comment says so."""
 import pytest
 
 from replaygate.answers import PARSER_VERSION, extract, extract_strict, grade
@@ -31,7 +18,7 @@ from replaygate.answers import PARSER_VERSION, extract, extract_strict, grade
     ("####\n\n70 × 7 = 490\n\n490", "int", "490", "after_marker"),
     ("####  \n**117**", "int", "117", "after_marker"),
     ("कुल खर्च = 13 * 20 = 260 रुपये\n\n####", "int", "260", "before_marker"),
-    ("315\n\n####", "int", "315", "before_marker"),
+    ("315\n\n####", "int", "315", "first_line"),
     ("Bei ya bidhaa W-960 ilikuwa 321. ####", "int", "321", "before_marker"),
     ("#### **", "int", None, "none"),                                   # nothing anywhere
     ("Rekodi R-4148 inatumika.\n####", "id", "R-4148", "before_marker"),
@@ -44,7 +31,7 @@ from replaygate.answers import PARSER_VERSION, extract, extract_strict, grade
     ("Record R-4821 from 2024-05-01, price 77", "int", "77", "fallback"),
     ("so it is r-4821.", "id", "R-4821", "fallback"),
 ])
-def test_v2_numeric_and_id(text, atype, expected, mode):
+def test_numbers_and_ids(text, atype, expected, mode):
     assert extract(text, atype) == (expected, mode)
 
 
@@ -53,12 +40,12 @@ def test_v2_numeric_and_id(text, atype, expected, mode):
     ("#### 3", "C", "marker"),
     ("I think A is wrong, B is right #### D", "D", "marker"),
     ("Let me check.\n####\n\nC. Paris is the capital", "C", "after_marker"),
-    ("The correct option is B.\n####", "B", "before_marker"),
+    ("The correct option is B.\n####", "B", "stated"),
     ("####\nthe answer is unclear", None, "none"),                     # lowercase off the marker line
     ("#### none of them", None, "none"),
     ("B is a good choice", "B", "fallback"),
 ])
-def test_v2_choice(text, expected, mode):
+def test_choice(text, expected, mode):
     assert extract(text, "choice") == (expected, mode)
 
 
@@ -69,7 +56,7 @@ def test_v2_choice(text, expected, mode):
     ("#### **", None, "none"),
     ("Answer: Paris", "Answer: Paris", "fallback"),
 ])
-def test_v2_span(text, expected, mode):
+def test_span(text, expected, mode):
     assert extract(text, "span") == (expected, mode)
 
 
@@ -97,7 +84,7 @@ def test_grade_records_version_format_and_strict_outcome():
     ("…583 थी।\n\n####\nज्ञात नहीं", "int", None, "none"),
     # A2: only the last sentence before a trailing marker counts
     ("Los registros muestran 744 a partir del 2025-11-09.  No se puede determinar el precio en 2026-04-02.\n\n####",
-     "int", "744", "before_marker"),                                   # v2.2: last candidate before (D3, v2 wording)
+     "int", None, "none"),                                             # v3: the response declines to answer
     ("Hamisi alitumia shilingi 48 kwa jumla. (2 x 24 = 48)\n\n####", "int", "48", "before_marker"),
     ("राम ने 2 सेब खरीदे। इसलिए, अब राम के पास 26 सेब हैं।\n\n####", "int", "26", "before_marker"),
     ("उत्तर: 37####\n", "int", "37", "before_marker"),
@@ -106,13 +93,13 @@ def test_grade_records_version_format_and_strict_outcome():
     ("#### Respuesta final:\n\n**R-5143**", "id", "R-5143", "after_label"),
     ("#### Final answer:\nnot known", "int", None, "none"),
     # C: a bare candidate right after a blank marker line is the answer
-    ("####\n\n9\n\n**Jibu:** 9\n\nKwa hiyo bei ilikuwa 911.", "int", "911", "after_marker"),   # v2.2: last after (D2a)
-    ("####\n1.  245", "int", "245", "after_marker"),                  # a list item is not bare
-    ("####\n\n**R-4148**\n\nKumbukumbu R-1466 na R-2038", "id", "R-2038", "after_marker"),
+    ("####\n\n9\n\n**Jibu:** 9\n\nKwa hiyo bei ilikuwa 911.", "int", "911", "conclusion"),
+    ("####\n1.  245", "int", "245", "after_marker"),                  # a list item is not a line of its own
+    ("####\n\n**R-4148**\n\nKumbukumbu R-1466 na R-2038", "id", "R-4148", "after_marker"),      # v3: the stated one
     # no marker: exactly the v1 rule
     ("Product W-960 costs 583 now", "int", "583", "fallback"),
 ])
-def test_v2_refinements(text, atype, expected, mode):
+def test_blank_markers_and_labels(text, atype, expected, mode):
     assert extract(text, atype) == (expected, mode)
 
 
@@ -139,18 +126,60 @@ def test_choice_and_span_refinements():
 # ----------------------------------------------------------------------------- v2.2
 @pytest.mark.parametrize("text,atype,expected,mode", [
     ("A. Gesi####", "choice", "A", "before_marker"),                     # D3: letter + option text before the marker
-    ("B. हाइपोथेलेमस\n\n####", "choice", "B", "before_marker"),
+    ("B. हाइपोथेलेमस\n\n####", "choice", "B", "first_line"),
     ("A. Theluji danganyifu ####\n", "choice", "A", "before_marker"),
     ("अभिलेख R-2687 2023-06-02 से लागू। यह 2023-10-21 के लिए लागू होगा।\n\n####", "id", "R-2687", "before_marker"),
-    ("####\n\n4\n\n**Jibu:** 16\n\n**Sauti:** 16", "int", "16", "after_marker"),   # D2a: last after
-    ("####\n\n0\n\nHivyo, bei ilikuwa 545.", "int", "545", "after_marker"),
-    ("C\n\n####\n\nसाइनोएट्रियल नोड दाहिने आलिंद में स्थित होता है।", "choice", None, "none"),  # D2b kept (v2.1)
+    ("####\n\n4\n\n**Jibu:** 16\n\n**Sauti:** 16", "int", "16", "stated"),
+    ("####\n\n0\n\nHivyo, bei ilikuwa 545.", "int", "545", "conclusion"),
+    ("C\n\n####\n\nसाइनोएट्रियल नोड दाहिने आलिंद में स्थित होता है।", "choice", "C", "first_line"),       # v3: answer first, then reasons
     ("The latest price is 982.\n\n####\nNo data available", "int", None, "none"),
     ("在“####”之后，照抄文章中回答该问题的原文词语：\n\n欧洲法院和最高国家法院。", "span", "欧洲法院和最高国家法院。", "after_label"),  # D4 kept
 ])
-def test_v22_rules(text, atype, expected, mode):
+def test_positions_of_the_answer(text, atype, expected, mode):
     assert extract(text, atype) == (expected, mode)
 
 
+# ----------------------------------------------------------------------------- v3: the answer comes first, the working after it
+@pytest.mark.parametrize("text,atype,expected,mode", [
+    # the working arrives at another value: that one counts
+    ("#### 425\n\n12 x 25 = 300元\n因此，找回的金额是200元。", "int", "200", "conclusion"),
+    ("#### 100\n\n小明付了500元，应该找回500-180=320元。", "int", "320", "conclusion"),
+    ("#### 6\n\n28 × 7 = 196 shilingi.\n\n**Jibu:** 4", "int", "4", "stated"),
+    ("#### 10 × 6 = 60\n60 + 200 = 260\nAnswer: 260", "int", "260", "stated"),
+    ("#### R-1871\n\nR-1871 starts later. Therefore record R-2687 was in effect.", "id", "R-2687", "conclusion"),
+    ("#### 4 英尺 = 48 英寸（因为 1 英尺 = 12 英寸）\n48 英寸 / 6 英寸 = 8 段", "int", "8", "conclusion"),
+    # the working confirms the answer, or draws no conclusion: the stated one counts
+    ("#### 306\n\n340 × 0.10 = 34\n340 - 34 = 306", "int", "306", "marker"),
+    ("#### 8\n\nEach pen costs 4.", "int", "8", "marker"),
+    ("#### 375\n\nKwa hivyo, katika saa 5, ingesafiri kilomita 5 x 75.", "int", "375", "marker"),           # no result
+    ("#### 46\n\n因此使用最后一次更新记录即可。", "int", "46", "marker"),                                       # 一 is part of a word
+    # answer first without a marker
+    ("Jibu: **B. Kilifaulu**\n\n- **A** si sahihi\n- **C** inasema kitu kingine", "choice", "B", "stated"),
+    ("A\n\n解析：选项 B 和 C 表达不清。", "choice", "A", "first_line"),
+    ("A\n\nइसलिए, सही विकल्प **C** है।", "choice", "C", "stated"),
+    # headings and lists are not answers
+    ("#### 1. Cost\n3 + 4 = 7\n#### 2. Total\nSo the total is 21.", "int", "21", "after_marker"),
+    ("#### I. 完全图\n度数为奇数。\n\n**答案：B**", "choice", "B", "stated"),
+    ("分析选项：\nA. 0\nB. 1\n\n### 正确答案是：\n\n**C** ✅", "choice", "C", "after_label"),
+    # digits and numerals
+    ("#### 5 2 0", "int", "520", "marker"),
+    ("####\n\n4 8 5", "int", "485", "after_marker"),
+    ("#### 王芳一共花了 77 元。", "int", "77", "marker"),
+    ("La respuesta final es 16.7.", "int", None, "none"),                 # not an integer
+    # the response declines
+    ("The price was 772.\n\nWe cannot determine the price on 2025-05-08. ####", "int", None, "none"),
+    ("2023-07-01之前没有任何记录。所以产品F-421的价格为999。", "int", "999", "fallback"),
+])
+def test_the_last_stated_answer_counts(text, atype, expected, mode):
+    assert extract(text, atype) == (expected, mode)
+
+
+def test_a_response_that_was_cut_off_keeps_its_answer_unless_it_concludes_twice():
+    step = "Kumbukumbu hii inaendelea kutumika hadi kumbukumbu ya baadaye ya bidhaa hiyo itakapoibadilisha. " * 3
+    once = "#### 3\n\n" + step + "Hivyo, bei ilikuwa 509. Kumbuka kuwa kumb"
+    assert extract(once, "int") == ("3", "marker")
+    assert extract("#### 3\n\n" + step + "Hivyo, bei ilikuwa 509. Kwa hiyo, bei ilikuwa 509. Kumbuka kuwa kumb", "int") == ("509", "conclusion")
+
+
 def test_parser_version():
-    assert PARSER_VERSION == "v2.2"
+    assert PARSER_VERSION == "v3.0"

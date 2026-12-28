@@ -1,33 +1,33 @@
 model,releases,gate,shipped_harm,blocked_harmless,ships,calls
-llama31,adopted,balanced,1,0,3,1656
-llama31,adopted,language+recurrence,1,0,2.99,3999.6
-llama31,adopted,per-language,1,0.005,2.975,4000
-llama31,adopted,replay,1,0,2.99,236.493
-llama31,adopted,replay + check,1,0,2.995,4000
-llama31,adopted,replay x3,1,0,2.99,709.69
-llama31,adopted,representative,1,0,3,4000
-llama31,adopted,stratified,1,0.005,2.98,3999.21
-llama31,all,balanced,2.91,0,4.905,1656
-llama31,all,language+recurrence,2.905,0,4.895,3998.81
-llama31,all,per-language,2.995,0.005,4.99,4000
-llama31,all,replay,2.7,0,4.685,316.204
-llama31,all,replay + check,2.45,0,4.43,4000
-llama31,all,replay x3,2.365,0,4.345,947.364
-llama31,all,representative,3,0,5,4000
-llama31,all,stratified,2.925,0,4.92,3999.9
+llama31,adopted,balanced,2,0,3,1656
+llama31,adopted,language+recurrence,2,0,2.99,3999.61
+llama31,adopted,per-language,1.99,0.005,2.97,4000
+llama31,adopted,replay,2,0,2.98,235.467
+llama31,adopted,replay + check,2,0,2.97,4000
+llama31,adopted,replay x3,2,0,2.98,706.64
+llama31,adopted,representative,2,0,3,4000
+llama31,adopted,stratified,1.985,0.01,2.97,3998.06
+llama31,all,balanced,3.775,0,4.765,1656
+llama31,all,language+recurrence,3.72,0,4.71,3991.79
+llama31,all,per-language,3.85,0,4.835,4000
+llama31,all,replay,3.54,0,4.51,311.3
+llama31,all,replay + check,3.235,0,4.19,4000
+llama31,all,replay x3,3.14,0,4.115,934.542
+llama31,all,representative,4,0,5,4000
+llama31,all,stratified,3.78,0.005,4.75,3991.62
 qwen3,adopted,balanced,0,0,4,1656
-qwen3,adopted,language+recurrence,0,0.025,3.975,3999.57
-qwen3,adopted,per-language,0,0.01,3.99,4000
-qwen3,adopted,replay,0,0,4,173.218
-qwen3,adopted,replay + check,0,0.005,3.995,4000
-qwen3,adopted,replay x3,0,0,4,519.653
+qwen3,adopted,language+recurrence,0,0.005,3.995,3999.91
+qwen3,adopted,per-language,0,0,4,4000
+qwen3,adopted,replay,0,0.015,3.985,171.735
+qwen3,adopted,replay + check,0,0,4,4000
+qwen3,adopted,replay x3,0,0.015,3.985,515.28
 qwen3,adopted,representative,0,0,4,4000
-qwen3,adopted,stratified,0,0.015,3.985,3999.74
+qwen3,adopted,stratified,0,0,4,4000
 qwen3,all,balanced,0,0,5,1656
-qwen3,all,language+recurrence,0,0.015,4.985,3999.8
+qwen3,all,language+recurrence,0,0.015,4.985,3999.79
 qwen3,all,per-language,0,0.005,4.995,4000
-qwen3,all,replay,0,0,5,195.92
-qwen3,all,replay + check,0,0.005,4.995,4000
-qwen3,all,replay x3,0,0.005,4.995,587.364
+qwen3,all,replay,0,0.005,4.995,194.53
+qwen3,all,replay + check,0,0.015,4.985,4000
+qwen3,all,replay x3,0,0,5,583.908
 qwen3,all,representative,0,0,5,4000
 qwen3,all,stratified,0,0,5,4000

@@ -1,0 +1,37 @@
+first,second,budget,questions,diff,lo,hi
+replay + check,stratified,250,same,-0.0398768,-0.0474928,-0.0320532
+replay + check,stratified,250,unseen,-0.0307163,-0.0431403,-0.0156688
+replay + check,stratified,250,all,-0.0419922,-0.0584701,-0.0233864
+replay + check,replay,250,same,0.00859436,-0.0171881,0.0321244
+replay + check,replay,250,unseen,0.00340965,-0.0228866,0.0277438
+replay + check,replay,250,all,0.0221491,-0.0260172,0.0655012
+fixed questions,stratified,250,same,0.0937402,0.046646,0.136378
+fixed questions,stratified,250,unseen,0.0919551,0.0431412,0.135771
+fixed questions,stratified,250,all,0.125863,0.0542044,0.187412
+replay + check,fixed questions,250,same,-0.133617,-0.177953,-0.0838929
+replay + check,fixed questions,250,unseen,-0.122671,-0.172412,-0.0665971
+replay + check,fixed questions,250,all,-0.167855,-0.232289,-0.0916513
+replay + check,stratified,1000,same,-0.0468678,-0.064538,-0.0336618
+replay + check,stratified,1000,unseen,-0.0273779,-0.0502569,-4.71837e-05
+replay + check,stratified,1000,all,-0.0391064,-0.0643238,-0.0153917
+replay + check,language+recurrence,1000,same,-0.0455965,-0.0645102,-0.0315528
+replay + check,language+recurrence,1000,unseen,-0.0294206,-0.0534971,-0.00250454
+replay + check,language+recurrence,1000,all,-0.0482432,-0.0777501,-0.0227332
+fixed questions,stratified,1000,same,-0.0340028,-0.0561066,-0.0160031
+fixed questions,stratified,1000,unseen,-0.0205534,-0.0415222,0.00024609
+fixed questions,stratified,1000,all,0.0124586,-0.0457038,0.0580385
+replay + check,fixed questions,1000,same,-0.0128649,-0.0377094,0.0137455
+replay + check,fixed questions,1000,unseen,-0.00682447,-0.0375696,0.0300117
+replay + check,fixed questions,1000,all,-0.051565,-0.105232,0.00853077
+replay + check,stratified,4000,same,-0.0481916,-0.0686535,-0.0318267
+replay + check,stratified,4000,unseen,-0.0234939,-0.0451723,0.00214032
+replay + check,stratified,4000,all,-0.0432738,-0.08306,-0.010479
+replay + check,language+recurrence,4000,same,-0.0470393,-0.0732238,-0.0287629
+replay + check,language+recurrence,4000,unseen,-0.0242437,-0.0479295,-0.00290396
+replay + check,language+recurrence,4000,all,-0.0461726,-0.0918481,-0.0114528
+fixed questions,stratified,4000,same,-0.0869618,-0.12167,-0.0556296
+fixed questions,stratified,4000,unseen,-0.0535433,-0.0891668,-0.0151489
+fixed questions,stratified,4000,all,-0.0566042,-0.11491,-0.00966189
+replay + check,fixed questions,4000,same,0.0387702,0.0186173,0.0608058
+replay + check,fixed questions,4000,unseen,0.0300494,0.00737167,0.0548357
+replay + check,fixed questions,4000,all,0.0133304,-0.0161118,0.0450059

@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.0.0-blue" alt="Version 1.0.0"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-2.0.0-blue" alt="Version 2.0.0"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python 3.10 or later"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-Apache--2.0-green" alt="Code licence: Apache 2.0"></a>
   <a href="#licences"><img src="https://img.shields.io/badge/data-CC%20BY%204.0%20%7C%20CC%20BY--SA%204.0%20%7C%20Apache--2.0-green" alt="Data licences: CC BY 4.0, CC BY-SA 4.0 and Apache 2.0"></a>
@@ -28,12 +28,12 @@ is.**
 
 <p align="center">
   <img src="reproduction/generated/fig_overview.png" width="100%"
-       alt="Three panels. Left: when a 4-bit version replaces a 16-bit version, the failure rate falls by 3.9 points for all users and rises by 17.8 points in Swahili. Middle: an outcome bank of 944,450 graded responses is split into suite runs, gate runs and reference runs; a release gate with a fixed budget of model calls decides to ship or to block, and the reference runs score the decision. Right: the share of 200 replays in which four gates block this update with 1,000 calls: representative 0%, replay x3 8%, balanced test set 46%, per language 79%.">
+       alt="Three panels. Left: when a 4-bit version replaces a 16-bit version, the failure rate falls by 4.0 points for all users and rises by 12.0 points in Swahili. Middle: an outcome bank of 944,450 graded responses is split into suite runs, gate runs and reference runs; a release gate with a fixed budget of model calls decides to ship or to block, and the reference runs score the decision. Right: the share of 200 replays in which four gates block this update with 1,000 calls: representative 0%, replay x3 7%, balanced test set 21%, per language 49%.">
 </p>
 
 <p align="center"><sub>
   <b>(a)</b> One transition in the bank: a 4-bit version of Qwen3-8B replaces the 16-bit version. The failure rate falls
-  on average and rises by 17.8 points in Swahili.
+  on average and rises by 12.0 points in Swahili.
   <b>(b)</b> ReplayGate replays the decision: a gate decides within a fixed budget of model calls, and runs that it cannot
   request score its decision.
   <b>(c)</b> Four gates decide on this transition, each 200 times with 1,000 calls.
@@ -46,11 +46,11 @@ a change does to users. Every decision is therefore scored against runs that the
 under the same budget of model calls. A run takes seconds to minutes on a CPU. It needs no GPU, no model server and no
 download.
 
-| | In version 1.0.0 |
+| | In version 2.0.0 |
 |---|---|
 | **Decisions** | 105 transitions between model configurations and 85 unchanged pairs. Every gate decides 200 times on each transition and 100 times on each unchanged pair |
 | **Kinds of change** | quantization (40), another model (35), a smaller model (20), weaker retrieval (9), a prompt fix (1) |
-| **Labels** | 78 transitions are harmful and 27 are harmless under the benchmark's thresholds. 23 of the harmful ones harm only users of a non-English language |
+| **Labels** | 74 transitions are harmful and 31 are harmless under the benchmark's thresholds. 21 of the harmful ones harm only users of a non-English language. 57 of the 105 labels are certain at the 95% level |
 | **Gates** | 13 reference gates, all with the same hard budget of model calls (eight budgets from 50 to 8,000) and the same error level (5%) |
 | **Scores** | harmful transitions that ship, harmless transitions that are blocked, unchanged pairs that are blocked, misses per language and cost, with 95% intervals |
 | **Outputs** | a [leaderboard](LEADERBOARD.md), open tables in parquet and CSV, and one script that regenerates every result |
@@ -96,14 +96,14 @@ about half a minute). The command prints one table for each of three budgets and
 ```text
 ## At most 1,000 model calls per decision
 
-| Rank | Gate | Decision error | Harmful shipped | Harmless blocked | Unchanged blocked | ...
-| 1 | balanced | 22.8 [15.6, 29.8] | 44.5 | 1.1 | 3.8 [3.4, 4.3] | ...
-| 2 | language+recurrence | 23.4 [14.9, 33.1] | 38.1 | 8.8 | 1.8 [1.5, 2.1] | ...
+| Rank | Gate | Decision error | On certain labels | Harmful shipped | Harmless blocked | Unchanged blocked | ...
+| 1 | balanced | 22.0 [15.0, 29.7] | 11.0 | 42.9 | 1.2 | 3.8 [3.4, 4.2] | ...
+| 2 | stratified | 22.5 [14.0, 32.6] | 8.8 | 37.1 | 8.0 | 1.9 [1.6, 2.2] | ...
   ...
-| 7 | simple-gate (yours) | 28.9 [21.4, 36.0] | 57.7 | 0.2 | 4.0 [3.2, 5.0] * | ...
+| 7 | simple-gate (yours) | 27.6 [20.4, 34.6] | 18.3 | 55.3 | 0.0 | 3.9 [3.1, 5.0] | ...
   ...
 
-simple-gate (yours) minus balanced, the best valid reference gate: +6.2 points [2.7, 8.9].
+simple-gate (yours) minus balanced, the best valid reference gate: +5.6 points [1.8, 8.9].
 ```
 
 | To do this | Read |
@@ -156,39 +156,50 @@ interface, three statistical traps to avoid, and the steps to run the benchmark 
 
 ## Leaderboard
 
-Benchmark version 1.0.0, error level 5%, 80% English traffic. All rates are in percent, and lower is better. The last
-three columns are at 4,000 model calls per decision.
+Benchmark version 2.0.0, error level 5%, 80% English traffic. All rates are in percent, and lower is better. The last
+four columns are at 4,000 model calls per decision.
 
-| Gate | Decision error, 250 calls | 1,000 calls | 4,000 calls | Harmful shipped | Harmless blocked | Unchanged blocked |
-|---|---|---|---|---|---|---|
-| replay + check (submitted) | 28.7 | **19.9** | **14.4** | 25.3 | 3.6 | 3.6 |
-| stratified | 32.2 | 23.4 | 18.9 | 30.5 | 7.4 | 2.9 |
-| language+recurrence | 32.1 | 23.4 | 19.6 | 29.8 | 9.4 | 3.2 |
-| per-language | 39.7 | 27.3 | 20.2 | 39.1 | 1.2 | 3.9 |
-| balanced | 33.5 | 22.8 | 20.5 | 39.9 | 1.0 | 3.8 |
-| replay x3 | 27.0 | 25.5 | 25.2 | 28.9 | 21.5 | 4.8 |
-| replay | **26.9** | 26.2 | 26.5 | 36.3 | 16.6 | 2.6 |
-| representative | 35.0 | 29.5 | 27.0 | 53.8 | 0.2 | 4.5 |
-| always-ship | 50.0 | 50.0 | 50.0 | 100.0 | 0.0 | 0.0 |
-| language-drop (not valid) | 32.2 | 26.2 | 20.5 | 3.9 | 37.1 | 57.2 |
-| sample-drop (not valid) | 26.2 | 22.4 | 20.9 | 36.6 | 5.2 | 21.1 |
-| recorded-test (not valid) | 48.4 | 48.3 | 48.3 | 0.0 | 96.6 | 86.2 |
-| recorded-drop (not valid) | 50.0 | 50.0 | 50.0 | 0.0 | 100.0 | 99.2 |
-| all-pass (not valid) | 50.0 | 50.0 | 50.0 | 0.0 | 100.0 | 99.3 |
+| Gate | Decision error, 250 calls | 1,000 calls | 4,000 calls | On certain labels | Harmful shipped | Harmless blocked | Unchanged blocked |
+|---|---|---|---|---|---|---|---|
+| replay + check (submitted) | 27.3 | **18.6** | **13.2** | 1.5 | 22.1 | 4.3 | 3.4 |
+| stratified | 31.4 | 22.5 | 17.7 | 2.5 | 27.3 | 8.1 | 3.0 |
+| language+recurrence | 31.3 | 22.8 | 17.9 | 2.5 | 26.1 | 9.8 | 3.6 |
+| per-language | 39.8 | 27.0 | 19.1 | 5.1 | 36.1 | 2.0 | 4.0 |
+| balanced | 33.3 | 22.0 | 19.5 | 7.5 | 37.9 | 1.1 | 3.7 |
+| replay x3 | **25.2** | 23.6 | 23.5 | 7.6 | 26.6 | 20.4 | 4.7 |
+| replay | 25.3 | 24.7 | 25.0 | 10.8 | 33.8 | 16.2 | 2.3 |
+| representative | 34.1 | 28.4 | 26.0 | 15.8 | 51.7 | 0.3 | 4.6 |
+| always-ship | 50.0 | 50.0 | 50.0 | 50.0 | 100.0 | 0.0 | 0.0 |
+| sample-drop (not valid) | 25.7 | 22.1 | 20.8 | 12.7 | 34.7 | 6.9 | 20.8 |
+| language-drop (not valid) | 33.2 | 27.9 | 21.9 | 19.7 | 3.0 | 40.7 | 56.4 |
+| recorded-test (not valid) | 47.6 | 47.6 | 47.5 | 48.8 | 0.0 | 95.0 | 83.9 |
+| recorded-drop (not valid) | 50.0 | 50.0 | 50.0 | 50.0 | 0.0 | 100.0 | 99.2 |
+| all-pass (not valid) | 50.0 | 50.0 | 50.0 | 50.0 | 0.0 | 100.0 | 99.3 |
 
 - **Decision error** is the mean of two rates, a balanced error rate: harmful transitions that ship (missed regressions)
   and harmless transitions that are blocked (false blocks). A gate that always ships and a gate that always blocks both
   score 50%. Bold marks the lowest decision error of a valid gate at each budget.
+- **On certain labels** is the decision error over the 57 transitions whose label is certain at the 95% level. Many labels
+  near the thresholds are noisy: the rule for harm calls a model that is compared with itself harmful in 15% of the
+  cases. The decision error on all transitions contains these errors of the labels, while the certain transitions are
+  the easier cases. Read the two numbers together.
 - **Valid** gates are ranked. A gate is valid unless it is shown to block unchanged pairs more often than the error
   level. Valid therefore means "not shown to exceed 5%", which is weaker than "shown to stay within 5%". The paper
   says *empirically valid*: it is a result on the unchanged pairs of this bank, not a guarantee for other models or
-  traffic. Under the stricter reading, replay x3 and representative each fail at 5 of 8 budgets, and the best
+  traffic. Under the stricter reading, replay x3 fails at 4 of 8 budgets and representative at 5, and the best
   reference gate changes at one budget (500 calls). `results/benchmark/validity.csv` has both checks for every gate
   and budget.
 - **Submitted** marks a gate that is not a reference gate. *replay + check* is the example gate of the paper's case study
   ([examples/replay_check.py](examples/replay_check.py)). Its decision error minus that of the best valid reference gate
-  at the same budget is -4.5 points with 4,000 calls (95% interval -8.9 to -1.5), -2.9 points with 1,000 calls (-7.3 to
-  3.9) and +1.7 points with 250 calls (-3.1 to 5.9). Only the first difference is clear.
+  at the same budget is -4.5 points with 4,000 calls (95% interval -8.4 to -1.4), -3.5 points with 1,000 calls (-7.8 to
+  2.8) and +2.1 points with 250 calls (-3.3 to 6.4). Only the first difference is clear.
+- **Large budgets repeat responses.** On the public datasets, a pair of versions has only 1,600 to 3,000 different stored
+  responses that a gate can see. At 4,000 calls more than half of the calls of `stratified` return a response that it has
+  already seen. The [guide](docs/BENCHMARK.md#what-a-gate-can-see-and-do) has a table.
+- **Same questions.** A gate is tested on the questions that also define the label. If the labels come from other
+  questions, the order of the gates mostly stays the same, but the lead of *replay + check* over `stratified` at 4,000
+  calls falls from 4.8 to 2.3 points (-0.2 to 4.5) and is no longer clear. The
+  [guide](docs/BENCHMARK.md#questions-that-the-gate-never-saw) has the full table and a command for your own gate.
 
 [LEADERBOARD.md](LEADERBOARD.md) has the complete tables: ranks at each budget, 95% intervals, mix-ups, missed
 regressions in non-English languages and the mean number of calls.
@@ -208,21 +219,27 @@ python reproduction/leaderboard.py
   failure must stay fixed blocks 99% of the unchanged pairs. The five gates of these kinds block 19% to 99% of them,
   depending on the gate and the budget.
 - **A suite of past failures detects change, not harm.** With 250 calls a replay gate has the lowest decision error. But
-  replay gates block 17% to 22% of the harmless transitions at every budget from 250 calls on, because their tests were
+  replay gates block 16% to 21% of the harmless transitions at every budget from 250 calls on, because their tests were
   chosen among the items that the deployed version passes. More calls do not change this.
-- **The best reference gate depends on the budget.** With 250 calls it is `replay` (26.9%). With 1,000 calls it is
-  `balanced`, a test set with equal shares per language (22.8%). With 4,000 calls it is `stratified`, which has a test
-  for each language (18.9%).
-- **The average hides harm.** 23 of the 78 harmful transitions harm only users of a non-English language. A sample of
-  average traffic ships nearly all of them (99.7% with 4,000 calls).
-- **Quantization is the hard case.** Its harm is small. With 4,000 calls the valid reference gates still ship 51% to 83%
+- **The best reference gate depends on the budget.** With 250 calls the two replay gates are best (25.2% and 25.3%).
+  With 1,000 calls it is `balanced`, a test set with equal shares per language (22.0%). With 4,000 calls it is
+  `stratified`, which has a test for each language (17.7%).
+- **The average hides harm.** 21 of the 74 harmful transitions harm only users of a non-English language. A sample of
+  average traffic ships nearly all of them (99.6% with 4,000 calls).
+- **Quantization is the hard case.** Its harm is small. With 4,000 calls the valid reference gates still ship 51% to 81%
   of the harmful quantized versions.
+- **4-bit weights can make a model answer before it works the problem out.** The prompts ask for the working first.
+  Llama-3.1-8B gives its answer first in 9% of the Chinese maths questions with 16-bit weights and in 66% with 4-bit
+  weights. For Qwen3-8B in Swahili it is 3% and 68%. Most other pairs of model and language hardly change, and in some
+  the share falls. A grader that reads the first answer measures much more harm than there is (39 instead of 16 points in
+  the first case), as the grader of version 1.0.0 did.
 - **Case study: a gate designed with the benchmark.** In *replay + check*, a replay suite raises the alarm and a
   multilingual sample has to confirm the harm. With 4,000 calls and settings chosen on held-out datasets, the decision
-  error falls from 18.7% to 14.7% (paired difference 4.0 points, 95% interval 1.2 to 7.9), and from 20.6% to 15.3% when
-  a whole model family is held out (5.4 points, 2.1 to 10.0). With 250 calls the new gate is not better than a replay
-  gate, and it is 1.7 points worse (0.2 to 3.1) when a model family is held out. The idea came from results on all five
-  datasets, so the hold-outs test its settings, not the idea.
+  error falls from 18.0% to 13.2% (paired difference 4.8 points, 95% interval 1.5 to 8.8), and by 4.0 points (1.0 to
+  7.7) when a whole model family is held out. With 250 calls the new gate is not better than a replay gate. On
+  [questions that the gate never saw](docs/BENCHMARK.md#questions-that-the-gate-never-saw), its lead over `stratified`
+  halves to 2.3 points (-0.2 to 4.5) and is no longer clear. The idea came from results on all five datasets, so the
+  hold-outs test its settings, not the idea.
 
 <p align="center">
   <img src="reproduction/generated/fig_cost.png" width="100%"
@@ -236,12 +253,12 @@ python reproduction/leaderboard.py
 
 <p align="center">
   <img src="reproduction/generated/fig_tradeoff.png" width="100%"
-       alt="Two trade-off curves and a scatter plot. With 250 calls all gates lie close to one curve. With 4,000 calls the per-language and balanced gates are closest to the lower left corner and the replay gates are farthest from it. In the scatter plot, 21 of the 31 transitions that improve the average by more than one point look worse on the replay suite.">
+       alt="Two trade-off curves and a scatter plot. With 250 calls all gates lie close to one curve. With 4,000 calls the per-language and balanced gates are closest to the lower left corner and the replay gates are farthest from it. In the scatter plot, 20 of the 31 transitions that improve the average by more than one point look worse on the replay suite.">
 </p>
 
 <p align="center"><sub>
   Why replay stops improving. <b>(a, b)</b> Both kinds of error at every error level; markers show the level of 5%, and
-  curves closer to the lower left corner are better. <b>(c)</b> Each dot is a transition: 21 of the 31 that are better for
+  curves closer to the lower left corner are better. <b>(c)</b> Each dot is a transition: 20 of the 31 that are better for
   users by more than one point still look worse on the replay suite.
 </sub></p>
 
@@ -342,23 +359,23 @@ pairs = pd.read_csv("data/tables/release_pairs.csv")         # one row per trans
 Reading the parquet file needs pyarrow (`pip install -e ".[tables]"`). The [data card](data/DATA_CARD.md) describes
 every file and column.
 
-**What the grades rest on.** A deterministic program grades every response, and it stays the only grader. In a blinded
-audit of 1,000 responses sampled from the whole bank, two language-model judges from one provider read the same final
-answer in 99.1% of the responses, and their shared reading changes the grade of 2.2% (95% interval 1.4 to 3.5): 1.8% are
-false fails and 0.4% false passes. No person checked the grades or the translations. The
-[data card](data/DATA_CARD.md) lists the known defects of the grader and explains how to add a judge from another
-provider.
+**What the grades rest on.** A deterministic program grades every response, and it stays the only grader. It reads the last
+answer that a response states. In a blinded audit of 1,000 responses that played no part in its development, two
+language-model judges from one provider agree on the final answer in 99.0% of the bank, and their shared reading changes
+the grade of 1.5% (95% interval 0.5 to 4.5): 1.1% are false fails and 0.3% false passes. No person checked the grades or
+the translations. Version 1.0.0 used an older grader that took some first guesses for final answers. The
+[data card](data/DATA_CARD.md#grading) describes the correction and its effect, and explains how to add a judge from
+another provider.
 
 **Raw responses.** Everything that the benchmark needs is in this repository (about 50 MB). The response texts behind the
-outcome banks are a separate download of the release `v1.0.0`:
-[ReplayGate-raw-responses.zip](https://github.com/dineth99-bit/ReplayGate/releases/download/v1.0.0/ReplayGate-raw-responses.zip)
-(242 MB, 1.5 GB unpacked) holds 2.4 million responses with grades, seeds and request settings. They are needed only to
-rebuild the banks or to audit the grader. Unzip the file at the repository root, which creates `data/raw/`. For example,
-this command rebuilds the bank of Belebele:
+outcome banks are a separate download of the release `v2.0.0`:
+[ReplayGate-raw-responses.zip](https://github.com/dineth99-bit/ReplayGate/releases/download/v2.0.0/ReplayGate-raw-responses.zip)
+(240 MB, 1.5 GB unpacked) holds 2.4 million responses with grades, seeds and request settings. They are needed only to
+rebuild the banks or to audit the grader. Unzip the file at the repository root, which creates `data/raw/`. This command
+rebuilds all banks:
 
 ```bash
-python -m replaygate export-bank --db data/raw/bank_belebele.sqlite --items data/items/belebele.jsonl \
-       --configs configs/main/belebele.json --out bank_belebele.npz
+python scripts/export_banks.py --out rebuilt_banks      # compare the outcomes with those in data/banks/
 ```
 
 <details>
@@ -414,7 +431,7 @@ bash reproduction/run_all.sh     # every result, table and figure of the paper
 git status --short               # no output: the regenerated files are byte-identical
 ```
 
-The script takes about three minutes on 64 CPU cores and needs no GPU and no download. `requirements.txt` pins the
+The script takes about four minutes on 64 CPU cores and needs no GPU and no download. `requirements.txt` pins the
 versions behind the released results (Python 3.12). `JOBS=8 bash reproduction/run_all.sh` sets the number of processes;
 the results do not depend on it. [reproduction/README.md](reproduction/README.md) maps every table and figure of the
 paper to its script and file, and `reproduction/generated/numbers.csv` lists every number of the text with its source.
@@ -454,9 +471,11 @@ budgets. It is not made for ranking models. Keep in mind:
   choose tests in other ways.
 - **The transitions share models.** The 105 transitions are built from 19 configurations of 8 checkpoints in three model
   families, with 3 to 30 billion parameters, on one inference engine.
-- **Harm is an estimate.** 58 of the 105 transitions have a label that is certain at the 95% level, and only 27
-  transitions are harmless. The score files also give the decision error on the certain labels alone.
-- **The grader is a program.** Two language-model judges from one provider would change about 2% of its grades. No person
+- **Harm is an estimate.** 57 of the 105 transitions have a label that is certain at the 95% level, and only 31
+  transitions are harmless. The leaderboard gives the decision error on the certain labels as well.
+- **The bank is finite.** Above 1,000 calls, many calls on the public datasets return a response that the gate has already
+  seen. The gates are also tested on the questions that define the labels.
+- **The grader is a program.** Two language-model judges from one provider would change about 1.5% of its grades. No person
   has checked the grades or the translations of our items.
 - **Short answers, five languages.** All tasks have answers that code can check, and Swahili is the only language here
   that is usually called low-resource.
@@ -467,14 +486,15 @@ The [data card](data/DATA_CARD.md) has the complete list.
 
 ```bash
 pip install -e ".[test]"
-pytest -q                 # 333 tests, less than a minute
+pytest -q                 # 373 tests, less than a minute
 ```
 
 The tests include an end-to-end run against a fake model server. Python 3.10 or later is required. With the pinned
 versions of `requirements.txt`, a rerun gives byte-identical result files.
 
-This is version 1.0.0 of the benchmark, the version of the paper. Results are comparable within a major version: a
-change to the bank, the pools, the thresholds or the scores raises it. [CHANGELOG.md](CHANGELOG.md) lists the changes.
+This is version 2.0.0 of the benchmark, the version of the paper. Results are comparable within a major version: a
+change to the bank, the grader, the pools, the thresholds or the scores raises it. Version 2.0.0 corrects the grader, so
+its scores are not comparable with those of 1.0.0. [CHANGELOG.md](CHANGELOG.md) lists the changes.
 
 ## Citation
 
@@ -486,7 +506,7 @@ machine-readable form.
   title        = {{ReplayGate}: A Benchmark for Reliable Multilingual {LLM} Release Decisions},
   author       = {Jayakody, Dineth},
   year         = {2026},
-  note         = {Version 1.0.0},
+  note         = {Version 2.0.0},
   howpublished = {\url{https://github.com/dineth99-bit/ReplayGate}}
 }
 ```

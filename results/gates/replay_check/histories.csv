@@ -1,5 +1,5 @@
 model,releases,gate,shipped_harm,blocked_harmless,ships,calls
-llama31,adopted,replay + check,1,0,2.995,4000
-llama31,all,replay + check,2.45,0,4.43,4000
-qwen3,adopted,replay + check,0,0.005,3.995,4000
-qwen3,all,replay + check,0,0.005,4.995,4000
+llama31,adopted,replay + check,2,0,2.97,4000
+llama31,all,replay + check,3.235,0,4.19,4000
+qwen3,adopted,replay + check,0,0,4,4000
+qwen3,all,replay + check,0,0.015,4.985,4000

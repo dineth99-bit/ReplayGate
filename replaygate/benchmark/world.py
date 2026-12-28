@@ -55,8 +55,17 @@ def dataset_name(dataset: str) -> str:
     return Path(dataset).stem if is_file(dataset) else str(dataset)
 
 
+def half_of_questions(items: pd.DataFrame, half: tuple[int, int]) -> np.ndarray:
+    """Mask of the items in one of two random halves of the questions. half: (number of the split, 0 or 1). All language
+    versions of a question stay together, so the other half holds no version of a question of this one."""
+    split, side = half
+    cases = np.sort(items["case_id"].unique())
+    order = np.random.default_rng([tag("halves of the questions"), split]).permutation(len(cases))
+    return items["case_id"].isin(cases[order[side::2]]).to_numpy()
+
+
 @lru_cache(maxsize=None)
-def load_world(dataset: str, root: str = str(ROOT), grading: str = "primary") -> World:
+def load_world(dataset: str, root: str = str(ROOT), grading: str = "primary", half: tuple[int, int] | None = None) -> World:
     if is_file(dataset):
         if dataset_name(dataset) in DATASETS:
             raise ValueError(f"rename {dataset}: {dataset_name(dataset)!r} is the name of a released bank")
@@ -66,6 +75,8 @@ def load_world(dataset: str, root: str = str(ROOT), grading: str = "primary") ->
     bank = Bank.load(path)
     bank.fill_missing(np.random.default_rng(0))
     valid = bank.items["validated"].astype(object).ne(False).to_numpy()
+    if half is not None:
+        valid = valid & half_of_questions(bank.items, half)
     world = World(bank, "t", {l: DEFAULT_TRAFFIC.get(l, 1.0) for l in bank.items["language"].unique()}, item_mask=valid,
                   pool_fractions=POOLS)
     if world.pools.deterministic:
@@ -210,11 +221,13 @@ def truth(world: World, release: Release) -> dict[str, float]:
             **{f"d_{l}": v for l, v in world.d_lang(release.cand, release.base).items()}}
 
 
-def release_table(datasets=DATASETS, traffic=None, root: str = str(ROOT), grading: str = "primary") -> pd.DataFrame:
-    """One row per dataset and release pair: versions, kind of change, source of the suite of fixed bugs, true changes."""
+def release_table(datasets=DATASETS, traffic=None, root: str = str(ROOT), grading: str = "primary",
+                  half: tuple[int, int] | None = None) -> pd.DataFrame:
+    """One row per dataset and release pair: versions, kind of change, source of the suite of fixed bugs, true changes.
+    half: use only these questions (see half_of_questions)."""
     rows = []
     for ds in datasets:
-        w = load_world(ds, root, grading)
+        w = load_world(ds, root, grading, half)
         w = w if traffic is None else with_mix(w, traffic)
         names = [c["name"] for c in w.bank.configs]
         for r in releases(w, "release"):

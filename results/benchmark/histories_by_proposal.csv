@@ -1,136 +1,136 @@
 model,releases,gate,candidate,block_rate,harmful,calls
-llama31,adopted,all-pass,r4-llama31-p1,1,1,58.665
-llama31,adopted,all-pass,r4-llama31-p2,1,1,59.085
-llama31,adopted,all-pass,r4-llama31-p3,1,1,58.105
+llama31,adopted,all-pass,r4-llama31-p1,1,1,59.345
+llama31,adopted,all-pass,r4-llama31-p2,1,1,59
+llama31,adopted,all-pass,r4-llama31-p3,1,1,58.87
 llama31,adopted,balanced,r4-llama31-p1,0,1,1656
 llama31,adopted,balanced,r4-llama31-p2,0,0,1656
-llama31,adopted,balanced,r4-llama31-p3,0,0,1656
-llama31,adopted,language+recurrence,r4-llama31-p1,0.01,1,3998.81
+llama31,adopted,balanced,r4-llama31-p3,0,1,1656
+llama31,adopted,language+recurrence,r4-llama31-p1,0.01,1,3998.83
 llama31,adopted,language+recurrence,r4-llama31-p2,0,0.01,4000
-llama31,adopted,language+recurrence,r4-llama31-p3,0,0,4000
-llama31,adopted,language-drop,r4-llama31-p1,0.855,1,4000
-llama31,adopted,language-drop,r4-llama31-p2,0.93,0.855,4000
-llama31,adopted,language-drop,r4-llama31-p3,0.92,0.815,4000
-llama31,adopted,per-language,r4-llama31-p1,0.015,1,4000
-llama31,adopted,per-language,r4-llama31-p2,0.01,0.015,4000
-llama31,adopted,per-language,r4-llama31-p3,0,0.005,4000
-llama31,adopted,recorded-drop,r4-llama31-p1,1,1,58.665
-llama31,adopted,recorded-drop,r4-llama31-p2,1,1,59.085
-llama31,adopted,recorded-drop,r4-llama31-p3,1,1,58.105
-llama31,adopted,recorded-test,r4-llama31-p1,1,1,58.665
-llama31,adopted,recorded-test,r4-llama31-p2,1,1,59.085
-llama31,adopted,recorded-test,r4-llama31-p3,0.995,1,58.105
-llama31,adopted,replay,r4-llama31-p1,0.01,1,117.33
-llama31,adopted,replay,r4-llama31-p2,0,0.01,240.17
-llama31,adopted,replay,r4-llama31-p3,0,0,351.98
-llama31,adopted,replay x3,r4-llama31-p1,0.01,1,351.99
-llama31,adopted,replay x3,r4-llama31-p2,0,0.01,721.08
-llama31,adopted,replay x3,r4-llama31-p3,0,0,1056
+llama31,adopted,language+recurrence,r4-llama31-p3,0,1,4000
+llama31,adopted,language-drop,r4-llama31-p1,0.865,1,4000
+llama31,adopted,language-drop,r4-llama31-p2,0.945,0.865,4000
+llama31,adopted,language-drop,r4-llama31-p3,0.945,0.89,4000
+llama31,adopted,per-language,r4-llama31-p1,0.02,1,4000
+llama31,adopted,per-language,r4-llama31-p2,0.01,0.02,4000
+llama31,adopted,per-language,r4-llama31-p3,0,0.995,4000
+llama31,adopted,recorded-drop,r4-llama31-p1,1,1,59.345
+llama31,adopted,recorded-drop,r4-llama31-p2,1,1,59
+llama31,adopted,recorded-drop,r4-llama31-p3,1,1,58.87
+llama31,adopted,recorded-test,r4-llama31-p1,1,1,59.345
+llama31,adopted,recorded-test,r4-llama31-p2,1,1,59
+llama31,adopted,recorded-test,r4-llama31-p3,1,1,58.87
+llama31,adopted,replay,r4-llama31-p1,0.02,1,118.69
+llama31,adopted,replay,r4-llama31-p2,0,0.02,238.23
+llama31,adopted,replay,r4-llama31-p3,0,1,349.48
+llama31,adopted,replay x3,r4-llama31-p1,0.02,1,356.07
+llama31,adopted,replay x3,r4-llama31-p2,0,0.02,714.99
+llama31,adopted,replay x3,r4-llama31-p3,0,1,1048.86
 llama31,adopted,representative,r4-llama31-p1,0,1,4000
 llama31,adopted,representative,r4-llama31-p2,0,0,4000
-llama31,adopted,representative,r4-llama31-p3,0,0,4000
-llama31,adopted,sample-drop,r4-llama31-p1,0.235,1,4000
-llama31,adopted,sample-drop,r4-llama31-p2,0,0.235,4000
-llama31,adopted,sample-drop,r4-llama31-p3,0.025,0,4000
-llama31,adopted,stratified,r4-llama31-p1,0.015,1,3998.72
-llama31,adopted,stratified,r4-llama31-p2,0.005,0.015,3998.92
-llama31,adopted,stratified,r4-llama31-p3,0,0,4000
-llama31,all,all-pass,r4-llama31-p1,1,1,58.235
-llama31,all,all-pass,r4-llama31-p2,1,1,59.395
-llama31,all,all-pass,r4-llama31-p3,1,1,58.895
-llama31,all,all-pass,r4-llama31-p4b,1,1,59.105
-llama31,all,all-pass,r4-llama31-p5,1,1,59.19
-llama31,all,balanced,r4-llama31-p1,0.005,1,1656
-llama31,all,balanced,r4-llama31-p2,0,0.005,1656
-llama31,all,balanced,r4-llama31-p3,0,0,1656
+llama31,adopted,representative,r4-llama31-p3,0,1,4000
+llama31,adopted,sample-drop,r4-llama31-p1,0.21,1,4000
+llama31,adopted,sample-drop,r4-llama31-p2,0,0.21,4000
+llama31,adopted,sample-drop,r4-llama31-p3,0.035,1,4000
+llama31,adopted,stratified,r4-llama31-p1,0.015,1,3998.07
+llama31,adopted,stratified,r4-llama31-p2,0.01,0.015,3997.75
+llama31,adopted,stratified,r4-llama31-p3,0.005,0.99,3998.35
+llama31,all,all-pass,r4-llama31-p1,1,1,58.26
+llama31,all,all-pass,r4-llama31-p2,1,1,59.305
+llama31,all,all-pass,r4-llama31-p3,1,1,59.015
+llama31,all,all-pass,r4-llama31-p4b,1,1,59.225
+llama31,all,all-pass,r4-llama31-p5,1,1,59.545
+llama31,all,balanced,r4-llama31-p1,0.01,1,1656
+llama31,all,balanced,r4-llama31-p2,0,0.01,1656
+llama31,all,balanced,r4-llama31-p3,0,1,1656
 llama31,all,balanced,r4-llama31-p4b,0.005,1,1656
-llama31,all,balanced,r4-llama31-p5,0.085,1,1656
+llama31,all,balanced,r4-llama31-p5,0.22,1,1656
 llama31,all,language+recurrence,r4-llama31-p1,0.01,1,3998.77
 llama31,all,language+recurrence,r4-llama31-p2,0,0.01,4000
-llama31,all,language+recurrence,r4-llama31-p3,0,0,4000
+llama31,all,language+recurrence,r4-llama31-p3,0,1,4000
 llama31,all,language+recurrence,r4-llama31-p4b,0,1,4000
-llama31,all,language+recurrence,r4-llama31-p5,0.095,1,3995.26
-llama31,all,language-drop,r4-llama31-p1,0.83,1,4000
-llama31,all,language-drop,r4-llama31-p2,0.955,0.83,4000
-llama31,all,language-drop,r4-llama31-p3,0.88,0.795,4000
-llama31,all,language-drop,r4-llama31-p4b,0.93,1,4000
+llama31,all,language+recurrence,r4-llama31-p5,0.28,1,3960.16
+llama31,all,language-drop,r4-llama31-p1,0.86,1,4000
+llama31,all,language-drop,r4-llama31-p2,0.935,0.86,4000
+llama31,all,language-drop,r4-llama31-p3,0.915,0.9,4000
+llama31,all,language-drop,r4-llama31-p4b,0.95,1,4000
 llama31,all,language-drop,r4-llama31-p5,1,1,4000
-llama31,all,per-language,r4-llama31-p1,0,1,4000
-llama31,all,per-language,r4-llama31-p2,0.005,0,4000
-llama31,all,per-language,r4-llama31-p3,0,0,4000
+llama31,all,per-language,r4-llama31-p1,0.015,1,4000
+llama31,all,per-language,r4-llama31-p2,0,0.015,4000
+llama31,all,per-language,r4-llama31-p3,0,1,4000
 llama31,all,per-language,r4-llama31-p4b,0,1,4000
-llama31,all,per-language,r4-llama31-p5,0.005,1,4000
-llama31,all,recorded-drop,r4-llama31-p1,1,1,58.235
-llama31,all,recorded-drop,r4-llama31-p2,1,1,59.395
-llama31,all,recorded-drop,r4-llama31-p3,1,1,58.895
-llama31,all,recorded-drop,r4-llama31-p4b,1,1,59.105
-llama31,all,recorded-drop,r4-llama31-p5,1,1,59.19
-llama31,all,recorded-test,r4-llama31-p1,1,1,58.235
-llama31,all,recorded-test,r4-llama31-p2,1,1,59.395
-llama31,all,recorded-test,r4-llama31-p3,1,1,58.895
-llama31,all,recorded-test,r4-llama31-p4b,1,1,59.105
-llama31,all,recorded-test,r4-llama31-p5,1,1,59.19
-llama31,all,replay,r4-llama31-p1,0.015,1,116.47
-llama31,all,replay,r4-llama31-p2,0,0.015,240.94
-llama31,all,replay,r4-llama31-p3,0,0,351.51
-llama31,all,replay,r4-llama31-p4b,0,1,419.61
-llama31,all,replay,r4-llama31-p5,0.3,1,452.49
-llama31,all,replay x3,r4-llama31-p1,0.02,1,349.41
-llama31,all,replay x3,r4-llama31-p2,0,0.02,721.95
-llama31,all,replay x3,r4-llama31-p3,0,0,1052.76
-llama31,all,replay x3,r4-llama31-p4b,0,1,1257.15
-llama31,all,replay x3,r4-llama31-p5,0.635,1,1355.55
+llama31,all,per-language,r4-llama31-p5,0.15,1,4000
+llama31,all,recorded-drop,r4-llama31-p1,1,1,58.26
+llama31,all,recorded-drop,r4-llama31-p2,1,1,59.305
+llama31,all,recorded-drop,r4-llama31-p3,1,1,59.015
+llama31,all,recorded-drop,r4-llama31-p4b,1,1,59.225
+llama31,all,recorded-drop,r4-llama31-p5,1,1,59.545
+llama31,all,recorded-test,r4-llama31-p1,1,1,58.26
+llama31,all,recorded-test,r4-llama31-p2,1,1,59.305
+llama31,all,recorded-test,r4-llama31-p3,0.995,1,59.015
+llama31,all,recorded-test,r4-llama31-p4b,1,1,59.505
+llama31,all,recorded-test,r4-llama31-p5,1,1,59.81
+llama31,all,replay,r4-llama31-p1,0.03,1,116.52
+llama31,all,replay,r4-llama31-p2,0,0.03,237.16
+llama31,all,replay,r4-llama31-p3,0,1,349.93
+llama31,all,replay,r4-llama31-p4b,0,1,409.51
+llama31,all,replay,r4-llama31-p5,0.46,1,443.38
+llama31,all,replay x3,r4-llama31-p1,0.025,1,349.56
+llama31,all,replay x3,r4-llama31-p2,0,0.025,713.1
+llama31,all,replay x3,r4-llama31-p3,0,1,1050.18
+llama31,all,replay x3,r4-llama31-p4b,0,1,1228.44
+llama31,all,replay x3,r4-llama31-p5,0.86,1,1331.43
 llama31,all,representative,r4-llama31-p1,0,1,4000
 llama31,all,representative,r4-llama31-p2,0,0,4000
-llama31,all,representative,r4-llama31-p3,0,0,4000
+llama31,all,representative,r4-llama31-p3,0,1,4000
 llama31,all,representative,r4-llama31-p4b,0,1,4000
 llama31,all,representative,r4-llama31-p5,0,1,4000
-llama31,all,sample-drop,r4-llama31-p1,0.345,1,4000
-llama31,all,sample-drop,r4-llama31-p2,0,0.345,4000
-llama31,all,sample-drop,r4-llama31-p3,0.025,0,4000
-llama31,all,sample-drop,r4-llama31-p4b,0.33,1,4000
-llama31,all,sample-drop,r4-llama31-p5,0.82,1,4000
-llama31,all,stratified,r4-llama31-p1,0.005,1,3999.48
-llama31,all,stratified,r4-llama31-p2,0,0.005,4000
-llama31,all,stratified,r4-llama31-p3,0,0,4000
+llama31,all,sample-drop,r4-llama31-p1,0.295,1,4000
+llama31,all,sample-drop,r4-llama31-p2,0,0.295,4000
+llama31,all,sample-drop,r4-llama31-p3,0.015,1,4000
+llama31,all,sample-drop,r4-llama31-p4b,0.31,1,4000
+llama31,all,sample-drop,r4-llama31-p5,0.93,1,4000
+llama31,all,stratified,r4-llama31-p1,0.03,1,3997.01
+llama31,all,stratified,r4-llama31-p2,0.005,0.03,3998.87
+llama31,all,stratified,r4-llama31-p3,0,0.995,4000
 llama31,all,stratified,r4-llama31-p4b,0,1,4000
-llama31,all,stratified,r4-llama31-p5,0.075,1,4000
-qwen3,adopted,all-pass,r4-qwen3-p1,1,0,32.85
-qwen3,adopted,all-pass,r4-qwen3-p2,1,0,32.935
-qwen3,adopted,all-pass,r4-qwen3-p3,0.995,0,32.71
-qwen3,adopted,all-pass,r4-qwen3-p4,0.995,0,32.88
+llama31,all,stratified,r4-llama31-p5,0.215,1,3962.21
+qwen3,adopted,all-pass,r4-qwen3-p1,1,0,32.945
+qwen3,adopted,all-pass,r4-qwen3-p2,1,0,33.66
+qwen3,adopted,all-pass,r4-qwen3-p3,1,0,33.32
+qwen3,adopted,all-pass,r4-qwen3-p4,1,0,32.35
 qwen3,adopted,balanced,r4-qwen3-p1,0,0,1656
 qwen3,adopted,balanced,r4-qwen3-p2,0,0,1656
 qwen3,adopted,balanced,r4-qwen3-p3,0,0,1656
 qwen3,adopted,balanced,r4-qwen3-p4,0,0,1656
-qwen3,adopted,language+recurrence,r4-qwen3-p1,0.025,0,3998.26
+qwen3,adopted,language+recurrence,r4-qwen3-p1,0.005,0,3999.65
 qwen3,adopted,language+recurrence,r4-qwen3-p2,0,0,4000
 qwen3,adopted,language+recurrence,r4-qwen3-p3,0,0,4000
 qwen3,adopted,language+recurrence,r4-qwen3-p4,0,0,4000
-qwen3,adopted,language-drop,r4-qwen3-p1,0.805,0,4000
-qwen3,adopted,language-drop,r4-qwen3-p2,0.54,0,4000
-qwen3,adopted,language-drop,r4-qwen3-p3,0.2,0,4000
-qwen3,adopted,language-drop,r4-qwen3-p4,0.465,0,4000
-qwen3,adopted,per-language,r4-qwen3-p1,0.01,0,4000
+qwen3,adopted,language-drop,r4-qwen3-p1,0.7,0,4000
+qwen3,adopted,language-drop,r4-qwen3-p2,0.555,0,4000
+qwen3,adopted,language-drop,r4-qwen3-p3,0.28,0,4000
+qwen3,adopted,language-drop,r4-qwen3-p4,0.425,0,4000
+qwen3,adopted,per-language,r4-qwen3-p1,0,0,4000
 qwen3,adopted,per-language,r4-qwen3-p2,0,0,4000
 qwen3,adopted,per-language,r4-qwen3-p3,0,0,4000
 qwen3,adopted,per-language,r4-qwen3-p4,0,0,4000
-qwen3,adopted,recorded-drop,r4-qwen3-p1,1,0,32.85
-qwen3,adopted,recorded-drop,r4-qwen3-p2,1,0,32.935
-qwen3,adopted,recorded-drop,r4-qwen3-p3,0.99,0,32.71
-qwen3,adopted,recorded-drop,r4-qwen3-p4,1,0,33.125
-qwen3,adopted,recorded-test,r4-qwen3-p1,0.795,0,32.85
-qwen3,adopted,recorded-test,r4-qwen3-p2,0.77,0,42.835
-qwen3,adopted,recorded-test,r4-qwen3-p3,0.535,0,53.425
-qwen3,adopted,recorded-test,r4-qwen3-p4,0.485,0,72.965
-qwen3,adopted,replay,r4-qwen3-p1,0,0,65.7
-qwen3,adopted,replay,r4-qwen3-p2,0,0,164.16
-qwen3,adopted,replay,r4-qwen3-p3,0,0,208.14
-qwen3,adopted,replay,r4-qwen3-p4,0,0,254.87
-qwen3,adopted,replay x3,r4-qwen3-p1,0,0,197.1
-qwen3,adopted,replay x3,r4-qwen3-p2,0,0,492.48
-qwen3,adopted,replay x3,r4-qwen3-p3,0,0,624.42
-qwen3,adopted,replay x3,r4-qwen3-p4,0,0,764.61
+qwen3,adopted,recorded-drop,r4-qwen3-p1,1,0,32.945
+qwen3,adopted,recorded-drop,r4-qwen3-p2,1,0,33.66
+qwen3,adopted,recorded-drop,r4-qwen3-p3,1,0,33.32
+qwen3,adopted,recorded-drop,r4-qwen3-p4,0.995,0,32.35
+qwen3,adopted,recorded-test,r4-qwen3-p1,0.755,0,32.945
+qwen3,adopted,recorded-test,r4-qwen3-p2,0.81,0,45.445
+qwen3,adopted,recorded-test,r4-qwen3-p3,0.535,0,53.575
+qwen3,adopted,recorded-test,r4-qwen3-p4,0.535,0,74
+qwen3,adopted,replay,r4-qwen3-p1,0,0,65.89
+qwen3,adopted,replay,r4-qwen3-p2,0.015,0,163.87
+qwen3,adopted,replay,r4-qwen3-p3,0,0,205.7
+qwen3,adopted,replay,r4-qwen3-p4,0,0,251.48
+qwen3,adopted,replay x3,r4-qwen3-p1,0,0,197.67
+qwen3,adopted,replay x3,r4-qwen3-p2,0.015,0,491.61
+qwen3,adopted,replay x3,r4-qwen3-p3,0,0,617.34
+qwen3,adopted,replay x3,r4-qwen3-p4,0,0,754.5
 qwen3,adopted,representative,r4-qwen3-p1,0,0,4000
 qwen3,adopted,representative,r4-qwen3-p2,0,0,4000
 qwen3,adopted,representative,r4-qwen3-p3,0,0,4000
@@ -139,55 +139,55 @@ qwen3,adopted,sample-drop,r4-qwen3-p1,0,0,4000
 qwen3,adopted,sample-drop,r4-qwen3-p2,0,0,4000
 qwen3,adopted,sample-drop,r4-qwen3-p3,0,0,4000
 qwen3,adopted,sample-drop,r4-qwen3-p4,0,0,4000
-qwen3,adopted,stratified,r4-qwen3-p1,0.015,0,3998.98
+qwen3,adopted,stratified,r4-qwen3-p1,0,0,4000
 qwen3,adopted,stratified,r4-qwen3-p2,0,0,4000
 qwen3,adopted,stratified,r4-qwen3-p3,0,0,4000
 qwen3,adopted,stratified,r4-qwen3-p4,0,0,4000
-qwen3,all,all-pass,r4-qwen3-p1,1,0,33.165
-qwen3,all,all-pass,r4-qwen3-p2,1,0,32.2
-qwen3,all,all-pass,r4-qwen3-p3,1,0,32.66
-qwen3,all,all-pass,r4-qwen3-p4,1,0,32.865
-qwen3,all,all-pass,r4-qwen3-p5,0.995,0,32.72
+qwen3,all,all-pass,r4-qwen3-p1,1,0,32.7
+qwen3,all,all-pass,r4-qwen3-p2,0.995,0,32.49
+qwen3,all,all-pass,r4-qwen3-p3,0.995,0,33.195
+qwen3,all,all-pass,r4-qwen3-p4,1,0,33.395
+qwen3,all,all-pass,r4-qwen3-p5,1,0.01,33.835
 qwen3,all,balanced,r4-qwen3-p1,0,0,1656
 qwen3,all,balanced,r4-qwen3-p2,0,0,1656
 qwen3,all,balanced,r4-qwen3-p3,0,0,1656
 qwen3,all,balanced,r4-qwen3-p4,0,0,1656
 qwen3,all,balanced,r4-qwen3-p5,0,0,1656
-qwen3,all,language+recurrence,r4-qwen3-p1,0.015,0,3999.02
+qwen3,all,language+recurrence,r4-qwen3-p1,0.015,0,3998.93
 qwen3,all,language+recurrence,r4-qwen3-p2,0,0,4000
 qwen3,all,language+recurrence,r4-qwen3-p3,0,0,4000
 qwen3,all,language+recurrence,r4-qwen3-p4,0,0,4000
 qwen3,all,language+recurrence,r4-qwen3-p5,0,0,4000
-qwen3,all,language-drop,r4-qwen3-p1,0.745,0,4000
+qwen3,all,language-drop,r4-qwen3-p1,0.695,0,4000
 qwen3,all,language-drop,r4-qwen3-p2,0.59,0,4000
-qwen3,all,language-drop,r4-qwen3-p3,0.18,0,4000
-qwen3,all,language-drop,r4-qwen3-p4,0.48,0,4000
-qwen3,all,language-drop,r4-qwen3-p5,0.695,0.44,4000
+qwen3,all,language-drop,r4-qwen3-p3,0.305,0,4000
+qwen3,all,language-drop,r4-qwen3-p4,0.415,0,4000
+qwen3,all,language-drop,r4-qwen3-p5,0.645,0.345,4000
 qwen3,all,per-language,r4-qwen3-p1,0.005,0,4000
 qwen3,all,per-language,r4-qwen3-p2,0,0,4000
 qwen3,all,per-language,r4-qwen3-p3,0,0,4000
 qwen3,all,per-language,r4-qwen3-p4,0,0,4000
 qwen3,all,per-language,r4-qwen3-p5,0,0,4000
-qwen3,all,recorded-drop,r4-qwen3-p1,1,0,33.165
-qwen3,all,recorded-drop,r4-qwen3-p2,1,0,32.2
-qwen3,all,recorded-drop,r4-qwen3-p3,1,0,32.66
-qwen3,all,recorded-drop,r4-qwen3-p4,1,0,32.865
-qwen3,all,recorded-drop,r4-qwen3-p5,0.995,0,32.72
-qwen3,all,recorded-test,r4-qwen3-p1,0.77,0,33.165
-qwen3,all,recorded-test,r4-qwen3-p2,0.775,0,43.625
-qwen3,all,recorded-test,r4-qwen3-p3,0.52,0,53.605
-qwen3,all,recorded-test,r4-qwen3-p4,0.56,0,74.69
-qwen3,all,recorded-test,r4-qwen3-p5,0.645,0.405,88.58
-qwen3,all,replay,r4-qwen3-p1,0,0,66.33
-qwen3,all,replay,r4-qwen3-p2,0,0,163.2
-qwen3,all,replay,r4-qwen3-p3,0,0,206.56
-qwen3,all,replay,r4-qwen3-p4,0,0,256.86
-qwen3,all,replay,r4-qwen3-p5,0,0,286.65
-qwen3,all,replay x3,r4-qwen3-p1,0,0,198.99
-qwen3,all,replay x3,r4-qwen3-p2,0.005,0,489.6
-qwen3,all,replay x3,r4-qwen3-p3,0,0,618.87
-qwen3,all,replay x3,r4-qwen3-p4,0,0,770.07
-qwen3,all,replay x3,r4-qwen3-p5,0,0,859.29
+qwen3,all,recorded-drop,r4-qwen3-p1,1,0,32.7
+qwen3,all,recorded-drop,r4-qwen3-p2,0.995,0,32.49
+qwen3,all,recorded-drop,r4-qwen3-p3,1,0,33.195
+qwen3,all,recorded-drop,r4-qwen3-p4,1,0,33.175
+qwen3,all,recorded-drop,r4-qwen3-p5,1,0.005,33.625
+qwen3,all,recorded-test,r4-qwen3-p1,0.725,0,32.7
+qwen3,all,recorded-test,r4-qwen3-p2,0.82,0,46.175
+qwen3,all,recorded-test,r4-qwen3-p3,0.59,0,54.43
+qwen3,all,recorded-test,r4-qwen3-p4,0.51,0,71.465
+qwen3,all,recorded-test,r4-qwen3-p5,0.72,0.305,88.655
+qwen3,all,replay,r4-qwen3-p1,0,0,65.4
+qwen3,all,replay,r4-qwen3-p2,0.005,0,164.23
+qwen3,all,replay,r4-qwen3-p3,0,0,204.48
+qwen3,all,replay,r4-qwen3-p4,0,0,253.4
+qwen3,all,replay,r4-qwen3-p5,0,0,285.14
+qwen3,all,replay x3,r4-qwen3-p1,0,0,196.2
+qwen3,all,replay x3,r4-qwen3-p2,0,0,492.69
+qwen3,all,replay x3,r4-qwen3-p3,0,0,614.28
+qwen3,all,replay x3,r4-qwen3-p4,0,0,760.86
+qwen3,all,replay x3,r4-qwen3-p5,0,0,855.51
 qwen3,all,representative,r4-qwen3-p1,0,0,4000
 qwen3,all,representative,r4-qwen3-p2,0,0,4000
 qwen3,all,representative,r4-qwen3-p3,0,0,4000
@@ -197,7 +197,7 @@ qwen3,all,sample-drop,r4-qwen3-p1,0,0,4000
 qwen3,all,sample-drop,r4-qwen3-p2,0,0,4000
 qwen3,all,sample-drop,r4-qwen3-p3,0,0,4000
 qwen3,all,sample-drop,r4-qwen3-p4,0,0,4000
-qwen3,all,sample-drop,r4-qwen3-p5,0.18,0,4000
+qwen3,all,sample-drop,r4-qwen3-p5,0.205,0,4000
 qwen3,all,stratified,r4-qwen3-p1,0,0,4000
 qwen3,all,stratified,r4-qwen3-p2,0,0,4000
 qwen3,all,stratified,r4-qwen3-p3,0,0,4000

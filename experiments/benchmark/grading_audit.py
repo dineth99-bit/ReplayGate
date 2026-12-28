@@ -1,4 +1,5 @@
-"""Second audit of the grading program: blinded, and over the complete outcome bank.
+"""Second audit of the grading program: blinded, and over the complete outcome bank. It covers parser v2.2, the grader of
+benchmark 1.x; grading_audit_v3.py covers the present one.
 
 The grading program reads the final answer of a response and compares it with the key. In this audit, language-model
 judges read a stratified sample of responses and report the final answer that each response commits to. They see the
@@ -8,6 +9,8 @@ question and the response, and nothing else: no key, no model name, no reading o
   sample    draws the sample from the raw response databases, checks that the released grader reproduces every stored
             grade, and writes sample.csv, population.csv, packets/ and FROZEN.sha256
   analyze   scores all judgments under judgments/<judge>/ and writes results.csv, summary.csv and disagreements.csv
+
+The sample step needs the raw responses and the code of release 1.0.0.
 
 Usage: python experiments/benchmark/grading_audit.py sample --raw data/raw
        python experiments/benchmark/grading_audit.py analyze
@@ -150,7 +153,7 @@ def canon(answer, answer_type: str) -> str | None:
         return None
     if answer_type == "span":
         return text
-    c = answers._candidates(answers.normalize(text), answer_type, on_marker_line=True)
+    c = answers._candidates(answers.normalize(text), answer_type, announced=True)
     return c[0] if c else None
 
 
@@ -204,8 +207,9 @@ def read_judgments(folder: Path) -> pd.DataFrame:
     return j[["id", "answer", "note"]].astype({"id": str})
 
 
-def analyze() -> None:
-    s = pd.read_csv(OUT / "sample.csv", dtype={"gold": str, "parsed": str}, keep_default_na=False, na_values=[""])
+def analyze(only: str | None = None) -> pd.DataFrame:
+    """Scores all judgments. only: the part of the sample from which the rates for the bank are estimated (third audit)."""
+    s = pd.read_csv(OUT / "sample.csv", dtype={"gold": str, "parsed": str, "parsed_v22": str}, keep_default_na=False, na_values=[""])
     s["weight"] = s["N_stratum"] / s["n_stratum"]
     judges = sorted(d.name for d in (OUT / "judgments").iterdir() if d.is_dir())
     kind, lang = s["answer_type"].tolist(), s["language"].tolist()
@@ -232,6 +236,8 @@ def analyze() -> None:
         s["consensus_false_fail"] = s["consensus_grade_change"] & (s["fail"] == 1)
     s.to_csv(OUT / "results.csv", index=False)
 
+    everything = s
+    s = s if only is None else s[s["part"] == only].reset_index(drop=True)
     s["family"] = [("llama3" if c.startswith("llama3") else c.split("-")[0]) for c in s["config"]]      # added after the results: see PROTOCOL.md
     scopes = [("all", "all", np.ones(len(s), bool))] + [(by, v, (s[by] == v).to_numpy()) for by in ("language", "dataset", "layer", "answer_type", "family")
                                                          for v in sorted(s[by].unique())]
@@ -273,6 +279,7 @@ def analyze() -> None:
     s.loc[flag, keep].to_csv(OUT / "disagreements.csv", index=False)
     top = pd.DataFrame(rows).query("by == 'all'")
     print(top[["judge", "measure", "estimate", "lo", "hi", "events", "n"]].to_string(index=False))
+    return everything
 
 
 if __name__ == "__main__":

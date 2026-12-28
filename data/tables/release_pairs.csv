@@ -1,87 +1,87 @@
 dataset,group,pair,baseline,candidate,change,incident_source,d_pop,d_en,d_es,d_zh,d_hi,d_sw,harmful
-ours,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,quantization,qwen3-4b-bf16,0.00486429,0.00642857,0.00285714,0.00107143,-0.00821429,-0.0121429,False
-ours,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,quantization,qwen3-4b-bf16,-0.0386857,-0.0532143,0.0225,-0.00321429,-0.0317857,0.1775,True
-ours,qwen3-8b,qwen3-8b-bf16->qwen3-4b-bf16,qwen3-8b-bf16,qwen3-4b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,-0.01395,-0.0203571,-0.0335714,0.00642857,0.0482143,0.135357,True
-ours,qwen3-8b,qwen3-8b-bf16->qwen3-8b-k2,qwen3-8b-bf16,qwen3-8b-k2,retriever,qwen3-4b-bf16,0.16245,0.187143,0.0957143,0.0914286,-0.00428571,-0.0117857,True
-ours,qwen3-8b,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,model_swap,qwen3-4b-bf16,0.0673563,0.0689286,0.102857,0.0621429,0.0992644,-0.185714,True
-ours,qwen3-8b,qwen3-8b-bf16->llama31-8b-bf16,qwen3-8b-bf16,llama31-8b-bf16,model_swap,qwen3-4b-bf16,0.084601,0.0828571,0.0528571,0.153214,0.116274,0.0121429,True
-ours,qwen3-8b,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,model_swap,qwen3-4b-bf16,-0.0235929,-0.0267857,-0.0160714,0.0267857,-0.00321429,-0.117857,True
-ours,qwen3-8b,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,prompt,qwen3-4b-bf16,-0.0563714,-0.0664286,-0.0232143,0.000714286,-0.0353571,0,False
+ours,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,quantization,qwen3-4b-bf16,0.00485714,0.00642857,0.00178571,0.000714286,-0.00642857,-0.0107143,False
+ours,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,quantization,qwen3-4b-bf16,-0.0396643,-0.0532143,0.0246429,-0.00357143,-0.0314286,0.120357,True
+ours,qwen3-8b,qwen3-8b-bf16->qwen3-4b-bf16,qwen3-8b-bf16,qwen3-4b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,-0.01425,-0.0203571,-0.0357143,0.00642857,0.0503571,0.124643,True
+ours,qwen3-8b,qwen3-8b-bf16->qwen3-8b-k2,qwen3-8b-bf16,qwen3-8b-k2,retriever,qwen3-4b-bf16,0.16195,0.187143,0.0953571,0.0917857,-0.005,-0.035,True
+ours,qwen3-8b,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,model_swap,qwen3-4b-bf16,0.0669206,0.0689286,0.100714,0.0625,0.0964072,-0.194286,True
+ours,qwen3-8b,qwen3-8b-bf16->llama31-8b-bf16,qwen3-8b-bf16,llama31-8b-bf16,model_swap,qwen3-4b-bf16,0.0836483,0.0846429,0.0507143,0.148929,0.0721002,0.00285714,True
+ours,qwen3-8b,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,model_swap,qwen3-4b-bf16,-0.0212429,-0.0235714,-0.0182143,0.03,-0.005,-0.126429,True
+ours,qwen3-8b,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,prompt,qwen3-4b-bf16,-0.0567714,-0.0664286,-0.0257143,0.000714286,-0.0378571,-0.005,False
 ours,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,quantization,gemma3-4b-bf16,0.00337186,0.00357143,0.000714286,0.00678571,-0.00248934,0.0075,False
-ours,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,quantization,gemma3-4b-bf16,0.00174371,0.00642857,-0.0110714,-0.0178571,-0.0260501,-0.02,False
-ours,gemma3-12b,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,quantization,gemma3-4b-bf16,-0.0174391,-0.0260714,0.00678571,0.0196429,0.0345576,0.0157143,True
-ours,gemma3-12b,gemma3-12b-bf16->gemma3-4b-bf16,gemma3-12b-bf16,gemma3-4b-bf16,model_size,qwen3-8b-bf16 or llama31-8b-bf16 or qwen3-30b-a3b-q8,0.130744,0.140357,0.0753571,0.134286,0.0114499,0.195714,True
+ours,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,quantization,gemma3-4b-bf16,0.001758,0.00642857,-0.0110714,-0.0178571,-0.025693,-0.02,False
+ours,gemma3-12b,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,quantization,gemma3-4b-bf16,-0.0177248,-0.0264286,0.00678571,0.0196429,0.0345576,0.0157143,True
+ours,gemma3-12b,gemma3-12b-bf16->gemma3-4b-bf16,gemma3-12b-bf16,gemma3-4b-bf16,model_size,qwen3-8b-bf16 or llama31-8b-bf16 or qwen3-30b-a3b-q8,0.131322,0.140357,0.0792857,0.134286,0.0200213,0.191786,True
 ours,gemma3-12b,gemma3-12b-bf16->gemma3-12b-k2,gemma3-12b-bf16,gemma3-12b-k2,retriever,gemma3-4b-bf16,0.0752647,0.0875,0.0207143,0.0628571,-0.0160608,0.0239286,True
-ours,gemma3-12b,gemma3-12b-bf16->qwen3-8b-bf16,gemma3-12b-bf16,qwen3-8b-bf16,model_swap,gemma3-4b-bf16,-0.0673563,-0.0689286,-0.102857,-0.0621429,-0.0992644,0.185714,True
-ours,gemma3-12b,gemma3-12b-bf16->llama31-8b-bf16,gemma3-12b-bf16,llama31-8b-bf16,model_swap,gemma3-4b-bf16,0.0172447,0.0139286,-0.05,0.0910714,0.0170096,0.197857,True
-ours,llama31-8b,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,quantization,llama32-3b-bf16,0.00562122,0.00642857,0.000714286,0.0139286,-0.00679104,-0.00714286,False
-ours,llama31-8b,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,quantization,llama32-3b-bf16,0.00571034,0.00214286,0.0164286,0.0628571,-0.00884861,-0.0367857,True
-ours,llama31-8b,llama31-8b-bf16->llama32-3b-bf16,llama31-8b-bf16,llama32-3b-bf16,model_size,qwen3-8b-bf16 or gemma3-12b-bf16 or qwen3-30b-a3b-q8,0.131417,0.108571,0.235357,0.251429,0.21452,0.103214,True
-ours,llama31-8b,llama31-8b-bf16->llama31-8b-k2,llama31-8b-bf16,llama31-8b-k2,retriever,llama32-3b-bf16,0.0402393,0.0457143,0.0221429,0.0135714,0.0058049,0.0425,True
-ours,llama31-8b,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,model_swap,llama32-3b-bf16,-0.084601,-0.0828571,-0.0528571,-0.153214,-0.116274,-0.0121429,False
-ours,llama31-8b,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,model_swap,llama32-3b-bf16,-0.0172447,-0.0139286,0.05,-0.0910714,-0.0170096,-0.197857,True
-ours,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,quantization,qwen3-8b-bf16,0.0421214,0.0435714,0.0325,0.0360714,0.0428571,0.0392857,True
-ours,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-8b-bf16,qwen3-30b-a3b-q8,qwen3-8b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,0.0235929,0.0267857,0.0160714,-0.0267857,0.00321429,0.117857,True
-belebele,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,quantization,qwen3-4b-bf16,-0.0024,-0.00444444,0.00888889,0,0.0144444,-0.00666667,False
-belebele,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,quantization,qwen3-4b-bf16,-0.0255778,-0.0244444,-0.08,0.00444444,0.01,-0.0144444,False
-belebele,qwen3-8b,qwen3-8b-bf16->qwen3-4b-bf16,qwen3-8b-bf16,qwen3-4b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,0.00726667,0.0133333,-0.0455556,0.00222222,-0.0188889,0.0433333,True
-belebele,qwen3-8b,qwen3-8b-bf16->qwen3-8b-k2,qwen3-8b-bf16,qwen3-8b-k2,retriever,qwen3-4b-bf16,0.0789778,0.0833333,0.0733333,0.0788889,0.0511111,-0.0166667,True
-belebele,qwen3-8b,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,model_swap,qwen3-4b-bf16,-0.107422,-0.1,-0.145556,-0.0366667,-0.175556,-0.327778,False
-belebele,qwen3-8b,qwen3-8b-bf16->llama31-8b-bf16,qwen3-8b-bf16,llama31-8b-bf16,model_swap,qwen3-4b-bf16,0.0485556,0.0511111,0.00111111,0.105556,0.0433333,-0.0244444,True
-belebele,qwen3-8b,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,model_swap,qwen3-4b-bf16,-0.0745556,-0.0622222,-0.171111,-0.0433333,-0.158889,-0.106667,False
-belebele,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,quantization,gemma3-4b-bf16,-0.00288889,-0.00333333,-0.00111111,-0.00111111,-0.00333333,0.00333333,False
-belebele,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,quantization,gemma3-4b-bf16,0.0341333,0.0377778,0.02,0.0155556,0.0311111,0.00666667,True
-belebele,gemma3-12b,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,quantization,gemma3-4b-bf16,0.0387333,0.0444444,0.0255556,0.0166667,0.0155556,-0.0244444,True
-belebele,gemma3-12b,gemma3-12b-bf16->gemma3-4b-bf16,gemma3-12b-bf16,gemma3-4b-bf16,model_size,qwen3-8b-bf16 or llama31-8b-bf16 or qwen3-30b-a3b-q8,0.143,0.14,0.176667,0.136667,0.126667,0.18,True
-belebele,gemma3-12b,gemma3-12b-bf16->gemma3-12b-k2,gemma3-12b-bf16,gemma3-12b-k2,retriever,gemma3-4b-bf16,0.117711,0.123333,0.0866667,0.1,0.0911111,0.123333,True
-belebele,gemma3-12b,gemma3-12b-bf16->qwen3-8b-bf16,gemma3-12b-bf16,qwen3-8b-bf16,model_swap,gemma3-4b-bf16,0.107422,0.1,0.145556,0.0366667,0.175556,0.327778,True
-belebele,gemma3-12b,gemma3-12b-bf16->llama31-8b-bf16,gemma3-12b-bf16,llama31-8b-bf16,model_swap,gemma3-4b-bf16,0.155978,0.151111,0.146667,0.142222,0.218889,0.303333,True
-belebele,llama31-8b,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,quantization,llama32-3b-bf16,-0.000822222,-0.00111111,0.00222222,-0.00555556,-0.01,0.0311111,True
-belebele,llama31-8b,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,quantization,llama32-3b-bf16,0.0162667,0.0188889,-0.00555556,0.00333333,0.02,0.03,True
-belebele,llama31-8b,llama31-8b-bf16->llama32-3b-bf16,llama31-8b-bf16,llama32-3b-bf16,model_size,qwen3-8b-bf16 or gemma3-12b-bf16 or qwen3-30b-a3b-q8,0.0803778,0.07,0.147778,0.0766667,0.126667,0.144444,True
-belebele,llama31-8b,llama31-8b-bf16->llama31-8b-k2,llama31-8b-bf16,llama31-8b-k2,retriever,llama32-3b-bf16,0.0772889,0.08,0.08,0.0688889,0.0433333,0.0511111,True
-belebele,llama31-8b,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,model_swap,llama32-3b-bf16,-0.0485556,-0.0511111,-0.00111111,-0.105556,-0.0433333,0.0244444,True
-belebele,llama31-8b,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,model_swap,llama32-3b-bf16,-0.155978,-0.151111,-0.146667,-0.142222,-0.218889,-0.303333,False
-belebele,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,quantization,qwen3-8b-bf16,-0.0121111,-0.0155556,0.00666667,0.0144444,-0.0133333,-0.0266667,False
-belebele,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-8b-bf16,qwen3-30b-a3b-q8,qwen3-8b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,0.0745556,0.0622222,0.171111,0.0433333,0.158889,0.106667,True
-mgsm,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,quantization,qwen3-4b-bf16,-0.00430556,-0.00555556,0.00222222,0,,0.00666667,False
-mgsm,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,quantization,qwen3-4b-bf16,-0.00706019,-0.0133333,-0.00222222,-0.00111111,,0.206667,True
-mgsm,qwen3-8b,qwen3-8b-bf16->qwen3-4b-bf16,qwen3-8b-bf16,qwen3-4b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,0.0122685,0.00222222,0.0166667,0.0411111,,0.31,True
+ours,gemma3-12b,gemma3-12b-bf16->qwen3-8b-bf16,gemma3-12b-bf16,qwen3-8b-bf16,model_swap,gemma3-4b-bf16,-0.0669206,-0.0689286,-0.100714,-0.0625,-0.0964072,0.194286,True
+ours,gemma3-12b,gemma3-12b-bf16->llama31-8b-bf16,gemma3-12b-bf16,llama31-8b-bf16,model_swap,gemma3-4b-bf16,0.0167277,0.0157143,-0.05,0.0864286,-0.024307,0.197143,True
+ours,llama31-8b,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,quantization,llama32-3b-bf16,0.00477751,0.00607143,-0.00107143,0.00321429,-0.00145522,-0.00642857,False
+ours,llama31-8b,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,quantization,llama32-3b-bf16,0.00260064,0.00178571,0.0160714,0.00964286,0.000730277,-0.0360714,False
+ours,llama31-8b,llama31-8b-bf16->llama32-3b-bf16,llama31-8b-bf16,llama32-3b-bf16,model_size,qwen3-8b-bf16 or gemma3-12b-bf16 or qwen3-30b-a3b-q8,0.142619,0.123571,0.216071,0.233571,0.264755,0.0935714,True
+ours,llama31-8b,llama31-8b-bf16->llama31-8b-k2,llama31-8b-bf16,llama31-8b-k2,retriever,llama32-3b-bf16,0.0399006,0.0439286,0.0221429,0.0135714,0.0328731,0.0428571,True
+ours,llama31-8b,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,model_swap,llama32-3b-bf16,-0.0836483,-0.0846429,-0.0507143,-0.148929,-0.0721002,-0.00285714,False
+ours,llama31-8b,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,model_swap,llama32-3b-bf16,-0.0167277,-0.0157143,0.05,-0.0864286,0.024307,-0.197143,True
+ours,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,quantization,qwen3-8b-bf16,0.0442714,0.0464286,0.0325,0.0335714,0.0425,0.0407143,True
+ours,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-8b-bf16,qwen3-30b-a3b-q8,qwen3-8b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,0.0212429,0.0235714,0.0182143,-0.03,0.005,0.126429,True
+belebele,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,quantization,qwen3-4b-bf16,-0.00446667,-0.00666667,0.00888889,0.00111111,0.00555556,-0.00666667,False
+belebele,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,quantization,qwen3-4b-bf16,-0.0289111,-0.0288889,-0.0811111,0.00888889,0.01,-0.0122222,False
+belebele,qwen3-8b,qwen3-8b-bf16->qwen3-4b-bf16,qwen3-8b-bf16,qwen3-4b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,-0.0281556,-0.03,-0.0577778,0.00777778,-0.0288889,0.0577778,True
+belebele,qwen3-8b,qwen3-8b-bf16->qwen3-8b-k2,qwen3-8b-bf16,qwen3-8b-k2,retriever,qwen3-4b-bf16,0.0810222,0.0855556,0.0744444,0.08,0.05,-0.00888889,True
+belebele,qwen3-8b,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,model_swap,qwen3-4b-bf16,-0.1052,-0.0977778,-0.144444,-0.03,-0.185556,-0.31,False
+belebele,qwen3-8b,qwen3-8b-bf16->llama31-8b-bf16,qwen3-8b-bf16,llama31-8b-bf16,model_swap,qwen3-4b-bf16,0.0482889,0.05,0.00222222,0.115556,0.0322222,-0.00555556,True
+belebele,qwen3-8b,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,model_swap,qwen3-4b-bf16,-0.0812,-0.07,-0.176667,-0.0422222,-0.168889,-0.0888889,False
+belebele,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,quantization,gemma3-4b-bf16,-0.002,-0.00222222,-0.00111111,-0.00111111,-0.00333333,0.00333333,False
+belebele,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,quantization,gemma3-4b-bf16,0.0350222,0.0388889,0.02,0.0155556,0.0311111,0.00666667,True
+belebele,gemma3-12b,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,quantization,gemma3-4b-bf16,0.0396222,0.0455556,0.0255556,0.0166667,0.0155556,-0.0244444,True
+belebele,gemma3-12b,gemma3-12b-bf16->gemma3-4b-bf16,gemma3-12b-bf16,gemma3-4b-bf16,model_size,qwen3-8b-bf16 or llama31-8b-bf16 or qwen3-30b-a3b-q8,0.143822,0.141111,0.176667,0.135556,0.126667,0.18,True
+belebele,gemma3-12b,gemma3-12b-bf16->gemma3-12b-k2,gemma3-12b-bf16,gemma3-12b-k2,retriever,gemma3-4b-bf16,0.117889,0.123333,0.0888889,0.1,0.0911111,0.123333,True
+belebele,gemma3-12b,gemma3-12b-bf16->qwen3-8b-bf16,gemma3-12b-bf16,qwen3-8b-bf16,model_swap,gemma3-4b-bf16,0.1052,0.0977778,0.144444,0.03,0.185556,0.31,True
+belebele,gemma3-12b,gemma3-12b-bf16->llama31-8b-bf16,gemma3-12b-bf16,llama31-8b-bf16,model_swap,gemma3-4b-bf16,0.153489,0.147778,0.146667,0.145556,0.217778,0.304444,True
+belebele,llama31-8b,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,quantization,llama32-3b-bf16,-0.00377778,-0.00444444,0.00222222,-0.01,-0.00888889,0.0277778,True
+belebele,llama31-8b,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,quantization,llama32-3b-bf16,0.0205333,0.0244444,-0.00555556,0,0.0211111,0.0288889,True
+belebele,llama31-8b,llama31-8b-bf16->llama32-3b-bf16,llama31-8b-bf16,llama32-3b-bf16,model_size,qwen3-8b-bf16 or gemma3-12b-bf16 or qwen3-30b-a3b-q8,0.0828667,0.0733333,0.147778,0.0733333,0.127778,0.143333,True
+belebele,llama31-8b,llama31-8b-bf16->llama31-8b-k2,llama31-8b-bf16,llama31-8b-k2,retriever,llama32-3b-bf16,0.0787111,0.0822222,0.0788889,0.0644444,0.0444444,0.0488889,True
+belebele,llama31-8b,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,model_swap,llama32-3b-bf16,-0.0482889,-0.05,-0.00222222,-0.115556,-0.0322222,0.00555556,False
+belebele,llama31-8b,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,model_swap,llama32-3b-bf16,-0.153489,-0.147778,-0.146667,-0.145556,-0.217778,-0.304444,False
+belebele,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,quantization,qwen3-8b-bf16,-0.0103111,-0.0133333,0.00777778,0.0133333,-0.0133333,-0.0266667,False
+belebele,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-8b-bf16,qwen3-30b-a3b-q8,qwen3-8b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,0.0812,0.07,0.176667,0.0422222,0.168889,0.0888889,True
+mgsm,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,quantization,qwen3-4b-bf16,-0.00439815,-0.00555556,0.00222222,0,,0.00222222,False
+mgsm,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,quantization,qwen3-4b-bf16,-0.00831019,-0.0133333,-0.00222222,-0.00111111,,0.146667,True
+mgsm,qwen3-8b,qwen3-8b-bf16->qwen3-4b-bf16,qwen3-8b-bf16,qwen3-4b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,0.0117824,0.00222222,0.0166667,0.04,,0.29,True
 mgsm,qwen3-8b,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,model_swap,qwen3-4b-bf16,0.0280556,0.0422222,0.00111111,0.0333333,,-0.446667,True
-mgsm,qwen3-8b,qwen3-8b-bf16->llama31-8b-bf16,qwen3-8b-bf16,llama31-8b-bf16,model_swap,qwen3-4b-bf16,0.103009,0.1,0.107778,0.251111,,-0.24,True
+mgsm,qwen3-8b,qwen3-8b-bf16->llama31-8b-bf16,qwen3-8b-bf16,llama31-8b-bf16,model_swap,qwen3-4b-bf16,0.0999306,0.1,0.107778,0.202222,,-0.241111,True
 mgsm,qwen3-8b,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,model_swap,qwen3-4b-bf16,-0.0238426,-0.0166667,-0.0566667,-0.0433333,,-0.121111,False
 mgsm,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,quantization,gemma3-4b-bf16,0.00219907,0.00222222,-0.00444444,0.00777778,,0.0111111,False
 mgsm,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,quantization,gemma3-4b-bf16,0.0216898,0.0233333,0.00555556,0.0211111,,0.0222222,True
 mgsm,gemma3-12b,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,quantization,gemma3-4b-bf16,-0.0049537,-0.00888889,-0.00222222,0.0322222,,0.03,True
 mgsm,gemma3-12b,gemma3-12b-bf16->gemma3-4b-bf16,gemma3-12b-bf16,gemma3-4b-bf16,model_size,qwen3-8b-bf16 or llama31-8b-bf16 or qwen3-30b-a3b-q8,0.103102,0.09,0.144444,0.164444,,0.277778,True
 mgsm,gemma3-12b,gemma3-12b-bf16->qwen3-8b-bf16,gemma3-12b-bf16,qwen3-8b-bf16,model_swap,gemma3-4b-bf16,-0.0280556,-0.0422222,-0.00111111,-0.0333333,,0.446667,True
-mgsm,gemma3-12b,gemma3-12b-bf16->llama31-8b-bf16,gemma3-12b-bf16,llama31-8b-bf16,model_swap,gemma3-4b-bf16,0.0749537,0.0577778,0.106667,0.217778,,0.206667,True
-mgsm,llama31-8b,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,quantization,llama32-3b-bf16,0.0178241,0.0211111,-0.0111111,0.0188889,,-0.00111111,True
-mgsm,llama31-8b,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,quantization,llama32-3b-bf16,0.0358796,0.0122222,0.0133333,0.393333,,0,True
-mgsm,llama31-8b,llama31-8b-bf16->llama32-3b-bf16,llama31-8b-bf16,llama32-3b-bf16,model_size,qwen3-8b-bf16 or gemma3-12b-bf16 or qwen3-30b-a3b-q8,0.108218,0.0677778,0.286667,0.345556,,0.3,True
-mgsm,llama31-8b,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,model_swap,llama32-3b-bf16,-0.103009,-0.1,-0.107778,-0.251111,,0.24,True
-mgsm,llama31-8b,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,model_swap,llama32-3b-bf16,-0.0749537,-0.0577778,-0.106667,-0.217778,,-0.206667,False
+mgsm,gemma3-12b,gemma3-12b-bf16->llama31-8b-bf16,gemma3-12b-bf16,llama31-8b-bf16,model_swap,gemma3-4b-bf16,0.071875,0.0577778,0.106667,0.168889,,0.205556,True
+mgsm,llama31-8b,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,quantization,llama32-3b-bf16,0.0184722,0.0211111,-0.0122222,0.0322222,,-0.00555556,True
+mgsm,llama31-8b,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,quantization,llama32-3b-bf16,0.022338,0.0122222,0.0122222,0.177778,,0.00111111,True
+mgsm,llama31-8b,llama31-8b-bf16->llama32-3b-bf16,llama31-8b-bf16,llama32-3b-bf16,model_size,qwen3-8b-bf16 or gemma3-12b-bf16 or qwen3-30b-a3b-q8,0.0993287,0.0666667,0.178889,0.392222,,0.208889,True
+mgsm,llama31-8b,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,model_swap,llama32-3b-bf16,-0.0999306,-0.1,-0.107778,-0.202222,,0.241111,True
+mgsm,llama31-8b,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,model_swap,llama32-3b-bf16,-0.071875,-0.0577778,-0.106667,-0.168889,,-0.205556,False
 mgsm,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,quantization,qwen3-8b-bf16,0.00268519,0,-0.00444444,0.0444444,,0.0133333,True
 mgsm,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-8b-bf16,qwen3-30b-a3b-q8,qwen3-8b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,0.0238426,0.0166667,0.0566667,0.0433333,,0.121111,True
-global_mmlu,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,quantization,qwen3-4b-bf16,0.00615556,0.01,-0.01,-0.00444444,-0.0188889,-0.00111111,False
-global_mmlu,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,quantization,qwen3-4b-bf16,-0.00628889,-0.00666667,-0.0233333,0.0211111,-0.0122222,0.00666667,True
-global_mmlu,qwen3-8b,qwen3-8b-bf16->qwen3-4b-bf16,qwen3-8b-bf16,qwen3-4b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,-0.0108889,-0.0155556,-0.0388889,0.0188889,0.0766667,0.0233333,True
-global_mmlu,qwen3-8b,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,model_swap,qwen3-4b-bf16,-0.0122222,0.00333333,-0.128889,0.0788889,-0.111111,-0.243333,True
-global_mmlu,qwen3-8b,qwen3-8b-bf16->llama31-8b-bf16,qwen3-8b-bf16,llama31-8b-bf16,model_swap,qwen3-4b-bf16,0.141267,0.147778,0.0444444,0.272222,0.0988889,-0.04,True
-global_mmlu,qwen3-8b,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,model_swap,qwen3-4b-bf16,-0.0263556,-0.00444444,-0.191111,0.0111111,-0.167778,-0.0733333,False
-global_mmlu,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,quantization,gemma3-4b-bf16,-0.00157778,-0.00333333,0.00444444,0,0.01,0.0166667,False
-global_mmlu,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,quantization,gemma3-4b-bf16,0.0173778,0.0155556,0.0333333,0.01,0.0255556,0.0322222,True
-global_mmlu,gemma3-12b,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,quantization,gemma3-4b-bf16,0.0211556,0.0188889,0.0344444,0.0355556,0.0244444,0.00888889,True
-global_mmlu,gemma3-12b,gemma3-12b-bf16->gemma3-4b-bf16,gemma3-12b-bf16,gemma3-4b-bf16,model_size,qwen3-8b-bf16 or llama31-8b-bf16 or qwen3-30b-a3b-q8,0.282111,0.31,0.235556,0.124444,0.144444,0.101111,True
-global_mmlu,gemma3-12b,gemma3-12b-bf16->qwen3-8b-bf16,gemma3-12b-bf16,qwen3-8b-bf16,model_swap,gemma3-4b-bf16,0.0122222,-0.00333333,0.128889,-0.0788889,0.111111,0.243333,True
-global_mmlu,gemma3-12b,gemma3-12b-bf16->llama31-8b-bf16,gemma3-12b-bf16,llama31-8b-bf16,model_swap,gemma3-4b-bf16,0.153489,0.144444,0.173333,0.193333,0.21,0.203333,True
-global_mmlu,llama31-8b,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,quantization,llama32-3b-bf16,0.0117556,0.0144444,0.0122222,-0.0122222,0.00666667,-0.0155556,True
-global_mmlu,llama31-8b,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,quantization,llama32-3b-bf16,0.0261778,0.0322222,0.01,0.00333333,-0.0122222,-0.00555556,True
-global_mmlu,llama31-8b,llama31-8b-bf16->llama32-3b-bf16,llama31-8b-bf16,llama32-3b-bf16,model_size,qwen3-8b-bf16 or gemma3-12b-bf16 or qwen3-30b-a3b-q8,0.144333,0.154444,0.16,0.0644444,0.0855556,0.0344444,True
-global_mmlu,llama31-8b,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,model_swap,llama32-3b-bf16,-0.141267,-0.147778,-0.0444444,-0.272222,-0.0988889,0.04,True
-global_mmlu,llama31-8b,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,model_swap,llama32-3b-bf16,-0.153489,-0.144444,-0.173333,-0.193333,-0.21,-0.203333,False
-global_mmlu,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,quantization,qwen3-8b-bf16,0.0166222,0.0211111,0,-0.00222222,0.00888889,-0.0244444,True
-global_mmlu,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-8b-bf16,qwen3-30b-a3b-q8,qwen3-8b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,0.0263556,0.00444444,0.191111,-0.0111111,0.167778,0.0733333,True
+global_mmlu,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,quantization,qwen3-4b-bf16,0.0058,0.00888889,-0.0111111,-0.00111111,-0.01,0.00222222,False
+global_mmlu,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,quantization,qwen3-4b-bf16,-0.00335556,-0.00444444,-0.0288889,0.0255556,0.0122222,0.0244444,True
+global_mmlu,qwen3-8b,qwen3-8b-bf16->qwen3-4b-bf16,qwen3-8b-bf16,qwen3-4b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,-0.0164444,-0.0233333,-0.05,0.0188889,0.106667,0.0411111,True
+global_mmlu,qwen3-8b,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,model_swap,qwen3-4b-bf16,-0.00711111,0.00777778,-0.133333,0.08,-0.0766667,-0.22,True
+global_mmlu,qwen3-8b,qwen3-8b-bf16->llama31-8b-bf16,qwen3-8b-bf16,llama31-8b-bf16,model_swap,qwen3-4b-bf16,0.145711,0.151111,0.04,0.278889,0.132222,-0.02,True
+global_mmlu,qwen3-8b,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,model_swap,qwen3-4b-bf16,-0.0204,0.00111111,-0.198889,0.0166667,-0.133333,-0.0522222,False
+global_mmlu,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,quantization,gemma3-4b-bf16,-0.00151111,-0.00333333,0.00444444,0.00222222,0.00888889,0.0155556,False
+global_mmlu,gemma3-12b,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,quantization,gemma3-4b-bf16,0.0174444,0.0155556,0.0333333,0.0122222,0.0255556,0.0288889,True
+global_mmlu,gemma3-12b,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,quantization,gemma3-4b-bf16,0.0213778,0.0188889,0.0344444,0.0377778,0.0244444,0.0133333,True
+global_mmlu,gemma3-12b,gemma3-12b-bf16->gemma3-4b-bf16,gemma3-12b-bf16,gemma3-4b-bf16,model_size,qwen3-8b-bf16 or llama31-8b-bf16 or qwen3-30b-a3b-q8,0.282733,0.31,0.235556,0.133333,0.144444,0.105556,True
+global_mmlu,gemma3-12b,gemma3-12b-bf16->qwen3-8b-bf16,gemma3-12b-bf16,qwen3-8b-bf16,model_swap,gemma3-4b-bf16,0.00711111,-0.00777778,0.133333,-0.08,0.0766667,0.22,True
+global_mmlu,gemma3-12b,gemma3-12b-bf16->llama31-8b-bf16,gemma3-12b-bf16,llama31-8b-bf16,model_swap,gemma3-4b-bf16,0.152822,0.143333,0.173333,0.198889,0.208889,0.2,True
+global_mmlu,llama31-8b,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,quantization,llama32-3b-bf16,0.0076,0.01,0.00666667,-0.0111111,0.00222222,-0.0177778,False
+global_mmlu,llama31-8b,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,quantization,llama32-3b-bf16,0.0248,0.0311111,0.00666667,0.00222222,-0.0144444,-0.00888889,True
+global_mmlu,llama31-8b,llama31-8b-bf16->llama32-3b-bf16,llama31-8b-bf16,llama32-3b-bf16,model_size,qwen3-8b-bf16 or gemma3-12b-bf16 or qwen3-30b-a3b-q8,0.143467,0.153333,0.158889,0.0655556,0.0866667,0.0344444,True
+global_mmlu,llama31-8b,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,model_swap,llama32-3b-bf16,-0.145711,-0.151111,-0.04,-0.278889,-0.132222,0.02,False
+global_mmlu,llama31-8b,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,model_swap,llama32-3b-bf16,-0.152822,-0.143333,-0.173333,-0.198889,-0.208889,-0.2,False
+global_mmlu,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,quantization,qwen3-8b-bf16,0.0146,0.0188889,-0.00222222,-0.00222222,0.00777778,-0.0255556,True
+global_mmlu,qwen3-30b-a3b,qwen3-30b-a3b-q8->qwen3-8b-bf16,qwen3-30b-a3b-q8,qwen3-8b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,0.0204,-0.00111111,0.198889,-0.0166667,0.133333,0.0522222,True
 xquad,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,quantization,qwen3-4b-bf16,0.00697279,0.01,-0.00666667,0.00166667,-0.0183333,,False
 xquad,qwen3-8b,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,quantization,qwen3-4b-bf16,-0.0523129,-0.065,-0.01,0.01,0.0233333,,True
 xquad,qwen3-8b,qwen3-8b-bf16->qwen3-4b-bf16,qwen3-8b-bf16,qwen3-4b-bf16,model_size,gemma3-12b-bf16 or llama31-8b-bf16,0.320544,0.361667,0.17,0.0366667,0.225,,True

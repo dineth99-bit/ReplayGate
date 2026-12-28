@@ -6,7 +6,7 @@
   ping               a few calls per config to check servers, prompts and the oracle
   build-bank         every (config, item, run): resumable, crash-safe   [the expensive step]
   regrade            recompute grading fields from stored responses (after a parser change)
-  export-bank        sqlite -> bank.npz  (--grading lenient = parser v2, primary | strict = v1)
+  export-bank        sqlite -> bank.npz  (--grading lenient = last stated answer, primary | strict = requested format only)
   sim-bank           simulated bank with the same format (dry runs, planning, tests)
   analyze            all experiments, tables, figures, summary.md      [cheap, offline]
   analyze-suite      the same analysis on several banks + a cross-dataset comparison
@@ -344,7 +344,7 @@ def main(argv=None):
     p.add_argument("--configs", required=True)
     p.add_argument("--out", default="bank.npz")
     p.add_argument("--grading", choices=["lenient", "strict"], default="lenient",
-                   help="lenient = parser v2 (primary); strict = v1 rule (sensitivity analysis)")
+                   help="lenient = parser v3, the last answer that a response states (primary); strict = only the requested format (sensitivity analysis)")
     p.add_argument("--truth-only-from", type=int,
                    help="T>0 runs with index >= this go to the truth pool only (select/gate = split of the first runs)")
     p.set_defaults(fn=cmd_export_bank)

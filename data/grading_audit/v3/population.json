@@ -1,0 +1,17 @@
+{
+ "responses": 944450,
+ "parser": "v3.0",
+ "sampled": 1000,
+ "seed": 2028,
+ "readings_changed": 11643,
+ "grades_changed": 6191,
+ "wrong_to_right": 4559,
+ "right_to_wrong": 1632,
+ "responses_by_layer": {
+  "revised": 11643,
+  "continued": 19018,
+  "long-unmarked": 61206,
+  "fail": 187461,
+  "pass": 665122
+ }
+}

@@ -1,8 +1,10 @@
-"""Export two small outcome banks from the graded raw responses, so that the benchmark needs no raw data:
+"""Export three small outcome banks from the graded raw responses, so that the benchmark needs no raw data:
 
   data/banks/bank_sequential.npz   the two development histories (base model and five prompt proposals each): outcomes on
                                    828 hidden items (12 runs) and 839 development items (6 runs)
   data/banks/bank_ours_fresh.npz   three later, separately collected runs per item of our benchmark (runs 12-14)
+  data/banks/bank_validation.npz   24 more runs per item (runs 20-43) of the versions and languages whose labels were uncertain
+                                   in release 1.0.0; read by experiments/benchmark/labels.py
 
 Outcomes are 1 = wrong answer, 0 = right, 255 = not collected. Usage: python experiments/benchmark/export_extra_banks.py
 [--raw data/raw]"""
@@ -62,3 +64,17 @@ meta = {"configs": names, "runs": [12, 13, 14], "complete": [n for i, n in enume
 np.savez_compressed(ROOT / "data/banks/bank_ours_fresh.npz", fails=F,
                     meta=np.frombuffer(json.dumps(meta).encode(), dtype=np.uint8))
 print("fresh runs", F.shape, "complete configurations", len(meta["complete"]), "collected", int((F != 255).sum()))
+
+# ---- 24 more runs for the labels that were uncertain (data/protocol/VALIDATION_SET.json)
+runs = json.loads((ROOT / "data/protocol/VALIDATION_SET.json").read_text())["runs"]
+arrays, meta = {}, {"runs": runs, "configs": {}}
+for ds in ("ours", "belebele", "mgsm", "global_mmlu", "xquad"):
+    iid, found = {k: i for i, k in enumerate(Bank.load(ROOT / f"data/banks/bank_{ds}.npz").items["item_id"])}, {}
+    for db in sorted(raw.glob(f"val_{ds}_gpu*.sqlite")):
+        for c, item, run, fail in sqlite3.connect(db).execute("SELECT config, item_id, run, fail FROM runs WHERE temp > 0"):
+            if run in runs:
+                found.setdefault(c, np.full((len(iid), len(runs)), 255, dtype=np.uint8))[iid[item], runs.index(run)] = fail
+    meta["configs"][ds] = sorted(found)
+    arrays[ds] = np.stack([found[c] for c in sorted(found)])
+np.savez_compressed(ROOT / "data/banks/bank_validation.npz", meta=np.frombuffer(json.dumps(meta).encode(), dtype=np.uint8), **arrays)
+print("validation runs", {k: (v.shape, int((v != 255).sum())) for k, v in arrays.items()})

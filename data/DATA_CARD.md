@@ -12,8 +12,8 @@ configuration was deployed to users, and the 105 transitions are pairs of model 
 | Model versions | 19 configurations built from 8 open checkpoints (Qwen3, Gemma 3, Llama 3.1 and 3.2) |
 | Items | 4,500 items in five datasets; 4,167 are used after the translation review (862,199 of the responses answer them) |
 | Languages | English, Spanish, Chinese, Hindi, Swahili (MGSM without Hindi, XQuAD without Swahili) |
-| Transitions | 105 pairs of a deployed configuration and a candidate; 78 are harmful under the benchmark's thresholds (more than 1 point worse overall or 2 points in a language, by the reference runs) |
-| Size | 1.2 MB as `.npz` banks, 0.25 MB as one parquet file; raw responses 242 MB (1.5 GB unpacked), a separate file of the release `v1.0.0` |
+| Transitions | 105 pairs of a deployed configuration and a candidate; 74 are harmful under the benchmark's thresholds (more than 1 point worse overall or 2 points in a language, by the reference runs) |
+| Size | 1.2 MB as `.npz` banks, 0.25 MB as one parquet file; raw responses 240 MB (1.5 GB unpacked), a separate file of the release `v2.0.0` |
 | Licences | see [Licences](#licences); they differ by dataset |
 
 ## Files
@@ -27,13 +27,16 @@ configuration was deployed to users, and the 105 transitions are pairs of model 
 | `banks/bank_<dataset>.npz`, `banks/bank_<dataset>_strict.npz` | the same outcomes as arrays, for the primary and the strict grader; read by the benchmark |
 | `banks/bank_ours_fresh.npz` | three more runs per item of our benchmark, collected later with new seeds |
 | `banks/bank_sequential.npz` | the two development histories: a base model and five prompt changes each |
+| `banks/bank_validation.npz` | 24 more runs per item for the labels that were least certain; used only for the intervals of these labels |
 | `benchmark/labels.csv` | 95% intervals of the reference estimates and their class: regression, absence or uncertain |
-| `grading_audit/v2/` | audit of the grader on 1,000 responses: protocol, sample, packets, judgments and results |
+| `benchmark/answer_first.csv` | how often each configuration gives its answer before the working, and the failure rate if that first answer is graded |
+| `grading_audit/v3/`, `grading_audit/v2/` | audits of the current grader (parser v3.0) and of its predecessor (v2.2): protocol, sample, packets, judgments and results |
 | `items/*.jsonl` | the item texts, prompt parts and answers, with SHA-256 manifests |
-| `raw/` (separate file of the release: [ReplayGate-raw-responses.zip](https://github.com/dineth99-bit/ReplayGate/releases/download/v1.0.0/ReplayGate-raw-responses.zip)) | the response texts with grades, seeds and request settings |
+| `raw/` (separate file of the release: [ReplayGate-raw-responses.zip](https://github.com/dineth99-bit/ReplayGate/releases/download/v2.0.0/ReplayGate-raw-responses.zip)) | the response texts with grades, seeds and request settings |
 
-`scripts/export_tables.py` writes the open tables from the banks. `banks/SHA256SUMS` lists checksums. A few more banks in
-`banks/` (`bank_ours_all*`, `bank_ours_r3*`) hold sensitivity variants used by the analyses in `experiments/`.
+`scripts/export_banks.py` builds the banks from the raw responses, and `scripts/export_tables.py` the open tables from
+the banks. `banks/SHA256SUMS` lists checksums. A few more banks in `banks/` (`bank_ours_all*`, `bank_ours_r3*`) hold
+sensitivity variants used by the analyses in `experiments/`.
 
 ## Items
 
@@ -83,55 +86,76 @@ English.
 
 ## Grading
 
-- The **primary grader** reads the final answer even if the response ignores the requested format. The **strict grader**
-  accepts it only in the requested format; it differs on 3.7% of the responses, and the benchmark has been repeated with it.
+- The **primary grader** (parser v3.0) reads the last answer that a response states, even if the response ignores the
+  requested format. The **strict grader** accepts an answer only in the requested format; it differs on 4.1% of the
+  responses, and the benchmark has been repeated with it.
 - Only automatic grading is used: exact match for numbers, IDs and options, normalised containment for spans. The
   released code reproduces all 944,450 stored readings and grades.
 
-**Audit of the grader (`grading_audit/v2/`).** Two language models from one provider each read 1,000 responses, drawn
-from the complete bank in 92 strata (dataset, language and four layers: passes, fails, long responses without an answer
-marker, and responses on which the two graders differ). The protocol, the sample and the instructions were fixed before
-any judge saw a response (`PROTOCOL.md`, `FROZEN.sha256`). A judge saw the question and the response, but not the key,
-the model, the configuration or the reading of the program, and reported the final answer that the response commits to.
-All rates are weighted back to the bank, with 95% intervals.
+**The grader of version 1.0.0 read some guesses as final answers.** The prompts ask for the working first and for the
+answer in the last line, after `####`. Some responses begin with `####` and a number, then work the problem out and arrive
+at another number. Parser v2.2 graded the first one. A review of version 1.0.0 found that this happens mostly in a few
+versions and languages, so that it inflated some of the largest measured harms:
 
-| Measure | Rate |
+| 4-bit instead of 16-bit weights | Answer before the working, 16-bit | 4-bit | Harm, version 1.0.0 | Harm, version 2.0.0 | Harm as corrected by two judges |
+|---|---|---|---|---|---|
+| Llama-3.1-8B, Chinese, MGSM-Rev2 | 9% | 66% | 39.3 points | 16.1 points | 16.1 [16.1, 16.1] |
+| Qwen3-8B, Swahili, MGSM-Rev2 | 3% | 68% | 22.8 points | 16.1 points | 12.8 [8.2, 17.4] |
+| Llama-3.1-8B, Chinese, our items | 12% | 58% | 6.4 points | 1.9 points | 0.3 [-3.0, 3.5] |
+| Qwen3-8B, Swahili, our items | 7% | 47% | 16.3 points | 11.1 points | 9.5 [6.2, 12.7] |
+
+(Used items, temperature 0.7, all stored runs. In the first row the judges changed no grade of the sample, so the interval has
+no width.) Parser v3.0 changed 11,643 readings (1.2%) and 6,191 grades (0.7%): 4,559 from wrong to right and 1,632 from
+right to wrong. Four of the 105 transitions are no longer harmful.
+
+That the 4-bit versions answer first so often is a finding of its own. It is limited to some pairs of model and language.
+Most others hardly change, and for Qwen3-8B in Swahili on Global-MMLU the share falls from 27% to 12%
+(`benchmark/answer_first.csv`). It depends on the prompts used here, which ask for the working first. And the harm that remains is real: also with the last answer, the 4-bit versions are
+wrong more often there.
+
+**Audit of the current grader (`grading_audit/v3/`).** Two language models from one provider each read 1,000 responses that
+played no part in the development of parser v3.0. The protocol, the sample, the instructions and the parser itself were
+fixed before any judge saw a response (`PROTOCOL.md`, `FROZEN.sha256`). A judge saw the question and the response, but not
+the key, the model, the configuration or the reading of the program, and reported the final answer that the response
+commits to. 520 responses, with more weight on difficult ones, estimate the rates for the complete bank. The other 480
+check the four comparisons of the table above.
+
+| Measure (share of the bank) | Rate |
 |---|---|
-| The two judges report the same final answer | 99.1% [98.2, 99.6] |
-| Both judges read another answer than the program | 4.2% [3.0, 5.8] |
-| Both judges arrive at another grade than the program | 2.2% [1.4, 3.5] |
-| of which: the program fails a response that the judges pass | 1.8% [1.1, 3.0] |
-| of which: the program passes a response that the judges fail | 0.4% [0.2, 1.2] |
-| Changed grade by language (en, es, zh, hi, sw) | 1.4%, 2.6%, 2.4%, 1.7%, 3.2% |
-| Changed grade by dataset (ours, Belebele, MGSM-Rev2, Global-MMLU, XQuAD) | 1.9%, 0.8%, 2.8%, 2.0%, 6.9% |
-| Changed grade among responses that the program passes | 0 of 483 [0.0, 0.8] |
+| The two judges report the same final answer | 99.0% [96.3, 99.8] |
+| Both judges read another answer than the program | 3.4% [1.6, 7.2] |
+| Both judges arrive at another grade than the program | 1.5% [0.5, 4.5] |
+| of which: the program fails a response that the judges pass | 1.1% [0.3, 4.0] |
+| of which: the program passes a response that the judges fail | 0.3% [0.0, 2.7] |
+| The same rate for parser v2.2 on the same responses (comparison added after the results were known) | 2.1% [0.8, 5.4] |
 
-After the results were known, the 40 changed grades of the sample were sorted into kinds (`posthoc_categories.csv`). In
-28 the response breaks the answer format: the final answer has no marker (15), a text span stands inside a longer
-sentence, which the program rejects by design (8), or a marker is followed by working and the answer comes later (5).
-The other 12 are defects of the program, about 0.5% of the bank:
+The two parsers differ only where they read another answer. In the sample there are 140 such responses. Both judges reject
+the grade of parser v2.2 for 77 of them and that of parser v3.0 for 5. About half of the remaining 1.5% are XQuAD answers in
+which the text span stands in a longer sentence, which the program rejects by design. Most others are long responses that
+were cut off at 384 tokens before a conclusion.
 
-- digits separated by spaces after the marker, such as `5 2 0`, are read as their first digit;
-- a Chinese numeral inside a word, such as 一 in 一共, is read as the number 1;
-- a marker line that a response uses as a heading (`####` followed by text) is read as the answer;
-- a response that says that the answer cannot be determined, and mentions a number, is read as that number.
+**Audit of parser v2.2 (`grading_audit/v2/`).** The same procedure on another 1,000 responses, in 92 strata, for version
+1.0.0: 2.2% [1.4, 3.5] of the grades change (1.8% false fails, 0.4% false passes), and the judges agree on 99.1%. This audit
+reported an average over the bank and missed that the errors were concentrated in a few versions and languages. Its
+responses, and a packet of 140 unclear ones (`v3/development/`), were then used to develop parser v3.0, so agreement on
+them says little about new responses.
 
-**Limits of the audit.** The program remains the only grader, and the audit changed no grade. Both judges come from one
-provider, so their agreement can overstate their accuracy. No person has checked the grader. An earlier check
-read 480 of the 371,600 responses that the bank held at the time: one language model that knew the key noted the intended
-answer of each response, and, weighted by the kinds of response, 0.25% of the grades changed
-(`grading_audit/GRADING_AUDIT.csv`). The two checks differ in population, sample, reader and blinding, so we cannot say
-which of these explains the difference, and we rely on the second one. To add a judge, give it `PROMPT.md` and the packets, store its answers under
-`judgments/<name>/` and run `python experiments/benchmark/grading_audit.py analyze`.
+**Limits of the audits.** The program remains the only grader. All judges come from one provider, so their agreement can
+overstate their accuracy; the two audits used three models in all. No person has checked the grades. The interval of the third
+audit is wide, because a few responses stand for large parts of the bank. An earlier check read 480 of the 371,600 responses
+that the bank held at the time: one language model that knew the key noted the intended answer, and 0.25% of the grades
+changed (`grading_audit/GRADING_AUDIT.csv`). It differs in population, sample, reader and blinding, and we do not rely on it.
+To add a judge, give it `PROMPT.md` and the packets, store its answers under `judgments/<name>/` and run
+`python experiments/benchmark/grading_audit_v3.py analyze`.
 
-Details: `grading_audit/v2/PROTOCOL.md`, `replaygate/answers.py`.
+Details: `grading_audit/v3/PROTOCOL.md`, `grading_audit/v2/PROTOCOL.md`, `replaygate/answers.py`.
 
 ## Generated items and how representative they are
 
 40% of the items that are used, and 52% of the responses, belong to our generated dataset. For the 19 version pairs that were
 tested on every dataset, the overall change on our items correlates with the average change on the public datasets (Pearson
-0.75, Spearman 0.79) and has the same direction for 89% of the pairs. For a public dataset against the average of the
-others, the Pearson correlation ranges from -0.03 (XQuAD) to 0.90 (MGSM-Rev2). `results/benchmark/transfer.csv` has all
+0.76, Spearman 0.80) and has the same direction for 89% of the pairs. For a public dataset against the average of the
+others, the Pearson correlation ranges from -0.05 (XQuAD) to 0.92 (MGSM-Rev2). `results/benchmark/transfer.csv` has all
 values, and `results/benchmark/public_only.csv` the scores of the gates without our items.
 
 ## Translation quality
@@ -148,10 +172,24 @@ values, and `results/benchmark/public_only.csv` the scores of the gates without 
 ## Reference estimates and their uncertainty
 
 The reference estimate of a transition is the difference between the failure rates of the two versions on the reference
-runs. It is an estimate, not ground truth. Of the 105 overall changes, 31 are certified regressions (above 1 point), 31 are certified absences and 43
-remain uncertain. Of the 379 changes in a non-English language, 93 are certified regressions (above 2 points), 120 are
-certified absences and 166 are uncertain. For the labels nearest to the thresholds we collected 24 more runs per item
-(`benchmark/labels.csv`, column `source`).
+runs. It is an estimate, not ground truth. Of the 105 overall changes, 31 are certified regressions (above 1 point), 33 are
+certified absences and 41 remain uncertain. Of the 379 changes in a non-English language, 90 are certified regressions
+(above 2 points), 123 are certified absences and 166 are uncertain. For the labels nearest to the thresholds we collected
+24 more runs per item (`benchmark/labels.csv`, column `source`). `experiments/benchmark/labels.py` computes the intervals.
+
+**Many labels are noisy.** 57 of the 105 transitions have a label that is certain at the 95% level (49 harmful, 8
+harmless). To see how noisy the rule for harm is, we compared every configuration with itself: from the failure rates of
+its items we drew two complete sets of reference runs and applied the rule to their difference. The label is then
+"harmful" in 15% of the cases, although nothing changed:
+
+| | Ours | Belebele | MGSM-Rev2 | Global-MMLU | XQuAD | All |
+|---|---|---|---|---|---|---|
+| A configuration against itself is labelled harmful | 3% | 9% | 21% | 16% | 27% | 15% |
+
+For single configurations the rate goes up to 47% (`results/benchmark/label_noise.csv`). It is lower for real transitions
+whose change lies far from the thresholds. Still, a part of every decision error is an error of the label and not of the
+gate. The leaderboard and the score files therefore give the decision error on the certain labels as well. Those
+transitions are also the easier cases, so neither number replaces the other.
 
 ## Intended use and limits
 
@@ -165,13 +203,21 @@ public questions in training.
 
 - The 105 transitions are built from 19 configurations of 8 checkpoints in three model families. They are not 105
   independent cases, so intervals resample configurations.
-- Harmful and harmless are labels under the benchmark's thresholds, from an estimate: 43 of the 105 overall changes lie
-  too close to the threshold to be certain, and only 27 transitions are harmless.
+- Harmful and harmless are labels under the benchmark's thresholds, from an estimate: 41 of the 105 overall changes lie
+  too close to the threshold to be certain, and only 31 transitions are harmless.
+- The bank runs out of new responses at large budgets. The gate runs of a pair hold 10,002 different responses on our
+  dataset and only 1,600 to 3,000 on a public one. At 4,000 calls, 54% to 69% of the calls of the stratified gate on a
+  public dataset return a response that the gate has already seen (`results/benchmark/repeated_responses.csv`). The scores
+  at 4,000 and 8,000 calls therefore describe a gate with a limited test set, not one that buys new evidence.
+- A gate is tested on the same questions that define the label. `results/benchmark/unseen_questions.csv` shows how much
+  the scores change if the label comes from other questions.
 - Models have 3 to 30 billion parameters and run on one engine. Hosted models may change in other ways.
 - All tasks have short answers that code can check. Open-ended generation is not covered.
 - Production traffic, incidents and suites are simulated from the bank. No deployment was studied, and real teams choose
   tests in other ways.
-- The grader is a program. Two language-model judges would change about 2% of its grades, and no person has checked it.
+- The grader is a program. Two language-model judges would change about 1.5% of its grades, and no person has checked it.
+  Errors of a grader can gather in a few versions and languages, as in version 1.0.0, and an average over the bank does not
+  show this.
 - Five languages are few, and Swahili is the only one of them that is usually called low-resource.
 - A gate sees only two or three stored runs per item, so repeated units must be treated as clusters.
 
@@ -185,7 +231,7 @@ were not screened for offensive content beyond the grading audit.
 
 The main bank took 73.5 GPU hours on RTX 6000 Ada cards (48 GB), or about 12,800 responses per GPU hour. The three later
 runs per item took 14.3 more. The benchmark itself needs only a CPU: all reference gates on all tracks take one to two
-minutes with 24 to 44 processes, and the complete reproduction of the paper about three minutes on 64 cores.
+minutes with 24 to 44 processes, and the complete reproduction of the paper about four minutes on 64 cores.
 
 ## Licences
 
@@ -202,10 +248,15 @@ Llama 3.2. Gemma outputs are subject to the Gemma Terms of Use.
 
 ## Versions
 
-Version 1.0.0 of the data is the one in release `v1.0.0` of the repository. A change of the data, of the grader or of the
-reference gates gives a new version number and regenerated result files. Corrections are listed here with their date:
+A change of the data, of the grader or of the reference gates gives a new version number and regenerated result files.
+Corrections are listed here with their date:
 
-- 1.0.0: first numbered version. Adds the audit of the grader on 1,000 responses and the list of known defects of the
-  grader above. No outcome changed.
+- **2.0.0 (28 December 2026): all responses graded again with parser v3.0.** 6,191 of 944,450 grades changed (0.7%). 74
+  instead of 78 transitions are harmful; the four that changed became harmless: Llama-3.1-8B from 16 to 4 bits on our items
+  and from 16 to 8 bits on Global-MMLU, and the change from Llama-3.1-8B to Qwen3-8B on Belebele and on Global-MMLU. 57
+  instead of 58 labels are certain. The responses, the items and the pools of runs are the same as in 1.0.0. New files:
+  `banks/bank_validation.npz`, `benchmark/answer_first.csv` and `grading_audit/v3/`.
+- **1.0.0 (26 December 2026):** first numbered version, graded with parser v2.2. It added the audit of that parser on 1,000
+  responses. No outcome changed.
 
 Please report errors through the issue tracker of the repository.

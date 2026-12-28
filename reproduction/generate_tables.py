@@ -6,7 +6,7 @@
   numbers.tex            every number quoted in the text, as \\N{key}
   numbers.csv            the same numbers with their source file and how they are computed
   readme_table.md        the summary table of the README
-Reads results/benchmark/, results/gates/replay_check/, data/benchmark/labels.csv, data/tables/, data/grading_audit/v2/ and
+Reads results/benchmark/, results/gates/replay_check/, data/benchmark/, data/tables/, data/grading_audit/v2/ and v3/, and
 results/calibration/. Takes a few seconds."""
 from __future__ import annotations
 
@@ -52,7 +52,11 @@ VAL, COSTS = read("validity"), read("tuning_costs")
 GATE, MINE = ROOT / "results/gates/replay_check", "replay + check"         # the official run of the example gate
 OFF, OFF_D, OFF_DEC = (pd.read_csv(GATE / f"{f}.csv") for f in ("scores", "differences", "decisions"))
 OFF = OFF[OFF["traffic"] == MAIN].set_index("budget")
-AUDIT_DIR = ROOT / "data/grading_audit/v2"
+UNSEEN, SPLITS, UDIFF = read("unseen_questions").set_index(["gate", "budget", "questions"]), read("unseen_questions_splits"), read("unseen_questions_differences")
+NOISE, REPEAT = read("label_noise").set_index("dataset"), read("repeated_responses").set_index(["gate", "budget", "dataset"]).sort_index()
+FIRST = pd.read_csv(ROOT / "data/benchmark/answer_first.csv")
+AUDIT3 = ROOT / "data/grading_audit/v3"                                     # the audit of the current parser
+AUDIT_DIR = ROOT / "data/grading_audit/v2"                                 # the audit of its predecessor
 AUDIT = pd.read_csv(AUDIT_DIR / "summary.csv").set_index(["by", "level", "judge", "measure"])
 KIND, KIND_DIFF = read("by_change").set_index(["change", "gate", "budget"]), read("by_change_differences")
 THR = read("thresholds").set_index(["eps_lang", "gate", "budget"])
@@ -104,6 +108,7 @@ count("n-changes-new", (CERT["source"] == "24 new runs").sum(), src, "changes wh
 cl = LAB[[f"c_{q}" for q in ("pop", *LANGS)]]
 has = LAB[[f"d_{q}" for q in ("pop", *LANGS)]].notna().to_numpy()
 count("n-harm-cert", (((cl == "regression").to_numpy() & has).any(axis=1) & harm).sum(), src, "harmful transitions with a certified regression, overall or in a language")
+count("n-cert", ((((cl == "regression").any(axis=1)) & harm) | (((cl == "absence").to_numpy() | ~has).all(axis=1) & ~harm)).sum(), src, "transitions with a certain label")
 count("n-harmless-cert", (((cl == "absence").to_numpy() | ~has).all(axis=1) & ~harm).sum(), src, "harmless transitions whose changes are all certified absences")
 
 src = "data/tables/outcomes.parquet, items.csv"
@@ -371,8 +376,8 @@ src = "results/benchmark/thresholds.csv"
 for b in SHOWN:
     w = [min(VALID, key=lambda g: THR.loc[(e, g, b), "decision_error"]) for _, e in LEVELS]
     count(f"thr-replay-{b}", sum(g.startswith("replay") for g in w), src, f"threshold pairs (of 5) at which a replay gate has the lowest decision error, {b} calls")
-A = pd.read_csv(ROOT / "results/calibration/pool_resampled_aa_summary.csv").query("dataset == 'all'").set_index(["gate", "kind"])
-src = "results/calibration/pool_resampled_aa_summary.csv"
+A = pd.read_csv(ROOT / "results/benchmark/pool_resampled_aa_summary.csv").query("dataset == 'all'").set_index(["gate", "kind"])
+src = "results/benchmark/pool_resampled_aa_summary.csv"
 num("naive-fb", pct(A.loc[("G3", "naive"), "aa_rate"], 0), src, "false blocks of a traffic sample tested as if repeated units were independent")
 num("clustered-fb", pct(A.loc[("G3", "clustered"), "aa_rate"], 0), src, "the same with the item-clustered test")
 cfg = json.loads((ROOT / "configs/benchmark/default.json").read_text())
@@ -444,8 +449,105 @@ count("audit-cat-program-k", sum(AUDIT.loc[("posthoc_category", c, "consensus", 
       "confirmed changed grades of the sample that are defects of the program (post hoc kinds declined, parser_defect)")
 num("audit-cat-program", pct(sum(AUDIT.loc[("posthoc_category", c, "consensus", "grade_change"), "estimate"] for c in ("declined", "parser_defect"))), src,
     "weighted share of the bank with a confirmed changed grade that is a defect of the program")
-strict_diff = pop["responses_by_layer"]["sensitive"]
-num("strict-differs", pct(strict_diff / pop["responses"]), "data/grading_audit/v2/population.json", "share of the responses on which the strict grader and the primary grader differ")
+strict_diff = strict_all = 0
+for ds in DATA:
+    with np.load(ROOT / f"data/banks/bank_{ds}.npz") as a, np.load(ROOT / f"data/banks/bank_{ds}_strict.npz") as b:
+        for k in ("fails__t", "fails__t0"):
+            strict_diff, strict_all = strict_diff + int((a[k] != b[k]).sum()), strict_all + a[k].size
+assert strict_all == sum(n_resp.values()), "the strict banks do not cover the bank of the paper"
+num("strict-differs", pct(strict_diff / strict_all), "data/banks/*_strict.npz", "share of the responses on which the strict grader and the primary grader differ")
+
+# ---- the third audit: parser v3.0
+src = "data/grading_audit/v3"
+P3 = json.loads((AUDIT3 / "population.json").read_text())
+assert P3["responses"] == sum(n_resp.values()), "the third audit does not cover the bank of the paper"
+S3 = pd.read_csv(AUDIT3 / "summary.csv").set_index(["by", "level", "judge", "measure"])
+for k, m in (("n", "sampled"), ("reread", "readings_changed"), ("regraded", "grades_changed"), ("up", "wrong_to_right"), ("down", "right_to_wrong")):
+    count(f"audit3-{k}", P3[m], src + "/population.json", m.replace("_", " "))
+num("audit3-regraded-share", pct(P3["grades_changed"] / P3["responses"]), src + "/population.json", "share of the grades that parser v3.0 changed")
+for k, judge, m in (("agree", "all", "judges_agree"), ("change", "consensus", "grade_change"), ("ff", "consensus", "false_fail"), ("fp", "consensus", "false_pass"),
+                    ("change-a", "judge_a", "grade_change"), ("change-b", "judge_b", "grade_change"), ("misread", "consensus", "misread")):
+    r = S3.loc[("all", "all", judge, m)]
+    num(f"audit3-{k}", pct(r["estimate"]), src + "/summary.csv", f"{m}, {judge}: weighted share of the bank")
+    num(f"audit3-{k}-ci", f"[{pct(r['lo'])}, {pct(r['hi'])}]", src + "/summary.csv", "its 95% interval (Wilson, effective sample size)")
+    count(f"audit3-{k}-k", r["events"], src + "/summary.csv", f"sampled responses with {m}, {judge}")
+count("audit3-bank", S3.loc[("all", "all", "consensus", "grade_change"), "n"], src + "/summary.csv", "responses of the part that estimates the rates for the bank")
+for r in pd.read_csv(AUDIT3 / "parsers.csv").itertuples():
+    if r.layer in ("all", "revised"):
+        k = f"parser-{'new' if r.parser == 'v3.0' else 'old'}-{r.layer}"
+        num(k, pct(r.estimate), src + "/parsers.csv", f"changed grades on which both judges agree, parser {r.parser}, {r.layer} responses")
+        count(f"{k}-k", r.events, src + "/parsers.csv", f"the same, sampled responses of {r.n}")
+        count(f"{k}-n", r.n, src + "/parsers.csv", "sampled responses")
+HARM3 = pd.read_csv(AUDIT3 / "harm.csv")
+CASE = {("mgsm", "zh"): "mz", ("mgsm", "sw"): "ms", ("ours", "zh"): "oz", ("ours", "sw"): "os"}
+for r in HARM3.to_dict("records"):
+    k = CASE[(r["dataset"], r["language"])]
+    for name, text in (("v3", "parser v3.0"), ("v22", "parser v2.2")):
+        num(f"harm-{k}-{name}", pct(r[f"harm_{name}"]), src + "/harm.csv", f"harm of 4-bit weights, {r['model']}, {r['language']}, {r['dataset']}, {text}, points")
+        num(f"harm-{k}-{name}-0", pct(r[f"harm_{name}"], 0), src + "/harm.csv", "the same, rounded")
+        num(f"harm-{k}-{name}-judged", sgn(r[f"judged_from_{name}"]), src + "/harm.csv", "the same as corrected by the judges")
+        num(f"harm-{k}-{name}-judged-ci", ci(r[f"judged_from_{name}_lo"], r[f"judged_from_{name}_hi"]), src + "/harm.csv", "its 95% interval")
+num("harm-diff-max", pct((HARM3["harm_v22"] - HARM3["harm_v3"]).max()), src + "/harm.csv", "largest fall of the measured harm of 4-bit weights from parser v2.2 to v3.0, points")
+count("dev-n", len(pd.read_csv(AUDIT3 / "development/sample.csv")), src + "/development/sample.csv", "further responses used to develop parser v3.0")
+inside = [r["judged_from_v3_lo"] - 1e-9 <= r["harm_v3"] <= r["judged_from_v3_hi"] + 1e-9 for r in HARM3.to_dict("records")]
+count("harm-inside", sum(inside), src + "/harm.csv", "comparisons (of 4) in which the harm under parser v3.0 lies in the interval of the judges")
+
+src = "data/benchmark/answer_first.csv"
+F2 = FIRST.assign(k=FIRST["answer_first"] * FIRST["responses"], a=FIRST["wrong_first"] * FIRST["responses"], b=FIRST["wrong_final"] * FIRST["responses"])
+F2 = F2.groupby(["dataset", "language", "configuration"])[["k", "a", "b", "responses"]].sum()
+F2 = F2[["k", "a", "b"]].div(F2["responses"], axis=0).rename(columns={"k": "answer_first", "a": "wrong_first", "b": "wrong_final"})
+for (ds, l), k in CASE.items():
+    model = "llama31-8b" if l == "zh" else "qwen3-8b"
+    x, y = (F2.loc[(ds, l, f"{model}-{v}")] for v in ("bf16", "q4"))
+    num(f"first-{k}-16", pct(x["answer_first"], 0), src, f"responses that give the answer before the working, {model}-bf16, {l}, {ds}")
+    num(f"first-{k}-4", pct(y["answer_first"], 0), src, f"the same with 4-bit weights")
+    num(f"first-{k}-harm-first", pct(y["wrong_first"] - x["wrong_first"]), src, "harm of 4-bit weights if the first marked answer is graded, points")
+    num(f"first-{k}-harm-final", pct(y["wrong_final"] - x["wrong_final"]), src, "harm of 4-bit weights under the grader, points")
+for v, name in (("bf16", "16"), ("q4", "4")):
+    x = [F2.loc[(ds, l, f"{'llama31-8b' if l == 'zh' else 'qwen3-8b'}-{v}"), "answer_first"] for ds, l in CASE]
+    num(f"first-{name}-lo", pct(min(x), 0), src, f"smallest share of answers before the working in the four comparisons, {name} bits")
+    num(f"first-{name}-hi", pct(max(x), 0), src, f"largest share of answers before the working in the four comparisons, {name} bits")
+    num(f"first-gs-{name}", pct(F2.loc[("global_mmlu", "sw", f"qwen3-8b-{v}"), "answer_first"], 0), src, f"answers before the working, Qwen3-8B, Swahili, Global-MMLU, {name} bits")
+
+src = "results/benchmark/label_noise.csv"
+for ds, r in NOISE.iterrows():
+    num(f"noise-{ds.replace('_', '')}", pct(r["harmful"], 0), src, f"unchanged pairs that the rule for harm calls harmful, {ds}")
+num("noise-max", pct(NOISE.drop(index="all")["highest"].max(), 0), src, "the same, highest rate of one configuration")
+src = "results/benchmark/repeated_responses.csv"
+for g, k in (("stratified", "str"), ("per-language", "lang"), ("replay + check", "check")):
+    for b in (1000, 4000, 8000):
+        x = REPEAT.loc[(g, b)]["repeated"]
+        num(f"repeat-{k}-{b}-ours", pct(x["ours"], 0), src, f"calls that return a response that the decision has seen before, {g}, {b} calls, our dataset")
+        num(f"repeat-{k}-{b}-lo", pct(x.drop("ours").min(), 0), src, "the same, smallest rate of a public dataset")
+        num(f"repeat-{k}-{b}-hi", pct(x.drop("ours").max(), 0), src, "the same, largest rate of a public dataset")
+st = REPEAT.loc[("stratified", 4000)]["stored"]
+count("stored-lo", st.drop("ours").min(), src, "stored gate responses of a pair of versions, public dataset with the fewest")
+count("stored-hi", st.drop("ours").max(), src, "the same, public dataset with the most")
+count("stored-ours", st["ours"], src, "the same, our dataset")
+
+FIXED, UGATES = "fixed questions", [*[g for g in VALID if g != "replay x3"], MINE, "fixed questions"]
+UKEY = KEY | {MINE: "check", FIXED: "fixed"}
+src = "results/benchmark/unseen_questions.csv"
+for g in UGATES:
+    for b in SHOWN:
+        for q in ("same", "unseen", "all"):
+            r = UNSEEN.loc[(g, b, q)]
+            num(f"un-{UKEY[g]}-{b}-{q}", pct(r["decision_error"]), src, f"decision_error, {g}, {b} calls, questions: {q}")
+        num(f"un-{UKEY[g]}-{b}-loss", pct(UNSEEN.loc[(g, b, "unseen"), "decision_error"] - UNSEEN.loc[(g, b, "same"), "decision_error"]), src, "unseen minus same, points")
+        num(f"un-{UKEY[g]}-{b}-fb", pct(UNSEEN.loc[(g, b, "same"), "false_block"]), src, f"false_block, {g}, {b} calls, half of the questions")
+src = "results/benchmark/unseen_questions_differences.csv"
+for r in UDIFF.to_dict("records"):
+    for f, s, d, lo, hi in ((r["first"], r["second"], r["diff"], r["lo"], r["hi"]), (r["second"], r["first"], -r["diff"], -r["hi"], -r["lo"])):
+        k = f"un-d-{UKEY[f]}-{UKEY[s]}-{r['budget']}-{r['questions']}"
+        num(k, sgn(d), src, f"decision_error, {f} minus {s}, {r['budget']} calls, questions: {r['questions']}, points")
+        num(f"{k}-ci", ci(lo, hi), src, "95% interval of the difference above")
+src = "results/benchmark/unseen_questions_splits.csv"
+x = SPLITS[SPLITS["budget"] == 4000].pivot(index="split", columns="gate", values="unseen")
+count("un-splits", len(x), src, "random splits of the questions")
+count("un-check-ahead", (x[MINE] < x["stratified"]).sum(), src, "splits in which replay + check has a lower decision error than stratified on unseen questions, 4,000 calls")
+same = SPLITS.groupby("split")["same_label"].first()
+num("un-same-lo", pct(same.min(), 0), src, "transitions with the same label in both halves of the questions, lowest split")
+num("un-same-hi", pct(same.max(), 0), src, "the same, highest split")
 
 (OUT / "numbers.tex").write_text("% generated by reproduction/generate_tables.py; do not edit\n" + "".join(
     f"\\expandafter\\def\\csname num@{k}\\endcsname{{{n['value']}}}\n" for k, n in NUM.items()))
@@ -488,7 +590,7 @@ table("bank", [*rows, "\\midrule", row("All", 5, f"{int(ITEMS['used'].sum()):,}"
 
 out = []
 for gates, mark in ((VALID, True), (INVALID, False)):
-    spec = [(col(sc, b), sc != "false_block") for b in SHOWN for sc in ("false_block", "shipped_harm", "blocked_harmless", "decision_error")]
+    spec = [(col(sc, b), sc != "false_block") for b in SHOWN for sc in ("false_block", "shipped_harm", "blocked_harmless", "decision_error", "decision_error_certified")]
     c = columns(gates, spec, mark)
     mix = columns(gates, [(col("mixup_harmless", b, SEP), True) for b in (250, 4000)], mark)
     out += [row(nm(g), *c[g], *mix[g], f"{S0.loc[(g, 4000), 'calls']:,.0f}") for g in gates] + (["\\midrule"] if mark else [])
@@ -630,6 +732,25 @@ for by, level, text in [*(("language", l, NAMES_L[l]) for l in LANGS), ("all", "
                     pct(est(by, level, "consensus", "false_pass")["estimate"])))
 table("audit", rows)
 
+rows, est3 = [], lambda level, judge, m: S3.loc[("all" if level == "all" else "layer", level, judge, m)]  # noqa: E731
+OLD3 = pd.read_csv(AUDIT3 / "parsers.csv").query("parser == 'v2.2'").set_index("layer")["estimate"]
+for level in (*P3["responses_by_layer"], "all"):                   # the audit of the present parser by layer
+    if level == "all":
+        rows.append("\\midrule")
+    c, a, k = est3(level, "consensus", "grade_change"), est3(level, "all", "judges_agree"), P3["responses_by_layer"].get(level, P3["responses"])
+    rows.append(row(level.replace("-", " ").capitalize(), pct(k / P3["responses"]), int(a["n"]), pct(a["estimate"]), f"{pct(c['estimate'])} [{pct(c['lo'])}, {pct(c['hi'])}]",
+                    pct(est3(level, "consensus", "false_fail")["estimate"]), pct(est3(level, "consensus", "false_pass")["estimate"]), pct(OLD3[level])))
+table("audit3", rows)
+
+rows = []                                                          # harm of 4-bit weights where the parser matters most
+for ds, l in CASE:
+    r, k = HARM3.set_index(["dataset", "language"]).loc[(ds, l)], CASE[(ds, l)]
+    judged = lambda v: f"{sgn(r[f'judged_from_{v}'])} {ci(r[f'judged_from_{v}_lo'], r[f'judged_from_{v}_hi'])}"  # noqa: E731
+    rows.append(row(f"{GROUP[r['model']]}, {NAMES_L[l]}", DATA[ds], *(NUM[f"first-{k}-{b}"]["value"] for b in (16, 4)), pct(r["harm_v22"]), pct(r["harm_v3"]), judged("v3")))
+table("answerfirst", rows)
+cells = columns(UGATES, [({g: UNSEEN.loc[(g, b, q), "decision_error"] for g in UGATES}, True) for b in SHOWN for q in ("same", "unseen")])
+table("unseen", [row({MINE: "\\emph{replay + check}", FIXED: "\\emph{fixed questions}"}.get(g, nm(g)), *cells[g]) for g in UGATES])
+
 # The summary table of the README: the 13 reference gates and the submitted gate of the case study. Ranked gates come first,
 # each group in the order of its decision error at 4,000 calls. Bold: the lowest decision error of a ranked gate at that budget.
 score = lambda g, b: OFF.loc[b] if g == MINE else S0.loc[(g, b)]  # noqa: E731
@@ -637,13 +758,14 @@ RANKED = [MINE, *VALID, "always-ship"]
 for g in [*RANKED, *INVALID]:                 # "valid" as on the leaderboard: not shown to block unchanged pairs above the error level
     assert all((score(g, b)["false_block_lo"] > cfg["alpha"]) == (g in INVALID) for b in SHOWN), g
 low = [min(score(h, b)["decision_error"] for h in RANKED) for b in SHOWN]
-lines = ["| Gate | Decision error, 250 calls | 1,000 calls | 4,000 calls | Harmful shipped | Harmless blocked | Unchanged blocked |", "|---|---|---|---|---|---|---|"]
+lines = ["| Gate | Decision error, 250 calls | 1,000 calls | 4,000 calls | On certain labels | Harmful shipped | Harmless blocked | Unchanged blocked |",
+         "|---|---|---|---|---|---|---|---|"]
 for gates in (RANKED, INVALID):
     for g in sorted(gates, key=lambda h: score(h, 4000)["decision_error"]):
         r, err = score(g, 4000), [score(g, b)["decision_error"] for b in SHOWN]
         cells = [f"**{pct(e)}**" if g in RANKED and e == m else pct(e) for e, m in zip(err, low)]
         mark = " (submitted)" if g == MINE else "" if g in RANKED else " (not valid)"
-        lines.append(f"| {g}{mark} | " + " | ".join(cells) + f" | {pct(r['shipped_harm'])} | {pct(r['blocked_harmless'])} | {pct(r['false_block'])} |")
+        lines.append(f"| {g}{mark} | " + " | ".join(cells) + f" | {pct(r['decision_error_certified'])} | {pct(r['shipped_harm'])} | {pct(r['blocked_harmless'])} | {pct(r['false_block'])} |")
 (OUT / "readme_table.md").write_text("\n".join(lines) + "\n")
 
 # ------------------------------------------------------------------------------------------------ figures

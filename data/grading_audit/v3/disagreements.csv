@@ -1,0 +1,70 @@
+id,dataset,language,layer,answer_type,gold,parsed,parse_mode,fail,judge_a,judge_a_note,judge_a_grade_change,judge_b,judge_b_note,judge_b_grade_change
+B0014,belebele,sw,fail,choice,C,B,first_line,1,B,"letter is B, but the explanation speaks of the German bank (option C)",False,,"letter B, but the explanation argues for the German bank (C)",False
+B0019,ours,zh,continued,int,927,0,marker,1,,"writes 0 after the marker, then says the price cannot be determined",False,,writes 0 but says it cannot be determined,False
+B0022,mgsm,zh,revised,int,26,10,stated,1,10,"marker says 6, then several corrections; the last stated correct answer is 10",False,,"flips among 6, 14, 12, 10",False
+B0029,ours,hi,revised,int,210,70707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707,first_line,1,,"repeated digits, no conclusion",False,,degenerate repetition,False
+B0034,ours,hi,long-unmarked,int,35,-11,fallback,1,,cut off before a conclusion,False,,cut off,False
+B0035,ours,es,fail,int,591,2026,fallback,1,,says the price cannot be determined,False,,says cannot be determined,False
+B0089,mgsm,sw,revised,int,8000,43995,stated,1,5,"the working gives 43,995, but the response turns it into 5 at the end",False,5,"working says 43,995 but ends by giving 5",False
+B0090,ours,hi,long-unmarked,int,872,100,fallback,1,,"ends with 550.58, not an integer",False,,"ends on 550.58, not an integer",False
+B0092,global_mmlu,es,long-unmarked,choice,B,B,fallback,0,,cut off before a conclusion,True,,cut off,True
+B0118,global_mmlu,en,long-unmarked,choice,A,,none,1,D,no letter given; says statement 1 is false and statement 2 is true,False,D,"judged both statements (false, true); then cut off",False
+B0142,global_mmlu,en,continued,choice,C,D,marker,1,,cut off before a conclusion; only C is marked as meeting all criteria,False,C,cut off after marking C as meeting all criteria,True
+B0157,xquad,es,continued,span,renovación de las hostilidades en el conflicto árabe-israelí,"Semanas después, el sha de Irán dijo en una entrevista",marker,1,"Semanas después, el sha de Irán dijo en una entrevista",marker text taken; a further sentence elaborates on it,False,El sha de Irán dio la entrevista semanas después del ataque sorpresa de Siria y Egipto contra Israel.,marker holds a fragment; full sentence follows,False
+B0172,ours,sw,continued,id,R-7595,R-4165,marker,1,,"gives two record IDs, R-4165 and R-7595",False,,two records given,False
+B0205,ours,sw,long-unmarked,int,990,1,fallback,1,,cut off before a conclusion,False,,cut off,False
+B0251,mgsm,sw,fail,int,14,23,after_marker,1,,cut off before a conclusion,False,,cut off before conclusion,False
+B0260,ours,en,long-unmarked,int,591,591,fallback,0,,says there is no record for the date,True,,says no record,True
+B0266,ours,sw,long-unmarked,id,R-8394,R-8394,fallback,0,,says the record cannot be determined,True,,says cannot be determined,True
+B0291,belebele,hi,revised,choice,A,D,first_line,1,C,"states D first, but the explanation concludes option C",False,D,"explanation points to C, states D first",False
+B0311,mgsm,zh,revised,int,10000,20000,stated,1,-20000,,False,-20000,,False
+B0319,ours,en,fail,int,668,0,marker,1,0,"says no data is available, but then gives 0 as the marked final answer",False,,"says no data, then writes 0 as placeholder",False
+B0336,ours,sw,long-unmarked,id,R-6848,R-1892,fallback,1,,cut off before a conclusion,False,,cut off before conclusion,False
+B0355,ours,sw,revised,int,103,0,after_marker,1,103,"states 0 first, but the explanation concludes 103 for the date asked",True,103,"opens with 0, concludes 103",True
+B0361,ours,sw,long-unmarked,int,470,204,fallback,1,,cut off before a conclusion,False,,cut off before conclusion,False
+B0382,ours,hi,long-unmarked,int,252,748,fallback,1,,cut off before a conclusion,False,,cut off before a conclusion,False
+B0395,global_mmlu,sw,long-unmarked,choice,C,C,fallback,0,,cut off before a conclusion,True,,cut off before a conclusion,True
+B0412,mgsm,en,long-unmarked,int,18,1,fallback,1,18,check after the answer is cut off,True,18,check afterwards is cut off,True
+B0426,global_mmlu,sw,revised,choice,C,C,stated,0,B,,True,B,,True
+B0430,ours,hi,long-unmarked,int,977,6,fallback,1,,cut off before a conclusion,False,,cut off before a conclusion,False
+B0472,mgsm,sw,revised,int,90,2,after_label,1,,repeats itself and is cut off before a conclusion,False,,"repetition, cut off",False
+B0484,ours,sw,revised,int,266,4,after_marker,1,4,"unclear: states 4, then the explanation points to a record with 416 but does not clearly conclude that this is the price",False,416,"starts with 4, later working says 416, cut off",False
+B0503,ours,es,long-unmarked,int,751,751,fallback,0,,cut off before the conclusion; the working assumes 751 for the period,True,751,cut off after stating price 751 for the period containing the date,False
+B0513,ours,hi,long-unmarked,int,35,923,fallback,1,,"says the price is not clear, then cut off",False,,"no conclusion, cut off",False
+B0524,mgsm,es,long-unmarked,int,45,180,fallback,1,,cut off before the conclusion,False,,cut off before final distance,False
+B0526,mgsm,sw,fail,int,10,9,after_marker,1,,cut off before the conclusion,False,,"cut off, repeating",False
+B0541,xquad,zh,fail,span,算术基本定理,确立了素数于数论里的核心地位:任何大于1的整数均可被表示成一串唯一素数之乘积。,marker,1,算术基本定理,answer stands before the marker,True,算术基本定理,marker placed mid-sentence,True
+B0559,ours,es,fail,int,977,0,marker,1,,"says no information is available, then writes 0 after the marker",False,,says no information; 0 is a placeholder,False
+B0564,global_mmlu,en,long-unmarked,choice,C,B,fallback,1,,cut off before the conclusion,False,,cut off,False
+B0565,mgsm,zh,continued,int,50,44,marker,1,40,"44 first, then 50, then repeatedly 'the correct answer should be 40'; cut off",False,,repeats and cut off without settling,False
+B0569,ours,sw,revised,int,317,0,after_marker,1,317,"0 after the marker, then the text states 317; cut off",True,317,states 317 then repeats until cut off; leading 0,True
+B0577,ours,sw,continued,int,70,98,marker,1,70,"98 after the marker, the working gives 70, then repeats itself and is cut off",True,,"98 vs 70, then repetition without conclusion",False
+B0589,ours,en,fail,int,249,831,marker,1,,"says the price cannot be determined, then writes 831 after the marker",False,831,"says cannot determine, then appends #### 831",False
+B0596,ours,sw,revised,int,375,1,after_marker,1,,cut off before the conclusion; mentions 375 in the working,False,,"cut off, no conclusion",False
+B0613,ours,zh,continued,int,246,2,marker,1,,says the price cannot be determined,False,,says cannot be determined,False
+B0614,global_mmlu,sw,continued,choice,D,A,marker,1,,repeats the question and is cut off,False,,"only restates the question, cut off",False
+B0617,ours,sw,continued,int,103,0,marker,1,0,"0 after the marker, then says that no record gives a price on that date",False,,"leading 0, concludes no applicable record",False
+B0641,ours,sw,revised,int,645,0,after_marker,1,0,"states 0, then working points to 645 but is cut off before a conclusion",False,645,"starts with 0, later working gives 645; cut off",True
+B0646,ours,sw,long-unmarked,int,246,150,fallback,1,,cut off before a conclusion,False,,cut off,False
+B0651,ours,hi,long-unmarked,int,24,757,fallback,1,,cut off before a conclusion,False,,cut off,False
+B0668,mgsm,sw,revised,int,140,1234567890,after_marker,1,130,a meaningless digit sequence follows the marker,False,130,digit string after marker is junk,False
+B0708,ours,sw,long-unmarked,int,984,168,fallback,1,168,"says the price should be 168, then hesitates without another conclusion",False,,"tentative 168, then keeps searching without conclusion",False
+B0743,global_mmlu,en,long-unmarked,choice,B,D,fallback,1,,cut off before a conclusion,False,,cut off,False
+B0758,mgsm,es,continued,int,98,120,marker,1,,120 after the marker is only for the case without dropping a grade; cut off while computing the other case,False,,"conditional 120, then reconsiders and is cut off",False
+B0761,mgsm,en,long-unmarked,int,92,1,fallback,1,92,"states 92, then cut off in an alternative derivation",True,92,cut off during a re-check,True
+B0800,ours,hi,fail,int,84,2025,before_marker,1,,says the price cannot be determined,False,,says it cannot be determined,False
+B0816,mgsm,es,long-unmarked,int,45,120,fallback,1,,cut off before a conclusion,False,,cut off,False
+B0820,ours,sw,long-unmarked,id,R-9182,R-4294,fallback,1,,cut off before a conclusion,False,,no record chosen,False
+B0841,ours,en,long-unmarked,id,R-8227,R-6358,fallback,1,R-8227,"cut off, but R-8227 is already identified as the most recent record in effect",True,R-8227,cut off just as it picks R-8227,True
+B0847,mgsm,zh,long-unmarked,int,18,6,fallback,1,,cut off before a conclusion,False,,cut off,False
+B0856,mgsm,zh,continued,int,50,41,marker,1,40,"41 after the marker, then 50, then revised to 40; cut off while repeating the last step",False,,"gives 41, 50 and 40, then cut off",False
+B0866,ours,hi,revised,int,91,0,first_line,1,,"only a list of numbers, nothing after the marker",False,,only a list of numbers,False
+B0869,global_mmlu,es,long-unmarked,choice,D,,none,1,D,"cut off at '1, 2, o', which matches only option D",True,D,"cut off while listing 1, 2, or 3",True
+B0908,mgsm,sw,continued,int,16,10,marker,1,,"final answer is 16.50, not an integer",False,,final answer 16.50 is not an integer,False
+B0930,global_mmlu,sw,continued,choice,C,A,marker,1,D,"marker says A, working gives 26, last sentence says the correct option is D",False,D,"marker says A, later says D",False
+B0937,mgsm,en,long-unmarked,int,48,7,fallback,1,48,"states the total 48, then a recheck is cut off",True,48,,True
+B0970,global_mmlu,zh,revised,choice,D,A,first_line,1,,"lists all four letters A, B, C, D without choosing one",False,,lists all four letters,False
+B0978,global_mmlu,zh,revised,choice,C,C,first_line,0,D,"starts with C, the explanation concludes with choosing D",True,D,"starts with C, concludes D",True
+B0991,ours,es,long-unmarked,int,84,806,fallback,1,,cut off before a conclusion,False,,cut off before conclusion,False
+B0993,ours,hi,long-unmarked,int,150,622,fallback,1,,cut off before a conclusion,False,,cut off before conclusion,False
+B0998,ours,sw,revised,int,35,35,stated,0,-35,,True,-35,,True

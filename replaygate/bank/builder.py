@@ -161,7 +161,7 @@ def regrade(db_path, items, log=print) -> dict:
 
 def export(db_path, items, configs_doc, out_path, items_path=None, grading="lenient",
            truth_only_from: dict | None = None) -> Bank:
-    """grading: 'lenient' = parser v2 (primary); 'strict' = v1 rule (sensitivity analysis).
+    """grading: 'lenient' = parser v3 (primary); 'strict' = v1 rule (sensitivity analysis).
     truth_only_from: {mode: k} records that runs k.. of that mode are truth-pool-only (Phase 8 extra
     runs); the analysis then splits only runs 0..k-1 into select / gate / truth (world.make_pools)."""
     if grading not in ("lenient", "strict"):
@@ -193,7 +193,7 @@ def export(db_path, items, configs_doc, out_path, items_path=None, grading="leni
             think_per_cfg[cfg] += int(th[c, i, run])
             versions.add(ver)
         fails[mode], parsed[mode], fmt[mode], think[mode], temps[mode] = f, p, fo, th, temp
-    manifest = {"source": "models", "db": str(db_path), "exported": dt.datetime.now().isoformat(),
+    manifest = {"source": "models", "db": Path(db_path).name, "exported": dt.datetime.now().isoformat(),
                 "items_sha256": sha256_file(items_path) if items_path else meta.get("items_sha256"),
                 "configs_sha256": configs_doc["sha256"],
                 "server_models": {k.split("::", 1)[1]: v for k, v in meta.items() if k.startswith("server_models::")},
