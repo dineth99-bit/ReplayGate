@@ -85,3 +85,9 @@ excluded, as in the LLM review.
 | `audit_rules.py` | The allowed values and the flag rule. |
 | `second_review.py` | Draws Reviewer 2's sample. |
 | `ingest.py` | Validates the entries, combines the reviews, computes agreement and writes the results; `--dir` reads the sheets of another folder. |
+
+## A small check of the grader
+
+`grading/grading_check.xlsx` holds responses in Chinese and Swahili in which the grader and its predecessor read
+different answers. All answers are whole numbers. Nobody has filled it in yet. `python human_audit/grading_check.py score`
+compares a filled sheet in `completed/` with the grader, its predecessor and the two language-model judges.

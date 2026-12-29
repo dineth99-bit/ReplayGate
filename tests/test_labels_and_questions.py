@@ -23,7 +23,7 @@ def script(path: str):
     return module
 
 
-uq, labels, banks = (script(f) for f in ("experiments/benchmark/unseen_questions.py", "experiments/benchmark/labels.py", "scripts/export_banks.py"))
+labels, banks, fixed = (script(f) for f in ("experiments/benchmark/labels.py", "scripts/export_banks.py", "examples/fixed_questions.py"))
 
 
 # ------------------------------------------------------------------------------------------ certain labels
@@ -76,7 +76,7 @@ def test_a_gate_on_one_half_sees_only_its_questions_and_the_label_follows_from_t
 
 
 def test_the_gate_for_fixed_questions_keeps_its_budget_and_finds_a_clear_change():
-    gate, w = uq.FixedQuestions(), load_world("mgsm")
+    gate, w = fixed.FixedQuestions(), load_world("mgsm")
     t = release_table(("mgsm",)).set_index("pair")
     names = [c["name"] for c in w.bank.configs]
     worst = max(releases(w, "release"), key=lambda r: t.loc[f"{names[r.base]}->{names[r.cand]}", "d_pop"])
@@ -105,12 +105,12 @@ def table(after: str) -> dict[str, list[str]]:
 
 
 def test_the_guide_shows_the_stored_shares_of_repeated_responses():
-    R = pd.read_csv(RES / "repeated_responses.csv").query("gate == 'stratified'").set_index(["budget", "dataset"])["repeated"]
+    R = pd.read_csv(RES / "repeated_responses.csv").query("gate == 'stratified' and pool == 'stored'").set_index(["budget", "dataset"])["repeated"]
     t = table("return a response for the second time")
     assert t.pop("Calls per decision") == ["Ours", "Belebele", "Global-MMLU", "MGSM-Rev2", "XQuAD"]
     for b, cells in t.items():
         assert cells == [f"{100 * R[int(b.replace(',', '')), d]:.0f}%" for d in ("ours", "belebele", "global_mmlu", "mgsm", "xquad")], b
-    stored = pd.read_csv(RES / "repeated_responses.csv").groupby("dataset")["stored"].first()
+    stored = pd.read_csv(RES / "repeated_responses.csv").query("pool == 'stored'").groupby("dataset")["stored"].first()
     for d, n in stored.items():
         w = load_world(d)
         assert n == 2 * w.n * len(w.pools.gate)                         # two versions, all gate runs of all used items

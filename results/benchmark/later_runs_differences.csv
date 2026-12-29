@@ -1,0 +1,325 @@
+gate,budget,what,score,diff,lo,hi
+balanced,250,later minus stored,decision_error,0.00315359,-0.0125392,0.0136008
+balanced,250,later minus stored,shipped_harm,0.00852941,-0.0208762,0.0280897
+balanced,250,later minus stored,blocked_harmless,-0.00222222,-0.0116708,0.00625
+balanced,250,"minus stratified, stored",decision_error,0.0434559,-0.0483142,0.0948636
+balanced,250,"minus stratified, stored",shipped_harm,0.136912,-0.0323224,0.231462
+balanced,250,"minus stratified, stored",blocked_harmless,-0.05,-0.148292,0.0121607
+balanced,250,"minus stratified, later",decision_error,0.0493627,-0.0537624,0.107057
+balanced,250,"minus stratified, later",shipped_harm,0.159559,-0.0188553,0.26595
+balanced,250,"minus stratified, later",blocked_harmless,-0.0608333,-0.175132,0.00692308
+balanced,1000,later minus stored,decision_error,0.0249837,-0.00263078,0.0569967
+balanced,1000,later minus stored,shipped_harm,0.0394118,-0.00861312,0.100856
+balanced,1000,later minus stored,blocked_harmless,0.0105556,-0.00833333,0.0396708
+balanced,1000,"minus stratified, stored",decision_error,0.00537582,-0.0989355,0.0608742
+balanced,1000,"minus stratified, stored",shipped_harm,0.0785294,-0.0622719,0.16109
+balanced,1000,"minus stratified, stored",blocked_harmless,-0.0677778,-0.200597,0.0095
+balanced,1000,"minus stratified, later",decision_error,0.0423203,-0.0627741,0.10822
+balanced,1000,"minus stratified, later",shipped_harm,0.146029,0.00604193,0.271204
+balanced,1000,"minus stratified, later",blocked_harmless,-0.0613889,-0.200769,0.0165385
+balanced,4000,later minus stored,decision_error,0.0282353,-0.000560119,0.0645017
+balanced,4000,later minus stored,shipped_harm,0.0439706,-0.00772817,0.113416
+balanced,4000,later minus stored,blocked_harmless,0.0125,-0.00944444,0.0466667
+balanced,4000,"minus stratified, stored",decision_error,0.0220425,-0.0753845,0.0742548
+balanced,4000,"minus stratified, stored",shipped_harm,0.111029,-0.0148098,0.186675
+balanced,4000,"minus stratified, stored",blocked_harmless,-0.0669444,-0.205397,0.0115
+balanced,4000,"minus stratified, later",decision_error,0.0774837,-0.0196831,0.136954
+balanced,4000,"minus stratified, later",shipped_harm,0.221912,0.120424,0.334845
+balanced,4000,"minus stratified, later",blocked_harmless,-0.0669444,-0.213904,0.012505
+balanced,8000,later minus stored,decision_error,0.0287908,-0.00448537,0.0668117
+balanced,8000,later minus stored,shipped_harm,0.0414706,-0.0194782,0.116043
+balanced,8000,later minus stored,blocked_harmless,0.0161111,-0.00666667,0.05
+balanced,8000,"minus stratified, stored",decision_error,0.0198366,-0.0786263,0.0751854
+balanced,8000,"minus stratified, stored",shipped_harm,0.111618,-0.02,0.188078
+balanced,8000,"minus stratified, stored",blocked_harmless,-0.0719444,-0.2115,0.00923077
+balanced,8000,"minus stratified, later",decision_error,0.0872631,-0.00658674,0.146196
+balanced,8000,"minus stratified, later",shipped_harm,0.241471,0.144735,0.355431
+balanced,8000,"minus stratified, later",blocked_harmless,-0.0669444,-0.209615,0.0166667
+fixed questions,250,later minus stored,decision_error,-0.0189052,-0.0323312,-0.00352078
+fixed questions,250,later minus stored,shipped_harm,-0.0405882,-0.0672237,-0.0084072
+fixed questions,250,later minus stored,blocked_harmless,0.00277778,-0.000313542,0.00735294
+fixed questions,250,"minus stratified, stored",decision_error,0.110327,-0.00942472,0.192068
+fixed questions,250,"minus stratified, stored",shipped_harm,0.279265,0.0452623,0.435637
+fixed questions,250,"minus stratified, stored",blocked_harmless,-0.0586111,-0.148161,-0.00299286
+fixed questions,250,"minus stratified, later",decision_error,0.0941748,-0.0157774,0.163742
+fixed questions,250,"minus stratified, later",shipped_harm,0.252794,0.0635129,0.381563
+fixed questions,250,"minus stratified, later",blocked_harmless,-0.0644444,-0.175038,0.0003125
+fixed questions,1000,later minus stored,decision_error,-0.0208252,-0.0340378,-0.00889467
+fixed questions,1000,later minus stored,shipped_harm,-0.0397059,-0.0656035,-0.0154389
+fixed questions,1000,later minus stored,blocked_harmless,-0.00194444,-0.00583333,0.00100172
+fixed questions,1000,"minus stratified, stored",decision_error,0.00116013,-0.0786444,0.048111
+fixed questions,1000,"minus stratified, stored",shipped_harm,0.0717647,-0.01334,0.142252
+fixed questions,1000,"minus stratified, stored",blocked_harmless,-0.0694444,-0.193853,0.0025
+fixed questions,1000,"minus stratified, later",decision_error,-0.00770425,-0.0914725,0.0469948
+fixed questions,1000,"minus stratified, later",shipped_harm,0.0601471,-0.0281695,0.152729
+fixed questions,1000,"minus stratified, later",blocked_harmless,-0.0755556,-0.20588,-0.00747794
+fixed questions,4000,later minus stored,decision_error,-0.04625,-0.109682,0.00250045
+fixed questions,4000,later minus stored,shipped_harm,-0.1225,-0.243475,-0.0318641
+fixed questions,4000,later minus stored,blocked_harmless,0.03,0.0125,0.0502817
+fixed questions,4000,"minus stratified, stored",decision_error,-0.042402,-0.121708,0.00974313
+fixed questions,4000,"minus stratified, stored",shipped_harm,-0.0189706,-0.080415,0.0214246
+fixed questions,4000,"minus stratified, stored",blocked_harmless,-0.0658333,-0.2025,0.0131938
+fixed questions,4000,"minus stratified, later",decision_error,-0.0614461,-0.150735,0.00369139
+fixed questions,4000,"minus stratified, later",shipped_harm,-0.0745588,-0.187,-0.00215583
+fixed questions,4000,"minus stratified, later",blocked_harmless,-0.0483333,-0.176767,0.0284783
+fixed questions,8000,later minus stored,decision_error,-0.0724346,-0.152906,-0.0095055
+fixed questions,8000,later minus stored,shipped_harm,-0.167647,-0.318629,-0.0566003
+fixed questions,8000,later minus stored,blocked_harmless,0.0227778,-0.015976,0.0728571
+fixed questions,8000,"minus stratified, stored",decision_error,-0.0489624,-0.140058,0.010881
+fixed questions,8000,"minus stratified, stored",shipped_harm,-0.0426471,-0.129788,0.0125016
+fixed questions,8000,"minus stratified, stored",blocked_harmless,-0.0552778,-0.203184,0.0381579
+fixed questions,8000,"minus stratified, later",decision_error,-0.0827614,-0.176937,-0.0161567
+fixed questions,8000,"minus stratified, later",shipped_harm,-0.121912,-0.255151,-0.0344993
+fixed questions,8000,"minus stratified, later",blocked_harmless,-0.0436111,-0.153257,0.0310077
+language+recurrence,250,later minus stored,decision_error,-0.00693627,-0.0219851,0.00679571
+language+recurrence,250,later minus stored,shipped_harm,-0.0147059,-0.0416667,0.00735364
+language+recurrence,250,later minus stored,blocked_harmless,0.000833333,-0.0108621,0.013
+language+recurrence,250,"minus stratified, stored",decision_error,-0.00221405,-0.01757,0.0132811
+language+recurrence,250,"minus stratified, stored",shipped_harm,-0.0172059,-0.0404846,0.00360191
+language+recurrence,250,"minus stratified, stored",blocked_harmless,0.0127778,-0.00391382,0.0322727
+language+recurrence,250,"minus stratified, later",decision_error,-0.00639706,-0.0138411,-0.000366326
+language+recurrence,250,"minus stratified, later",shipped_harm,-0.0177941,-0.0323336,-0.00374747
+language+recurrence,250,"minus stratified, later",blocked_harmless,0.005,-0.00105263,0.0115031
+language+recurrence,1000,later minus stored,decision_error,-0.014085,-0.0364102,0.00243639
+language+recurrence,1000,later minus stored,shipped_harm,-0.0270588,-0.0643491,-0.00193339
+language+recurrence,1000,later minus stored,blocked_harmless,-0.00111111,-0.0136111,0.0122727
+language+recurrence,1000,"minus stratified, stored",decision_error,-0.00276961,-0.0169366,0.00628434
+language+recurrence,1000,"minus stratified, stored",shipped_harm,-0.0197059,-0.0460557,-0.00549886
+language+recurrence,1000,"minus stratified, stored",blocked_harmless,0.0141667,0.00441176,0.0264312
+language+recurrence,1000,"minus stratified, later",decision_error,-0.00489379,-0.0169509,0.00310038
+language+recurrence,1000,"minus stratified, later",shipped_harm,-0.0186765,-0.0391313,-0.00555208
+language+recurrence,1000,"minus stratified, later",blocked_harmless,0.00888889,-0.00400313,0.022
+language+recurrence,4000,later minus stored,decision_error,-0.0222876,-0.0554339,0.000924103
+language+recurrence,4000,later minus stored,shipped_harm,-0.0573529,-0.12,-0.0154713
+language+recurrence,4000,later minus stored,blocked_harmless,0.0127778,0.00282367,0.0275125
+language+recurrence,4000,"minus stratified, stored",decision_error,-0.00539216,-0.0155322,0.0031151
+language+recurrence,4000,"minus stratified, stored",shipped_harm,-0.0216176,-0.0403455,-0.00759885
+language+recurrence,4000,"minus stratified, stored",blocked_harmless,0.0108333,0.00463799,0.0186
+language+recurrence,4000,"minus stratified, later",decision_error,-0.000473856,-0.0108,0.0106454
+language+recurrence,4000,"minus stratified, later",shipped_harm,-0.0120588,-0.0284783,0.0067199
+language+recurrence,4000,"minus stratified, later",blocked_harmless,0.0111111,-0.000357143,0.0230038
+language+recurrence,8000,later minus stored,decision_error,-0.0402124,-0.0867444,-0.00685022
+language+recurrence,8000,later minus stored,shipped_harm,-0.0901471,-0.177605,-0.0312945
+language+recurrence,8000,later minus stored,blocked_harmless,0.00972222,-0.00666667,0.0242518
+language+recurrence,8000,"minus stratified, stored",decision_error,-0.00334967,-0.0109997,0.00251692
+language+recurrence,8000,"minus stratified, stored",shipped_harm,-0.0155882,-0.0284002,-0.00817188
+language+recurrence,8000,"minus stratified, stored",blocked_harmless,0.00888889,0.000991667,0.0183333
+language+recurrence,8000,"minus stratified, later",decision_error,-0.00492647,-0.0162413,0.00348082
+language+recurrence,8000,"minus stratified, later",shipped_harm,-0.0173529,-0.0408397,0.000114001
+language+recurrence,8000,"minus stratified, later",blocked_harmless,0.0075,0.0025,0.0121451
+per-language,250,later minus stored,decision_error,-0.00465686,-0.0115815,0.00419293
+per-language,250,later minus stored,shipped_harm,-0.0126471,-0.026534,0.00375208
+per-language,250,later minus stored,blocked_harmless,0.00333333,0.000867754,0.00818182
+per-language,250,"minus stratified, stored",decision_error,0.0968627,-0.0110866,0.161947
+per-language,250,"minus stratified, stored",shipped_harm,0.249559,0.0588095,0.363793
+per-language,250,"minus stratified, stored",blocked_harmless,-0.0558333,-0.147347,0.000769231
+per-language,250,"minus stratified, later",decision_error,0.0949592,-0.0089734,0.155266
+per-language,250,"minus stratified, later",shipped_harm,0.251029,0.0847616,0.349621
+per-language,250,"minus stratified, later",blocked_harmless,-0.0611111,-0.174412,0.005
+per-language,1000,later minus stored,decision_error,-0.00930556,-0.0222227,0.0044057
+per-language,1000,later minus stored,shipped_harm,-0.025,-0.0480674,-0.00290201
+per-language,1000,later minus stored,blocked_harmless,0.00638889,-1e-05,0.016
+per-language,1000,"minus stratified, stored",decision_error,0.0532516,-0.0302871,0.0980897
+per-language,1000,"minus stratified, stored",shipped_harm,0.174559,0.0813036,0.238935
+per-language,1000,"minus stratified, stored",blocked_harmless,-0.0680556,-0.196485,0.00583578
+per-language,1000,"minus stratified, later",decision_error,0.0559069,-0.0304052,0.103262
+per-language,1000,"minus stratified, later",shipped_harm,0.177647,0.0882118,0.25261
+per-language,1000,"minus stratified, later",blocked_harmless,-0.0658333,-0.2005,0.00611111
+per-language,4000,later minus stored,decision_error,-0.0186928,-0.0501139,0.00425242
+per-language,4000,later minus stored,shipped_harm,-0.0504412,-0.111728,-0.00811071
+per-language,4000,later minus stored,blocked_harmless,0.0130556,0.00166667,0.0325
+per-language,4000,"minus stratified, stored",decision_error,0.0174265,-0.0600527,0.072454
+per-language,4000,"minus stratified, stored",shipped_harm,0.102353,0.033663,0.188931
+per-language,4000,"minus stratified, stored",blocked_harmless,-0.0675,-0.205059,0.00961538
+per-language,4000,"minus stratified, later",decision_error,0.0259395,-0.0566996,0.0864529
+per-language,4000,"minus stratified, later",shipped_harm,0.118824,0.0461686,0.219378
+per-language,4000,"minus stratified, later",blocked_harmless,-0.0669444,-0.211609,0.00973864
+per-language,8000,later minus stored,decision_error,-0.0285621,-0.0749034,0.00163458
+per-language,8000,later minus stored,shipped_harm,-0.0707353,-0.162745,-0.0138772
+per-language,8000,later minus stored,blocked_harmless,0.0136111,0.001,0.0323603
+per-language,8000,"minus stratified, stored",decision_error,0.00627451,-0.0693978,0.0618507
+per-language,8000,"minus stratified, stored",shipped_harm,0.0833824,0.0206437,0.165042
+per-language,8000,"minus stratified, stored",blocked_harmless,-0.0708333,-0.21125,0.00833333
+per-language,8000,"minus stratified, later",decision_error,0.016348,-0.0626538,0.0722638
+per-language,8000,"minus stratified, later",shipped_harm,0.101029,0.0315542,0.192115
+per-language,8000,"minus stratified, later",blocked_harmless,-0.0683333,-0.208085,0.0111111
+replay,250,later minus stored,decision_error,-0.00727941,-0.0375083,0.0172798
+replay,250,later minus stored,shipped_harm,-0.0295588,-0.08375,0.0107025
+replay,250,later minus stored,blocked_harmless,0.015,2.77556e-17,0.0338622
+replay,250,"minus stratified, stored",decision_error,-0.0479657,-0.10203,0.000844618
+replay,250,"minus stratified, stored",shipped_harm,-0.154265,-0.244559,-0.0879895
+replay,250,"minus stratified, stored",blocked_harmless,0.0583333,0.005,0.121196
+replay,250,"minus stratified, later",decision_error,-0.0524918,-0.103022,-0.0171335
+replay,250,"minus stratified, later",shipped_harm,-0.169706,-0.255282,-0.113648
+replay,250,"minus stratified, later",blocked_harmless,0.0647222,0.0241667,0.108889
+replay,1000,later minus stored,decision_error,-0.00310458,-0.0345041,0.0240462
+replay,1000,later minus stored,shipped_harm,-0.0217647,-0.0802174,0.0225778
+replay,1000,later minus stored,blocked_harmless,0.0155556,-0.00175137,0.0330952
+replay,1000,"minus stratified, stored",decision_error,0.0118219,-0.0366384,0.0484432
+replay,1000,"minus stratified, stored",shipped_harm,-0.0169118,-0.0994777,0.0455564
+replay,1000,"minus stratified, stored",blocked_harmless,0.0405556,0.004375,0.0860526
+replay,1000,"minus stratified, later",decision_error,0.0206781,-0.0226325,0.0495485
+replay,1000,"minus stratified, later",shipped_harm,-0.0105882,-0.0770913,0.0262508
+replay,1000,"minus stratified, later",blocked_harmless,0.0519444,0.0125,0.0942625
+replay,4000,later minus stored,decision_error,-0.0111601,-0.0441783,0.016777
+replay,4000,later minus stored,shipped_harm,-0.0317647,-0.0896704,0.0133346
+replay,4000,later minus stored,blocked_harmless,0.00944444,-0.0130747,0.0331266
+replay,4000,"minus stratified, stored",decision_error,0.0498529,0.00545667,0.0860046
+replay,4000,"minus stratified, stored",shipped_harm,0.0547059,-0.0297048,0.126582
+replay,4000,"minus stratified, stored",blocked_harmless,0.045,0.0126316,0.0892454
+replay,4000,"minus stratified, later",decision_error,0.0658987,0.0266753,0.0987756
+replay,4000,"minus stratified, later",shipped_harm,0.0898529,0.0468908,0.137597
+replay,4000,"minus stratified, later",blocked_harmless,0.0419444,-0.00251786,0.0873077
+replay,8000,later minus stored,decision_error,-0.00830065,-0.0373119,0.0144706
+replay,8000,later minus stored,shipped_harm,-0.0288235,-0.0818519,0.0106525
+replay,8000,later minus stored,blocked_harmless,0.0122222,-0.001,0.0268774
+replay,8000,"minus stratified, stored",decision_error,0.0449265,-0.00170452,0.0837169
+replay,8000,"minus stratified, stored",shipped_harm,0.0523529,-0.0377883,0.128847
+replay,8000,"minus stratified, stored",blocked_harmless,0.0375,1.5439e-17,0.0801884
+replay,8000,"minus stratified, later",decision_error,0.0752614,0.0365332,0.109265
+replay,8000,"minus stratified, later",shipped_harm,0.111912,0.0631969,0.165718
+replay,8000,"minus stratified, later",blocked_harmless,0.0386111,-0.00381,0.0825221
+replay + check,250,later minus stored,decision_error,-0.00120915,-0.016847,0.0102828
+replay + check,250,later minus stored,shipped_harm,-0.00602941,-0.0375089,0.0145657
+replay + check,250,later minus stored,blocked_harmless,0.00361111,-0.00321429,0.015
+replay + check,250,"minus stratified, stored",decision_error,-0.031348,-0.0529595,-0.0139693
+replay + check,250,"minus stratified, stored",shipped_harm,-0.0585294,-0.103158,-0.0272942
+replay + check,250,"minus stratified, stored",blocked_harmless,-0.00416667,-0.0186939,0.0106667
+replay + check,250,"minus stratified, later",decision_error,-0.0298039,-0.0481257,-0.0166598
+replay + check,250,"minus stratified, later",shipped_harm,-0.0504412,-0.0873158,-0.0249971
+replay + check,250,"minus stratified, later",blocked_harmless,-0.00916667,-0.0271223,0.00636364
+replay + check,1000,later minus stored,decision_error,-0.0175817,-0.0500777,0.00613754
+replay + check,1000,later minus stored,shipped_harm,-0.0504412,-0.1125,-0.011081
+replay + check,1000,later minus stored,blocked_harmless,0.0152778,0.00125,0.0336364
+replay + check,1000,"minus stratified, stored",decision_error,-0.0440768,-0.0870488,-0.0185225
+replay + check,1000,"minus stratified, stored",shipped_harm,-0.0692647,-0.149187,-0.0225
+replay + check,1000,"minus stratified, stored",blocked_harmless,-0.0188889,-0.0489321,0.00437847
+replay + check,1000,"minus stratified, later",decision_error,-0.0496977,-0.10322,-0.0212644
+replay + check,1000,"minus stratified, later",shipped_harm,-0.0916176,-0.185173,-0.033862
+replay + check,1000,"minus stratified, later",blocked_harmless,-0.00777778,-0.03875,0.019
+replay + check,4000,later minus stored,decision_error,-0.0333578,-0.0647764,-0.0080616
+replay + check,4000,later minus stored,shipped_harm,-0.0758824,-0.138591,-0.0277497
+replay + check,4000,later minus stored,blocked_harmless,0.00916667,0.00148148,0.0194134
+replay + check,4000,"minus stratified, stored",decision_error,-0.0417974,-0.0969986,-0.00622814
+replay + check,4000,"minus stratified, stored",shipped_harm,-0.0422059,-0.115255,-0.00227924
+replay + check,4000,"minus stratified, stored",blocked_harmless,-0.0413889,-0.115023,0.0127889
+replay + check,4000,"minus stratified, later",decision_error,-0.0479493,-0.099211,-0.0176405
+replay + check,4000,"minus stratified, later",shipped_harm,-0.0511765,-0.115792,-0.0131417
+replay + check,4000,"minus stratified, later",blocked_harmless,-0.0447222,-0.113828,0.00450326
+replay + check,8000,later minus stored,decision_error,-0.0396977,-0.0777733,-0.00641528
+replay + check,8000,later minus stored,shipped_harm,-0.0941176,-0.174234,-0.0344537
+replay + check,8000,later minus stored,blocked_harmless,0.0147222,0.002,0.0325
+replay + check,8000,"minus stratified, stored",decision_error,-0.0498529,-0.116554,-0.00772422
+replay + check,8000,"minus stratified, stored",shipped_harm,-0.0472059,-0.134749,0.00615021
+replay + check,8000,"minus stratified, stored",blocked_harmless,-0.0525,-0.137819,0.00677022
+replay + check,8000,"minus stratified, later",decision_error,-0.050915,-0.104023,-0.0180999
+replay + check,8000,"minus stratified, later",shipped_harm,-0.0529412,-0.128254,-0.0113847
+replay + check,8000,"minus stratified, later",blocked_harmless,-0.0488889,-0.121108,7.11237e-18
+replay x3,250,later minus stored,decision_error,-0.0175817,-0.0523486,0.00803366
+replay x3,250,later minus stored,shipped_harm,-0.0429412,-0.107414,-0.000348684
+replay x3,250,later minus stored,blocked_harmless,0.00777778,-0.0061751,0.0286957
+replay x3,250,"minus stratified, stored",decision_error,-0.0556863,-0.117237,-0.00372255
+replay x3,250,"minus stratified, stored",shipped_harm,-0.177206,-0.281385,-0.10408
+replay x3,250,"minus stratified, stored",blocked_harmless,0.0658333,0.0159516,0.127896
+replay x3,250,"minus stratified, later",decision_error,-0.0705147,-0.1338,-0.0286222
+replay x3,250,"minus stratified, later",shipped_harm,-0.206029,-0.312052,-0.137431
+replay x3,250,"minus stratified, later",blocked_harmless,0.065,0.0183333,0.112006
+replay x3,1000,later minus stored,decision_error,-0.0273284,-0.0836263,0.0102836
+replay x3,1000,later minus stored,shipped_harm,-0.0863235,-0.190955,-0.0218043
+replay x3,1000,later minus stored,blocked_harmless,0.0316667,0.00277778,0.06125
+replay x3,1000,"minus stratified, stored",decision_error,-0.010098,-0.0767458,0.0326792
+replay x3,1000,"minus stratified, stored",shipped_harm,-0.0710294,-0.183289,0.00159119
+replay x3,1000,"minus stratified, stored",blocked_harmless,0.0508333,0.0126087,0.10125
+replay x3,1000,"minus stratified, later",decision_error,-0.0254657,-0.105409,0.0200962
+replay x3,1000,"minus stratified, later",shipped_harm,-0.129265,-0.267652,-0.0525385
+replay x3,1000,"minus stratified, later",blocked_harmless,0.0783333,0.034375,0.12
+replay x3,4000,later minus stored,decision_error,-0.030098,-0.0845443,0.00722292
+replay x3,4000,later minus stored,shipped_harm,-0.0810294,-0.185219,-0.0147607
+replay x3,4000,later minus stored,blocked_harmless,0.0208333,-0.000833333,0.04625
+replay x3,4000,"minus stratified, stored",decision_error,0.0230474,-0.040691,0.0633604
+replay x3,4000,"minus stratified, stored",shipped_harm,-0.0102941,-0.121352,0.0630526
+replay x3,4000,"minus stratified, stored",blocked_harmless,0.0563889,0.0161517,0.1075
+replay x3,4000,"minus stratified, later",decision_error,0.0201552,-0.0426759,0.0631973
+replay x3,4000,"minus stratified, later",shipped_harm,-0.0244118,-0.107835,0.0312843
+replay x3,4000,"minus stratified, later",blocked_harmless,0.0647222,0.0158333,0.115512
+replay x3,8000,later minus stored,decision_error,-0.0317729,-0.0847093,0.00429773
+replay x3,8000,later minus stored,shipped_harm,-0.0863235,-0.193893,-0.0218746
+replay x3,8000,later minus stored,blocked_harmless,0.0227778,-0.00125,0.0473729
+replay x3,8000,"minus stratified, stored",decision_error,0.0245507,-0.0377881,0.0617273
+replay x3,8000,"minus stratified, stored",shipped_harm,-0.00117647,-0.109738,0.0721208
+replay x3,8000,"minus stratified, stored",blocked_harmless,0.0502778,0.014,0.0991667
+replay x3,8000,"minus stratified, later",decision_error,0.0314134,-0.0210404,0.0683637
+replay x3,8000,"minus stratified, later",shipped_harm,0.000882353,-0.0752086,0.0552635
+replay x3,8000,"minus stratified, later",blocked_harmless,0.0619444,0.01875,0.104302
+representative,250,later minus stored,decision_error,-0.00137255,-0.0144839,0.0115959
+representative,250,later minus stored,shipped_harm,-0.0144118,-0.0361392,-0.000206597
+representative,250,later minus stored,blocked_harmless,0.0116667,-0.000314732,0.033
+representative,250,"minus stratified, stored",decision_error,0.0764216,-0.0166917,0.133846
+representative,250,"minus stratified, stored",shipped_harm,0.196176,0.0411057,0.290914
+representative,250,"minus stratified, stored",blocked_harmless,-0.0433333,-0.1375,0.0223123
+representative,250,"minus stratified, later",decision_error,0.0778023,-0.0287093,0.141472
+representative,250,"minus stratified, later",shipped_harm,0.195882,0.0399539,0.293464
+representative,250,"minus stratified, later",blocked_harmless,-0.0402778,-0.16625,0.0446154
+representative,1000,later minus stored,decision_error,-0.0080719,-0.0477527,0.0221825
+representative,1000,later minus stored,shipped_harm,-0.0355882,-0.112927,0.0161884
+representative,1000,later minus stored,blocked_harmless,0.0194444,0,0.0468884
+representative,1000,"minus stratified, stored",decision_error,0.10549,-0.00854193,0.194602
+representative,1000,"minus stratified, stored",shipped_harm,0.282647,0.117497,0.435835
+representative,1000,"minus stratified, stored",blocked_harmless,-0.0716667,-0.201235,0.0019566
+representative,1000,"minus stratified, later",decision_error,0.109379,-0.0113725,0.195533
+representative,1000,"minus stratified, later",shipped_harm,0.275147,0.098862,0.424148
+representative,1000,"minus stratified, later",blocked_harmless,-0.0563889,-0.200385,0.025875
+representative,4000,later minus stored,decision_error,-0.0310866,-0.105856,0.0249211
+representative,4000,later minus stored,shipped_harm,-0.0916176,-0.236453,0.0103756
+representative,4000,later minus stored,blocked_harmless,0.0294444,0,0.0677244
+representative,4000,"minus stratified, stored",decision_error,0.127386,0.00894145,0.235712
+representative,4000,"minus stratified, stored",shipped_harm,0.328382,0.149861,0.521758
+representative,4000,"minus stratified, stored",blocked_harmless,-0.0736111,-0.207368,-0.000621528
+representative,4000,"minus stratified, later",decision_error,0.123505,-0.0124769,0.227728
+representative,4000,"minus stratified, later",shipped_harm,0.303676,0.0978092,0.488094
+representative,4000,"minus stratified, later",blocked_harmless,-0.0566667,-0.20625,0.0325197
+representative,8000,later minus stored,decision_error,-0.0454902,-0.138867,0.0265672
+representative,8000,later minus stored,shipped_harm,-0.127647,-0.304264,-0.00187798
+representative,8000,later minus stored,blocked_harmless,0.0366667,0,0.0884615
+representative,8000,"minus stratified, stored",decision_error,0.124845,0.00165521,0.238085
+representative,8000,"minus stratified, stored",shipped_harm,0.329412,0.144699,0.534132
+representative,8000,"minus stratified, stored",blocked_harmless,-0.0797222,-0.216907,-0.00166667
+representative,8000,"minus stratified, later",decision_error,0.11799,-0.0198177,0.227262
+representative,8000,"minus stratified, later",shipped_harm,0.290147,0.0742224,0.483802
+representative,8000,"minus stratified, later",blocked_harmless,-0.0541667,-0.190767,0.0423833
+stratified,250,later minus stored,decision_error,-0.00275327,-0.0138061,0.0090185
+stratified,250,later minus stored,shipped_harm,-0.0141176,-0.0338152,-0.00211075
+stratified,250,later minus stored,blocked_harmless,0.00861111,-0.000909091,0.03
+stratified,250,"minus stratified, stored",decision_error,0,0,0
+stratified,250,"minus stratified, stored",shipped_harm,0,0,0
+stratified,250,"minus stratified, stored",blocked_harmless,0,0,0
+stratified,250,"minus stratified, later",decision_error,0,0,0
+stratified,250,"minus stratified, later",shipped_harm,0,0,0
+stratified,250,"minus stratified, later",blocked_harmless,0,0,0
+stratified,1000,later minus stored,decision_error,-0.0119608,-0.0341625,0.00485559
+stratified,1000,later minus stored,shipped_harm,-0.0280882,-0.067172,-0.00287765
+stratified,1000,later minus stored,blocked_harmless,0.00416667,-0.00846154,0.0233333
+stratified,1000,"minus stratified, stored",decision_error,0,0,0
+stratified,1000,"minus stratified, stored",shipped_harm,0,0,0
+stratified,1000,"minus stratified, stored",blocked_harmless,0,0,0
+stratified,1000,"minus stratified, later",decision_error,0,0,0
+stratified,1000,"minus stratified, later",shipped_harm,0,0,0
+stratified,1000,"minus stratified, later",blocked_harmless,0,0,0
+stratified,4000,later minus stored,decision_error,-0.0272059,-0.0631713,-0.00150297
+stratified,4000,later minus stored,shipped_harm,-0.0669118,-0.134805,-0.0242418
+stratified,4000,later minus stored,blocked_harmless,0.0125,-0.00272727,0.0343835
+stratified,4000,"minus stratified, stored",decision_error,0,0,0
+stratified,4000,"minus stratified, stored",shipped_harm,0,0,0
+stratified,4000,"minus stratified, stored",blocked_harmless,0,0,0
+stratified,4000,"minus stratified, later",decision_error,0,0,0
+stratified,4000,"minus stratified, later",shipped_harm,0,0,0
+stratified,4000,"minus stratified, later",blocked_harmless,0,0,0
+stratified,8000,later minus stored,decision_error,-0.0386356,-0.0842841,-0.00777579
+stratified,8000,later minus stored,shipped_harm,-0.0883824,-0.176877,-0.0321365
+stratified,8000,later minus stored,blocked_harmless,0.0111111,-0.00136364,0.0253444
+stratified,8000,"minus stratified, stored",decision_error,0,0,0
+stratified,8000,"minus stratified, stored",shipped_harm,0,0,0
+stratified,8000,"minus stratified, stored",blocked_harmless,0,0,0
+stratified,8000,"minus stratified, later",decision_error,0,0,0
+stratified,8000,"minus stratified, later",shipped_harm,0,0,0
+stratified,8000,"minus stratified, later",blocked_harmless,0,0,0

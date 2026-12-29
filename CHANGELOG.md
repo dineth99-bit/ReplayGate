@@ -5,6 +5,28 @@ change to the outcome bank, to the pools of runs, to the thresholds for harm, to
 score raises the major version, and all result files are regenerated. New gates, new analyses and corrections of the
 documents raise the minor or the patch version. Corrections of the data are also listed in `data/DATA_CARD.md`.
 
+## 2.1.0
+
+New analyses, a second submitted gate and corrections of the documents, after a review of a draft of the paper. The banks,
+the labels and all scores of the reference gates and of `replay + check` are the same as in 2.0.0. The raw responses stay
+a file of the release `v2.0.0`.
+
+- **Leaderboard.** The gate `fixed questions` moved from `experiments/benchmark/unseen_questions.py` to
+  `examples/fixed_questions.py`, ran with the released settings and is on the leaderboard. It has the lowest decision
+  error at 4,000 calls (11.6%), and at 250 calls the highest of all valid gates that run a test (43.5%).
+- **Correction.** The description of `replay + check` said that its sample gives all languages equal shares. In fact a
+  language gets its traffic share but at least 1/L, scaled to sum to one: 50% English and 12.5% for each other language.
+  Calls that the suite leaves go to the sample. The code was right and did not change. The new parameter `floor` sets other
+  shares, and `check_sample.py` compares them.
+- **Labels** (`label_checks.py`): labels that also use the 24 later runs per item, labels with joint intervals, and the
+  rate of harmful transitions that ship with certain and with uncertain labels apart.
+- **Later runs** (`later_runs.py`): the gates draw from 24 runs per item instead of two, on 52 public transitions.
+- **Shared models** (`dependence.py`): the main comparisons with checkpoints as the resampled unit, and without each model,
+  family, checkpoint and dataset.
+- **Human audit.** `human_audit/grading_check.py` prepares and scores a sheet of 60 Chinese and Swahili responses in which
+  the grader and its predecessor read different answers. Nobody has filled it in yet.
+- The reproduction script has 17 steps and takes about six minutes with 40 processes.
+
 ## 2.0.0
 
 A correction of the grader. All outcome banks, labels and results are new, so scores of version 1 and of version 2 are not

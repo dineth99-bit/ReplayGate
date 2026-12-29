@@ -114,6 +114,27 @@ that return a response for the second time or more often (`repeated_responses.cs
 The tests of the reference gates treat repeated responses as clusters, so they stay valid. But a budget of 4,000 or 8,000
 calls says how a gate decides with a limited test set. It does not say what 4,000 or 8,000 new responses would bring.
 
+*What more responses change.* For 52 of the 82 transitions on public datasets, `data/banks/bank_validation.npz` holds 24
+later runs per item and version, collected with new seeds. `experiments/benchmark/later_runs.py` lets the gates draw from
+these 24 runs instead of the usual two, with the same suites and labels. At 4,000 calls, 9% to 16% of the calls of
+`stratified` are then repeats. The decision error on these 52 transitions, in percent:
+
+| Gate | 250 calls: bank | later runs | 1,000 calls: bank | later runs | 4,000 calls: bank | later runs |
+|---|---|---|---|---|---|---|
+| replay | 27.1 | 26.4 | 26.6 | 26.3 | 27.2 | 26.1 |
+| replay x3 | 26.3 | 24.6 | 24.4 | 21.7 | 24.5 | 21.5 |
+| representative | 39.6 | 39.4 | 36.0 | 35.2 | 34.9 | 31.8 |
+| balanced | 36.3 | 36.6 | 25.9 | 28.4 | 24.4 | 27.2 |
+| per-language | 41.6 | 41.1 | 30.7 | 29.8 | 23.9 | 22.1 |
+| language+recurrence | 31.7 | 31.0 | 25.1 | 23.7 | 21.7 | 19.4 |
+| stratified | 31.9 | 31.6 | 25.4 | 24.2 | 22.2 | 19.5 |
+| replay + check (submitted) | 28.8 | 28.7 | 21.0 | 19.2 | 18.0 | 14.7 |
+| fixed questions (submitted) | 42.9 | 41.1 | 25.5 | 23.4 | 18.0 | 13.3 |
+
+Most errors at 4,000 calls fall, and both submitted gates stay ahead. The lead of `replay + check` over `stratified` is 4.8
+points with the later runs (1.8 to 9.9). These transitions are not a random part: the later runs were collected where a
+label was close to a threshold. Compare the two columns of a budget, not the levels with the leaderboard.
+
 **Three statistical traps.**
 
 - *Repeated items.* `ctx.sample` can return an item more than once, and the bank stores only two or three gate runs per
@@ -163,6 +184,12 @@ leaderboard shows the decision error on all transitions and, next to it, on the 
 stratified gate at 4,000 calls these are 17.7% and 2.5%. The first number contains errors of the labels. The second one
 covers only the clearer and therefore easier cases. Neither replaces the other, so report both.
 
+`experiments/benchmark/label_checks.py` has three more checks. If the 24 later runs per item are added to the reference runs
+where they exist (350 of the 484 changes in a language), 4 of the 105 labels change, two in each direction, and 62 labels
+are certain. No decision error of a valid reference gate moves by more than 0.5 points. With intervals that hold jointly for
+all changes of a transition, 50 labels are certain. The file `certain_only.csv` splits the harmful transitions by the
+certainty of their label: most quantized versions that ship at 4,000 calls have an uncertain label.
+
 | Score | Column | Meaning |
 |---|---|---|
 | Unchanged blocked | `false_block` | share of unchanged pairs that are blocked. **A gate is valid unless this rate is shown to exceed the error level** (its whole 95% Wilson interval lies above it). Only valid gates are ranked. Valid means "not shown to exceed 5%", which is weaker than "at most 5%". A gate is *strictly valid* if the whole interval lies at or below the error level; the leaderboard puts a star behind valid gates for which this is open, and `validity.csv` lists both criteria at every budget. |
@@ -183,7 +210,10 @@ rates differently. `experiments/benchmark/sensitivity.py` does this for the refe
 
 The 105 transitions are not independent: they share 19 configurations. Intervals for the scores therefore come from a
 bootstrap over candidate configurations, not over transitions. All gates share the bootstrap draws, so differences between gates can be
-computed as paired differences (`metrics.differences`).
+computed as paired differences (`metrics.differences`). These intervals are conditional on the benchmark. They do not cover
+other deployed models, model families or datasets. `experiments/benchmark/dependence.py` repeats six main comparisons with
+checkpoints as the resampled unit (`clusters.csv`) and without each deployed model, model family, checkpoint and dataset
+(`leave_out.csv`). Five of the six keep their sign everywhere. The small difference between the two submitted gates does not.
 
 Building a suite also costs calls: one verification run of the baseline for each incident. These calls are paid once per
 suite, not per decision. They are reported separately in `decisions.csv` (`suite_setup_calls`, about 200 on average).
@@ -205,7 +235,7 @@ decision error, over four splits and both directions:
 | language+recurrence | 33.3 | 33.7 | 26.8 | 27.6 | 23.0 | 24.2 |
 | stratified | 33.5 | 33.8 | 26.9 | 27.4 | 23.1 | 24.1 |
 | replay + check (submitted) | 29.5 | 30.7 | 22.3 | 24.6 | 18.3 | 21.7 |
-| fixed questions (written for this test) | 42.9 | 43.0 | 23.5 | 25.3 | 14.4 | 18.7 |
+| fixed questions (submitted) | 42.9 | 43.0 | 23.5 | 25.3 | 14.4 | 18.7 |
 
 Compare the two columns of a budget, not the levels with the leaderboard: the label of a half rests on half as many
 questions, so all errors are higher. The label is the same in both halves for 84% to 90% of the transitions.
@@ -213,10 +243,10 @@ questions, so all errors are higher. The label is the same in both halves for 84
 - The order of the reference gates mostly stays the same, and each of them loses at most 1.8 points.
 - `replay + check` loses more (3.4 points at 4,000 calls). It is still ahead of `stratified` in all four splits, but the lead
   shrinks from 4.8 to 2.3 points, and the interval of the second value includes zero (-0.2 to 4.5).
-- `FixedQuestions` has the lowest error at 4,000 calls, also on unseen questions. In the setting of the leaderboard, with
-  all questions, it reaches 11.9%, and `replay + check` 13.2%. It loses 4.3 points on unseen questions, so a part of its
-  lead comes from the design of the benchmark. The other part is real: repeating a balanced set of questions is a good
-  way to spend a large budget.
+- `fixed questions` was written for this test, to gain as much as possible from the fixed questions. It has the lowest
+  error at 4,000 calls, also on unseen questions. It loses the most there (4.3 points), so a part of its lead comes from
+  the design of the benchmark. The other part is real: repeating a balanced set of questions is a good way to spend a
+  large budget.
 
 If your gate treats the questions as fixed, or if it was tuned here, run the same test for it and report both columns:
 
@@ -271,8 +301,8 @@ ctx = Scenario(world, release, [0]).context("my-gate", alpha=0.05, budget=1000)
 print(release.name, MyGate().decide(ctx), ctx.calls)
 ```
 
-`examples/simple_gate.py` is a minimal gate with a parameter. `examples/replay_check.py` is a gate that was developed with
-this benchmark: replay raises the alarm, and a multilingual sample checks for harm. Useful tests are in
+`examples/simple_gate.py` is a minimal gate with a parameter. `examples/replay_check.py` and `examples/fixed_questions.py`
+were developed with this benchmark (see [the submitted gates](#the-submitted-gates)). Useful tests are in
 `replaygate/benchmark/tools.py`. If your gate is a rule that ignores `ctx.alpha`, set `uses_alpha = False`.
 
 ## Output files
@@ -302,6 +332,11 @@ Rates and changes are shares: 0.02 is 2% or 2 points. Columns that end in `_lo` 
 | `label_check.csv` | the least certain labels, checked with 24 new runs per item |
 | `repeated_responses.csv` | how many different responses each gate sees at each budget |
 | `unseen_questions.csv`, `unseen_questions_splits.csv`, `unseen_questions_differences.csv` | the scores with labels from questions that the gate never saw |
+| `later_runs.csv`, `later_runs_differences.csv` | the scores on 52 public transitions when the gates draw from 24 later runs per item |
+| `labels_30_runs.csv`, `label_checks.csv` | labels that also use the later runs, labels with joint intervals, and the scores under each |
+| `certain_only.csv` | how often harmful transitions ship, with certain and with uncertain labels apart |
+| `clusters.csv`, `leave_out.csv` | main comparisons with other units resampled, and without each model, family, checkpoint or dataset |
+| `check_calls.csv`, `check_sample.csv` | where the calls of `replay + check` go, and its scores with other language shares |
 | `pool_resampled_aa_summary.csv` | how often a test that ignores repeated items blocks unchanged pairs |
 
 To compare your own settings with each other at another traffic mix or budget, use the function behind `differences.csv`:
@@ -335,8 +370,23 @@ print(differences(d, load_labels(traffic=0.60), [(("my gate", 1000), ("my gate, 
 Without a budget, sampling gates use 2,000 paired runs and suite gates the whole suite (at most 300 tests). `replay`,
 `recorded-test` and `balanced` use every item once, so they stop spending when their tests are used up.
 
-`experiments/benchmark/unseen_questions.py` holds one more gate, `FixedQuestions`. It is not a reference gate: it is
-written to gain from the fact that the questions of the benchmark are fixed (see [below](#questions-that-the-gate-never-saw)).
+### The submitted gates
+
+Two gates on the leaderboard are not reference gates. Both were designed with results on this benchmark, so an independent
+test needs new models or items.
+
+- **`replay + check`** (`examples/replay_check.py`). The suite may use up to half of the calls and raises an alarm. The rest
+  goes to a multilingual sample: 50% to 55% of the calls at a budget of 250, 61% to 66% at 1,000 and 79% to 88% at 4,000,
+  because the suite runs out. In the sample each language gets its traffic share but at least 1/L for L languages, and the
+  shares are then scaled to sum to one: 50% English and 12.5% for each other language in the main track. The gate blocks if
+  one language is significantly worse on the sample, or if the suite raises an alarm and the sample measures harm. The
+  parameter `floor` changes the shares. Equal shares (`floor=1`) give slightly lower errors: 0.7, 1.5 and 0.6 points at
+  250, 1,000 and 4,000 calls. Traffic shares (`floor=0`) give higher ones at 1,000 and 4,000 calls, by 2.2 and 3.8 points.
+  The submitted gate keeps its first setting, because we saw this on the benchmark itself.
+- **`fixed questions`** (`examples/fixed_questions.py`). A test set with equal language shares, in which every question runs at
+  least twice. The gate counts only the variation between runs as noise, so its conclusion holds for these questions only.
+  It has to know how many different runs of a question the bank can return (`stored`); set a large number for calls to a
+  real model.
 
 **Where the replay suites come from.** The bugs are failures of an earlier version, here a smaller model of the same
 family, that the baseline passes in a verification run. In 20 of the 105 transitions the candidate is that very model. Its own

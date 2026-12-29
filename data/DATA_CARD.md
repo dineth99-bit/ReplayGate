@@ -27,7 +27,7 @@ configuration was deployed to users, and the 105 transitions are pairs of model 
 | `banks/bank_<dataset>.npz`, `banks/bank_<dataset>_strict.npz` | the same outcomes as arrays, for the primary and the strict grader; read by the benchmark |
 | `banks/bank_ours_fresh.npz` | three more runs per item of our benchmark, collected later with new seeds |
 | `banks/bank_sequential.npz` | the two development histories: a base model and five prompt changes each |
-| `banks/bank_validation.npz` | 24 more runs per item for the labels that were least certain; used only for the intervals of these labels |
+| `banks/bank_validation.npz` | 24 more runs per item for the labels that were least certain. The benchmark uses them only for the intervals of these labels. Two checks use them as well: labels from more runs (`label_checks.py`) and gates that draw from a larger pool (`later_runs.py`) |
 | `benchmark/labels.csv` | 95% intervals of the reference estimates and their class: regression, absence or uncertain |
 | `benchmark/answer_first.csv` | how often each configuration gives its answer before the working, and the failure rate if that first answer is graded |
 | `grading_audit/v3/`, `grading_audit/v2/` | audits of the current grader (parser v3.0) and of its predecessor (v2.2): protocol, sample, packets, judgments and results |
@@ -191,6 +191,12 @@ whose change lies far from the thresholds. Still, a part of every decision error
 gate. The leaderboard and the score files therefore give the decision error on the certain labels as well. Those
 transitions are also the easier cases, so neither number replaces the other.
 
+**More runs.** If the 24 later runs are added to the reference runs where both versions have them (350 of the 484
+changes in a language), 4 of the 105 labels change, two in each direction, and none of the four was certain. 62 labels
+are then certain. 20 of the 22 harmful quantized versions stay harmful. The certain labels use a separate 95% interval
+for each of up to six changes; with intervals that hold jointly, 50 labels are certain. The released labels stay as they
+are (`results/benchmark/labels_30_runs.csv`, `label_checks.csv`).
+
 ## Intended use and limits
 
 **Made for:** comparing rules and statistical tests for release decisions; studying repeated runs, replay suites,
@@ -251,6 +257,8 @@ Llama 3.2. Gemma outputs are subject to the Gemma Terms of Use.
 A change of the data, of the grader or of the reference gates gives a new version number and regenerated result files.
 Corrections are listed here with their date:
 
+- **2.1.0 (28 December 2026): no change of the data.** The banks, the labels and the scores of the reference gates are those of
+  2.0.0. New are analyses of the labels and of the later runs, and one submitted gate.
 - **2.0.0 (28 December 2026): all responses graded again with parser v3.0.** 6,191 of 944,450 grades changed (0.7%). 74
   instead of 78 transitions are harmful; the four that changed became harmless: Llama-3.1-8B from 16 to 4 bits on our items
   and from 16 to 8 bits on Global-MMLU, and the change from Llama-3.1-8B to Qwen3-8B on Belebele and on Global-MMLU. 57

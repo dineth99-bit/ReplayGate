@@ -136,9 +136,9 @@ def test_the_table_in_the_readme_matches_the_results():
     assert table in (ROOT / "README.md").read_text()                        # the README shows the generated table, unchanged
     head, _, *shown = [[c.strip(" *") for c in l.strip("|\n ").split("|")] for l in table.splitlines()]
     read = lambda f: pd.read_csv(ROOT / f).query("traffic == 'english-80'").set_index(["gate", "budget"])  # noqa: E731
-    reference, submitted = read("results/benchmark/scores.csv"), read("results/gates/replay_check/scores.csv")
-    listed = sorted(name.split(" (")[0] for name, *_ in shown)              # 13 reference gates and the gate of the case study
-    assert head[0] == "Gate" and len(shown) == 14 and listed == sorted([*reference.index.unique("gate"), *submitted.index.unique("gate")])
+    reference, submitted = read("results/benchmark/scores.csv"), pd.concat(read(f"results/gates/{g}/scores.csv") for g in ("replay_check", "fixed_questions"))
+    listed = sorted(name.split(" (")[0] for name, *_ in shown)              # 13 reference gates and the two gates of the case study
+    assert head[0] == "Gate" and len(shown) == 15 and listed == sorted([*reference.index.unique("gate"), *submitted.index.unique("gate")])
     for name, *cells in shown:
         s, gate = (submitted if name.endswith("(submitted)") else reference), name.split(" (")[0]
         want = [s.loc[(gate, b), "decision_error"] for b in (250, 1000, 4000)] + [s.loc[(gate, 4000), c] for c in ("decision_error_certified", "shipped_harm", "blocked_harmless", "false_block")]

@@ -1,0 +1,19 @@
+resampled,units,first,second,budget,score,diff,lo,hi
+candidate configuration,19,replay,language+recurrence,250,decision_error,-0.059175,-0.103021,-0.0131053
+candidate configuration,19,replay,stratified,4000,decision_error,0.0734623,0.028902,0.127127
+candidate configuration,19,replay,stratified,4000,blocked_harmless,0.0814516,0.0262486,0.160956
+candidate configuration,19,representative,stratified,4000,shipped_hidden,0.577619,0.29892,0.7675
+candidate configuration,19,replay + check,stratified,4000,decision_error,-0.0447886,-0.0840928,-0.013702
+candidate configuration,19,fixed questions,replay + check,4000,decision_error,-0.0154359,-0.0450763,0.00954512
+candidate checkpoint,8,replay,language+recurrence,250,decision_error,-0.059175,-0.0842511,-0.00815878
+candidate checkpoint,8,replay,stratified,4000,decision_error,0.0734623,0.0370322,0.116467
+candidate checkpoint,8,replay,stratified,4000,blocked_harmless,0.0814516,0.0464646,0.168
+candidate checkpoint,8,representative,stratified,4000,shipped_hidden,0.577619,0.275816,0.722647
+candidate checkpoint,8,replay + check,stratified,4000,decision_error,-0.0447886,-0.10415,-0.00499567
+candidate checkpoint,8,fixed questions,replay + check,4000,decision_error,-0.0154359,-0.0287464,-4.16667e-05
+pair of checkpoints,16,replay,language+recurrence,250,decision_error,-0.059175,-0.100322,-0.00405695
+pair of checkpoints,16,replay,stratified,4000,decision_error,0.0734623,0.0301928,0.123959
+pair of checkpoints,16,replay,stratified,4000,blocked_harmless,0.0814516,0.0338232,0.155
+pair of checkpoints,16,representative,stratified,4000,shipped_hidden,0.577619,0.330332,0.758802
+pair of checkpoints,16,replay + check,stratified,4000,decision_error,-0.0447886,-0.0837294,-0.0135671
+pair of checkpoints,16,fixed questions,replay + check,4000,decision_error,-0.0154359,-0.0413051,0.00791074

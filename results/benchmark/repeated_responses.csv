@@ -1,241 +1,481 @@
-dataset,stored,gate,budget,calls,different,repeated
-ours,10002,replay,250,199.409,199.409,0
-ours,10002,replay x3,250,213.652,208.77,0.0216127
-ours,10002,representative,250,250,241.496,0.0340174
-ours,10002,balanced,250,250,250,0
-ours,10002,per-language,250,250,244.913,0.0203478
-ours,10002,language+recurrence,250,241.174,238.122,0.0125072
-ours,10002,stratified,250,237.704,234.617,0.0128387
-ours,10002,replay + check,250,250,246.991,0.0120348
-ours,10002,replay,500,273.461,273.461,0
-ours,10002,replay x3,500,391.357,340.752,0.128828
-ours,10002,representative,500,500,468.022,0.0639565
-ours,10002,balanced,500,500,500,0
-ours,10002,per-language,500,500,480.317,0.0393652
-ours,10002,language+recurrence,500,481.061,467.57,0.028034
-ours,10002,stratified,500,469.122,456.078,0.0277456
-ours,10002,replay + check,500,500,482.426,0.0351478
-ours,10002,replay,1000,273.47,273.47,0
-ours,10002,replay x3,1000,655.696,502.735,0.246362
-ours,10002,representative,1000,1000,877.396,0.122604
-ours,10002,balanced,1000,1000,1000,0
-ours,10002,per-language,1000,1000,923.313,0.076687
-ours,10002,language+recurrence,1000,934.791,877.357,0.0610369
-ours,10002,stratified,1000,936.809,878.904,0.0617302
-ours,10002,replay + check,1000,1000,899.874,0.100126
-ours,10002,replay,2000,273.47,273.47,0
-ours,10002,replay x3,2000,820.409,577.335,0.296236
-ours,10002,representative,2000,2000,1554.85,0.222574
-ours,10002,balanced,2000,2000,2000,0
-ours,10002,per-language,2000,2000,1712.63,0.143683
-ours,10002,language+recurrence,2000,1901.94,1652.67,0.13078
-ours,10002,stratified,2000,1893.04,1643.53,0.131571
-ours,10002,replay + check,2000,2000,1657.28,0.171361
-ours,10002,replay,4000,273.47,273.47,0
-ours,10002,replay x3,4000,820.409,578.226,0.295135
-ours,10002,representative,4000,4000,2518.91,0.370273
-ours,10002,balanced,4000,3334,3334,0
-ours,10002,per-language,4000,4000,2982.73,0.254318
-ours,10002,language+recurrence,4000,3871.37,2924.53,0.244473
-ours,10002,stratified,4000,3886.02,2935.78,0.24444
-ours,10002,replay + check,4000,4000,2978.98,0.255255
-ours,10002,replay,8000,273.47,273.47,0
-ours,10002,replay x3,8000,820.409,577.252,0.296432
-ours,10002,representative,8000,8000,3640.08,0.54499
-ours,10002,balanced,8000,3334,3334,0
-ours,10002,per-language,8000,8000,4721.48,0.409815
-ours,10002,language+recurrence,8000,7855.72,4688.2,0.403157
-ours,10002,stratified,8000,7853.3,4683.31,0.403605
-ours,10002,replay + check,8000,8000,4910.12,0.386235
-belebele,3000,replay,250,177.309,177.309,0
-belebele,3000,replay x3,250,216.164,195.814,0.104389
-belebele,3000,representative,250,250,219.445,0.122218
-belebele,3000,balanced,250,250,250,0
-belebele,3000,per-language,250,250,232.25,0.071
-belebele,3000,language+recurrence,250,242.2,231.991,0.0418114
-belebele,3000,stratified,250,236.409,226.214,0.0428482
-belebele,3000,replay + check,250,250,238.723,0.0451091
-belebele,3000,replay,500,179.955,179.955,0
-belebele,3000,replay x3,500,351.009,257.068,0.269532
-belebele,3000,representative,500,500,388.591,0.222818
-belebele,3000,balanced,500,500,500,0
-belebele,3000,per-language,500,500,432.473,0.135055
-belebele,3000,language+recurrence,500,465.391,422.195,0.0921569
-belebele,3000,stratified,500,454.436,411.645,0.0931812
-belebele,3000,replay + check,500,500,442.118,0.115764
-belebele,3000,replay,1000,179.955,179.955,0
-belebele,3000,replay x3,1000,539.864,314.791,0.416449
-belebele,3000,representative,1000,1000,632.464,0.367536
-belebele,3000,balanced,1000,1000,1000,0
-belebele,3000,per-language,1000,1000,760.077,0.239923
-belebele,3000,language+recurrence,1000,948.945,752.023,0.207024
-belebele,3000,stratified,1000,934.936,742.627,0.20522
-belebele,3000,replay + check,1000,1000,762.25,0.23775
-belebele,3000,replay,2000,179.955,179.955,0
-belebele,3000,replay x3,2000,539.864,315.241,0.415813
-belebele,3000,representative,2000,2000,920.941,0.53953
-belebele,3000,balanced,2000,1500,1500,0
-belebele,3000,per-language,2000,2000,1231.9,0.384052
-belebele,3000,language+recurrence,2000,1928.89,1225.86,0.364361
-belebele,3000,stratified,2000,1920.45,1223.27,0.36282
-belebele,3000,replay + check,2000,2000,1255.67,0.372166
-belebele,3000,replay,4000,179.955,179.955,0
-belebele,3000,replay x3,4000,539.864,314.65,0.417334
-belebele,3000,representative,4000,4000,1255.94,0.686015
-belebele,3000,balanced,4000,1500,1500,0
-belebele,3000,per-language,4000,4000,1813.96,0.546509
-belebele,3000,language+recurrence,4000,3921.24,1811.85,0.537871
-belebele,3000,stratified,4000,3913.54,1810.77,0.537246
-belebele,3000,replay + check,4000,4000,1922.8,0.519299
-belebele,3000,replay,8000,179.955,179.955,0
-belebele,3000,replay x3,8000,539.864,314.823,0.416436
-belebele,3000,representative,8000,8000,1711.28,0.78609
-belebele,3000,balanced,8000,1500,1500,0
-belebele,3000,per-language,8000,8000,2424.32,0.69696
-belebele,3000,language+recurrence,8000,7913.69,2424.41,0.693622
-belebele,3000,stratified,8000,7910.23,2424.66,0.693458
-belebele,3000,replay + check,8000,8000,2545.99,0.681752
-mgsm,2400,replay,250,164.6,164.6,0
-mgsm,2400,replay x3,250,205.095,183.626,0.105843
-mgsm,2400,representative,250,250,217.505,0.129979
-mgsm,2400,balanced,250,250,250,0
-mgsm,2400,per-language,250,250,228.395,0.0864211
-mgsm,2400,language+recurrence,250,241.484,229.384,0.0502982
-mgsm,2400,stratified,250,238.011,226.295,0.0492244
-mgsm,2400,replay + check,250,250,237.326,0.0506947
-mgsm,2400,replay,500,178.211,178.211,0
-mgsm,2400,replay x3,500,335.421,244.9,0.272074
-mgsm,2400,representative,500,500,381.868,0.236263
-mgsm,2400,balanced,500,500,500,0
-mgsm,2400,per-language,500,500,418.363,0.163274
-mgsm,2400,language+recurrence,500,476.305,421.432,0.11531
-mgsm,2400,stratified,500,462.295,408.5,0.11665
-mgsm,2400,replay + check,500,500,434.721,0.130558
-mgsm,2400,replay,1000,178.211,178.211,0
-mgsm,2400,replay x3,1000,525.758,308.784,0.413605
-mgsm,2400,representative,1000,1000,607,0.393
-mgsm,2400,balanced,1000,1000,1000,0
-mgsm,2400,per-language,1000,1000,714.263,0.285737
-mgsm,2400,language+recurrence,1000,948.863,716.979,0.244349
-mgsm,2400,stratified,1000,947.021,714.153,0.245937
-mgsm,2400,replay + check,1000,1000,744.426,0.255574
-mgsm,2400,replay,2000,178.211,178.211,0
-mgsm,2400,replay x3,2000,534.632,311.937,0.416334
-mgsm,2400,representative,2000,2000,860.547,0.569726
-mgsm,2400,balanced,2000,1200,1200,0
-mgsm,2400,per-language,2000,2000,1112.19,0.443905
-mgsm,2400,language+recurrence,2000,1924.61,1117.07,0.419486
-mgsm,2400,stratified,2000,1927.08,1114.56,0.421483
-mgsm,2400,replay + check,2000,2000,1198.92,0.400539
-mgsm,2400,replay,4000,178.211,178.211,0
-mgsm,2400,replay x3,4000,534.632,311.768,0.416452
-mgsm,2400,representative,4000,4000,1136.05,0.715987
-mgsm,2400,balanced,4000,1200,1200,0
-mgsm,2400,per-language,4000,4000,1567.2,0.6082
-mgsm,2400,language+recurrence,4000,3912.55,1571.92,0.598162
-mgsm,2400,stratified,4000,3915.33,1568.17,0.599409
-mgsm,2400,replay + check,4000,4000,1747.42,0.563145
-mgsm,2400,replay,8000,178.211,178.211,0
-mgsm,2400,replay x3,8000,534.632,311.521,0.417961
-mgsm,2400,representative,8000,8000,1487.49,0.814063
-mgsm,2400,balanced,8000,1200,1200,0
-mgsm,2400,per-language,8000,8000,2020.73,0.747409
-mgsm,2400,language+recurrence,8000,7907.86,2022,0.744286
-mgsm,2400,stratified,8000,7905.13,2021.32,0.74428
-mgsm,2400,replay + check,8000,8000,2182.46,0.727192
-global_mmlu,3000,replay,250,208.6,208.6,0
-global_mmlu,3000,replay x3,250,213.316,210.853,0.0110142
-global_mmlu,3000,representative,250,250,219.458,0.122168
-global_mmlu,3000,balanced,250,250,250,0
-global_mmlu,3000,per-language,250,250,231.842,0.0726316
-global_mmlu,3000,language+recurrence,250,239.063,228.9,0.0420387
-global_mmlu,3000,stratified,250,240.211,230.295,0.0410306
-global_mmlu,3000,replay + check,250,250,240.374,0.0385053
-global_mmlu,3000,replay,500,243.284,243.284,0
-global_mmlu,3000,replay x3,500,359.789,290.847,0.163073
-global_mmlu,3000,representative,500,500,389.411,0.221179
-global_mmlu,3000,balanced,500,500,500,0
-global_mmlu,3000,per-language,500,500,432.637,0.134726
-global_mmlu,3000,language+recurrence,500,475.842,432.879,0.0899557
-global_mmlu,3000,stratified,500,467.716,425.168,0.0905294
-global_mmlu,3000,replay + check,500,500,457.237,0.0855263
-global_mmlu,3000,replay,1000,243.284,243.284,0
-global_mmlu,3000,replay x3,1000,684.589,415.505,0.392766
-global_mmlu,3000,representative,1000,1000,633.211,0.366789
-global_mmlu,3000,balanced,1000,1000,1000,0
-global_mmlu,3000,per-language,1000,1000,760.879,0.239121
-global_mmlu,3000,language+recurrence,1000,935.779,748.958,0.199052
-global_mmlu,3000,stratified,1000,945.537,754.826,0.201014
-global_mmlu,3000,replay + check,1000,1000,777.463,0.222537
-global_mmlu,3000,replay,2000,243.284,243.284,0
-global_mmlu,3000,replay x3,2000,729.853,426.095,0.416419
-global_mmlu,3000,representative,2000,2000,919.432,0.540284
-global_mmlu,3000,balanced,2000,1500,1500,0
-global_mmlu,3000,per-language,2000,2000,1232.75,0.383624
-global_mmlu,3000,language+recurrence,2000,1928.69,1230.85,0.361498
-global_mmlu,3000,stratified,2000,1931.93,1234.42,0.360659
-global_mmlu,3000,replay + check,2000,2000,1242.67,0.378663
-global_mmlu,3000,replay,4000,243.284,243.284,0
-global_mmlu,3000,replay x3,4000,729.853,425.753,0.416846
-global_mmlu,3000,representative,4000,4000,1256.06,0.685984
-global_mmlu,3000,balanced,4000,1500,1500,0
-global_mmlu,3000,per-language,4000,4000,1813.02,0.546745
-global_mmlu,3000,language+recurrence,4000,3916.57,1816.87,0.535969
-global_mmlu,3000,stratified,4000,3925.35,1817.99,0.536731
-global_mmlu,3000,replay + check,4000,4000,1909.79,0.522553
-global_mmlu,3000,replay,8000,243.284,243.284,0
-global_mmlu,3000,replay x3,8000,729.853,426.532,0.415771
-global_mmlu,3000,representative,8000,8000,1712.44,0.785945
-global_mmlu,3000,balanced,8000,1500,1500,0
-global_mmlu,3000,per-language,8000,8000,2424.16,0.69698
-global_mmlu,3000,language+recurrence,8000,7921.99,2429.87,0.693233
-global_mmlu,3000,stratified,8000,7922.64,2429.31,0.693339
-global_mmlu,3000,replay + check,8000,8000,2538.32,0.682711
-xquad,1600,replay,250,158.436,158.436,0
-xquad,1600,replay x3,250,195.509,176.291,0.0845928
-xquad,1600,representative,250,250,205.277,0.178891
-xquad,1600,balanced,250,250,250,0
-xquad,1600,per-language,250,250,217.782,0.128873
-xquad,1600,language+recurrence,250,239.582,220.2,0.080451
-xquad,1600,stratified,250,239.636,220.141,0.0807932
-xquad,1600,replay + check,250,250,232.468,0.0701273
-xquad,1600,replay,500,158.436,158.436,0
-xquad,1600,replay x3,500,374.191,252.223,0.329737
-xquad,1600,representative,500,500,343.214,0.313573
-xquad,1600,balanced,500,500,500,0
-xquad,1600,per-language,500,500,385.959,0.228082
-xquad,1600,language+recurrence,500,483.609,397.468,0.177712
-xquad,1600,stratified,500,478.709,393.095,0.178188
-xquad,1600,replay + check,500,500,412.195,0.175609
-xquad,1600,replay,1000,158.436,158.436,0
-xquad,1600,replay x3,1000,475.309,276.855,0.417699
-xquad,1600,representative,1000,1000,516.568,0.483432
-xquad,1600,balanced,1000,800,800,0
-xquad,1600,per-language,1000,1000,628.473,0.371527
-xquad,1600,language+recurrence,1000,966.591,638.055,0.339522
-xquad,1600,stratified,1000,961.8,634.009,0.340375
-xquad,1600,replay + check,1000,1000,654.436,0.345564
-xquad,1600,replay,2000,158.436,158.436,0
-xquad,1600,replay x3,2000,475.309,277.391,0.416524
-xquad,1600,representative,2000,2000,703.491,0.648255
-xquad,1600,balanced,2000,800,800,0
-xquad,1600,per-language,2000,2000,919.541,0.54023
-xquad,1600,language+recurrence,2000,1956.5,930.568,0.524237
-xquad,1600,stratified,2000,1950.78,928.182,0.524069
-xquad,1600,replay + check,2000,2000,1002.63,0.498686
-xquad,1600,replay,4000,158.436,158.436,0
-xquad,1600,replay x3,4000,475.309,277.218,0.416804
-xquad,1600,representative,4000,4000,937.468,0.765633
-xquad,1600,balanced,4000,800,800,0
-xquad,1600,per-language,4000,4000,1231.75,0.692063
-xquad,1600,language+recurrence,4000,3947.95,1236.69,0.686715
-xquad,1600,stratified,4000,3939.05,1235.63,0.686273
-xquad,1600,replay + check,4000,4000,1346.35,0.663414
-xquad,1600,replay,8000,158.436,158.436,0
-xquad,1600,replay x3,8000,475.309,277.273,0.41668
-xquad,1600,representative,8000,8000,1228.56,0.84643
-xquad,1600,balanced,8000,800,800,0
-xquad,1600,per-language,8000,8000,1487.83,0.814022
-xquad,1600,language+recurrence,8000,7945.54,1488.52,0.812649
-xquad,1600,stratified,8000,7939.14,1488.64,0.812481
-xquad,1600,replay + check,8000,8000,1549.44,0.80632
+pool,dataset,stored,gate,budget,calls,different,repeated
+stored,ours,10002,replay,250,199.409,199.409,0
+stored,ours,10002,replay x3,250,213.652,208.77,0.0216127
+stored,ours,10002,representative,250,250,241.496,0.0340174
+stored,ours,10002,balanced,250,250,250,0
+stored,ours,10002,per-language,250,250,244.913,0.0203478
+stored,ours,10002,language+recurrence,250,241.174,238.122,0.0125072
+stored,ours,10002,stratified,250,237.704,234.617,0.0128387
+stored,ours,10002,replay + check,250,250,246.991,0.0120348
+stored,ours,10002,replay,500,273.461,273.461,0
+stored,ours,10002,replay x3,500,391.357,340.752,0.128828
+stored,ours,10002,representative,500,500,468.022,0.0639565
+stored,ours,10002,balanced,500,500,500,0
+stored,ours,10002,per-language,500,500,480.317,0.0393652
+stored,ours,10002,language+recurrence,500,481.061,467.57,0.028034
+stored,ours,10002,stratified,500,469.122,456.078,0.0277456
+stored,ours,10002,replay + check,500,500,482.426,0.0351478
+stored,ours,10002,replay,1000,273.47,273.47,0
+stored,ours,10002,replay x3,1000,655.696,502.735,0.246362
+stored,ours,10002,representative,1000,1000,877.396,0.122604
+stored,ours,10002,balanced,1000,1000,1000,0
+stored,ours,10002,per-language,1000,1000,923.313,0.076687
+stored,ours,10002,language+recurrence,1000,934.791,877.357,0.0610369
+stored,ours,10002,stratified,1000,936.809,878.904,0.0617302
+stored,ours,10002,replay + check,1000,1000,899.874,0.100126
+stored,ours,10002,replay,2000,273.47,273.47,0
+stored,ours,10002,replay x3,2000,820.409,577.335,0.296236
+stored,ours,10002,representative,2000,2000,1554.85,0.222574
+stored,ours,10002,balanced,2000,2000,2000,0
+stored,ours,10002,per-language,2000,2000,1712.63,0.143683
+stored,ours,10002,language+recurrence,2000,1901.94,1652.67,0.13078
+stored,ours,10002,stratified,2000,1893.04,1643.53,0.131571
+stored,ours,10002,replay + check,2000,2000,1657.28,0.171361
+stored,ours,10002,replay,4000,273.47,273.47,0
+stored,ours,10002,replay x3,4000,820.409,578.226,0.295135
+stored,ours,10002,representative,4000,4000,2518.91,0.370273
+stored,ours,10002,balanced,4000,3334,3334,0
+stored,ours,10002,per-language,4000,4000,2982.73,0.254318
+stored,ours,10002,language+recurrence,4000,3871.37,2924.53,0.244473
+stored,ours,10002,stratified,4000,3886.02,2935.78,0.24444
+stored,ours,10002,replay + check,4000,4000,2978.98,0.255255
+stored,ours,10002,replay,8000,273.47,273.47,0
+stored,ours,10002,replay x3,8000,820.409,577.252,0.296432
+stored,ours,10002,representative,8000,8000,3640.08,0.54499
+stored,ours,10002,balanced,8000,3334,3334,0
+stored,ours,10002,per-language,8000,8000,4721.48,0.409815
+stored,ours,10002,language+recurrence,8000,7855.72,4688.2,0.403157
+stored,ours,10002,stratified,8000,7853.3,4683.31,0.403605
+stored,ours,10002,replay + check,8000,8000,4910.12,0.386235
+stored,belebele,3000,replay,250,177.309,177.309,0
+stored,belebele,3000,replay x3,250,216.164,195.814,0.104389
+stored,belebele,3000,representative,250,250,219.445,0.122218
+stored,belebele,3000,balanced,250,250,250,0
+stored,belebele,3000,per-language,250,250,232.25,0.071
+stored,belebele,3000,language+recurrence,250,242.2,231.991,0.0418114
+stored,belebele,3000,stratified,250,236.409,226.214,0.0428482
+stored,belebele,3000,replay + check,250,250,238.723,0.0451091
+stored,belebele,3000,replay,500,179.955,179.955,0
+stored,belebele,3000,replay x3,500,351.009,257.068,0.269532
+stored,belebele,3000,representative,500,500,388.591,0.222818
+stored,belebele,3000,balanced,500,500,500,0
+stored,belebele,3000,per-language,500,500,432.473,0.135055
+stored,belebele,3000,language+recurrence,500,465.391,422.195,0.0921569
+stored,belebele,3000,stratified,500,454.436,411.645,0.0931812
+stored,belebele,3000,replay + check,500,500,442.118,0.115764
+stored,belebele,3000,replay,1000,179.955,179.955,0
+stored,belebele,3000,replay x3,1000,539.864,314.791,0.416449
+stored,belebele,3000,representative,1000,1000,632.464,0.367536
+stored,belebele,3000,balanced,1000,1000,1000,0
+stored,belebele,3000,per-language,1000,1000,760.077,0.239923
+stored,belebele,3000,language+recurrence,1000,948.945,752.023,0.207024
+stored,belebele,3000,stratified,1000,934.936,742.627,0.20522
+stored,belebele,3000,replay + check,1000,1000,762.25,0.23775
+stored,belebele,3000,replay,2000,179.955,179.955,0
+stored,belebele,3000,replay x3,2000,539.864,315.241,0.415813
+stored,belebele,3000,representative,2000,2000,920.941,0.53953
+stored,belebele,3000,balanced,2000,1500,1500,0
+stored,belebele,3000,per-language,2000,2000,1231.9,0.384052
+stored,belebele,3000,language+recurrence,2000,1928.89,1225.86,0.364361
+stored,belebele,3000,stratified,2000,1920.45,1223.27,0.36282
+stored,belebele,3000,replay + check,2000,2000,1255.67,0.372166
+stored,belebele,3000,replay,4000,179.955,179.955,0
+stored,belebele,3000,replay x3,4000,539.864,314.65,0.417334
+stored,belebele,3000,representative,4000,4000,1255.94,0.686015
+stored,belebele,3000,balanced,4000,1500,1500,0
+stored,belebele,3000,per-language,4000,4000,1813.96,0.546509
+stored,belebele,3000,language+recurrence,4000,3921.24,1811.85,0.537871
+stored,belebele,3000,stratified,4000,3913.54,1810.77,0.537246
+stored,belebele,3000,replay + check,4000,4000,1922.8,0.519299
+stored,belebele,3000,replay,8000,179.955,179.955,0
+stored,belebele,3000,replay x3,8000,539.864,314.823,0.416436
+stored,belebele,3000,representative,8000,8000,1711.28,0.78609
+stored,belebele,3000,balanced,8000,1500,1500,0
+stored,belebele,3000,per-language,8000,8000,2424.32,0.69696
+stored,belebele,3000,language+recurrence,8000,7913.69,2424.41,0.693622
+stored,belebele,3000,stratified,8000,7910.23,2424.66,0.693458
+stored,belebele,3000,replay + check,8000,8000,2545.99,0.681752
+stored,mgsm,2400,replay,250,164.6,164.6,0
+stored,mgsm,2400,replay x3,250,205.095,183.626,0.105843
+stored,mgsm,2400,representative,250,250,217.505,0.129979
+stored,mgsm,2400,balanced,250,250,250,0
+stored,mgsm,2400,per-language,250,250,228.395,0.0864211
+stored,mgsm,2400,language+recurrence,250,241.484,229.384,0.0502982
+stored,mgsm,2400,stratified,250,238.011,226.295,0.0492244
+stored,mgsm,2400,replay + check,250,250,237.326,0.0506947
+stored,mgsm,2400,replay,500,178.211,178.211,0
+stored,mgsm,2400,replay x3,500,335.421,244.9,0.272074
+stored,mgsm,2400,representative,500,500,381.868,0.236263
+stored,mgsm,2400,balanced,500,500,500,0
+stored,mgsm,2400,per-language,500,500,418.363,0.163274
+stored,mgsm,2400,language+recurrence,500,476.305,421.432,0.11531
+stored,mgsm,2400,stratified,500,462.295,408.5,0.11665
+stored,mgsm,2400,replay + check,500,500,434.721,0.130558
+stored,mgsm,2400,replay,1000,178.211,178.211,0
+stored,mgsm,2400,replay x3,1000,525.758,308.784,0.413605
+stored,mgsm,2400,representative,1000,1000,607,0.393
+stored,mgsm,2400,balanced,1000,1000,1000,0
+stored,mgsm,2400,per-language,1000,1000,714.263,0.285737
+stored,mgsm,2400,language+recurrence,1000,948.863,716.979,0.244349
+stored,mgsm,2400,stratified,1000,947.021,714.153,0.245937
+stored,mgsm,2400,replay + check,1000,1000,744.426,0.255574
+stored,mgsm,2400,replay,2000,178.211,178.211,0
+stored,mgsm,2400,replay x3,2000,534.632,311.937,0.416334
+stored,mgsm,2400,representative,2000,2000,860.547,0.569726
+stored,mgsm,2400,balanced,2000,1200,1200,0
+stored,mgsm,2400,per-language,2000,2000,1112.19,0.443905
+stored,mgsm,2400,language+recurrence,2000,1924.61,1117.07,0.419486
+stored,mgsm,2400,stratified,2000,1927.08,1114.56,0.421483
+stored,mgsm,2400,replay + check,2000,2000,1198.92,0.400539
+stored,mgsm,2400,replay,4000,178.211,178.211,0
+stored,mgsm,2400,replay x3,4000,534.632,311.768,0.416452
+stored,mgsm,2400,representative,4000,4000,1136.05,0.715987
+stored,mgsm,2400,balanced,4000,1200,1200,0
+stored,mgsm,2400,per-language,4000,4000,1567.2,0.6082
+stored,mgsm,2400,language+recurrence,4000,3912.55,1571.92,0.598162
+stored,mgsm,2400,stratified,4000,3915.33,1568.17,0.599409
+stored,mgsm,2400,replay + check,4000,4000,1747.42,0.563145
+stored,mgsm,2400,replay,8000,178.211,178.211,0
+stored,mgsm,2400,replay x3,8000,534.632,311.521,0.417961
+stored,mgsm,2400,representative,8000,8000,1487.49,0.814063
+stored,mgsm,2400,balanced,8000,1200,1200,0
+stored,mgsm,2400,per-language,8000,8000,2020.73,0.747409
+stored,mgsm,2400,language+recurrence,8000,7907.86,2022,0.744286
+stored,mgsm,2400,stratified,8000,7905.13,2021.32,0.74428
+stored,mgsm,2400,replay + check,8000,8000,2182.46,0.727192
+stored,global_mmlu,3000,replay,250,208.6,208.6,0
+stored,global_mmlu,3000,replay x3,250,213.316,210.853,0.0110142
+stored,global_mmlu,3000,representative,250,250,219.458,0.122168
+stored,global_mmlu,3000,balanced,250,250,250,0
+stored,global_mmlu,3000,per-language,250,250,231.842,0.0726316
+stored,global_mmlu,3000,language+recurrence,250,239.063,228.9,0.0420387
+stored,global_mmlu,3000,stratified,250,240.211,230.295,0.0410306
+stored,global_mmlu,3000,replay + check,250,250,240.374,0.0385053
+stored,global_mmlu,3000,replay,500,243.284,243.284,0
+stored,global_mmlu,3000,replay x3,500,359.789,290.847,0.163073
+stored,global_mmlu,3000,representative,500,500,389.411,0.221179
+stored,global_mmlu,3000,balanced,500,500,500,0
+stored,global_mmlu,3000,per-language,500,500,432.637,0.134726
+stored,global_mmlu,3000,language+recurrence,500,475.842,432.879,0.0899557
+stored,global_mmlu,3000,stratified,500,467.716,425.168,0.0905294
+stored,global_mmlu,3000,replay + check,500,500,457.237,0.0855263
+stored,global_mmlu,3000,replay,1000,243.284,243.284,0
+stored,global_mmlu,3000,replay x3,1000,684.589,415.505,0.392766
+stored,global_mmlu,3000,representative,1000,1000,633.211,0.366789
+stored,global_mmlu,3000,balanced,1000,1000,1000,0
+stored,global_mmlu,3000,per-language,1000,1000,760.879,0.239121
+stored,global_mmlu,3000,language+recurrence,1000,935.779,748.958,0.199052
+stored,global_mmlu,3000,stratified,1000,945.537,754.826,0.201014
+stored,global_mmlu,3000,replay + check,1000,1000,777.463,0.222537
+stored,global_mmlu,3000,replay,2000,243.284,243.284,0
+stored,global_mmlu,3000,replay x3,2000,729.853,426.095,0.416419
+stored,global_mmlu,3000,representative,2000,2000,919.432,0.540284
+stored,global_mmlu,3000,balanced,2000,1500,1500,0
+stored,global_mmlu,3000,per-language,2000,2000,1232.75,0.383624
+stored,global_mmlu,3000,language+recurrence,2000,1928.69,1230.85,0.361498
+stored,global_mmlu,3000,stratified,2000,1931.93,1234.42,0.360659
+stored,global_mmlu,3000,replay + check,2000,2000,1242.67,0.378663
+stored,global_mmlu,3000,replay,4000,243.284,243.284,0
+stored,global_mmlu,3000,replay x3,4000,729.853,425.753,0.416846
+stored,global_mmlu,3000,representative,4000,4000,1256.06,0.685984
+stored,global_mmlu,3000,balanced,4000,1500,1500,0
+stored,global_mmlu,3000,per-language,4000,4000,1813.02,0.546745
+stored,global_mmlu,3000,language+recurrence,4000,3916.57,1816.87,0.535969
+stored,global_mmlu,3000,stratified,4000,3925.35,1817.99,0.536731
+stored,global_mmlu,3000,replay + check,4000,4000,1909.79,0.522553
+stored,global_mmlu,3000,replay,8000,243.284,243.284,0
+stored,global_mmlu,3000,replay x3,8000,729.853,426.532,0.415771
+stored,global_mmlu,3000,representative,8000,8000,1712.44,0.785945
+stored,global_mmlu,3000,balanced,8000,1500,1500,0
+stored,global_mmlu,3000,per-language,8000,8000,2424.16,0.69698
+stored,global_mmlu,3000,language+recurrence,8000,7921.99,2429.87,0.693233
+stored,global_mmlu,3000,stratified,8000,7922.64,2429.31,0.693339
+stored,global_mmlu,3000,replay + check,8000,8000,2538.32,0.682711
+stored,xquad,1600,replay,250,158.436,158.436,0
+stored,xquad,1600,replay x3,250,195.509,176.291,0.0845928
+stored,xquad,1600,representative,250,250,205.277,0.178891
+stored,xquad,1600,balanced,250,250,250,0
+stored,xquad,1600,per-language,250,250,217.782,0.128873
+stored,xquad,1600,language+recurrence,250,239.582,220.2,0.080451
+stored,xquad,1600,stratified,250,239.636,220.141,0.0807932
+stored,xquad,1600,replay + check,250,250,232.468,0.0701273
+stored,xquad,1600,replay,500,158.436,158.436,0
+stored,xquad,1600,replay x3,500,374.191,252.223,0.329737
+stored,xquad,1600,representative,500,500,343.214,0.313573
+stored,xquad,1600,balanced,500,500,500,0
+stored,xquad,1600,per-language,500,500,385.959,0.228082
+stored,xquad,1600,language+recurrence,500,483.609,397.468,0.177712
+stored,xquad,1600,stratified,500,478.709,393.095,0.178188
+stored,xquad,1600,replay + check,500,500,412.195,0.175609
+stored,xquad,1600,replay,1000,158.436,158.436,0
+stored,xquad,1600,replay x3,1000,475.309,276.855,0.417699
+stored,xquad,1600,representative,1000,1000,516.568,0.483432
+stored,xquad,1600,balanced,1000,800,800,0
+stored,xquad,1600,per-language,1000,1000,628.473,0.371527
+stored,xquad,1600,language+recurrence,1000,966.591,638.055,0.339522
+stored,xquad,1600,stratified,1000,961.8,634.009,0.340375
+stored,xquad,1600,replay + check,1000,1000,654.436,0.345564
+stored,xquad,1600,replay,2000,158.436,158.436,0
+stored,xquad,1600,replay x3,2000,475.309,277.391,0.416524
+stored,xquad,1600,representative,2000,2000,703.491,0.648255
+stored,xquad,1600,balanced,2000,800,800,0
+stored,xquad,1600,per-language,2000,2000,919.541,0.54023
+stored,xquad,1600,language+recurrence,2000,1956.5,930.568,0.524237
+stored,xquad,1600,stratified,2000,1950.78,928.182,0.524069
+stored,xquad,1600,replay + check,2000,2000,1002.63,0.498686
+stored,xquad,1600,replay,4000,158.436,158.436,0
+stored,xquad,1600,replay x3,4000,475.309,277.218,0.416804
+stored,xquad,1600,representative,4000,4000,937.468,0.765633
+stored,xquad,1600,balanced,4000,800,800,0
+stored,xquad,1600,per-language,4000,4000,1231.75,0.692063
+stored,xquad,1600,language+recurrence,4000,3947.95,1236.69,0.686715
+stored,xquad,1600,stratified,4000,3939.05,1235.63,0.686273
+stored,xquad,1600,replay + check,4000,4000,1346.35,0.663414
+stored,xquad,1600,replay,8000,158.436,158.436,0
+stored,xquad,1600,replay x3,8000,475.309,277.273,0.41668
+stored,xquad,1600,representative,8000,8000,1228.56,0.84643
+stored,xquad,1600,balanced,8000,800,800,0
+stored,xquad,1600,per-language,8000,8000,1487.83,0.814022
+stored,xquad,1600,language+recurrence,8000,7945.54,1488.52,0.812649
+stored,xquad,1600,stratified,8000,7939.14,1488.64,0.812481
+stored,xquad,1600,replay + check,8000,8000,1549.44,0.80632
+later,ours,80016,replay,250,210.7,210.7,0
+later,ours,80016,replay x3,250,222.4,221.867,0.00225446
+later,ours,80016,representative,250,250,248.958,0.00416667
+later,ours,80016,balanced,250,250,250,0
+later,ours,80016,per-language,250,250,249.492,0.00203333
+later,ours,80016,language+recurrence,250,247.933,247.5,0.00173333
+later,ours,80016,stratified,250,242.767,242.375,0.00156667
+later,ours,80016,replay + check,250,250,249.617,0.00153333
+later,ours,80016,replay,500,311.933,311.933,0
+later,ours,80016,replay x3,500,400,394.883,0.012899
+later,ours,80016,representative,500,500,496.075,0.00785
+later,ours,80016,balanced,500,500,500,0
+later,ours,80016,per-language,500,500,497.592,0.00481667
+later,ours,80016,language+recurrence,500,488.383,486.767,0.00328959
+later,ours,80016,stratified,500,480.133,478.392,0.00361756
+later,ours,80016,replay + check,500,500,498.075,0.00385
+later,ours,80016,replay,1000,312.233,312.233,0
+later,ours,80016,replay x3,1000,692.317,674.025,0.0283181
+later,ours,80016,representative,1000,1000,983.083,0.0169167
+later,ours,80016,balanced,1000,1000,1000,0
+later,ours,80016,per-language,1000,1000,989.683,0.0103167
+later,ours,80016,language+recurrence,1000,957.05,949.475,0.00787679
+later,ours,80016,stratified,1000,956.1,948.417,0.00808873
+later,ours,80016,replay + check,1000,1000,987.25,0.01275
+later,ours,80016,replay,2000,312.233,312.233,0
+later,ours,80016,replay x3,2000,936.7,898.275,0.0415713
+later,ours,80016,representative,2000,2000,1932.97,0.0335167
+later,ours,80016,balanced,2000,2000,2000,0
+later,ours,80016,per-language,2000,2000,1960.32,0.0198417
+later,ours,80016,language+recurrence,2000,1918.73,1884.8,0.0176559
+later,ours,80016,stratified,2000,1918.67,1884.33,0.017874
+later,ours,80016,replay + check,2000,2000,1953.42,0.0232917
+later,ours,80016,replay,4000,312.233,312.233,0
+later,ours,80016,replay x3,4000,936.7,898.708,0.0399294
+later,ours,80016,representative,4000,4000,3740.88,0.0647792
+later,ours,80016,balanced,4000,3334,3334,0
+later,ours,80016,per-language,4000,4000,3839.37,0.0401583
+later,ours,80016,language+recurrence,4000,3894.82,3745.84,0.0382354
+later,ours,80016,stratified,4000,3888.92,3742.48,0.0376416
+later,ours,80016,replay + check,4000,4000,3839.93,0.0400167
+later,ours,80016,replay,8000,312.233,312.233,0
+later,ours,80016,replay x3,8000,936.7,899.225,0.0401481
+later,ours,80016,representative,8000,8000,7013.12,0.123359
+later,ours,80016,balanced,8000,3334,3334,0
+later,ours,80016,per-language,8000,8000,7385.38,0.0768281
+later,ours,80016,language+recurrence,8000,7894.68,7304.01,0.0748115
+later,ours,80016,stratified,8000,7904.95,7309.44,0.075329
+later,ours,80016,replay + check,8000,8000,7448.93,0.0688844
+later,belebele,36000,replay,250,190.527,190.527,0
+later,belebele,36000,replay x3,250,221.455,219.964,0.00768882
+later,belebele,36000,representative,250,250,247.327,0.0106909
+later,belebele,36000,balanced,250,250,250,0
+later,belebele,36000,per-language,250,250,248.3,0.0068
+later,belebele,36000,language+recurrence,250,242.855,242.055,0.00330736
+later,belebele,36000,stratified,250,240.127,239.236,0.00356364
+later,belebele,36000,replay + check,250,250,249.064,0.00374545
+later,belebele,36000,replay,500,193.855,193.855,0
+later,belebele,36000,replay x3,500,349.309,341.309,0.0220545
+later,belebele,36000,representative,500,500,488.9,0.0222
+later,belebele,36000,balanced,500,500,500,0
+later,belebele,36000,per-language,500,500,493.636,0.0127273
+later,belebele,36000,language+recurrence,500,472.709,468.991,0.0078359
+later,belebele,36000,stratified,500,459.564,455.936,0.00778947
+later,belebele,36000,replay + check,500,500,495.073,0.00985455
+later,belebele,36000,replay,1000,193.855,193.855,0
+later,belebele,36000,replay x3,1000,581.564,557.627,0.0407649
+later,belebele,36000,representative,1000,1000,955.464,0.0445364
+later,belebele,36000,balanced,1000,1000,1000,0
+later,belebele,36000,per-language,1000,1000,975.073,0.0249273
+later,belebele,36000,language+recurrence,1000,958.218,938.664,0.0203283
+later,belebele,36000,stratified,1000,950.618,930.673,0.020932
+later,belebele,36000,replay + check,1000,1000,977.064,0.0229364
+later,belebele,36000,replay,2000,193.855,193.855,0
+later,belebele,36000,replay x3,2000,581.564,557.627,0.0409869
+later,belebele,36000,representative,2000,2000,1832.37,0.0838136
+later,belebele,36000,balanced,2000,1500,1500,0
+later,belebele,36000,per-language,2000,2000,1901.49,0.0492545
+later,belebele,36000,language+recurrence,2000,1952.36,1863.09,0.0457007
+later,belebele,36000,stratified,2000,1956.15,1867.41,0.0453285
+later,belebele,36000,replay + check,2000,2000,1911.85,0.0440727
+later,belebele,36000,replay,4000,193.855,193.855,0
+later,belebele,36000,replay x3,4000,581.564,557.673,0.0410854
+later,belebele,36000,representative,4000,4000,3366.02,0.158495
+later,belebele,36000,balanced,4000,1500,1500,0
+later,belebele,36000,per-language,4000,4000,3626.35,0.0934114
+later,belebele,36000,language+recurrence,4000,3946.07,3588.78,0.0905437
+later,belebele,36000,stratified,4000,3945.6,3588.69,0.0904522
+later,belebele,36000,replay + check,4000,4000,3689.55,0.0776114
+later,belebele,36000,replay,8000,193.855,193.855,0
+later,belebele,36000,replay x3,8000,581.564,558.009,0.0408662
+later,belebele,36000,representative,8000,8000,5789.45,0.276319
+later,belebele,36000,balanced,8000,1500,1500,0
+later,belebele,36000,per-language,8000,8000,6617.23,0.172847
+later,belebele,36000,language+recurrence,8000,7942.82,6595.36,0.169641
+later,belebele,36000,stratified,8000,7946.87,6600.85,0.169372
+later,belebele,36000,replay + check,8000,8000,6831.19,0.146101
+later,mgsm,28800,replay,250,167.675,167.675,0
+later,mgsm,28800,replay x3,250,208,206.106,0.00856277
+later,mgsm,28800,representative,250,250,246.8,0.0128
+later,mgsm,28800,balanced,250,250,250,0
+later,mgsm,28800,per-language,250,250,248.119,0.007525
+later,mgsm,28800,language+recurrence,250,244.8,243.7,0.00451199
+later,mgsm,28800,stratified,250,241.637,240.425,0.00504124
+later,mgsm,28800,replay + check,250,250,249.031,0.003875
+later,mgsm,28800,replay,500,179.775,179.775,0
+later,mgsm,28800,replay x3,500,349.8,340.469,0.0265232
+later,mgsm,28800,representative,500,500,488.231,0.0235375
+later,mgsm,28800,balanced,500,500,500,0
+later,mgsm,28800,per-language,500,500,491.994,0.0160125
+later,mgsm,28800,language+recurrence,500,471.863,467.031,0.0102194
+later,mgsm,28800,stratified,500,466.387,461.663,0.0102405
+later,mgsm,28800,replay + check,500,500,494.469,0.0110625
+later,mgsm,28800,replay,1000,179.775,179.775,0
+later,mgsm,28800,replay x3,1000,526.663,505.194,0.0410827
+later,mgsm,28800,representative,1000,1000,952.413,0.0475875
+later,mgsm,28800,balanced,1000,1000,1000,0
+later,mgsm,28800,per-language,1000,1000,967.931,0.0320688
+later,mgsm,28800,language+recurrence,1000,937.013,912.987,0.0255929
+later,mgsm,28800,stratified,1000,941.775,917.931,0.0252982
+later,mgsm,28800,replay + check,1000,1000,973.306,0.0266938
+later,mgsm,28800,replay,2000,179.775,179.775,0
+later,mgsm,28800,replay x3,2000,539.325,517.325,0.0407306
+later,mgsm,28800,representative,2000,2000,1818.11,0.0909438
+later,mgsm,28800,balanced,2000,1200,1200,0
+later,mgsm,28800,per-language,2000,2000,1878.38,0.0608125
+later,mgsm,28800,language+recurrence,2000,1919,1814.34,0.0545378
+later,mgsm,28800,stratified,2000,1918.8,1811.41,0.0559143
+later,mgsm,28800,replay + check,2000,2000,1903.86,0.0480719
+later,mgsm,28800,replay,4000,179.775,179.775,0
+later,mgsm,28800,replay x3,4000,539.325,517.1,0.0411398
+later,mgsm,28800,representative,4000,4000,3321.67,0.169583
+later,mgsm,28800,balanced,4000,1200,1200,0
+later,mgsm,28800,per-language,4000,4000,3539.79,0.115053
+later,mgsm,28800,language+recurrence,4000,3909.31,3476.44,0.110712
+later,mgsm,28800,stratified,4000,3907.44,3473.81,0.110972
+later,mgsm,28800,replay + check,4000,4000,3649.22,0.0876938
+later,mgsm,28800,replay,8000,179.775,179.775,0
+later,mgsm,28800,replay x3,8000,539.325,516.006,0.0427694
+later,mgsm,28800,representative,8000,8000,5630.65,0.296169
+later,mgsm,28800,balanced,8000,1200,1200,0
+later,mgsm,28800,per-language,8000,8000,6332.24,0.20847
+later,mgsm,28800,language+recurrence,8000,7905.81,6286.44,0.204835
+later,mgsm,28800,stratified,8000,7905.46,6286.06,0.204843
+later,mgsm,28800,replay + check,8000,8000,6694.97,0.163129
+later,global_mmlu,36000,replay,250,212.2,212.2,0
+later,global_mmlu,36000,replay x3,250,212.2,212.2,0
+later,global_mmlu,36000,representative,250,250,247.373,0.0105067
+later,global_mmlu,36000,balanced,250,250,250,0
+later,global_mmlu,36000,per-language,250,250,248.4,0.0064
+later,global_mmlu,36000,language+recurrence,250,241.733,240.793,0.00391746
+later,global_mmlu,36000,stratified,250,240.08,239.34,0.0031437
+later,global_mmlu,36000,replay + check,250,250,249.247,0.00301333
+later,global_mmlu,36000,replay,500,246.813,246.813,0
+later,global_mmlu,36000,replay x3,500,363.507,357.42,0.0136218
+later,global_mmlu,36000,representative,500,500,488.973,0.0220533
+later,global_mmlu,36000,balanced,500,500,500,0
+later,global_mmlu,36000,per-language,500,500,493.44,0.01312
+later,global_mmlu,36000,language+recurrence,500,483.627,479.993,0.00750173
+later,global_mmlu,36000,stratified,500,468.8,464.853,0.00833147
+later,global_mmlu,36000,replay + check,500,500,496.333,0.00733333
+later,global_mmlu,36000,replay,1000,246.813,246.813,0
+later,global_mmlu,36000,replay x3,1000,696.72,669.053,0.0396995
+later,global_mmlu,36000,representative,1000,1000,956.233,0.0437667
+later,global_mmlu,36000,balanced,1000,1000,1000,0
+later,global_mmlu,36000,per-language,1000,1000,974.08,0.02592
+later,global_mmlu,36000,language+recurrence,1000,950.093,931.133,0.0197775
+later,global_mmlu,36000,stratified,1000,959.867,940.413,0.02016
+later,global_mmlu,36000,replay + check,1000,1000,977.567,0.0224333
+later,global_mmlu,36000,replay,2000,246.813,246.813,0
+later,global_mmlu,36000,replay x3,2000,740.44,710.3,0.0409802
+later,global_mmlu,36000,representative,2000,2000,1830.97,0.0845133
+later,global_mmlu,36000,balanced,2000,1500,1500,0
+later,global_mmlu,36000,per-language,2000,2000,1900.42,0.04979
+later,global_mmlu,36000,language+recurrence,2000,1923.59,1836.63,0.0451425
+later,global_mmlu,36000,stratified,2000,1932.12,1846.95,0.0440484
+later,global_mmlu,36000,replay + check,2000,2000,1911.28,0.04436
+later,global_mmlu,36000,replay,4000,246.813,246.813,0
+later,global_mmlu,36000,replay x3,4000,740.44,711.567,0.039099
+later,global_mmlu,36000,representative,4000,4000,3368.09,0.157978
+later,global_mmlu,36000,balanced,4000,1500,1500,0
+later,global_mmlu,36000,per-language,4000,4000,3623.88,0.09403
+later,global_mmlu,36000,language+recurrence,4000,3917.55,3565.42,0.0898497
+later,global_mmlu,36000,stratified,4000,3926.97,3572.51,0.0902038
+later,global_mmlu,36000,replay + check,4000,4000,3684.54,0.078865
+later,global_mmlu,36000,replay,8000,246.813,246.813,0
+later,global_mmlu,36000,replay x3,8000,740.44,710.24,0.041011
+later,global_mmlu,36000,representative,8000,8000,5790.58,0.276178
+later,global_mmlu,36000,balanced,8000,1500,1500,0
+later,global_mmlu,36000,per-language,8000,8000,6615.79,0.173027
+later,global_mmlu,36000,language+recurrence,8000,7919.36,6576.41,0.169561
+later,global_mmlu,36000,stratified,8000,7931.09,6589.18,0.169183
+later,global_mmlu,36000,replay + check,8000,8000,6832.09,0.145989
+later,xquad,19200,replay,250,171.74,171.74,0
+later,xquad,19200,replay x3,250,198.02,196.79,0.0054831
+later,xquad,19200,representative,250,250,245.8,0.0168
+later,xquad,19200,balanced,250,250,250,0
+later,xquad,19200,per-language,250,250,247.12,0.01152
+later,xquad,19200,language+recurrence,250,247.52,245.66,0.00751873
+later,xquad,19200,stratified,250,243.8,241.82,0.0080381
+later,xquad,19200,replay + check,250,250,248.66,0.00536
+later,xquad,19200,replay,500,171.74,171.74,0
+later,xquad,19200,replay x3,500,377.24,367.47,0.0264017
+later,xquad,19200,representative,500,500,482.12,0.03576
+later,xquad,19200,balanced,500,500,500,0
+later,xquad,19200,per-language,500,500,488.08,0.02384
+later,xquad,19200,language+recurrence,500,489.82,481.99,0.0159736
+later,xquad,19200,stratified,500,480.06,472.3,0.0159473
+later,xquad,19200,replay + check,500,500,492.51,0.01498
+later,xquad,19200,replay,1000,171.74,171.74,0
+later,xquad,19200,replay x3,1000,515.22,493.81,0.0415833
+later,xquad,19200,representative,1000,1000,933.35,0.06665
+later,xquad,19200,balanced,1000,800,800,0
+later,xquad,19200,per-language,1000,1000,955.05,0.04495
+later,xquad,19200,language+recurrence,1000,970.38,933.16,0.0382498
+later,xquad,19200,stratified,1000,960.2,921.77,0.0399901
+later,xquad,19200,replay + check,1000,1000,963.51,0.03649
+later,xquad,19200,replay,2000,171.74,171.74,0
+later,xquad,19200,replay x3,2000,515.22,494.95,0.0394237
+later,xquad,19200,representative,2000,2000,1746.75,0.126625
+later,xquad,19200,balanced,2000,800,800,0
+later,xquad,19200,per-language,2000,2000,1823.7,0.08815
+later,xquad,19200,language+recurrence,2000,1963.1,1801.55,0.0822865
+later,xquad,19200,stratified,2000,1962.68,1802.52,0.0815701
+later,xquad,19200,replay + check,2000,2000,1862.28,0.06886
+later,xquad,19200,replay,4000,171.74,171.74,0
+later,xquad,19200,replay x3,4000,515.22,494.51,0.0397414
+later,xquad,19200,representative,4000,4000,3079.11,0.230222
+later,xquad,19200,balanced,4000,800,800,0
+later,xquad,19200,per-language,4000,4000,3350.73,0.162317
+later,xquad,19200,language+recurrence,4000,3949.9,3325.86,0.157976
+later,xquad,19200,stratified,4000,3939.86,3320.54,0.157177
+later,xquad,19200,replay + check,4000,4000,3489.16,0.12771
+later,xquad,19200,replay,8000,171.74,171.74,0
+later,xquad,19200,replay x3,8000,515.22,494.03,0.0412224
+later,xquad,19200,representative,8000,8000,4957.08,0.380365
+later,xquad,19200,balanced,8000,800,800,0
+later,xquad,19200,per-language,8000,8000,5738.24,0.28272
+later,xquad,19200,language+recurrence,8000,7926.54,5718.49,0.27856
+later,xquad,19200,stratified,8000,7928.46,5718.15,0.278779
+later,xquad,19200,replay + check,8000,8000,6169.31,0.228836

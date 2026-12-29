@@ -1,0 +1,121 @@
+left_out,part,transitions,harmless,hidden,first,second,budget,score,diff
+deployed model,gemma3-12b,72,24,14,replay,language+recurrence,250,decision_error,-0.0448438
+deployed model,gemma3-12b,72,24,14,replay,stratified,4000,decision_error,0.0998958
+deployed model,gemma3-12b,72,24,14,replay,stratified,4000,blocked_harmless,0.08375
+deployed model,gemma3-12b,72,24,14,representative,stratified,4000,shipped_hidden,0.531071
+deployed model,gemma3-12b,72,24,14,replay + check,stratified,4000,decision_error,-0.0494271
+deployed model,gemma3-12b,72,24,14,fixed questions,replay + check,4000,decision_error,-0.0264583
+deployed model,llama31-8b,77,20,17,replay,language+recurrence,250,decision_error,-0.0466491
+deployed model,llama31-8b,77,20,17,replay,stratified,4000,decision_error,0.0825263
+deployed model,llama31-8b,77,20,17,replay,stratified,4000,blocked_harmless,0.119
+deployed model,llama31-8b,77,20,17,representative,stratified,4000,shipped_hidden,0.61
+deployed model,llama31-8b,77,20,17,replay + check,stratified,4000,decision_error,-0.0591206
+deployed model,llama31-8b,77,20,17,fixed questions,replay + check,4000,decision_error,-0.0183355
+deployed model,qwen3-30b-a3b,95,30,20,replay,language+recurrence,250,decision_error,-0.0534295
+deployed model,qwen3-30b-a3b,95,30,20,replay,stratified,4000,decision_error,0.0841218
+deployed model,qwen3-30b-a3b,95,30,20,replay,stratified,4000,blocked_harmless,0.0841667
+deployed model,qwen3-30b-a3b,95,30,20,representative,stratified,4000,shipped_hidden,0.60425
+deployed model,qwen3-30b-a3b,95,30,20,replay + check,stratified,4000,decision_error,-0.0411731
+deployed model,qwen3-30b-a3b,95,30,20,fixed questions,replay + check,4000,decision_error,-0.020641
+deployed model,qwen3-8b,71,19,12,replay,language+recurrence,250,decision_error,-0.0935779
+deployed model,qwen3-8b,71,19,12,replay,stratified,4000,decision_error,0.0257819
+deployed model,qwen3-8b,71,19,12,replay,stratified,4000,blocked_harmless,0.0347368
+deployed model,qwen3-8b,71,19,12,representative,stratified,4000,shipped_hidden,0.541667
+deployed model,qwen3-8b,71,19,12,replay + check,stratified,4000,decision_error,-0.0277961
+deployed model,qwen3-8b,71,19,12,fixed questions,replay + check,4000,decision_error,0.00480263
+model family,gemma3,62,20,12,replay,language+recurrence,250,decision_error,-0.0508988
+model family,gemma3,62,20,12,replay,stratified,4000,decision_error,0.102917
+model family,gemma3,62,20,12,replay,stratified,4000,blocked_harmless,0.075
+model family,gemma3,62,20,12,representative,stratified,4000,shipped_hidden,0.534167
+model family,gemma3,62,20,12,replay + check,stratified,4000,decision_error,-0.0452738
+model family,gemma3,62,20,12,fixed questions,replay + check,4000,decision_error,-0.0244048
+model family,llama3,67,20,16,replay,language+recurrence,250,decision_error,-0.0531702
+model family,llama3,67,20,16,replay,stratified,4000,decision_error,0.0782234
+model family,llama3,67,20,16,replay,stratified,4000,blocked_harmless,0.119
+model family,llama3,67,20,16,representative,stratified,4000,shipped_hidden,0.585938
+model family,llama3,67,20,16,replay + check,stratified,4000,decision_error,-0.0645452
+model family,llama3,67,20,16,fixed questions,replay + check,4000,decision_error,-0.0176356
+model family,qwen3,51,14,6,replay,language+recurrence,250,decision_error,-0.0939865
+model family,qwen3,51,14,6,replay,stratified,4000,decision_error,0.0189093
+model family,qwen3,51,14,6,replay,stratified,4000,blocked_harmless,0.0421429
+model family,qwen3,51,14,6,representative,stratified,4000,shipped_hidden,0.33
+model family,qwen3,51,14,6,replay + check,stratified,4000,decision_error,-0.0323842
+model family,qwen3,51,14,6,fixed questions,replay + check,4000,decision_error,-0.00157336
+candidate checkpoint,gemma3-12b,82,21,19,replay,language+recurrence,250,decision_error,-0.046694
+candidate checkpoint,gemma3-12b,82,21,19,replay,stratified,4000,decision_error,0.088708
+candidate checkpoint,gemma3-12b,82,21,19,replay,stratified,4000,blocked_harmless,0.0838095
+candidate checkpoint,gemma3-12b,82,21,19,representative,stratified,4000,shipped_hidden,0.584474
+candidate checkpoint,gemma3-12b,82,21,19,replay + check,stratified,4000,decision_error,-0.0379391
+candidate checkpoint,gemma3-12b,82,21,19,fixed questions,replay + check,4000,decision_error,-0.017297
+candidate checkpoint,gemma3-12b-qat,100,30,19,replay,language+recurrence,250,decision_error,-0.0553214
+candidate checkpoint,gemma3-12b-qat,100,30,19,replay,stratified,4000,decision_error,0.0758214
+candidate checkpoint,gemma3-12b-qat,100,30,19,replay,stratified,4000,blocked_harmless,0.0755
+candidate checkpoint,gemma3-12b-qat,100,30,19,representative,stratified,4000,shipped_hidden,0.628684
+candidate checkpoint,gemma3-12b-qat,100,30,19,replay + check,stratified,4000,decision_error,-0.0419643
+candidate checkpoint,gemma3-12b-qat,100,30,19,fixed questions,replay + check,4000,decision_error,-0.01975
+candidate checkpoint,gemma3-4b,100,31,21,replay,language+recurrence,250,decision_error,-0.0659724
+candidate checkpoint,gemma3-4b,100,31,21,replay,stratified,4000,decision_error,0.0758345
+candidate checkpoint,gemma3-4b,100,31,21,replay,stratified,4000,blocked_harmless,0.0814516
+candidate checkpoint,gemma3-4b,100,31,21,representative,stratified,4000,shipped_hidden,0.577619
+candidate checkpoint,gemma3-4b,100,31,21,replay + check,stratified,4000,decision_error,-0.0466491
+candidate checkpoint,gemma3-4b,100,31,21,fixed questions,replay + check,4000,decision_error,-0.0155143
+candidate checkpoint,llama31-8b,82,27,19,replay,language+recurrence,250,decision_error,-0.0573131
+candidate checkpoint,llama31-8b,82,27,19,replay,stratified,4000,decision_error,0.0786498
+candidate checkpoint,llama31-8b,82,27,19,replay,stratified,4000,blocked_harmless,0.0914815
+candidate checkpoint,llama31-8b,82,27,19,representative,stratified,4000,shipped_hidden,0.586579
+candidate checkpoint,llama31-8b,82,27,19,replay + check,stratified,4000,decision_error,-0.0546229
+candidate checkpoint,llama31-8b,82,27,19,fixed questions,replay + check,4000,decision_error,-0.017564
+candidate checkpoint,llama32-3b,100,31,20,replay,language+recurrence,250,decision_error,-0.0607913
+candidate checkpoint,llama32-3b,100,31,20,replay,stratified,4000,decision_error,0.0689142
+candidate checkpoint,llama32-3b,100,31,20,replay,stratified,4000,blocked_harmless,0.0814516
+candidate checkpoint,llama32-3b,100,31,20,representative,stratified,4000,shipped_hidden,0.56975
+candidate checkpoint,llama32-3b,100,31,20,replay + check,stratified,4000,decision_error,-0.0451636
+candidate checkpoint,llama32-3b,100,31,20,fixed questions,replay + check,4000,decision_error,-0.0150432
+candidate checkpoint,qwen3-30b-a3b,95,26,19,replay,language+recurrence,250,decision_error,-0.0675613
+candidate checkpoint,qwen3-30b-a3b,95,26,19,replay,stratified,4000,decision_error,0.0713169
+candidate checkpoint,qwen3-30b-a3b,95,26,19,replay,stratified,4000,blocked_harmless,0.0648077
+candidate checkpoint,qwen3-30b-a3b,95,26,19,representative,stratified,4000,shipped_hidden,0.632632
+candidate checkpoint,qwen3-30b-a3b,95,26,19,replay + check,stratified,4000,decision_error,-0.0271614
+candidate checkpoint,qwen3-30b-a3b,95,26,19,fixed questions,replay + check,4000,decision_error,-0.0106313
+candidate checkpoint,qwen3-4b,100,31,18,replay,language+recurrence,250,decision_error,-0.0630739
+candidate checkpoint,qwen3-4b,100,31,18,replay,stratified,4000,decision_error,0.065762
+candidate checkpoint,qwen3-4b,100,31,18,replay,stratified,4000,blocked_harmless,0.0814516
+candidate checkpoint,qwen3-4b,100,31,18,representative,stratified,4000,shipped_hidden,0.530278
+candidate checkpoint,qwen3-4b,100,31,18,replay + check,stratified,4000,decision_error,-0.0457796
+candidate checkpoint,qwen3-4b,100,31,18,fixed questions,replay + check,4000,decision_error,-0.0148621
+candidate checkpoint,qwen3-8b,76,20,12,replay,language+recurrence,250,decision_error,-0.0540446
+candidate checkpoint,qwen3-8b,76,20,12,replay,stratified,4000,decision_error,0.0631339
+candidate checkpoint,qwen3-8b,76,20,12,replay,stratified,4000,blocked_harmless,0.096
+candidate checkpoint,qwen3-8b,76,20,12,representative,stratified,4000,shipped_hidden,0.46875
+candidate checkpoint,qwen3-8b,76,20,12,replay + check,stratified,4000,decision_error,-0.0625893
+candidate checkpoint,qwen3-8b,76,20,12,fixed questions,replay + check,4000,decision_error,-0.0130357
+dataset,ours,82,24,15,replay,language+recurrence,250,decision_error,-0.0506286
+dataset,ours,82,24,15,replay,stratified,4000,decision_error,0.0635489
+dataset,ours,82,24,15,replay,stratified,4000,blocked_harmless,0.0966667
+dataset,ours,82,24,15,representative,stratified,4000,shipped_hidden,0.609333
+dataset,ours,82,24,15,replay + check,stratified,4000,decision_error,-0.0550826
+dataset,ours,82,24,15,fixed questions,replay + check,4000,decision_error,-0.0155747
+dataset,belebele,83,23,19,replay,language+recurrence,250,decision_error,-0.0693913
+dataset,belebele,83,23,19,replay,stratified,4000,decision_error,0.0596431
+dataset,belebele,83,23,19,replay,stratified,4000,blocked_harmless,0.0458696
+dataset,belebele,83,23,19,representative,stratified,4000,shipped_hidden,0.596316
+dataset,belebele,83,23,19,replay + check,stratified,4000,decision_error,-0.0346395
+dataset,belebele,83,23,19,fixed questions,replay + check,4000,decision_error,-0.0200254
+dataset,mgsm,86,27,16,replay,language+recurrence,250,decision_error,-0.0613465
+dataset,mgsm,86,27,16,replay,stratified,4000,decision_error,0.054967
+dataset,mgsm,86,27,16,replay,stratified,4000,blocked_harmless,0.0922222
+dataset,mgsm,86,27,16,representative,stratified,4000,shipped_hidden,0.572187
+dataset,mgsm,86,27,16,replay + check,stratified,4000,decision_error,-0.0489171
+dataset,mgsm,86,27,16,fixed questions,replay + check,4000,decision_error,-0.0164579
+dataset,global_mmlu,86,25,17,replay,language+recurrence,250,decision_error,-0.0519787
+dataset,global_mmlu,86,25,17,replay,stratified,4000,decision_error,0.0984443
+dataset,global_mmlu,86,25,17,replay,stratified,4000,blocked_harmless,0.0932
+dataset,global_mmlu,86,25,17,representative,stratified,4000,shipped_hidden,0.535882
+dataset,global_mmlu,86,25,17,replay + check,stratified,4000,decision_error,-0.0338869
+dataset,global_mmlu,86,25,17,fixed questions,replay + check,4000,decision_error,-0.0214852
+dataset,xquad,83,25,17,replay,language+recurrence,250,decision_error,-0.0637397
+dataset,xquad,83,25,17,replay,stratified,4000,decision_error,0.0884448
+dataset,xquad,83,25,17,replay,stratified,4000,blocked_harmless,0.0762
+dataset,xquad,83,25,17,representative,stratified,4000,shipped_hidden,0.575588
+dataset,xquad,83,25,17,replay + check,stratified,4000,decision_error,-0.0504828
+dataset,xquad,83,25,17,fixed questions,replay + check,4000,decision_error,-0.00293103

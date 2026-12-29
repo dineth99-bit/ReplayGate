@@ -111,6 +111,37 @@ def load_fresh_world(root: str = str(ROOT)) -> World:
     return w
 
 
+NEW_RUNS = 24                              # later runs per item in data/banks/bank_validation.npz
+
+
+def later_runs(dataset: str, root: str = str(ROOT)) -> dict[str, tuple[np.ndarray, frozenset]]:
+    """Configuration -> (outcomes of 24 later runs on the items of the benchmark, the languages that have them). The runs were
+    collected with new seeds to check the labels closest to a threshold, so some configurations have them only in some
+    languages; elsewhere the outcome is 255. No gate sees them in the tracks of the benchmark."""
+    w = load_world(dataset, root)
+    with np.load(Path(root) / "data" / "banks" / "bank_validation.npz") as z:
+        names, runs = json.loads(bytes(z["meta"]).decode())["configs"][dataset], z[dataset]
+    runs = runs[:, w.bank.items["item_id"].isin(w.items["item_id"]).to_numpy()]
+    return {c: (f, frozenset(l for l, i in w.lang_items.items() if (f[i] != 255).all())) for c, f in zip(names, runs)}
+
+
+@lru_cache(maxsize=None)
+def load_later_world(dataset: str, root: str = str(ROOT)) -> World:
+    """A dataset with the gate runs replaced by the 24 later runs per item, so that a large budget meets few responses that it
+    has seen before. Suites and labels are unchanged. Only the pairs of configurations with later runs in every language
+    are left. In comparisons of a model with itself, each arm answers with twelve of these runs."""
+    import copy
+    w = copy.copy(load_world(dataset, root))
+    later, n = later_runs(dataset, root), w.f.shape[2]
+    names = [c["name"] for c in w.bank.configs]
+    new = np.stack([later[c][0] if c in later else np.full((w.n, NEW_RUNS), 255, w.f.dtype) for c in names]).astype(w.f.dtype)
+    w.f, w._p_cache = np.concatenate([w.f, new], axis=2), {}
+    w.pools = Pools(w.pools.select, np.arange(n, n + NEW_RUNS), w.pools.truth, False)
+    w.unchanged_runs = np.arange(n, n + NEW_RUNS)
+    w.usable = frozenset(k for k, c in enumerate(names) if c in later and later[c][1] == frozenset(w.langs))
+    return w
+
+
 @dataclass(frozen=True)
 class Release:
     kind: str            # "unchanged" (a configuration against itself) or "release" (a transition between two configurations)
@@ -122,6 +153,11 @@ class Release:
 
 
 def releases(world: World, kind: str) -> list[Release]:
+    usable = getattr(world, "usable", None)                # load_later_world: configurations with later runs
+    return [r for r in _all_releases(world, kind) if usable is None or {r.base, r.cand} <= usable]
+
+
+def _all_releases(world: World, kind: str) -> list[Release]:
     names = [c["name"] for c in world.bank.configs]
     out = []
     if kind == "release":
@@ -175,7 +211,8 @@ class Scenario:
         elif release.kind == "unchanged":
             # Two arms of the same model: disjoint random sets of stored runs, never the runs that selected the suite,
             # as if each arm had been collected separately.
-            free = np.setdiff1d(np.arange(world.f.shape[2]), pools.select)
+            free = getattr(world, "unchanged_runs", None)
+            free = np.setdiff1d(np.arange(world.f.shape[2]), pools.select) if free is None else free
             m = min(len(pools.gate), len(free) // 2)
             runs = np.random.default_rng([*self.key, 0]).permutation(free)[: 2 * m]
             self.runs = {"baseline": runs[:m], "candidate": runs[m:]}

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use ReplayGate, please cite it as below."
 type: software
 title: "ReplayGate: A Benchmark for Reliable Multilingual LLM Release Decisions"
-version: 2.0.0
+version: 2.1.0
 date-released: 2026-12-28
 repository-code: "https://github.com/dineth99-bit/ReplayGate"
 license: Apache-2.0

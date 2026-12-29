@@ -1,0 +1,3 @@
+gate,schedule,any_false_block,lo,hi,sequences,lowest_dataset,highest_dataset
+fixed questions,constant,0.453,0.422385,0.483974,1000,0.22,0.66
+fixed questions,spent,0.036,0.0261154,0.0494359,1000,0.005,0.07

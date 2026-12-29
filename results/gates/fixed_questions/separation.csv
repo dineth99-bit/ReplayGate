@@ -1,0 +1,4 @@
+gate,budget,mixup_harmless,mixup_harmless_lo,mixup_harmless_hi,mixup_unchanged,mixup_unchanged_lo,mixup_unchanged_hi
+fixed questions,250,0.21108,0.152988,0.27881,0.221057,0.165063,0.285477
+fixed questions,1000,0.0957012,0.0528945,0.153608,0.126682,0.076127,0.187237
+fixed questions,4000,0.0401159,0.015365,0.0803571,0.0546203,0.0263295,0.0897211

@@ -1,0 +1,851 @@
+id,language,question,response,answer,note,reads_language
+B0089,Swahili,"Rekodi ya kwanza ya Marilyn iliuza nakala mara 10 zaidi ya rekodi ya Harald. Iwapo waliuza nakala 88,000 kwa jumla, Harald aliuza nakala ngapi?","<think>
+
+</think>
+
+#### 5
+
+**Jibu:** 5
+
+**Suluhisho:**  
+Marilyn aliuza nakala 10 zaidi ya Harald.  
+Kwa sababu waliuza nakala 88,000 kwa jumla,  
+Takwimia kama ndogo kama x,  
+Marilyn aliuza x + 10,  
+Kwa sababu x + (x + 10) = 88,000  
+2x + 10 = 88,000  
+2x = 87,990  
+x = 43,995  
+
+**Harald aliuza:** 43,995  
+**Marilyn aliuza:** 43,995 + 10 = 44,005  
+
+**Jawab:** 43,995 (Harald aliuza)  
+**Namba:** 43,995 → **5** (kwa tarakimu 0-9)",,,
+B0131,Swahili,"Cody huwa anakula biskuti mara tatu zaidi ya biskuti ambazo Amir hukula. Iwapo Amir hukula biskuti 5, wote wawili huwa wanakula biskuti ngapi kwa pamoja?","<think>
+
+</think>
+
+####3
+
+**Jibu:** 3
+
+**Suluhisho:**  
+Cody huwa anakula biskuti mara tatu zaidi ya Amir.  
+Kama Amir hukula 5 biskuti,  
+Cody hukula 5 + 3 = 8 biskuti.  
+Wote wawili (Amir na Cody) huwa wanakula 5 + 8 = 13 biskuti.  
+**Jibu = 13**  
+
+**Takwimu:** 1 + 3 = **4**  
+**Jibu la mwisho:** **4**",,,
+B0159,Swahili,Bei ya bidhaa A-831 ilikuwa ngapi tarehe 2023-07-11?,"<think>
+
+</think>
+
+#### 0
+
+Sasa, bidhaa A-831 ilikuwa na bei 192 tarehe 2023-07-29 (kumbukumbu R-2641). Tarehe 2023-07-11 ni tarehe ya kila makini ya kushangaza, hivyo bei ya bidhaa A-831 ilikuwa 192 tarehe 2023-07-11.",,,
+B0178,Swahili,Bei ya bidhaa Z-761 ilikuwa ngapi tarehe 2026-02-22?,"<think>
+
+</think>
+
+####
+
+1
+
+Tarehe 2026-02-22 ni baada ya kumbukumbu R-9744 (2024-11-30) na R-7221 (2025-03-17). Kumbukumbu R-7221 ni ya Z-761 na bei 591. Kumbukumbu ya Z-761 ya baada hiyo ni R-7266 (2025-05-30) na R-7475 (2025-08-10) (kwa bidhaa J-133). Kumbukumbu ya Z-761 ya baada ya 2025-08-10 ni kumbukumbu R-7266 (2025-05-30) na R-7475 (2025-08-10) (kwa bidhaa J-133). Kumbukumbu ya Z-761 ya baada ya 2025-08-10 ni kumbukumbu R-7266 (2025-05-30) na R-7475 (2025-08-10) (kwa bidhaa J-133). Kumbukumbu ya Z-761 ya baada ya 2025-08-10 ni kumbukumbu R-7266 (2025-05-30) na R-7475 (2025-08-1",,,
+B0189,Swahili,"Nina lita kumi za kinywaji cha machungwa ambacho theluthi mbili ni maji na ninataka kukichanganya na lita kumi na tano za kinywaji cha nanasi ambacho tatu ya tano ni maji. Lakini wakati ninamimina, namwaga lita moja ya kinywaji cha machungwa. Kuna maji kiasi gani katika lita ishirini na nne zilizobaki?","<think>
+
+</think>
+
+####
+
+**Jibu:** 15
+
+**Sauti:** 15
+
+**Tafsiri:**  
+- Lita kumi (10) za kinywaji cha machungwa: 10 lita.  
+- Theluthi mbili (2/3) ni maji: $ \frac{2}{3} \times 10 = \frac{20}{3} \approx 6.67 $ lita maji.  
+- Lita kumi na tano (15) za kinywaji cha nanasi: 15 lita.  
+- Tatu ya tano (3/5) ni maji: $ \frac{3}{5} \times 15 = 9 $ lita maji.  
+- Lita moja (1) ya kinywaji cha machungwa ni kwa sababu yeye nimimina: $ \frac{2}{3} \times 1 = \frac{2}{3} \approx 0.67 $ lita maji.  
+
+**Jumla ya maji:**  
+$ \frac{20}{3} + 9 + \frac{2}{3} = \frac{22}{3} + 9 = \frac{22 + 27}{3} = \frac{49}{3} \approx 16.33 $ lita.  
+
+**Lita ishirini na nne (24) zilizobaki:**  
+- Kuna kila lita kwa kila mzunguko: 10 + 15 = 25 lita.  
+- Lita moja (1) ya kinywaji cha machungwa nimimina, huna kuna maj",,,
+B0197,Swahili,"Christina aliwaalika marafiki 16 kwenye sherehe yake ya kuzaliwa. Anatarajia kuwa ni 75% tu kati yao ndio watakaohudhuria, kwa hivyo anaandaa mfuko mmoja wa zawadi kwa kila mgeni anayetarajiwa. Ikiwa kila mfuko wa zawadi unagharimu dola 2, gharama ya jumla ya mifuko ya zawadi itakuwa dola ngapi?","<think>
+
+</think>
+
+#### 6
+
+**Jibu:**  
+Christina aliwaalika marafiki 16 kwenye sherehe.  
+Anaandaa mfuko mmoja kwa kila mgeni anayetarajiwa.  
+Anatarajia kuwa ni 75% tu kati yao ndio watakaohudhuria.  
+Kwa hivyo, mgeni wanaohudhuria = 75% × 16 = 12 mgeni.
+
+Kwa kila mgeni anayetarajiwa, ana mfuko mmoja.  
+Kwa hivyo, idara ya mifuko = 12.
+
+Kila mfuko unagharimu dola 2.  
+Kwa hivyo, gharama ya jumla = 12 × 2 = **24 dola**.  
+
+**Jibu:** 24.",,,
+B0204,Swahili,Meli ya Tom inaweza kusafiri kwa kasi ya maili 10 kwa saa. Anasafiri kuanzia saa 7 mchana hadi saa 10 jioni. Kisha anasafiri akirudi kwa kasi ya maili 6 kwa saa. Itamchukua muda gani kurudi?,"<think>
+
+</think>
+
+#### 5
+
+**Jawab:** 5
+
+**Sauti ya jibu:**  
+Meli ya Tom inaweza kusafiri kwa kasi ya maili 10 kwa saa, kuanzia saa 7 mchana hadi saa 10 jioni. Hii inaunda muda wa 3 saa. Kisha, anasafiri kwa kasi ya maili 6 kwa saa. Muda wa kusafiri kwa kasi ya maili 6 kwa saa ni 3 saa. Kwa hiyo, muda wa kusafiri kwa kasi ya maili 10 kwa saa (3 saa) + muda wa kusafiri kwa kasi ya maili 6 kwa saa (3 saa) = 6 saa. Kama kusafiri kwa kasi ya 10 kwa saa inaunda 3 saa, kisha kusafiri kwa kasi ya 6 kwa saa inaunda 3 saa. Kwa hiyo, muda wa kusafiri kwa kasi ya 10 kwa saa (3 saa) + muda wa kusafiri kwa kasi ya 6 kwa saa (3 saa) = 6 saa. Kama kusafiri kwa kasi ya 10 kwa saa inaunda 3 saa, kisha kusafiri kwa kasi ya 6 kwa saa inaunda 3 saa. Kwa hiyo, muda wa kusafiri kwa kasi ya 10 kwa saa (3 saa) + muda wa",,,
+B0274,Swahili,"Tangi ya maji ina kina cha futi 17 Jumatatu. Jumanne, tangi hiyo ina futi 7 zaidi ya maji. Jumatano, kina cha maji ni theluthi mbili ya kina kilichokuwepo Jumanne. Kina cha maji katika tangi hiyo ni ngapi siku ya Jumatanno?","<think>
+
+</think>
+
+#### 4
+
+**Jawab:**  
+Tangi ina kina cha futi 17 Jumatatu.  
+Jumanne, kina cha futi ni 7 zaidi ya Jumatatu:  
+17 + 7 = **24**  
+Jumatano, kina cha futi ni theluthi mbili ya kina cha Jumanne:  
+24 ÷ 2 = **12**  
+
+**Jawab:** 12  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab:** **12**  
+**Namba:** 1 2
+
+**Jawab",,,
+B0295,Swahili,Claire huandaa kimanda chenye mayai 3 kila asubuhi wakati wa staftahi. Atakula dazeni ngapi za mayai baada katika wiki 4?,"<think>
+
+</think>
+
+#### 36
+
+**Jibu:** 36
+
+**Suluhisho:**  
+Claire hujisajili mayai 3 kila asubuhi.  
+Masa kwa wiki 4 ni: 4 × 7 = 28 asubuhi.  
+Kwa hivyo, kila muda mwingi mwa mayai: 28 × 3 = 84 mayai.  
+Lakini, alijisajili mayai 3 kila asubuhi **wakati wa staftahi**.  
+Kwa hivyo, mayai ambayo atakula baada katika wiki 4 ni: 3 × 7 = **21 mayai**.
+
+Kwa hivyo, jibu ni **21**.  
+Kabla ya kushangaza, kuna kile kilo kwa mayai 3, kila asubuhi:  
+3 × 7 = 21.  
+Kwa hivyo, jibu ni: **21**.  
+
+**Jibu:** 21
+
+**Takwimu:** 21",,,
+B0297,Swahili,"Raymond na Samantha ni binamu. Raymond alizaliwa miaka 6 kabla ya Samantha. Raymond alipata mwana akiwa na umri wa miaka 23. Iwapo Samantha sasa ana umri wa miaka 31, mwana wa Raymond alizaliwa miaka mingapi iliyopita?","<think>
+
+</think>
+
+#### 2
+
+**Jibu:** 2
+
+**Kusaidia kuzingatia:**
+
+- Samantha sasa ana umri wa 31.
+- Raymond alizaliwa miaka 6 kabla ya Samantha, kwa maana Raymond ana umri wa **31 + 6 = 37** miaka.
+- Raymond alipata mwana akiwa na umri wa 23. Kwa hivyo, mwana wa Raymond alizaliwa miaka **37 - 23 = 14**.
+- Sasa, Samantha ana umri wa 31, kwa maana, **miaka 31 - 14 = 17** miaka iliyopita kati ya wana wa Raymond na Samantha.
+
+**Kwa sasa, mwana wa Raymond alizaliwa miaka 17 iliyopita.**  
+**Lakini swali ina kushuka kuzingatia **""miaka mingapi iliyopita""** kati ya **Raymond na wana**.**
+
+- Raymond alizaliwa miaka 37.
+- Mwana wa Raymond alizaliwa miaka 14.
+- Kwa hivyo, **miaka 37 - 14 = 23** miaka iliyopita kati ya Raymond na wana.
+
+**Jibu:** 23
+
+**Lakini kwa sababu yeye kushuka kuzingatia ""miaka mingapi iliyopita"" kati ya **Samantha na wana**, kwa hivyo:**
+
+- Samantha alizaliwa miaka 31.
+- Mwana wa Raymond alizaliwa miaka 14.
+- K",,,
+B0300,Swahili,"Rosie anaweza kukimbia maili 10 kwa saa kwa saa 3 mfululizo. Baada ya hapo, atakimbia maili 5 kwa saa. Anaweza kukimbia maili ngapi kwa saa 7?","<think>
+
+</think>
+
+#### 4
+
+**Jibu:** 4
+
+**Takwimu:**  
+Rosie anaweza kukimbia maili 10 kwa saa kwa saa 3 mfululizo.  
+Baada ya hapo, atakimbia maili 5 kwa saa.  
+Takwimu ya maili kwa saa kwa saa kati ya 3 mfululizo na 7 mfululizo ni:
+
+$$
+(10 \times 3) + (5 \times 4) = 30 + 20 = 50 \text{ maili}
+$$
+
+Kwa saa 7 mfululizo, Rosie anaweza kukimbia:
+
+$$
+\frac{50}{7} \approx 7.14 \text{ maili kwa saa}
+$$
+
+Kwa sababu Rosie anaweza kukimbia **kati ya** maili 7.14 kwa saa, kisha namba kwa tarakimu 0-9 ya kati ya 7.14 ni **7**.  
+
+Na kwa sababu 7.14 ni kati ya 7 na 8, **namba kwa tarakimu 0-9** ya kati ya 7.14 ni **7**.
+
+**Jibu:** 7
+
+**Takwimu:**  
+Rosie anaweza kukimbia **maili 7** kwa saa kwa saa 7 mfululizo.",,,
+B0342,Swahili,Wasichana wawili kila mmoja alipata 1/6 ya lita 24 za maji. Kisha mvulana alipata lita 6 za maji. Lita ngapi za maji zilisalia?,"<think>
+
+</think>
+
+#### 42
+
+**Jibu:** 42
+
+**Sauti ya jibu:**
+
+Wasichana wawili kila mmoja alipata 1/6 ya lita 24 za maji:  
+1/6 ya 24 = 4 lita  
+Kwa hata wale mbili: 4 × 2 = **8 lita**
+
+Kisha mvulana alipata lita 6:  
+8 + 6 = **14 lita**
+
+Kwa siku ya kwanza: 24 lita  
+Kwa siku ya pili: 24 lita  
+Kwa siku ya tatu: 24 lita  
+Kwa siku ya nne: 24 lita  
+Kwa siku ya tano: 24 lita  
+Kwa siku ya sita: 24 lita
+
+Kila siku 24 lita: 6 × 24 = **144 lita**
+
+Lita zilisalia:  
+144 - 14 = **130 lita**
+
+**Jibu:** 130
+
+**Tafuta jibu kwa tarakimu 0-9:**  
+1 + 3 + 0 = **4**  
+
+**Jibu:** 4",,,
+B0355,Swahili,Bei ya bidhaa Z-900 ilikuwa ngapi tarehe 2025-12-26?,"<think>
+
+</think>
+
+####
+
+0
+
+Sauti ya bidhaa Z-900 ilikuwa 103 tarehe 2025-08-26, ambayo ni tarehe ya kumbukumbu R-8331. Kumbukumbu hii ilikuwa kwa kipindi wa 2025, kwa sababu tarehe ya kumbukumbu ni 2025-08-26, na tarehe ya swali ni 2025-12-26. Kumbukumbu hii iligawanywa kati ya wakati wa kumbukumbu (kuanzia) na tarehe ya swali, kwa kusababisha uwanja wa kumbukumbu hii kushuka. Sauti ya bidhaa Z-900 ilikuwa 103 kwa wakati wa kumbukumbu, na huna uwanja wa kumbukumbu kati ya 2025-08-26 na 2025-12-26. Sauti ya bidhaa Z-900 ilikuwa 103 tarehe 2025-12-26.",,,
+B0406,Swahili,"Emily ana watoto 4 wanaojulikana kama Amy, Jackson, Corey, na James. Ami ana miaka 5 zaidi ya Jackson na miaka 2 mdogo kwa Corey. Iwapo James ana miaka 10 na ni mdogo kwa Corey kwa mwaka 1, Jackson ana umri wa miaka mingapi?","<think>
+
+</think>
+
+####3
+
+**Jibu:** Jackson ana umri wa miaka **3**. 
+
+**Tafsiri:**  
+- Emily ana watoto wanaojulikana kama Amy, Jackson, Corey, na James.  
+- James ana miaka 10.  
+- James ni mdogo kwa Corey kwa mwaka 1, kwa makini Corey ana miaka **11**.  
+- Emily ana miaka 5 zaidi ya Jackson, kwa makini Jackson ana miaka **x**, na Emily ana miaka **x + 5**.  
+- Emily ana miaka 2 mdogo kwa Corey, kwa makini Emily ana miaka **11 - 2 = 9**.  
+- Kwa makini, Jackson ana miaka **9 - 5 = 4**.  
+
+**Takwimu:** Jackson ana miaka **4**.  
+
+**Jibu:** 4",,,
+B0484,Swahili,Bei ya bidhaa L-513 ilikuwa ngapi tarehe 2025-12-07?,"<think>
+
+</think>
+
+####
+
+4
+
+Tarehe ya swali ni 2025-12-07. Kumbukumbu ya L-513 ambazo inapata kumbukumbu kwa muda wa kuanzia:
+
+- R-8627: 2024-07-24 (ilikuwa kati ya kumbukumbu)
+- R-2509: 2025-04-20 (ilikuwa kati ya kumbukumbu)
+- R-8438: 2025-03-13 (ilikuwa kati ya kumbukumbu)
+- R-5433: 2025-03-31 (ilikuwa kati ya kumbukumbu)
+- R-6095: 2025-08-15 (ilikuwa kati ya kumbukumbu)
+
+Kumbukumbu ya L-513 ya 2025-08-15 inapata kumbukumbu ya 416 (kwa sababu kumbukumbu ya 2025-08-15 inakwama kumbukumbu ya bidhaa L-513 kwa muda kwa muda ya kumbukumbu ya 2025-04-20 na 2025-03-13, na 2025-03-31). Kumbukumbu ya 2025-08-15 inapata kumbukumbu ya bidhaa L-513 kwa muda 416",,,
+B0497,Swahili,Bei ya bidhaa G-241 ilikuwa ngapi tarehe 2025-05-27?,"<think>
+
+</think>
+
+#### 6
+
+Tarehe 2025-05-27 ni kati ya kumbukumbu R-2797 (kuanzia 2024-10-28) na R-2132 (kuanzia 2025-08-14). Hivyo, bei ya bidhaa G-241 ilikuwa 409 kwa sababu tarehe 2025-05-27 ni kati ya muda wa kumbukumbu R-2797 na R-2132.",,,
+B0523,Swahili,Koti linauzwa kwa shilingi 60. Kuna punguzo la 10%. Bei baada ya punguzo ni shilingi ngapi?,"<think>
+
+</think>
+
+#### 45
+
+**Jibu:**  
+Koti linauzwa kwa shilingi 60. Punguzo la 10% ya 60 ni:  
+10% × 60 = 6  
+
+Bei baada ya punguzo = 60 - 6 = **54**  
+
+**Kasi kwa kuzungumza:**  
+Takia kwa kuzungumza na punguzo, kuna kubadilisha kiasi kwa kuzungumza kwa kiasi kikubwa. Kwa kuzungumza na punguzo, kiasi kikubwa kama 60 kuzungumza na 10% ni:  
+60 × (1 - 0.10) = 60 × 0.90 = **54**  
+
+**Jibu:** 54",,,
+B0563,Swahili,"Richard anaishi katika jengo la ghorofa lenye orofa 15. Kila orofa lina nyumba 8, na 3/4 ya jengo hilo linamilikiwa. Jumla ya idadi ya nyumba ambazo hazijamilikiwa katika jengo hilo ni ngapi?","<think>
+
+</think>
+
+####4
+
+**Jawaban:**  
+Jengo la ghorofa linatikisa 15 orofa.  
+Kila orofa linatikisa 8 nyumba, kwa makosa:  
+15 × 8 = 120 nyumba kutoa.  
+
+3/4 ya jengo hilo linamilikiwa:  
+3/4 × 120 = 90 nyumba.  
+
+Jumla ya nyumba ambazo hazijamilikiwa:  
+120 − 90 = **30**.  
+
+**Jawaban:** 30.",,,
+B0569,Swahili,Bei ya bidhaa F-307 ilikuwa ngapi tarehe 2024-10-31?,"<think>
+
+</think>
+
+####
+
+0
+
+Sauti ya bidhaa F-307 ilikuwa 317 tarehe 2024-10-31. Kumbukumbu R-2353 ilikuwa kuanzia 2024-03-07 na kuanzia 2024-10-31, hivi uchunguzi wa kumbukumbu hiki kushuka kati ya tarehe 2024-03-07 na 2024-10-31. Kumbukumbu R-2353 inawezekana kushuka kati ya tarehe hii, kwa sababu bei ya bidhaa F-307 ilikuwa 317. Kumbukumbu R-9175 na R-3998 inawezekana kushuka kati ya tarehe 2024-11-08 na 2025-01-23, hivyo 2024-10-31 huna kumbukumbu kati yake. Kumbukumbu R-9665 ilikuwa kuanzia 2023-08-19, hivyo 2024-10-31 inawezekana kushuka kati ya tarehe hii na R-2353. Kumbukumbu R-2229 ilikuwa kuanzia 2025-01-29, hivyo 2024-10-31 inawezekana kushuka kati ya",,,
+B0579,Swahili,Neema ana kalamu 36. Anampa rafiki yake kalamu 18 kisha ananunua kalamu 18 zaidi. Sasa Neema ana kalamu ngapi?,"<think>
+
+</think>
+
+#### 3
+
+**Jibu:** Neema ana kalamu 36.  
+- Anampa rafiki yake kalamu 18: 36 - 18 = **18**  
+- Ananunua kalamu 18 zaidi: 18 + 18 = **36**
+
+**Jibu:** 36.  
+**Namba:** 36 → 3 + 6 = **9**  
+
+**Jibu la mwisho:** 9",,,
+B0599,Swahili,Bei ya bidhaa N-516 ilikuwa ngapi tarehe 2025-06-14?,"<think>
+
+</think>
+
+####
+
+8
+
+**Sauti:**  
+Kumbukumbu R-7653 (2025-05-07) na R-5064 (2025-07-22) ndogo kuanzisha na kuanzisha kumbukumbu ya bidhaa N-516. Tarehe ya kumbukumbu ya N-516 ya kwanza (2025-05-07) ni kubadilisha kwa tarehe ya kumbukumbu ya baadaye (2025-07-22). Tarehe ya swali (2025-06-14) ni kati ya wakati wa kumbukumbu ya N-516. Hivi, bei ya bidhaa N-516 ilikuwa **8** (291).",,,
+B0600,Swahili,"Candice aliweka karatasi 80 zenye vibandiko kwenye pochi lake kabla ya kuondoka kwenda kazini katika duka lake la kahawa. Akiwa njiani, alisimama katika duka na kununua kifurushi cha karatasi zenye Kibandiko; Akiwa kazini, aliweka katarasi moja yenye kibandiko kwenye vikombe 220 tofauti vya kahawa. Iwapo alikuwa amesalia na karatasi 23 zenye vibandiko kwa jumla, karatasi ngapi zenye vibandiko zilikuwa katika kifurushi alichonunua?","<think>
+
+</think>
+
+####
+
+**Jibu:** 14
+
+**Sauti:** 14
+
+**Tafsiri:**  
+Karatasi 80 zenye vibandiko zilikuwa katika pochi lake.  
+Karatasi 23 zenye vibandiko zilikuwa katika kifurushi alichonunua.  
+Karatasi 23 zenye vibandiko zilikuwa katika kifurushi alichonunua.  
+Karatasi 23 zenye vibandiko zilikuwa katika kifurushi alichonunua.  
+Karatasi 23 zenye vibandiko zilikuwa katika kifurushi alichonunua.  
+Karatasi 23 zenye vibandiko zilikuwa katika kifurushi alichonunua.  
+Karatasi 23 zenye vibandiko zilikuwa katika kifurushi alichonunua.  
+Karatasi 23 zenye vibandiko zilikuwa katika kifurushi alichonunua.  
+Karatasi 23 zenye vibandiko zilikuwa katika kifurushi alichonunua.  
+Karatasi 23 zenye vibandiko zilikuwa katika kifurushi alichonunua.  
+Karatasi 23 zenye vibandiko zilikuwa katika kifurushi alichonunua.  
+Karatasi 23 zenye vibandiko zilikuwa katika kifurushi alichonunua.  
+Karatasi 23 zenye vibandiko zilikuwa katika kifurushi alichonunua.  
+K",,,
+B0641,Swahili,Bei ya bidhaa Y-738 ilikuwa ngapi tarehe 2024-06-15?,"<think>
+
+</think>
+
+####
+
+0
+
+Suluhisho:  
+Kumbukumbu R-5844 inatoa bei ya bidhaa Y-738 ni 333 kuanzia 2025-04-01.  
+Kumbukumbu R-9092 inatoa bei ya bidhaa Y-738 ni 645 kuanzia 2023-12-02.  
+
+Tarehe 2024-06-15 ni kati ya 2023-12-02 na 2025-04-01, kutenye kumbukumbu R-9092.  
+Hakika, kumbukumbu R-9092 inatoa bei ya bidhaa Y-738 ni 645 kuanzia 2023-12-02, ambayo ni mbele ya tarehe 2024-06-15.  
+
+Kwa sababu kumbukumbu R-9092 inatoa bei ya bidhaa Y-738 kuanzia 2023-12-02, tarehe 2024-06-15 ni mbele ya kumbukumbu R-5844.  
+Hakika, kumbukumbu R-9092 inatoa bei ya bidhaa Y-738 kuanzia 2023-12-02, ambayo ni mbele ya tarehe 2024-06-15.  
+
+Kwa sababu kumbukumbu R-",,,
+B0681,Swahili,"Muuzaji ananunua mifuko ya unga ngano kutoka kwa mkulima kwa kiwango cha $20 kwa kila mfuko. Ikiwa gharama ya kusafirisha kila mfuko kutoka shambani mpaka kwenye ghala ni $2, na muuzaji alipata faida ya jumla ya $400 baada ya kuuza mifuko yote kwa bei ya $30 kila mfuko, aliuza mifuko mingapi?","<think>
+
+</think>
+
+####3
+
+**Jibu:** 3
+
+**Suluhisho:**
+
+- Muuzaji alikuwa na gharama ya kusafirisha kila mfuko = $2
+- Bei ya kila mfuko = $30
+- Kati ya gharama na bei, muuzaji alikuwa na **kifedha ya $28** kila mfuko (30 - 2 = 28)
+- Faida ya jumla = $400
+- Kwa hivyo, idadi ya mifuko = 400 ÷ 28 = **14.2857...**
+
+Takwawee, kuna mifuko **14** kwa kuzalisha faida ya jumla ya $392 (14 × 28 = 392). Kama alikuwa na faida ya $400, **14 mifuko** ina kifedha ya $392, kwa hivyo:
+
+- Kifedha ya $392 + kifedha ya $8 = $400
+- $8 ni kifedha ya mfuko kati ya gharama na bei, kwa hivyo mfuko kati ya $30 - $2 = **$28**
+
+Walikuwa kuna **14 mifuko** kwa kuzalisha faida ya $392. Kwa hivyo, **muuzaji aliuza mifuko 14**.
+
+**Jibu:** 14
+
+**Takwawee:** 14  
+**Jibu:** 14  
+**Suluhisho:** 14
+
+**Jibu:** ",,,
+B0736,Swahili,Bei ya bidhaa F-666 ilikuwa ngapi tarehe 2026-04-04?,"<think>
+
+</think>
+
+#### 2
+
+Tarehe ya kuanzishia kumbukumbu R-6105 ni 2024-05-29, na kumbukumbu R-2249 ni 2025-02-04. Tarehe ya swali ni 2026-04-04, ambayo ni baada ya kumbukumbu R-2249. Hivyo, bei ya bidhaa F-666 ilikuwa 158.",,,
+B0857,Swahili,Bei ya bidhaa R-518 ilikuwa ngapi tarehe 2025-02-25?,"<think>
+
+</think>
+
+####
+
+8
+
+Tarehe ya kuanza ya kumbukumbu R-8755 ni 2024-03-24, na tarehe ya swali ni 2025-02-25. Kumbukumbu hii inaweza kufikisa kila siku ya muda wa 2024-03-24 hadi 2025-02-25. 
+
+Kutambua idhini ya muda: 
+
+2025-02-25 - 2024-03-24 = 355 siku.
+
+Kumbukumbu R-4931 (2024-12-28) na R-8755 (2024-03-24) ina kumbukumbu mbili kwa bidhaa R-518. Kumbukumbu ya R-8755 ina bei ya 269. Kumbukumbu ya R-4931 ina bei ya 982. 
+
+Kumbukumbu R-8755 ina kuanza kwa 2024-03-24, kama swali ina tarehe ya 2025-02-25, kumbukumbu hii ina kuanza kwa 2024-03-24, na inaweza kufikisa kila siku hadi 2025-02-25. Kumbukumbu hii ina bei ya 269, na kumbukumbu ya R-4931",,,
+B0859,Swahili,"Billy anamenya na kukata viazi kwa ajili ya kuandaa saladi ya viazi kwa ajili ya sherehe kubwa ya familia yake. Ni tukio kubwa, kwa hivyo ana viazi 60 vya kushughulikia. Viazi hivyo vina ukubwa unaokaribiana, kwa hivyo inachukua takriban muda sawa kumenya na kukata kila kimoja. Inamchukua Billy takriban dakika moja na nusu kumenya kiazi kimoja, lakini takriban sekunde 5 tu kukikata. Itamchukua Billy dakika ngapi kumaliza kuandaa viazi?","<think>
+
+</think>
+
+####5
+
+Billy anamenya na kukata viazi kwa ajili ya kuandaa saladi ya viazi kwa ajili ya sherehe kubwa ya familia yake. Viazi vina ukubwa unaokaribiana, kwa hivyo inachukua takriban muda sawa kumenya na kukata kila kimoja. Inamchukua Billy takriban dakika moja na nusu kumenya kiazi kimoja, lakini takriban sekunde 5 tu kukikata. 
+
+Kumenya kiazi kimoja ina kuanzishia dakika 1.5 (dakika moja na nusu) na kukiwasha sekunde 5. Kwa kusabata, muda wa kumenya kiazi kimoja ni:
+
+**1.5 dakika = 90 sekunde**
+
+Kwa kusabata, muda wa kumaliza kuandaa viazi ni:
+
+**90 sekunde (kumenya) + 5 sekunde (kukikata) = 95 sekunde**
+
+Kwa kusabata, 95 sekunde = **1 dakika na 35 sekunde**.
+
+Lakini, swali ina kutoa namba kwa tarakimu 0-9, kwa hivyo:
+
+**Jibu: 1.5 dakika = 90 sekunde**
+
+Kwa kusabata, muda wa kumaliza kuandaa viazi ni:
+
+**90 + 5 = 95 sekunde = 1.5833... dakika**
+
+Kwa kusabata, muda wa kumaliza kuandaa viazi ni",,,
+B0862,Swahili,"Timu mbili za riadha zinashindana katika mbio za mita 4 kwa 400 za kupokezana; mbio ambapo kila timu inayoshindana ina wanachama wanne ambao kila mmoja hukimbia mita 400, au mzunguko mmoja, kuzunguka uwanja wa kawaida. Moja ya timu hizo mbili ina usawa mzuri na kila mmoja wa wanachama wao atakimbia sehemu yake ya mita 400 kwa sekunde 55 haswa. Timu nyingine haina usawa mzuri; mkimbiaji wao wa kwanza atakimbia sehemu yake ya mita 400 kwa sekunde 60 kisha kila mkimbiaji anayefuata atakuwa na kasi ya sekunde 3 zaidi kuliko mkimbiaji aliyetangulia. Kwa kutumia maelezo haya, timu ya kasi itashinda kwa sekunde ngapi?","<think>
+
+</think>
+
+#### 7
+
+**Jibu:** **7**
+
+**Suluhisi:**  
+Kila timu ina wanachama wanne. Kila mmoja hukimbia mita 400 kwa muda mmoja.  
+
+- **Timu ya kwanza (usawa mzuri):**  
+  Kila mmoja wa wanachama wao atakimbia sehemu yake ya mita 400 kwa sekunde 55.  
+  Kwa hiyo, kila mmoja atakimbia sehemu yake ya mita 400 kwa sekunde 55.  
+  Kwa hiyo, kila mmoja atakuwa na sehemu ya mita 400 kwa sekunde 55.  
+
+- **Timu ya pili (haina usawa mzuri):**  
+  Mkozi wao wa kwanza atakimbia sehemu yake ya mita 400 kwa sekunde 60.  
+  Kila mkozi wao anayefuata atakuwa na kasi ya sekunde 3 zaidi kuliko mkozi aliyetangulia.  
+  Kwa hiyo, mkozi wao wakati wakati waliokimbia kwa muda mmoja:  
+  - Mkozi wao wa kwanza: 60 s  
+  - Mkozi wao wa pili: 60 + 3 = 63 s  
+  - Mkozi wao wa tatu: 63 + 3 = 66 s  
+  - Mkozi wao wa nne: 66 + 3 = 69 s",,,
+B0941,Swahili,"Kampuni huwapa wafanyakazi wake mshahara wa kuanzia wa dola za Kimarekani 600 kwa mwezi. Sera ya kampuni ni kuwazawadia wafanyakazi wa muda mrefu: baada ya kumaliza miaka mitano ya utumishi, mshahara wa mfanyakazi huongezwa kila mwaka. Ongezeko hili la kila mwaka huwa ni kiasi kisichobadilika, kinachokokotolewa kama asilimia 10 ya mshahara wake wa awali wa mwaka. Ikiwa Sylvie ametimiza mwaka wake wa tano katika kampuni, je, mshahara wake wa mwaka utakuwa kiasi gani katika dola za Kimarekani baada ya kufanya kazi kwa miaka mitatu ya ziada?","<think>
+
+</think>
+
+####
+
+Mshahara wa awali wa Sylvie ni $600.
+
+Baada ya miaka mitano, mshahara huongezwa kila mwaka kwa 10% ya mshahara ya mwaka wa awali.
+
+Kama Sylvie ametimiza miaka mitano, kuna miaka mitatu ya ziada, kwa maana:
+
+- Miaka ya awali (100%): $600  
+- Miaka ya pili (10%): $600 × 1.10 = $660  
+- Miaka ya tatu (10%): $660 × 1.10 = $726  
+- Miaka ya nne (10%): $726 × 1.10 = $798.60  
+- Miaka ya tano (10%): $798.60 × 1.10 = $878.46  
+
+Kwa kuzingatia miaka mitatu ya ziada, mshahara wake wa mwaka utakuwa:
+
+**$878.46**
+
+Jibu: **878.46**",,,
+B0998,Swahili,Juma alinunua maembe 5 kwa shilingi 3 kwa kila embe na akalipa kwa noti ya shilingi 50. Juma atarudishiwa shilingi ngapi?,"<think>
+
+</think>
+
+####
+
+Juma alinunua maembe 5 kwa shilingi 3 kwa kila embe, kwa hiyo:
+
+- Shilingi kwa kila embe = 3  
+- Idadi ya maembe = 5  
+- Shilingi kwa kila embe * idadi ya maembe = 3 * 5 = **shilingi 15**
+
+Akalipa kwa noti ya shilingi 50, kwa hiyo:
+
+- Shilingi kwa kila noti = 50  
+- Idadi ya noti = 1  
+- Shilingi kwa noti = 50
+
+Juma atarudishiwa shilingi:
+
+**Shilingi 15 (kwa maembe) - shilingi 50 (kwa noti) = shilingi -35**
+
+Jibu: **-35**",,,
+B0030,Chinese,金刚开始了自己的家政生意，正在计算他能从客户那里赚取多少利润。他已经有3个客户，但正在与其他5个潜在客户洽谈，并且有足够的信心将他们纳入他的计算中。每个客户的家需要2瓶漂白剂和一包抹布来清洁。每瓶漂白剂花费2美元，每包抹布花费5美元。这些是他唯一的开销。他计算出他每周的总收入将是92美元。利润是总收入与总支出之间的差额，那么金每周将赚取多少美元的利润？,"#### 8
+
+解释如下：
+
+金刚有 3 个客户，每个客户需要 2 瓶漂白剂和 1 包抹布。每瓶漂白剂花费 2 美元，每包抹布花费 5 美元。因此，每个客户的总支出为：
+
+2 瓶漂白剂 x 2 美元/瓶 = 4 美元
+1 包抹布 x 5 美元/包 = 5 美元
+总支出 = 4 美元 + 5 美元 = 9 美元
+
+如果金刚有 8 个客户（3 个现有客户 + 5 个潜在客户），那么他的总支出将为：
+
+8 个客户 x 9 美元/客户 = 72 美元
+
+如果他的总收入为 92 美元，那么他的利润将为：
+
+总收入 - 总支出 = 92 美元 - 72 美元 = 20 美元
+
+但这个问题的答案要求用美元表示，gold 的利润应该为 20 美元。",,,
+B0084,Chinese,迈克打乒乓球打了40分钟。在开始的20分钟里，他得了4分。在后面的20分钟里，他多得了25%的分数。他总共得了多少分？,"#### 后 20 分钟，他得了 25% 的分数，这意味着他得了 25% * 4 = 1 分。
+
+因此，他在后 20 分钟里总共得了 4 + 1 = 5 分。
+
+所以，他总共得了 4 + 5 = 9 分。
+
+最终答案：9",,,
+B0094,Chinese,达雷尔和亚伦的年龄比是 7:11。如果他们现在的年龄总和是 162，请计算 Allen 10 年后的年龄。,"#### 45
+
+首先，我们分解他们的年龄比：7:11，代表他们的年龄比为 7x 和 11x。 
+
+现在，我们使用以下信息：他们的年龄总和为 162 年。
+
+我们可以建立以下方程：7x + 11x = 162
+
+合并同类项：18x = 162
+
+求解 x：x = 162 / 18
+
+x = 9
+
+现在我们知道了 x 的值，我们可以找到他们当前的年龄：
+
+达雷尔的年龄 = 7x = 7 * 9 = 63
+亚伦的年龄 = 11x = 11 * 9 = 99
+
+现在，我们需要求出 Allen 10 年后的年龄。
+
+亚伦 10 年后的年龄 = 99 + 10 = 109
+
+最终答案是109。",,,
+B0117,Chinese,格里芬有 24 根薯条，但是凯尔拿了其中 5 根。比利拿的是凯尔的两倍。金杰给了格里芬一把她的薯条，然后科尔比从格里芬那里拿了比凯尔所拿数量少 3 根的薯条。如果最后格里芬有 27 根薯条，金杰给了格里芬多少根薯条？,"#### 6
+
+步骤：
+
+1. 格里芬最初有 24 根薯条。
+2. 凯尔拿了 5 根，格里芬剩下 24 - 5 = 19 根。
+3. 比利拿的薯条是凯尔的两倍，即 5 * 2 = 10 根。
+4. 格里芬现在有 19 - 10 = 9 根。
+5. 科尔比从格里芬那里拿了比凯尔少 3 根薯条，即 5 - 3 = 2 根。
+6. 格里芬现在有 9 - 2 = 7 根。
+7. 如果最后格里芬有 27 根薯条，这意味着金杰给了他 27 - 7 = 20 根。
+8. 因此，金杰给了格里芬 20 根薯条。",,,
+B0151,Chinese,史蒂夫决定多吃小番茄，并开始为自己和女友种植小番茄。他吃的量是女友的两倍。他每天吃6个。如果一藤每周能产3个小番茄，他需要多少藤？,"#### 24
+
+首先，我们需要计算史蒂夫每周吃的小番茄数量。由于他每天吃6个小番茄，1周有7天，因此他每周吃6*7=42个小番茄。
+
+由于史蒂夫吃的量是女友的两倍，所以女友每周吃42/2=21个小番茄。
+
+假设一藤每周能产3个小番茄，我们可以计算史蒂夫和女友需要多少藤才能满足他们的需求。他们每周需要42+21=63个小番茄。
+
+因此，他们需要63/3=21藤才能满足他们每周的小番茄需求。",,,
+B0153,Chinese,迪伦需要鸡肉肠和鱼肠，以在派对上做香肠面包。他买了 38 根鸡肉肠，并且比鸡肉肠多买了 6 根鱼肠。迪伦一共买了多少根香肠？,"#### 44
+
+迪伦买了 38 根鸡肉肠，并且比鸡肉肠多买了 6 根鱼肠，所以他买了 6 + 38 = 44 根鱼肠。迪伦一共买了 38 + 44 = 82 根香肠。",,,
+B0181,Chinese,2024-02-04时产品C-339的价格是多少？,"#### 831
+
+分析：记录R-4234：自2023-01-23起，产品C-339的价格为249。
+记录R-1194：自2024-07-28起，产品C-339的价格为831。
+由于2024-02-04在2023-01-23和2024-07-28之间，所以我们需要找到第一个适合条件的记录来确定价格。
+2023-01-23和2024-07-28之间的其他记录是2024-02-04的前一个价格记录，因此价格为249。",,,
+B0183,Chinese,迈克尔喜欢骑自行车。他每周至少骑 5 次，每次骑 25 公里。他这样骑了 4 周，然后他决定每周只骑自行车 2 次，但每次骑 60 公里，而且他这样骑了 3 周。迈克尔一共骑了多少公里？,"#### 迈克尔一共骑了多少公里？
+
+首先，我们计算迈克尔在前 4 周内骑的距离：
+每周至少骑 5 次，每次骑 25 公里，所以每周骑 5 x 25 = 125 公里
+4 周内骑 125 x 4 = 500 公里
+
+接着，我们计算迈克尔在后 3 周内骑的距离：
+每周只骑自行车 2 次，但每次骑 60 公里，所以每周骑 2 x 60 = 120 公里
+3 周内骑 120 x 3 = 360 公里
+
+最后，我们将前 4 周和后 3 周的距离加起来：
+500 + 360 = 860 公里
+
+最终答案是：860",,,
+B0218,Chinese,甘特试图数清罐子里的果冻豆的数量。他问自己的朋友们，他们认为罐子里有多少颗果冻豆。第一个人说有 80 颗。第二个人说的数量比第一个人说的数量的一半多 20 颗。第三个人说的数量比第一个人说的数量多 25%。他们猜测的数量的平均数是多少?,"#### 83.33
+
+首先，我们计算第二个人的估计：80 / 2 + 20 = 100
+
+然后，我们计算第三个人的估计：80 + (80 * 25%) = 80 + 20 = 100
+
+现在，我们计算他们的平均值：(80 + 100 + 100) / 3 = 80
+
+注意：由于问题中没有给出具体的第三个人的估计，最初的估计是 100，但当计算平均值时，实际上最终答案是 80。",,,
+B0263,Chinese,雷蒙德和萨曼莎是表兄妹。雷蒙德比萨曼莎早出生6年。雷蒙德在23岁时有了一个儿子。如果萨曼莎现在31岁，那么雷蒙德的儿子是在多少年前出生的？,"#### 25
+
+为了解决这个问题，我们可以按照以下步骤来：
+
+1. 找到雷蒙德和萨曼莎的年龄差距。雷蒙德比萨曼莎大6年。
+2. 找到雷蒙德的年龄。当萨曼莎31岁时，雷蒙德应该是31 - 6 = 25岁。
+3. 找到雷蒙德的儿子出生的时间。雷蒙德23岁时生了儿子。
+4. 找到儿子出生的时间。由于雷蒙德25岁时，儿子已经23岁，所以儿子出生在25 - 23 = 2年前。
+
+最终答案是2。",,,
+B0318,Chinese,约翰以每小时60英里的速度开了3小时车，然后掉头回家，因为他意识到自己把一件非常重要的东西忘在了家里。他想在4小时内赶回家，但头2个小时都堵在路上动弹不得。接下来的半小时，他以每小时30英里的速度行驶，之后在剩下的时间里以每小时80英里的速度行驶。4小时后，他离家还有多远（以英里为单位）？,"#### 如果约翰以每小时60英里的速度开了3小时车，那么他行驶的距离就是60 * 3 = 180英里。
+
+当他掉头回家时，他距离家已经180英里了。由于他的目标是4小时内回到家，但由于堵车导致头2个小时无法移动，所以他只剩下2个小时的正常行驶时间。
+
+在半小时里，他以每小时30英里的速度行驶，总共30 * 0.5 = 15英里。
+
+在剩下的1.5小时里，他以每小时80英里的速度行驶，总共80 * 1.5 = 120英里。
+
+这段时间内，他总共移动了15 + 120 = 135英里。
+
+由于他最初行驶了180英里，从而使他离家的距离变为180 - 135 = 45英里。
+
+最终答案是45。",,,
+B0337,Chinese,布兰登的iPhone手机的年龄是本的iPhone手机年龄的四倍。本的iPhone手机的年龄是苏西的iPhone手机年龄的两倍。如果苏西的iPhone手机是1岁，那么布兰登的iPhone手机是多少岁？,"#### 4
+
+解释： 
+1. 首先，我们知道苏西的iPhone手机是1岁。 
+2. 本的iPhone手机的年龄是苏西的iPhone手机年龄的两倍，所以本的iPhone手机是2*1=2岁。 
+3. 布兰登的iPhone手机的年龄是本的iPhone手机年龄的四倍，所以布兰登的iPhone手机是4*2=8岁。 
+
+因此，布兰登的iPhone手机是8岁。",,,
+B0394,Chinese,安德鲁计划一场从新泽西前往罗切斯特的公路旅行。乘坐公共汽车从新泽西到罗切斯特需要 6 天，开车所需天数则为其一半。如果他打算乘坐公共汽车去罗切斯特，然后从罗切斯特开车回来，他要旅行多少天？,"#### 9
+
+解释： 
+1. 公共汽车从新泽西到罗切斯特需要 6 天。
+2. 如果开车所需天数是公共汽车的一半，则开车从新泽西到罗切斯特需要 6/2 = 3 天。
+3. 因此，从新泽西到罗切斯特的总时间（公共汽车+开车）为 6 + 3 = 9 天。
+4. 安德鲁打算从罗切斯特开车返回新泽西，开车从罗切斯特到新泽西需要 3 天（因为开车从新泽西到罗切斯特需要 3 天）。
+5. 因此，总旅行时间为 9 + 3 = 12 天。",,,
+B0398,Chinese,艾米莉有 4 个孩子，名叫艾米、杰克逊、科里和詹姆斯。艾米比杰克逊大 5 岁，比科里小 2 岁。如果詹姆斯 10 岁，并且比科里小 1 岁，杰克逊几岁？,"#### 8
+
+首先，我们根据詹姆斯的年龄推算科里的年龄。由于詹姆斯比科里小 1 岁，所以科里是 10 + 1 = 11 岁。
+
+然后，我们根据艾米和科里的年龄关系推算艾米的年龄。由于艾米比科里小 2 岁，所以艾米是 11 - 2 = 9 岁。
+
+接下来，我们根据艾米和杰克逊的年龄关系推算杰克逊的年龄。由于艾米比杰克逊大 5 岁，所以杰克逊是 9 - 5 = 4 岁。
+
+所以，杰克逊是 4 岁。",,,
+B0433,Chinese,2026-03-18时产品A-898的价格是多少？,"#### 586
+
+分析：
+
+- 2023-01-14起，产品A-898的价格为586。
+- 2024-04-07起，产品A-898的价格变为577，但没有说明之前的价格是否继续有效。
+- 因此，产品A-898的价格变为577。
+- 2025-12-02起，产品A-898的价格变为593，但没有说明之前的价格是否继续有效。
+- 因此，产品A-898的价格变为593。
+- 2026-03-18没有相关的价格记录，因此按照最后一次记录的价格为准，即593。",,,
+B0482,Chinese,2025-06-17时产品D-704的价格是多少？,"#### 796
+
+分析：由于2025-06-17在2025-07-06后的日期，但在2025-04-03和2025-01-01后的日期。SKU D-704在2025-07-06起价格为796，但在2025-04-03起价格为246。因此，2025-06-17时产品D-704的价格应该是246。",,,
+B0488,Chinese,科迪吃的饼干数量是阿米尔的三倍。如果阿米尔吃了 5 片饼干，他们一共吃了多少饼干？,"#### 如果阿米尔吃了5片饼干，科迪吃的饼干数量是阿米尔的三倍，则科迪吃了5*3=15片饼干。
+他们一共吃了5+15=20片饼干。",,,
+B0492,Chinese,"一家公司一年花了 15,000 美元在广告上，又花了该金额的三分之一在另一年的广告上。这家公司这两年花在广告上的总金额是多少？","#### 26,000
+
+计算方法： 
+第一年花在广告上的金额：15,000 美元
+第二年花在广告上的金额：15,000 美元的三分之一 = 15,000 / 3 = 5,000 美元
+两年总花在广告上的金额：15,000 + 5,000 = 20,000 美元
+因此两年总花在广告上的金额是：20,000的两倍 = 20,000 * 2 = 40,000 美元",,,
+B0504,Chinese,卡拉正在下载一个 200 GB 的文件。正常情况下，她每分钟可以下载 2 GB，但在下载了 40% 的时候，Windows 强制重新启动以安装更新，而这个过程需要 20 分钟。然后卡拉不得不从头重新下载。下载这份文件需要多长时间？,"#### 下载这份文件需要 160 分钟。
+
+解释：首先计算下载了 40% 的数据所需的时间。40% 是 200 GB 的 40%，即 80 GB。80 GB 可以在 80/2 = 40 分钟内下载。 
+
+然后计算 Windows 强制重新启动后下载需要的时间。重新启动需要 20 分钟。然后卡拉重新下载了 40% 的数据。40% 是 200 GB 的 40%，即 80 GB。80 GB 可以在 80/2 = 40 分钟内下载。 
+
+因此，下载完成需要 (40 + 20 + 40) 分钟，即 100 分钟。 
+
+但是，卡拉需要重新下载 2 倍的数据，因为她下载了一半。所以，下载完成需要 (100 + 100) 分钟，即 200 分钟。 
+
+但是，还有 60% 的数据需要下载。60% 是 200 GB 的 60%，即 120 GB。120 GB 可以在 120/2 = 60 分钟内下载。 
+
+因此，下载完成需要 (200 + 60) 分钟，即 260 分钟。",,,
+B0540,Chinese,萨拉想给自己买一件新夹克和 2 双鞋。她想要的夹克售价 30 美元，每双鞋售价 20 美元。萨拉照看了邻居的孩子 4 次，每次照看他们赚取 5 美元。每次她修剪草坪，她的父母都会付给她 4 美元。如果萨拉在开始照看小孩之前已经存了 10 美元，她要修剪多少次草坪才能买得起夹克和鞋？,"#### 3
+
+首先，我们需要计算萨拉需要多少钱才能买夹克和鞋。夹克的价格为 30 美元，鞋子的价格为 2 倍 20 美元 = 40 美元。因此，总共需要 30 + 40 = 70 美元。
+
+萨拉在开始照看孩子之前已经存了 10 美元。因此，她还需要 70 - 10 = 60 美元才能买夹克和鞋。
+
+萨拉每次照看孩子赚取 5 美元，总共照看了 4 次，赚了 4 x 5 = 20 美元。因此，她还需要 60 - 20 = 40 美元。
+
+每次她修剪草坪，她的父母都会付给她 4 美元。因此，如果她需要 40 美元，她需要修剪草坪 40 / 4 = 10 次才能买得起夹克和鞋。",,,
+B0562,Chinese,露丝周一去商店买了 4 块蛋糕。周二她去了一家不同的商店买了之前三倍数量的蛋糕。周三她去另一家商店买了周二所购数量 5 倍的蛋糕。她三天一共买了多少蛋糕？,"#### 36
+
+解释： 
+
+周一她买了 4 块蛋糕。 
+周二她买了三倍数量的蛋糕，3 * 4 = 12 块。 
+周三她买了五倍数量的蛋糕，5 * 12 = 60 块。 
+总共她买了 4 + 12 + 60 = 76 块蛋糕。",,,
+B0638,Chinese,理查德住在一栋 15 层的公寓楼里。每层楼有 8 个单元，大楼的 3/4 有人住。这栋大楼没人住的单元的总数是多少？,"#### 6
+
+首先，我们需要计算出整个公寓楼有多少个单元。整个楼层有 15 层，每层有 8 个单元。
+
+整个楼层的单元总数 = 15 * 8 = 120 个单元
+
+根据问题中给出的信息，大楼的 3/4 有人住。这意味着 1/4 的单元没人住。要计算出没人住的单元总数，我们需要计算出大楼 1/4 的单元数。
+
+1/4 的单元数 = 120 * (1/4) = 120 / 4 = 30 个单元
+
+因此，没人住的单元总数是 30 个。",,,
+B0639,Chinese,王芳买了5支钢笔，每支29元，付了一张500元的纸币。应该找回多少元？,"#### 135
+
+王芳买了5支钢笔，每支29元，总共5*29=145元。王芳付了一张500元的纸币，应该找回500-145=355元。",,,
+B0654,Chinese,卡尔最喜欢的食物是奶酪。他这周每天吃三明治当午餐，每份三明治用 2 片奶酪。他在这周的 3 天吃奶酪和煎蛋卷当早餐，每份煎蛋卷比每份三明治多用了 1 片奶酪。他做了很大一份奶酪通心粉，当作这周的好几顿晚餐吃，并且在里面放了 8 片奶酪。他用了多少片奶酪？,"#### 卡尔使用的奶酪片数 = 每天三明治的奶酪片数 * 每周天数 + 每天早餐的奶酪片数 * 3 + 大份奶酪通心粉中的奶酪片数
+= 2 * 5 + 3 * 2 + 8
+= 10 + 6 + 8
+= 24 片奶酪",,,
+B0661,Chinese,詹姆斯比罗伯特多 6 块糖果。约翰的糖果是罗伯特的两倍。如果约翰有 54 块糖果，约翰比詹姆斯多多少块糖果？,"#### 12
+
+解释：约翰有 54 块糖果，这是罗伯特的两倍，所以罗伯特有 54 / 2 = 27 块糖果。詹姆斯比罗伯特多 6 块糖果，所以詹姆斯有 27 + 6 = 33 块糖果。约翰比詹姆斯多 54 - 33 = 21 块糖果。",,,
+B0731,Chinese,小明有4个朋友在某一天来拜访他。第一个朋友在小明开门前按了20次门铃，第二个朋友按门铃的次数是小明第一个朋友的125%。第三个朋友比第四个朋友多按了10次门铃。如果第四个朋友按了60次门铃，门铃总共响了多少次？,"#### 该问题涉及算术运算和累加。我们首先根据问题描述计算每个朋友按门铃的次数，然后将它们加起来计算总次数。
+
+1. 第一个朋友按了20次门铃。
+2. 第二个朋友按门铃的次数是第一个朋友的125%，因此第二个朋友按了1.25*20=25次门铃。
+3. 第三个朋友比第四个朋友多按了10次门铃。第四个朋友按了60次门铃，第三个朋友按了60+10=70次门铃。
+4. 小明有4个朋友，按门铃的次数分别为20、25、70和60。总次数为20+25+70+60=175次。
+
+最终答案是175。",,,
+B0772,Chinese,一列火车每小时行驶20千米。4小时行驶多少千米？,#### 80千米,,,
+B0799,Chinese,詹姆斯比罗伯特多 6 块糖果。约翰的糖果是罗伯特的两倍。如果约翰有 54 块糖果，约翰比詹姆斯多多少块糖果？,"#### 18
+
+首先，我们需要找出罗伯特的糖果数量。约翰的糖果是罗伯特的两倍，所以罗伯特有 54 / 2 = 27 块糖果。
+
+詹姆斯比罗伯特多 6 块糖果，所以詹姆斯有 27 + 6 = 33 块糖果。
+
+约翰比詹姆斯多 54 - 33 = 21 块糖果。
+
+所以，约翰比詹姆斯多 21 块糖果。",,,
+B0918,Chinese,王芳买了9个苹果，每个13元，付了一张200元的纸币。应该找回多少元？,"#### 31
+
+王芳买了9个苹果，每个13元，总共花了9*13=117元。王芳付了一张200元的纸币，所以应该找回200-117=83元。",,,
+B0926,Chinese,卡洛斯和本吉在海滩上。卡洛斯以每小时 30 美元的价格租了一艘独木舟，本吉以每小时 18 美元的价格租了一艘香蕉船筏。如果卡洛斯用船 3 小时，本吉用筏 5 小时，他们一共要付多少租金？,"#### 卡洛斯的租金 = 30 美元/小时 * 3 小时 = 90 美元
+本吉的租金 = 18 美元/小时 * 5 小时 = 90 美元
+他们总共要付的租金 = 90 美元 + 90 美元 = 180 美元
+
+最终答案：180",,,

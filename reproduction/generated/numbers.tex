@@ -9603,3 +9603,911 @@
 \expandafter\def\csname num@un-check-ahead\endcsname{4}
 \expandafter\def\csname num@un-same-lo\endcsname{84}
 \expandafter\def\csname num@un-same-hi\endcsname{90}
+\expandafter\def\csname num@fix-err-250\endcsname{43.5}
+\expandafter\def\csname num@fix-errc-250\endcsname{40.4}
+\expandafter\def\csname num@fix-ship-250\endcsname{86.9}
+\expandafter\def\csname num@fix-block-250\endcsname{0.1}
+\expandafter\def\csname num@fix-fb-250\endcsname{0.2}
+\expandafter\def\csname num@fix-hid-250\endcsname{91.0}
+\expandafter\def\csname num@fix-err-1000\endcsname{23.9}
+\expandafter\def\csname num@fix-errc-1000\endcsname{12.9}
+\expandafter\def\csname num@fix-ship-1000\endcsname{47.0}
+\expandafter\def\csname num@fix-block-1000\endcsname{0.8}
+\expandafter\def\csname num@fix-fb-1000\endcsname{1.6}
+\expandafter\def\csname num@fix-hid-1000\endcsname{63.2}
+\expandafter\def\csname num@fix-err-4000\endcsname{11.6}
+\expandafter\def\csname num@fix-errc-4000\endcsname{1.6}
+\expandafter\def\csname num@fix-ship-4000\endcsname{21.9}
+\expandafter\def\csname num@fix-block-4000\endcsname{1.4}
+\expandafter\def\csname num@fix-fb-4000\endcsname{3.5}
+\expandafter\def\csname num@fix-hid-4000\endcsname{33.2}
+\expandafter\def\csname num@check-ds-max\endcsname{4.3}
+\expandafter\def\csname num@fixed-ds-max\endcsname{7.0}
+\expandafter\def\csname num@fix-d-bal-250\endcsname{10.2}
+\expandafter\def\csname num@fix-d-bal-250-ci\endcsname{[6.4, 14.1]}
+\expandafter\def\csname num@fix-d-lr-250\endcsname{12.2}
+\expandafter\def\csname num@fix-d-lr-250-ci\endcsname{[4.3, 19.1]}
+\expandafter\def\csname num@fix-d-lang-250\endcsname{3.7}
+\expandafter\def\csname num@fix-d-lang-250-ci\endcsname{[1.6, 6.3]}
+\expandafter\def\csname num@fix-d-rep-250\endcsname{18.2}
+\expandafter\def\csname num@fix-d-rep-250-ci\endcsname{[7.6, 26.7]}
+\expandafter\def\csname num@fix-d-repx-250\endcsname{18.3}
+\expandafter\def\csname num@fix-d-repx-250-ci\endcsname{[7.5, 27.1]}
+\expandafter\def\csname num@fix-d-pop-250\endcsname{9.4}
+\expandafter\def\csname num@fix-d-pop-250-ci\endcsname{[5.0, 14.2]}
+\expandafter\def\csname num@fix-d-str-250\endcsname{12.1}
+\expandafter\def\csname num@fix-d-str-250-ci\endcsname{[4.6, 18.6]}
+\expandafter\def\csname num@fix-d-bal-1000\endcsname{1.9}
+\expandafter\def\csname num@fix-d-bal-1000-ci\endcsname{[$-$1.3, 6.1]}
+\expandafter\def\csname num@fix-d-lr-1000\endcsname{1.1}
+\expandafter\def\csname num@fix-d-lr-1000-ci\endcsname{[$-$5.7, 6.4]}
+\expandafter\def\csname num@fix-d-lang-1000\endcsname{$-$3.1}
+\expandafter\def\csname num@fix-d-lang-1000-ci\endcsname{[$-$4.7, $-$1.2]}
+\expandafter\def\csname num@fix-d-lang-1000-abs\endcsname{3.1}
+\expandafter\def\csname num@fix-d-lang-1000-abs-ci\endcsname{[1.2, 4.7]}
+\expandafter\def\csname num@fix-d-rep-1000\endcsname{$-$0.8}
+\expandafter\def\csname num@fix-d-rep-1000-ci\endcsname{[$-$10.9, 7.4]}
+\expandafter\def\csname num@fix-d-repx-1000\endcsname{0.3}
+\expandafter\def\csname num@fix-d-repx-1000-ci\endcsname{[$-$11.0, 8.9]}
+\expandafter\def\csname num@fix-d-pop-1000\endcsname{$-$4.5}
+\expandafter\def\csname num@fix-d-pop-1000-ci\endcsname{[$-$9.4, 2.1]}
+\expandafter\def\csname num@fix-d-str-1000\endcsname{1.4}
+\expandafter\def\csname num@fix-d-str-1000-ci\endcsname{[$-$4.6, 6.1]}
+\expandafter\def\csname num@fix-d-bal-4000\endcsname{$-$7.9}
+\expandafter\def\csname num@fix-d-bal-4000-ci\endcsname{[$-$11.7, $-$3.5]}
+\expandafter\def\csname num@fix-d-bal-4000-abs\endcsname{7.9}
+\expandafter\def\csname num@fix-d-bal-4000-abs-ci\endcsname{[3.5, 11.7]}
+\expandafter\def\csname num@fix-d-lr-4000\endcsname{$-$6.3}
+\expandafter\def\csname num@fix-d-lr-4000-ci\endcsname{[$-$13.2, $-$1.2]}
+\expandafter\def\csname num@fix-d-lr-4000-abs\endcsname{6.3}
+\expandafter\def\csname num@fix-d-lr-4000-abs-ci\endcsname{[1.2, 13.2]}
+\expandafter\def\csname num@fix-d-lang-4000\endcsname{$-$7.4}
+\expandafter\def\csname num@fix-d-lang-4000-ci\endcsname{[$-$10.9, $-$4.5]}
+\expandafter\def\csname num@fix-d-lang-4000-abs\endcsname{7.4}
+\expandafter\def\csname num@fix-d-lang-4000-abs-ci\endcsname{[4.5, 10.9]}
+\expandafter\def\csname num@fix-d-rep-4000\endcsname{$-$13.4}
+\expandafter\def\csname num@fix-d-rep-4000-ci\endcsname{[$-$23.7, $-$5.4]}
+\expandafter\def\csname num@fix-d-rep-4000-abs\endcsname{13.4}
+\expandafter\def\csname num@fix-d-rep-4000-abs-ci\endcsname{[5.4, 23.7]}
+\expandafter\def\csname num@fix-d-repx-4000\endcsname{$-$11.8}
+\expandafter\def\csname num@fix-d-repx-4000-ci\endcsname{[$-$23.6, $-$3.0]}
+\expandafter\def\csname num@fix-d-repx-4000-abs\endcsname{11.8}
+\expandafter\def\csname num@fix-d-repx-4000-abs-ci\endcsname{[3.0, 23.6]}
+\expandafter\def\csname num@fix-d-pop-4000\endcsname{$-$14.3}
+\expandafter\def\csname num@fix-d-pop-4000-ci\endcsname{[$-$20.3, $-$7.9]}
+\expandafter\def\csname num@fix-d-pop-4000-abs\endcsname{14.3}
+\expandafter\def\csname num@fix-d-pop-4000-abs-ci\endcsname{[7.9, 20.3]}
+\expandafter\def\csname num@fix-d-str-4000\endcsname{$-$6.0}
+\expandafter\def\csname num@fix-d-str-4000-ci\endcsname{[$-$12.1, $-$1.5]}
+\expandafter\def\csname num@fix-d-str-4000-abs\endcsname{6.0}
+\expandafter\def\csname num@fix-d-str-4000-abs-ci\endcsname{[1.5, 12.1]}
+\expandafter\def\csname num@only-swap-all-n\endcsname{23}
+\expandafter\def\csname num@only-swap-all-bal-250\endcsname{65.8}
+\expandafter\def\csname num@only-swap-all-bal-1000\endcsname{45.0}
+\expandafter\def\csname num@only-swap-all-bal-4000\endcsname{41.1}
+\expandafter\def\csname num@only-swap-all-fixed-250\endcsname{83.1}
+\expandafter\def\csname num@only-swap-all-fixed-1000\endcsname{33.6}
+\expandafter\def\csname num@only-swap-all-fixed-4000\endcsname{17.2}
+\expandafter\def\csname num@only-swap-all-lr-250\endcsname{43.1}
+\expandafter\def\csname num@only-swap-all-lr-1000\endcsname{25.8}
+\expandafter\def\csname num@only-swap-all-lr-4000\endcsname{17.7}
+\expandafter\def\csname num@only-swap-all-lang-250\endcsname{76.6}
+\expandafter\def\csname num@only-swap-all-lang-1000\endcsname{43.7}
+\expandafter\def\csname num@only-swap-all-lang-4000\endcsname{26.0}
+\expandafter\def\csname num@only-swap-all-rep-250\endcsname{30.8}
+\expandafter\def\csname num@only-swap-all-rep-1000\endcsname{30.2}
+\expandafter\def\csname num@only-swap-all-rep-4000\endcsname{30.7}
+\expandafter\def\csname num@only-swap-all-check-250\endcsname{39.3}
+\expandafter\def\csname num@only-swap-all-check-1000\endcsname{25.6}
+\expandafter\def\csname num@only-swap-all-check-4000\endcsname{20.3}
+\expandafter\def\csname num@only-swap-all-repx-250\endcsname{29.1}
+\expandafter\def\csname num@only-swap-all-repx-1000\endcsname{26.4}
+\expandafter\def\csname num@only-swap-all-repx-4000\endcsname{26.3}
+\expandafter\def\csname num@only-swap-all-pop-250\endcsname{66.8}
+\expandafter\def\csname num@only-swap-all-pop-1000\endcsname{55.8}
+\expandafter\def\csname num@only-swap-all-pop-4000\endcsname{53.1}
+\expandafter\def\csname num@only-swap-all-str-250\endcsname{44.9}
+\expandafter\def\csname num@only-swap-all-str-1000\endcsname{26.8}
+\expandafter\def\csname num@only-swap-all-str-4000\endcsname{19.2}
+\expandafter\def\csname num@only-swap-certain-n\endcsname{17}
+\expandafter\def\csname num@only-swap-certain-bal-250\endcsname{53.9}
+\expandafter\def\csname num@only-swap-certain-bal-1000\endcsname{25.6}
+\expandafter\def\csname num@only-swap-certain-bal-4000\endcsname{20.3}
+\expandafter\def\csname num@only-swap-certain-fixed-250\endcsname{77.5}
+\expandafter\def\csname num@only-swap-certain-fixed-1000\endcsname{13.3}
+\expandafter\def\csname num@only-swap-certain-fixed-4000\endcsname{0.0}
+\expandafter\def\csname num@only-swap-certain-lr-250\endcsname{31.5}
+\expandafter\def\csname num@only-swap-certain-lr-1000\endcsname{9.7}
+\expandafter\def\csname num@only-swap-certain-lr-4000\endcsname{0.4}
+\expandafter\def\csname num@only-swap-certain-lang-250\endcsname{68.9}
+\expandafter\def\csname num@only-swap-certain-lang-1000\endcsname{25.3}
+\expandafter\def\csname num@only-swap-certain-lang-4000\endcsname{3.0}
+\expandafter\def\csname num@only-swap-certain-rep-250\endcsname{19.1}
+\expandafter\def\csname num@only-swap-certain-rep-1000\endcsname{18.2}
+\expandafter\def\csname num@only-swap-certain-rep-4000\endcsname{18.7}
+\expandafter\def\csname num@only-swap-certain-check-250\endcsname{26.6}
+\expandafter\def\csname num@only-swap-certain-check-1000\endcsname{8.7}
+\expandafter\def\csname num@only-swap-certain-check-4000\endcsname{0.7}
+\expandafter\def\csname num@only-swap-certain-repx-250\endcsname{16.6}
+\expandafter\def\csname num@only-swap-certain-repx-1000\endcsname{13.5}
+\expandafter\def\csname num@only-swap-certain-repx-4000\endcsname{13.3}
+\expandafter\def\csname num@only-swap-certain-pop-250\endcsname{56.7}
+\expandafter\def\csname num@only-swap-certain-pop-1000\endcsname{41.0}
+\expandafter\def\csname num@only-swap-certain-pop-4000\endcsname{36.6}
+\expandafter\def\csname num@only-swap-certain-str-250\endcsname{33.0}
+\expandafter\def\csname num@only-swap-certain-str-1000\endcsname{9.9}
+\expandafter\def\csname num@only-swap-certain-str-4000\endcsname{0.9}
+\expandafter\def\csname num@only-swap-uncertain-n\endcsname{6}
+\expandafter\def\csname num@only-swap-uncertain-bal-250\endcsname{99.8}
+\expandafter\def\csname num@only-swap-uncertain-bal-1000\endcsname{99.9}
+\expandafter\def\csname num@only-swap-uncertain-bal-4000\endcsname{100.0}
+\expandafter\def\csname num@only-swap-uncertain-fixed-250\endcsname{99.0}
+\expandafter\def\csname num@only-swap-uncertain-fixed-1000\endcsname{91.3}
+\expandafter\def\csname num@only-swap-uncertain-fixed-4000\endcsname{65.9}
+\expandafter\def\csname num@only-swap-uncertain-lr-250\endcsname{75.8}
+\expandafter\def\csname num@only-swap-uncertain-lr-1000\endcsname{71.6}
+\expandafter\def\csname num@only-swap-uncertain-lr-4000\endcsname{66.9}
+\expandafter\def\csname num@only-swap-uncertain-lang-250\endcsname{98.3}
+\expandafter\def\csname num@only-swap-uncertain-lang-1000\endcsname{95.8}
+\expandafter\def\csname num@only-swap-uncertain-lang-4000\endcsname{91.0}
+\expandafter\def\csname num@only-swap-uncertain-rep-250\endcsname{63.9}
+\expandafter\def\csname num@only-swap-uncertain-rep-1000\endcsname{64.1}
+\expandafter\def\csname num@only-swap-uncertain-rep-4000\endcsname{64.6}
+\expandafter\def\csname num@only-swap-uncertain-check-250\endcsname{75.1}
+\expandafter\def\csname num@only-swap-uncertain-check-1000\endcsname{73.5}
+\expandafter\def\csname num@only-swap-uncertain-check-4000\endcsname{75.9}
+\expandafter\def\csname num@only-swap-uncertain-repx-250\endcsname{64.6}
+\expandafter\def\csname num@only-swap-uncertain-repx-1000\endcsname{62.8}
+\expandafter\def\csname num@only-swap-uncertain-repx-4000\endcsname{63.2}
+\expandafter\def\csname num@only-swap-uncertain-pop-250\endcsname{95.6}
+\expandafter\def\csname num@only-swap-uncertain-pop-1000\endcsname{97.7}
+\expandafter\def\csname num@only-swap-uncertain-pop-4000\endcsname{99.8}
+\expandafter\def\csname num@only-swap-uncertain-str-250\endcsname{78.4}
+\expandafter\def\csname num@only-swap-uncertain-str-1000\endcsname{74.6}
+\expandafter\def\csname num@only-swap-uncertain-str-4000\endcsname{71.2}
+\expandafter\def\csname num@only-hidden-all-n\endcsname{21}
+\expandafter\def\csname num@only-hidden-all-bal-250\endcsname{89.6}
+\expandafter\def\csname num@only-hidden-all-bal-1000\endcsname{76.2}
+\expandafter\def\csname num@only-hidden-all-bal-4000\endcsname{72.9}
+\expandafter\def\csname num@only-hidden-all-fixed-250\endcsname{91.0}
+\expandafter\def\csname num@only-hidden-all-fixed-1000\endcsname{63.2}
+\expandafter\def\csname num@only-hidden-all-fixed-4000\endcsname{33.2}
+\expandafter\def\csname num@only-hidden-all-lr-250\endcsname{72.1}
+\expandafter\def\csname num@only-hidden-all-lr-1000\endcsname{57.0}
+\expandafter\def\csname num@only-hidden-all-lr-4000\endcsname{38.2}
+\expandafter\def\csname num@only-hidden-all-lang-250\endcsname{92.5}
+\expandafter\def\csname num@only-hidden-all-lang-1000\endcsname{74.2}
+\expandafter\def\csname num@only-hidden-all-lang-4000\endcsname{53.1}
+\expandafter\def\csname num@only-hidden-all-rep-250\endcsname{59.0}
+\expandafter\def\csname num@only-hidden-all-rep-1000\endcsname{58.2}
+\expandafter\def\csname num@only-hidden-all-rep-4000\endcsname{59.2}
+\expandafter\def\csname num@only-hidden-all-check-250\endcsname{68.7}
+\expandafter\def\csname num@only-hidden-all-check-1000\endcsname{54.3}
+\expandafter\def\csname num@only-hidden-all-check-4000\endcsname{38.5}
+\expandafter\def\csname num@only-hidden-all-repx-250\endcsname{57.7}
+\expandafter\def\csname num@only-hidden-all-repx-1000\endcsname{52.5}
+\expandafter\def\csname num@only-hidden-all-repx-4000\endcsname{52.0}
+\expandafter\def\csname num@only-hidden-all-pop-250\endcsname{98.2}
+\expandafter\def\csname num@only-hidden-all-pop-1000\endcsname{98.7}
+\expandafter\def\csname num@only-hidden-all-pop-4000\endcsname{99.6}
+\expandafter\def\csname num@only-hidden-all-str-250\endcsname{75.1}
+\expandafter\def\csname num@only-hidden-all-str-1000\endcsname{59.9}
+\expandafter\def\csname num@only-hidden-all-str-4000\endcsname{41.8}
+\expandafter\def\csname num@only-hidden-certain-n\endcsname{9}
+\expandafter\def\csname num@only-hidden-certain-bal-250\endcsname{80.1}
+\expandafter\def\csname num@only-hidden-certain-bal-1000\endcsname{52.9}
+\expandafter\def\csname num@only-hidden-certain-bal-4000\endcsname{45.6}
+\expandafter\def\csname num@only-hidden-certain-fixed-250\endcsname{80.1}
+\expandafter\def\csname num@only-hidden-certain-fixed-1000\endcsname{25.3}
+\expandafter\def\csname num@only-hidden-certain-fixed-4000\endcsname{0.0}
+\expandafter\def\csname num@only-hidden-certain-lr-250\endcsname{69.5}
+\expandafter\def\csname num@only-hidden-certain-lr-1000\endcsname{42.3}
+\expandafter\def\csname num@only-hidden-certain-lr-4000\endcsname{4.7}
+\expandafter\def\csname num@only-hidden-certain-lang-250\endcsname{84.6}
+\expandafter\def\csname num@only-hidden-certain-lang-1000\endcsname{46.1}
+\expandafter\def\csname num@only-hidden-certain-lang-4000\endcsname{5.4}
+\expandafter\def\csname num@only-hidden-certain-rep-250\endcsname{59.7}
+\expandafter\def\csname num@only-hidden-certain-rep-1000\endcsname{57.8}
+\expandafter\def\csname num@only-hidden-certain-rep-4000\endcsname{59.2}
+\expandafter\def\csname num@only-hidden-certain-check-250\endcsname{64.7}
+\expandafter\def\csname num@only-hidden-certain-check-1000\endcsname{39.6}
+\expandafter\def\csname num@only-hidden-certain-check-4000\endcsname{4.5}
+\expandafter\def\csname num@only-hidden-certain-repx-250\endcsname{55.4}
+\expandafter\def\csname num@only-hidden-certain-repx-1000\endcsname{52.1}
+\expandafter\def\csname num@only-hidden-certain-repx-4000\endcsname{50.7}
+\expandafter\def\csname num@only-hidden-certain-pop-250\endcsname{99.4}
+\expandafter\def\csname num@only-hidden-certain-pop-1000\endcsname{100.0}
+\expandafter\def\csname num@only-hidden-certain-pop-4000\endcsname{100.0}
+\expandafter\def\csname num@only-hidden-certain-str-250\endcsname{72.9}
+\expandafter\def\csname num@only-hidden-certain-str-1000\endcsname{45.2}
+\expandafter\def\csname num@only-hidden-certain-str-4000\endcsname{7.5}
+\expandafter\def\csname num@only-hidden-strictly-n\endcsname{6}
+\expandafter\def\csname num@only-hidden-strictly-bal-250\endcsname{81.8}
+\expandafter\def\csname num@only-hidden-strictly-bal-1000\endcsname{70.1}
+\expandafter\def\csname num@only-hidden-strictly-bal-4000\endcsname{63.2}
+\expandafter\def\csname num@only-hidden-strictly-fixed-250\endcsname{78.0}
+\expandafter\def\csname num@only-hidden-strictly-fixed-1000\endcsname{28.8}
+\expandafter\def\csname num@only-hidden-strictly-fixed-4000\endcsname{0.0}
+\expandafter\def\csname num@only-hidden-strictly-lr-250\endcsname{75.2}
+\expandafter\def\csname num@only-hidden-strictly-lr-1000\endcsname{46.2}
+\expandafter\def\csname num@only-hidden-strictly-lr-4000\endcsname{3.9}
+\expandafter\def\csname num@only-hidden-strictly-lang-250\endcsname{83.0}
+\expandafter\def\csname num@only-hidden-strictly-lang-1000\endcsname{43.8}
+\expandafter\def\csname num@only-hidden-strictly-lang-4000\endcsname{4.3}
+\expandafter\def\csname num@only-hidden-strictly-rep-250\endcsname{68.6}
+\expandafter\def\csname num@only-hidden-strictly-rep-1000\endcsname{65.8}
+\expandafter\def\csname num@only-hidden-strictly-rep-4000\endcsname{67.1}
+\expandafter\def\csname num@only-hidden-strictly-check-250\endcsname{73.2}
+\expandafter\def\csname num@only-hidden-strictly-check-1000\endcsname{47.0}
+\expandafter\def\csname num@only-hidden-strictly-check-4000\endcsname{5.6}
+\expandafter\def\csname num@only-hidden-strictly-repx-250\endcsname{67.1}
+\expandafter\def\csname num@only-hidden-strictly-repx-1000\endcsname{61.8}
+\expandafter\def\csname num@only-hidden-strictly-repx-4000\endcsname{61.0}
+\expandafter\def\csname num@only-hidden-strictly-pop-250\endcsname{99.8}
+\expandafter\def\csname num@only-hidden-strictly-pop-1000\endcsname{100.0}
+\expandafter\def\csname num@only-hidden-strictly-pop-4000\endcsname{100.0}
+\expandafter\def\csname num@only-hidden-strictly-str-250\endcsname{77.2}
+\expandafter\def\csname num@only-hidden-strictly-str-1000\endcsname{47.2}
+\expandafter\def\csname num@only-hidden-strictly-str-4000\endcsname{5.9}
+\expandafter\def\csname num@only-hidden-uncertain-n\endcsname{12}
+\expandafter\def\csname num@only-hidden-uncertain-bal-250\endcsname{96.8}
+\expandafter\def\csname num@only-hidden-uncertain-bal-1000\endcsname{93.8}
+\expandafter\def\csname num@only-hidden-uncertain-bal-4000\endcsname{93.5}
+\expandafter\def\csname num@only-hidden-uncertain-fixed-250\endcsname{99.2}
+\expandafter\def\csname num@only-hidden-uncertain-fixed-1000\endcsname{91.6}
+\expandafter\def\csname num@only-hidden-uncertain-fixed-4000\endcsname{58.0}
+\expandafter\def\csname num@only-hidden-uncertain-lr-250\endcsname{74.1}
+\expandafter\def\csname num@only-hidden-uncertain-lr-1000\endcsname{68.1}
+\expandafter\def\csname num@only-hidden-uncertain-lr-4000\endcsname{63.3}
+\expandafter\def\csname num@only-hidden-uncertain-lang-250\endcsname{98.5}
+\expandafter\def\csname num@only-hidden-uncertain-lang-1000\endcsname{95.2}
+\expandafter\def\csname num@only-hidden-uncertain-lang-4000\endcsname{88.8}
+\expandafter\def\csname num@only-hidden-uncertain-rep-250\endcsname{58.5}
+\expandafter\def\csname num@only-hidden-uncertain-rep-1000\endcsname{58.5}
+\expandafter\def\csname num@only-hidden-uncertain-rep-4000\endcsname{59.3}
+\expandafter\def\csname num@only-hidden-uncertain-check-250\endcsname{71.7}
+\expandafter\def\csname num@only-hidden-uncertain-check-1000\endcsname{65.4}
+\expandafter\def\csname num@only-hidden-uncertain-check-4000\endcsname{64.1}
+\expandafter\def\csname num@only-hidden-uncertain-repx-250\endcsname{59.3}
+\expandafter\def\csname num@only-hidden-uncertain-repx-1000\endcsname{52.8}
+\expandafter\def\csname num@only-hidden-uncertain-repx-4000\endcsname{53.0}
+\expandafter\def\csname num@only-hidden-uncertain-pop-250\endcsname{97.3}
+\expandafter\def\csname num@only-hidden-uncertain-pop-1000\endcsname{97.7}
+\expandafter\def\csname num@only-hidden-uncertain-pop-4000\endcsname{99.3}
+\expandafter\def\csname num@only-hidden-uncertain-str-250\endcsname{76.8}
+\expandafter\def\csname num@only-hidden-uncertain-str-1000\endcsname{70.8}
+\expandafter\def\csname num@only-hidden-uncertain-str-4000\endcsname{67.6}
+\expandafter\def\csname num@only-quant-all-n\endcsname{22}
+\expandafter\def\csname num@only-quant-all-bal-250\endcsname{90.5}
+\expandafter\def\csname num@only-quant-all-bal-1000\endcsname{74.8}
+\expandafter\def\csname num@only-quant-all-bal-4000\endcsname{70.6}
+\expandafter\def\csname num@only-quant-all-fixed-250\endcsname{98.6}
+\expandafter\def\csname num@only-quant-all-fixed-1000\endcsname{85.0}
+\expandafter\def\csname num@only-quant-all-fixed-4000\endcsname{52.0}
+\expandafter\def\csname num@only-quant-all-lr-250\endcsname{92.4}
+\expandafter\def\csname num@only-quant-all-lr-1000\endcsname{73.4}
+\expandafter\def\csname num@only-quant-all-lr-4000\endcsname{60.6}
+\expandafter\def\csname num@only-quant-all-lang-250\endcsname{97.4}
+\expandafter\def\csname num@only-quant-all-lang-1000\endcsname{86.7}
+\expandafter\def\csname num@only-quant-all-lang-4000\endcsname{70.9}
+\expandafter\def\csname num@only-quant-all-rep-250\endcsname{63.9}
+\expandafter\def\csname num@only-quant-all-rep-1000\endcsname{61.6}
+\expandafter\def\csname num@only-quant-all-rep-4000\endcsname{62.2}
+\expandafter\def\csname num@only-quant-all-check-250\endcsname{85.2}
+\expandafter\def\csname num@only-quant-all-check-1000\endcsname{59.8}
+\expandafter\def\csname num@only-quant-all-check-4000\endcsname{49.9}
+\expandafter\def\csname num@only-quant-all-repx-250\endcsname{62.6}
+\expandafter\def\csname num@only-quant-all-repx-1000\endcsname{51.8}
+\expandafter\def\csname num@only-quant-all-repx-4000\endcsname{51.0}
+\expandafter\def\csname num@only-quant-all-pop-250\endcsname{88.6}
+\expandafter\def\csname num@only-quant-all-pop-1000\endcsname{82.4}
+\expandafter\def\csname num@only-quant-all-pop-4000\endcsname{81.3}
+\expandafter\def\csname num@only-quant-all-str-250\endcsname{92.6}
+\expandafter\def\csname num@only-quant-all-str-1000\endcsname{74.7}
+\expandafter\def\csname num@only-quant-all-str-4000\endcsname{63.5}
+\expandafter\def\csname num@only-quant-certain-n\endcsname{6}
+\expandafter\def\csname num@only-quant-certain-bal-250\endcsname{81.3}
+\expandafter\def\csname num@only-quant-certain-bal-1000\endcsname{47.8}
+\expandafter\def\csname num@only-quant-certain-bal-4000\endcsname{38.9}
+\expandafter\def\csname num@only-quant-certain-fixed-250\endcsname{96.3}
+\expandafter\def\csname num@only-quant-certain-fixed-1000\endcsname{65.9}
+\expandafter\def\csname num@only-quant-certain-fixed-4000\endcsname{9.1}
+\expandafter\def\csname num@only-quant-certain-lr-250\endcsname{84.2}
+\expandafter\def\csname num@only-quant-certain-lr-1000\endcsname{42.6}
+\expandafter\def\csname num@only-quant-certain-lr-4000\endcsname{6.0}
+\expandafter\def\csname num@only-quant-certain-lang-250\endcsname{94.8}
+\expandafter\def\csname num@only-quant-certain-lang-1000\endcsname{62.0}
+\expandafter\def\csname num@only-quant-certain-lang-4000\endcsname{14.0}
+\expandafter\def\csname num@only-quant-certain-rep-250\endcsname{41.6}
+\expandafter\def\csname num@only-quant-certain-rep-1000\endcsname{41.0}
+\expandafter\def\csname num@only-quant-certain-rep-4000\endcsname{40.4}
+\expandafter\def\csname num@only-quant-certain-check-250\endcsname{72.9}
+\expandafter\def\csname num@only-quant-certain-check-1000\endcsname{30.4}
+\expandafter\def\csname num@only-quant-certain-check-4000\endcsname{1.9}
+\expandafter\def\csname num@only-quant-certain-repx-250\endcsname{42.3}
+\expandafter\def\csname num@only-quant-certain-repx-1000\endcsname{32.3}
+\expandafter\def\csname num@only-quant-certain-repx-4000\endcsname{31.1}
+\expandafter\def\csname num@only-quant-certain-pop-250\endcsname{75.8}
+\expandafter\def\csname num@only-quant-certain-pop-1000\endcsname{56.8}
+\expandafter\def\csname num@only-quant-certain-pop-4000\endcsname{50.0}
+\expandafter\def\csname num@only-quant-certain-str-250\endcsname{84.2}
+\expandafter\def\csname num@only-quant-certain-str-1000\endcsname{40.8}
+\expandafter\def\csname num@only-quant-certain-str-4000\endcsname{6.7}
+\expandafter\def\csname num@only-quant-uncertain-n\endcsname{16}
+\expandafter\def\csname num@only-quant-uncertain-bal-250\endcsname{93.9}
+\expandafter\def\csname num@only-quant-uncertain-bal-1000\endcsname{84.9}
+\expandafter\def\csname num@only-quant-uncertain-bal-4000\endcsname{82.4}
+\expandafter\def\csname num@only-quant-uncertain-fixed-250\endcsname{99.5}
+\expandafter\def\csname num@only-quant-uncertain-fixed-1000\endcsname{92.2}
+\expandafter\def\csname num@only-quant-uncertain-fixed-4000\endcsname{68.1}
+\expandafter\def\csname num@only-quant-uncertain-lr-250\endcsname{95.4}
+\expandafter\def\csname num@only-quant-uncertain-lr-1000\endcsname{84.9}
+\expandafter\def\csname num@only-quant-uncertain-lr-4000\endcsname{81.1}
+\expandafter\def\csname num@only-quant-uncertain-lang-250\endcsname{98.4}
+\expandafter\def\csname num@only-quant-uncertain-lang-1000\endcsname{95.9}
+\expandafter\def\csname num@only-quant-uncertain-lang-4000\endcsname{92.2}
+\expandafter\def\csname num@only-quant-uncertain-rep-250\endcsname{72.2}
+\expandafter\def\csname num@only-quant-uncertain-rep-1000\endcsname{69.3}
+\expandafter\def\csname num@only-quant-uncertain-rep-4000\endcsname{70.4}
+\expandafter\def\csname num@only-quant-uncertain-check-250\endcsname{89.8}
+\expandafter\def\csname num@only-quant-uncertain-check-1000\endcsname{70.8}
+\expandafter\def\csname num@only-quant-uncertain-check-4000\endcsname{67.9}
+\expandafter\def\csname num@only-quant-uncertain-repx-250\endcsname{70.2}
+\expandafter\def\csname num@only-quant-uncertain-repx-1000\endcsname{59.1}
+\expandafter\def\csname num@only-quant-uncertain-repx-4000\endcsname{58.5}
+\expandafter\def\csname num@only-quant-uncertain-pop-250\endcsname{93.4}
+\expandafter\def\csname num@only-quant-uncertain-pop-1000\endcsname{92.0}
+\expandafter\def\csname num@only-quant-uncertain-pop-4000\endcsname{93.0}
+\expandafter\def\csname num@only-quant-uncertain-str-250\endcsname{95.8}
+\expandafter\def\csname num@only-quant-uncertain-str-1000\endcsname{87.4}
+\expandafter\def\csname num@only-quant-uncertain-str-4000\endcsname{84.9}
+\expandafter\def\csname num@only-quant-certain-tests-lo\endcsname{6}
+\expandafter\def\csname num@only-quant-certain-tests-hi\endcsname{14}
+\expandafter\def\csname num@only-quant-certain-valid-lo\endcsname{6}
+\expandafter\def\csname num@only-quant-certain-valid-hi\endcsname{50}
+\expandafter\def\csname num@only-quant-uncertain-tests-lo\endcsname{81}
+\expandafter\def\csname num@only-quant-uncertain-tests-hi\endcsname{92}
+\expandafter\def\csname num@only-quant-uncertain-valid-lo\endcsname{59}
+\expandafter\def\csname num@only-quant-uncertain-valid-hi\endcsname{93}
+\expandafter\def\csname num@only-quant-all-tests-lo\endcsname{61}
+\expandafter\def\csname num@only-quant-all-tests-hi\endcsname{71}
+\expandafter\def\csname num@only-quant-all-valid-lo\endcsname{51}
+\expandafter\def\csname num@only-quant-all-valid-hi\endcsname{81}
+\expandafter\def\csname num@only-swap-certain-tests-lo\endcsname{0}
+\expandafter\def\csname num@only-swap-certain-tests-hi\endcsname{3}
+\expandafter\def\csname num@only-swap-certain-valid-lo\endcsname{0}
+\expandafter\def\csname num@only-swap-certain-valid-hi\endcsname{37}
+\expandafter\def\csname num@only-swap-uncertain-tests-lo\endcsname{67}
+\expandafter\def\csname num@only-swap-uncertain-tests-hi\endcsname{91}
+\expandafter\def\csname num@only-swap-uncertain-valid-lo\endcsname{63}
+\expandafter\def\csname num@only-swap-uncertain-valid-hi\endcsname{100}
+\expandafter\def\csname num@only-swap-all-tests-lo\endcsname{18}
+\expandafter\def\csname num@only-swap-all-tests-hi\endcsname{26}
+\expandafter\def\csname num@only-swap-all-valid-lo\endcsname{18}
+\expandafter\def\csname num@only-swap-all-valid-hi\endcsname{53}
+\expandafter\def\csname num@only-hidden-certain-tests-lo\endcsname{5}
+\expandafter\def\csname num@only-hidden-certain-tests-hi\endcsname{8}
+\expandafter\def\csname num@only-hidden-certain-valid-lo\endcsname{5}
+\expandafter\def\csname num@only-hidden-certain-valid-hi\endcsname{100}
+\expandafter\def\csname num@only-hidden-uncertain-tests-lo\endcsname{63}
+\expandafter\def\csname num@only-hidden-uncertain-tests-hi\endcsname{89}
+\expandafter\def\csname num@only-hidden-uncertain-valid-lo\endcsname{53}
+\expandafter\def\csname num@only-hidden-uncertain-valid-hi\endcsname{99}
+\expandafter\def\csname num@only-hidden-all-tests-lo\endcsname{38}
+\expandafter\def\csname num@only-hidden-all-tests-hi\endcsname{53}
+\expandafter\def\csname num@only-hidden-all-valid-lo\endcsname{38}
+\expandafter\def\csname num@only-hidden-all-valid-hi\endcsname{100}
+\expandafter\def\csname num@more-to-harmful\endcsname{2}
+\expandafter\def\csname num@more-to-harmless\endcsname{2}
+\expandafter\def\csname num@more-flips\endcsname{4}
+\expandafter\def\csname num@more-max-move\endcsname{0.5}
+\expandafter\def\csname num@more-max-move-all\endcsname{0.8}
+\expandafter\def\csname num@more-cert-harm\endcsname{51}
+\expandafter\def\csname num@more-cert-harmless\endcsname{11}
+\expandafter\def\csname num@more-cert\endcsname{62}
+\expandafter\def\csname num@more-err-rep-250\endcsname{25.4}
+\expandafter\def\csname num@more-errc-rep-250\endcsname{15.9}
+\expandafter\def\csname num@more-err-rep-1000\endcsname{24.8}
+\expandafter\def\csname num@more-errc-rep-1000\endcsname{15.4}
+\expandafter\def\csname num@more-err-rep-4000\endcsname{25.1}
+\expandafter\def\csname num@more-errc-rep-4000\endcsname{15.4}
+\expandafter\def\csname num@more-err-repx-250\endcsname{25.3}
+\expandafter\def\csname num@more-errc-repx-250\endcsname{15.3}
+\expandafter\def\csname num@more-err-repx-1000\endcsname{23.6}
+\expandafter\def\csname num@more-errc-repx-1000\endcsname{13.4}
+\expandafter\def\csname num@more-err-repx-4000\endcsname{23.6}
+\expandafter\def\csname num@more-errc-repx-4000\endcsname{12.8}
+\expandafter\def\csname num@more-err-pop-250\endcsname{34.3}
+\expandafter\def\csname num@more-errc-pop-250\endcsname{28.2}
+\expandafter\def\csname num@more-err-pop-1000\endcsname{28.6}
+\expandafter\def\csname num@more-errc-pop-1000\endcsname{20.8}
+\expandafter\def\csname num@more-err-pop-4000\endcsname{26.1}
+\expandafter\def\csname num@more-errc-pop-4000\endcsname{17.2}
+\expandafter\def\csname num@more-err-bal-250\endcsname{33.6}
+\expandafter\def\csname num@more-errc-bal-250\endcsname{26.8}
+\expandafter\def\csname num@more-err-bal-1000\endcsname{22.5}
+\expandafter\def\csname num@more-errc-bal-1000\endcsname{12.5}
+\expandafter\def\csname num@more-err-bal-4000\endcsname{20.0}
+\expandafter\def\csname num@more-errc-bal-4000\endcsname{9.4}
+\expandafter\def\csname num@more-err-lang-250\endcsname{39.8}
+\expandafter\def\csname num@more-errc-lang-250\endcsname{35.5}
+\expandafter\def\csname num@more-err-lang-1000\endcsname{27.3}
+\expandafter\def\csname num@more-errc-lang-1000\endcsname{17.3}
+\expandafter\def\csname num@more-err-lang-4000\endcsname{19.4}
+\expandafter\def\csname num@more-errc-lang-4000\endcsname{7.0}
+\expandafter\def\csname num@more-err-lr-250\endcsname{31.3}
+\expandafter\def\csname num@more-errc-lr-250\endcsname{23.6}
+\expandafter\def\csname num@more-err-lr-1000\endcsname{23.0}
+\expandafter\def\csname num@more-errc-lr-1000\endcsname{12.4}
+\expandafter\def\csname num@more-err-lr-4000\endcsname{18.3}
+\expandafter\def\csname num@more-errc-lr-4000\endcsname{6.5}
+\expandafter\def\csname num@more-err-str-250\endcsname{31.4}
+\expandafter\def\csname num@more-errc-str-250\endcsname{24.0}
+\expandafter\def\csname num@more-err-str-1000\endcsname{22.6}
+\expandafter\def\csname num@more-errc-str-1000\endcsname{12.0}
+\expandafter\def\csname num@more-err-str-4000\endcsname{17.9}
+\expandafter\def\csname num@more-errc-str-4000\endcsname{5.9}
+\expandafter\def\csname num@more-err-check-250\endcsname{27.3}
+\expandafter\def\csname num@more-errc-check-250\endcsname{19.2}
+\expandafter\def\csname num@more-err-check-1000\endcsname{18.7}
+\expandafter\def\csname num@more-errc-check-1000\endcsname{7.9}
+\expandafter\def\csname num@more-err-check-4000\endcsname{13.3}
+\expandafter\def\csname num@more-errc-check-4000\endcsname{2.6}
+\expandafter\def\csname num@more-err-fixed-250\endcsname{43.6}
+\expandafter\def\csname num@more-errc-fixed-250\endcsname{40.7}
+\expandafter\def\csname num@more-err-fixed-1000\endcsname{24.1}
+\expandafter\def\csname num@more-errc-fixed-1000\endcsname{14.2}
+\expandafter\def\csname num@more-err-fixed-4000\endcsname{12.4}
+\expandafter\def\csname num@more-errc-fixed-4000\endcsname{2.6}
+\expandafter\def\csname num@sim-cert-harm\endcsname{45}
+\expandafter\def\csname num@sim-cert-harmless\endcsname{5}
+\expandafter\def\csname num@sim-cert\endcsname{50}
+\expandafter\def\csname num@sim-err-rep-250\endcsname{25.4}
+\expandafter\def\csname num@sim-errc-rep-250\endcsname{11.8}
+\expandafter\def\csname num@sim-err-rep-1000\endcsname{24.8}
+\expandafter\def\csname num@sim-errc-rep-1000\endcsname{11.5}
+\expandafter\def\csname num@sim-err-rep-4000\endcsname{25.1}
+\expandafter\def\csname num@sim-errc-rep-4000\endcsname{11.7}
+\expandafter\def\csname num@sim-err-repx-250\endcsname{25.3}
+\expandafter\def\csname num@sim-errc-repx-250\endcsname{10.7}
+\expandafter\def\csname num@sim-err-repx-1000\endcsname{23.6}
+\expandafter\def\csname num@sim-errc-repx-1000\endcsname{9.2}
+\expandafter\def\csname num@sim-err-repx-4000\endcsname{23.6}
+\expandafter\def\csname num@sim-errc-repx-4000\endcsname{9.0}
+\expandafter\def\csname num@sim-err-pop-250\endcsname{34.3}
+\expandafter\def\csname num@sim-errc-pop-250\endcsname{27.6}
+\expandafter\def\csname num@sim-err-pop-1000\endcsname{28.6}
+\expandafter\def\csname num@sim-errc-pop-1000\endcsname{21.4}
+\expandafter\def\csname num@sim-err-pop-4000\endcsname{26.1}
+\expandafter\def\csname num@sim-errc-pop-4000\endcsname{18.3}
+\expandafter\def\csname num@sim-err-bal-250\endcsname{33.6}
+\expandafter\def\csname num@sim-errc-bal-250\endcsname{24.6}
+\expandafter\def\csname num@sim-err-bal-1000\endcsname{22.5}
+\expandafter\def\csname num@sim-errc-bal-1000\endcsname{10.3}
+\expandafter\def\csname num@sim-err-bal-4000\endcsname{20.0}
+\expandafter\def\csname num@sim-errc-bal-4000\endcsname{7.8}
+\expandafter\def\csname num@sim-err-lang-250\endcsname{39.8}
+\expandafter\def\csname num@sim-errc-lang-250\endcsname{34.1}
+\expandafter\def\csname num@sim-err-lang-1000\endcsname{27.3}
+\expandafter\def\csname num@sim-errc-lang-1000\endcsname{15.0}
+\expandafter\def\csname num@sim-err-lang-4000\endcsname{19.4}
+\expandafter\def\csname num@sim-errc-lang-4000\endcsname{5.4}
+\expandafter\def\csname num@sim-err-lr-250\endcsname{31.3}
+\expandafter\def\csname num@sim-errc-lr-250\endcsname{19.3}
+\expandafter\def\csname num@sim-err-lr-1000\endcsname{23.0}
+\expandafter\def\csname num@sim-errc-lr-1000\endcsname{8.9}
+\expandafter\def\csname num@sim-err-lr-4000\endcsname{18.3}
+\expandafter\def\csname num@sim-errc-lr-4000\endcsname{3.0}
+\expandafter\def\csname num@sim-err-str-250\endcsname{31.4}
+\expandafter\def\csname num@sim-errc-str-250\endcsname{19.9}
+\expandafter\def\csname num@sim-err-str-1000\endcsname{22.6}
+\expandafter\def\csname num@sim-errc-str-1000\endcsname{9.5}
+\expandafter\def\csname num@sim-err-str-4000\endcsname{17.9}
+\expandafter\def\csname num@sim-errc-str-4000\endcsname{3.1}
+\expandafter\def\csname num@sim-err-check-250\endcsname{27.3}
+\expandafter\def\csname num@sim-errc-check-250\endcsname{15.8}
+\expandafter\def\csname num@sim-err-check-1000\endcsname{18.7}
+\expandafter\def\csname num@sim-errc-check-1000\endcsname{6.8}
+\expandafter\def\csname num@sim-err-check-4000\endcsname{13.3}
+\expandafter\def\csname num@sim-errc-check-4000\endcsname{2.5}
+\expandafter\def\csname num@sim-err-fixed-250\endcsname{43.6}
+\expandafter\def\csname num@sim-errc-fixed-250\endcsname{39.8}
+\expandafter\def\csname num@sim-err-fixed-1000\endcsname{24.1}
+\expandafter\def\csname num@sim-errc-fixed-1000\endcsname{11.3}
+\expandafter\def\csname num@sim-err-fixed-4000\endcsname{12.4}
+\expandafter\def\csname num@sim-errc-fixed-4000\endcsname{1.8}
+\expandafter\def\csname num@more-quant-stay\endcsname{20}
+\expandafter\def\csname num@more-swap-stay\endcsname{23}
+\expandafter\def\csname num@more-changes\endcsname{350}
+\expandafter\def\csname num@more-changes-all\endcsname{484}
+\expandafter\def\csname num@later-n-transitions\endcsname{52}
+\expandafter\def\csname num@later-n-harmful\endcsname{34}
+\expandafter\def\csname num@later-n-unchanged-pairs\endcsname{38}
+\expandafter\def\csname num@later-n-public\endcsname{82}
+\expandafter\def\csname num@later-later-bal-250\endcsname{36.6}
+\expandafter\def\csname num@later-later-fb-bal-250\endcsname{2.6}
+\expandafter\def\csname num@later-later-bal-1000\endcsname{28.4}
+\expandafter\def\csname num@later-later-fb-bal-1000\endcsname{3.9}
+\expandafter\def\csname num@later-later-bal-4000\endcsname{27.2}
+\expandafter\def\csname num@later-later-fb-bal-4000\endcsname{3.8}
+\expandafter\def\csname num@later-later-bal-8000\endcsname{27.2}
+\expandafter\def\csname num@later-later-fb-bal-8000\endcsname{3.5}
+\expandafter\def\csname num@later-later-fixed-250\endcsname{41.1}
+\expandafter\def\csname num@later-later-fb-fixed-250\endcsname{0.2}
+\expandafter\def\csname num@later-later-fixed-1000\endcsname{23.4}
+\expandafter\def\csname num@later-later-fb-fixed-1000\endcsname{1.7}
+\expandafter\def\csname num@later-later-fixed-4000\endcsname{13.3}
+\expandafter\def\csname num@later-later-fb-fixed-4000\endcsname{4.7}
+\expandafter\def\csname num@later-later-fixed-8000\endcsname{10.2}
+\expandafter\def\csname num@later-later-fb-fixed-8000\endcsname{3.6}
+\expandafter\def\csname num@later-later-lr-250\endcsname{31.0}
+\expandafter\def\csname num@later-later-fb-lr-250\endcsname{0.3}
+\expandafter\def\csname num@later-later-lr-1000\endcsname{23.7}
+\expandafter\def\csname num@later-later-fb-lr-1000\endcsname{1.7}
+\expandafter\def\csname num@later-later-lr-4000\endcsname{19.4}
+\expandafter\def\csname num@later-later-fb-lr-4000\endcsname{3.2}
+\expandafter\def\csname num@later-later-lr-8000\endcsname{17.9}
+\expandafter\def\csname num@later-later-fb-lr-8000\endcsname{3.7}
+\expandafter\def\csname num@later-later-lang-250\endcsname{41.1}
+\expandafter\def\csname num@later-later-fb-lang-250\endcsname{0.7}
+\expandafter\def\csname num@later-later-lang-1000\endcsname{29.8}
+\expandafter\def\csname num@later-later-fb-lang-1000\endcsname{2.7}
+\expandafter\def\csname num@later-later-lang-4000\endcsname{22.1}
+\expandafter\def\csname num@later-later-fb-lang-4000\endcsname{3.2}
+\expandafter\def\csname num@later-later-lang-8000\endcsname{20.1}
+\expandafter\def\csname num@later-later-fb-lang-8000\endcsname{3.6}
+\expandafter\def\csname num@later-later-rep-250\endcsname{26.4}
+\expandafter\def\csname num@later-later-fb-rep-250\endcsname{2.2}
+\expandafter\def\csname num@later-later-rep-1000\endcsname{26.3}
+\expandafter\def\csname num@later-later-fb-rep-1000\endcsname{2.8}
+\expandafter\def\csname num@later-later-rep-4000\endcsname{26.1}
+\expandafter\def\csname num@later-later-fb-rep-4000\endcsname{2.0}
+\expandafter\def\csname num@later-later-rep-8000\endcsname{26.0}
+\expandafter\def\csname num@later-later-fb-rep-8000\endcsname{2.6}
+\expandafter\def\csname num@later-later-check-250\endcsname{28.7}
+\expandafter\def\csname num@later-later-fb-check-250\endcsname{0.7}
+\expandafter\def\csname num@later-later-check-1000\endcsname{19.2}
+\expandafter\def\csname num@later-later-fb-check-1000\endcsname{2.6}
+\expandafter\def\csname num@later-later-check-4000\endcsname{14.7}
+\expandafter\def\csname num@later-later-fb-check-4000\endcsname{3.0}
+\expandafter\def\csname num@later-later-check-8000\endcsname{13.3}
+\expandafter\def\csname num@later-later-fb-check-8000\endcsname{2.5}
+\expandafter\def\csname num@later-later-repx-250\endcsname{24.6}
+\expandafter\def\csname num@later-later-fb-repx-250\endcsname{3.3}
+\expandafter\def\csname num@later-later-repx-1000\endcsname{21.7}
+\expandafter\def\csname num@later-later-fb-repx-1000\endcsname{5.1}
+\expandafter\def\csname num@later-later-repx-4000\endcsname{21.5}
+\expandafter\def\csname num@later-later-fb-repx-4000\endcsname{5.4}
+\expandafter\def\csname num@later-later-repx-8000\endcsname{21.6}
+\expandafter\def\csname num@later-later-fb-repx-8000\endcsname{5.9}
+\expandafter\def\csname num@later-later-pop-250\endcsname{39.4}
+\expandafter\def\csname num@later-later-fb-pop-250\endcsname{5.0}
+\expandafter\def\csname num@later-later-pop-1000\endcsname{35.2}
+\expandafter\def\csname num@later-later-fb-pop-1000\endcsname{4.9}
+\expandafter\def\csname num@later-later-pop-4000\endcsname{31.8}
+\expandafter\def\csname num@later-later-fb-pop-4000\endcsname{4.7}
+\expandafter\def\csname num@later-later-pop-8000\endcsname{30.2}
+\expandafter\def\csname num@later-later-fb-pop-8000\endcsname{4.9}
+\expandafter\def\csname num@later-later-str-250\endcsname{31.6}
+\expandafter\def\csname num@later-later-fb-str-250\endcsname{0.8}
+\expandafter\def\csname num@later-later-str-1000\endcsname{24.2}
+\expandafter\def\csname num@later-later-fb-str-1000\endcsname{2.3}
+\expandafter\def\csname num@later-later-str-4000\endcsname{19.5}
+\expandafter\def\csname num@later-later-fb-str-4000\endcsname{2.9}
+\expandafter\def\csname num@later-later-str-8000\endcsname{18.4}
+\expandafter\def\csname num@later-later-fb-str-8000\endcsname{2.8}
+\expandafter\def\csname num@later-stored-bal-250\endcsname{36.3}
+\expandafter\def\csname num@later-stored-fb-bal-250\endcsname{2.1}
+\expandafter\def\csname num@later-stored-bal-1000\endcsname{25.9}
+\expandafter\def\csname num@later-stored-fb-bal-1000\endcsname{4.0}
+\expandafter\def\csname num@later-stored-bal-4000\endcsname{24.4}
+\expandafter\def\csname num@later-stored-fb-bal-4000\endcsname{4.1}
+\expandafter\def\csname num@later-stored-bal-8000\endcsname{24.3}
+\expandafter\def\csname num@later-stored-fb-bal-8000\endcsname{3.8}
+\expandafter\def\csname num@later-stored-fixed-250\endcsname{42.9}
+\expandafter\def\csname num@later-stored-fb-fixed-250\endcsname{0.1}
+\expandafter\def\csname num@later-stored-fixed-1000\endcsname{25.5}
+\expandafter\def\csname num@later-stored-fb-fixed-1000\endcsname{2.1}
+\expandafter\def\csname num@later-stored-fixed-4000\endcsname{18.0}
+\expandafter\def\csname num@later-stored-fb-fixed-4000\endcsname{4.3}
+\expandafter\def\csname num@later-stored-fixed-8000\endcsname{17.4}
+\expandafter\def\csname num@later-stored-fb-fixed-8000\endcsname{5.6}
+\expandafter\def\csname num@later-stored-lr-250\endcsname{31.7}
+\expandafter\def\csname num@later-stored-fb-lr-250\endcsname{0.6}
+\expandafter\def\csname num@later-stored-lr-1000\endcsname{25.1}
+\expandafter\def\csname num@later-stored-fb-lr-1000\endcsname{1.9}
+\expandafter\def\csname num@later-stored-lr-4000\endcsname{21.7}
+\expandafter\def\csname num@later-stored-fb-lr-4000\endcsname{3.5}
+\expandafter\def\csname num@later-stored-lr-8000\endcsname{22.0}
+\expandafter\def\csname num@later-stored-fb-lr-8000\endcsname{3.6}
+\expandafter\def\csname num@later-stored-lang-250\endcsname{41.6}
+\expandafter\def\csname num@later-stored-fb-lang-250\endcsname{1.0}
+\expandafter\def\csname num@later-stored-lang-1000\endcsname{30.7}
+\expandafter\def\csname num@later-stored-fb-lang-1000\endcsname{2.8}
+\expandafter\def\csname num@later-stored-lang-4000\endcsname{23.9}
+\expandafter\def\csname num@later-stored-fb-lang-4000\endcsname{4.1}
+\expandafter\def\csname num@later-stored-lang-8000\endcsname{22.9}
+\expandafter\def\csname num@later-stored-fb-lang-8000\endcsname{4.2}
+\expandafter\def\csname num@later-stored-rep-250\endcsname{27.1}
+\expandafter\def\csname num@later-stored-fb-rep-250\endcsname{2.5}
+\expandafter\def\csname num@later-stored-rep-1000\endcsname{26.6}
+\expandafter\def\csname num@later-stored-fb-rep-1000\endcsname{2.4}
+\expandafter\def\csname num@later-stored-rep-4000\endcsname{27.2}
+\expandafter\def\csname num@later-stored-fb-rep-4000\endcsname{2.4}
+\expandafter\def\csname num@later-stored-rep-8000\endcsname{26.8}
+\expandafter\def\csname num@later-stored-fb-rep-8000\endcsname{2.2}
+\expandafter\def\csname num@later-stored-check-250\endcsname{28.8}
+\expandafter\def\csname num@later-stored-fb-check-250\endcsname{0.9}
+\expandafter\def\csname num@later-stored-check-1000\endcsname{21.0}
+\expandafter\def\csname num@later-stored-fb-check-1000\endcsname{3.0}
+\expandafter\def\csname num@later-stored-check-4000\endcsname{18.0}
+\expandafter\def\csname num@later-stored-fb-check-4000\endcsname{3.7}
+\expandafter\def\csname num@later-stored-check-8000\endcsname{17.3}
+\expandafter\def\csname num@later-stored-fb-check-8000\endcsname{3.5}
+\expandafter\def\csname num@later-stored-repx-250\endcsname{26.3}
+\expandafter\def\csname num@later-stored-fb-repx-250\endcsname{3.0}
+\expandafter\def\csname num@later-stored-repx-1000\endcsname{24.4}
+\expandafter\def\csname num@later-stored-fb-repx-1000\endcsname{5.1}
+\expandafter\def\csname num@later-stored-repx-4000\endcsname{24.5}
+\expandafter\def\csname num@later-stored-fb-repx-4000\endcsname{5.3}
+\expandafter\def\csname num@later-stored-repx-8000\endcsname{24.8}
+\expandafter\def\csname num@later-stored-fb-repx-8000\endcsname{5.0}
+\expandafter\def\csname num@later-stored-pop-250\endcsname{39.6}
+\expandafter\def\csname num@later-stored-fb-pop-250\endcsname{4.9}
+\expandafter\def\csname num@later-stored-pop-1000\endcsname{36.0}
+\expandafter\def\csname num@later-stored-fb-pop-1000\endcsname{4.3}
+\expandafter\def\csname num@later-stored-pop-4000\endcsname{34.9}
+\expandafter\def\csname num@later-stored-fb-pop-4000\endcsname{4.8}
+\expandafter\def\csname num@later-stored-pop-8000\endcsname{34.8}
+\expandafter\def\csname num@later-stored-fb-pop-8000\endcsname{4.6}
+\expandafter\def\csname num@later-stored-str-250\endcsname{31.9}
+\expandafter\def\csname num@later-stored-fb-str-250\endcsname{0.7}
+\expandafter\def\csname num@later-stored-str-1000\endcsname{25.4}
+\expandafter\def\csname num@later-stored-fb-str-1000\endcsname{2.1}
+\expandafter\def\csname num@later-stored-str-4000\endcsname{22.2}
+\expandafter\def\csname num@later-stored-fb-str-4000\endcsname{3.2}
+\expandafter\def\csname num@later-stored-str-8000\endcsname{22.3}
+\expandafter\def\csname num@later-stored-fb-str-8000\endcsname{3.1}
+\expandafter\def\csname num@later-d-bal-250-pools\endcsname{0.3}
+\expandafter\def\csname num@later-d-bal-250-pools-ci\endcsname{[$-$1.3, 1.4]}
+\expandafter\def\csname num@later-d-bal-250-str-later\endcsname{4.9}
+\expandafter\def\csname num@later-d-bal-250-str-later-ci\endcsname{[$-$5.4, 10.7]}
+\expandafter\def\csname num@later-d-bal-250-str-stored\endcsname{4.3}
+\expandafter\def\csname num@later-d-bal-250-str-stored-ci\endcsname{[$-$4.8, 9.5]}
+\expandafter\def\csname num@later-d-bal-1000-pools\endcsname{2.5}
+\expandafter\def\csname num@later-d-bal-1000-pools-ci\endcsname{[$-$0.3, 5.7]}
+\expandafter\def\csname num@later-d-bal-1000-str-later\endcsname{4.2}
+\expandafter\def\csname num@later-d-bal-1000-str-later-ci\endcsname{[$-$6.3, 10.8]}
+\expandafter\def\csname num@later-d-bal-1000-str-stored\endcsname{0.5}
+\expandafter\def\csname num@later-d-bal-1000-str-stored-ci\endcsname{[$-$9.9, 6.1]}
+\expandafter\def\csname num@later-d-bal-4000-pools\endcsname{2.8}
+\expandafter\def\csname num@later-d-bal-4000-pools-ci\endcsname{[$-$0.1, 6.5]}
+\expandafter\def\csname num@later-d-bal-4000-str-later\endcsname{7.7}
+\expandafter\def\csname num@later-d-bal-4000-str-later-ci\endcsname{[$-$2.0, 13.7]}
+\expandafter\def\csname num@later-d-bal-4000-str-stored\endcsname{2.2}
+\expandafter\def\csname num@later-d-bal-4000-str-stored-ci\endcsname{[$-$7.5, 7.4]}
+\expandafter\def\csname num@later-d-fixed-250-pools\endcsname{$-$1.9}
+\expandafter\def\csname num@later-d-fixed-250-pools-ci\endcsname{[$-$3.2, $-$0.4]}
+\expandafter\def\csname num@later-d-fixed-250-pools-abs\endcsname{1.9}
+\expandafter\def\csname num@later-d-fixed-250-pools-abs-ci\endcsname{[0.4, 3.2]}
+\expandafter\def\csname num@later-d-fixed-250-str-later\endcsname{9.4}
+\expandafter\def\csname num@later-d-fixed-250-str-later-ci\endcsname{[$-$1.6, 16.4]}
+\expandafter\def\csname num@later-d-fixed-250-str-stored\endcsname{11.0}
+\expandafter\def\csname num@later-d-fixed-250-str-stored-ci\endcsname{[$-$0.9, 19.2]}
+\expandafter\def\csname num@later-d-fixed-1000-pools\endcsname{$-$2.1}
+\expandafter\def\csname num@later-d-fixed-1000-pools-ci\endcsname{[$-$3.4, $-$0.9]}
+\expandafter\def\csname num@later-d-fixed-1000-pools-abs\endcsname{2.1}
+\expandafter\def\csname num@later-d-fixed-1000-pools-abs-ci\endcsname{[0.9, 3.4]}
+\expandafter\def\csname num@later-d-fixed-1000-str-later\endcsname{$-$0.8}
+\expandafter\def\csname num@later-d-fixed-1000-str-later-ci\endcsname{[$-$9.1, 4.7]}
+\expandafter\def\csname num@later-d-fixed-1000-str-stored\endcsname{0.1}
+\expandafter\def\csname num@later-d-fixed-1000-str-stored-ci\endcsname{[$-$7.9, 4.8]}
+\expandafter\def\csname num@later-d-fixed-4000-pools\endcsname{$-$4.6}
+\expandafter\def\csname num@later-d-fixed-4000-pools-ci\endcsname{[$-$11.0, 0.3]}
+\expandafter\def\csname num@later-d-fixed-4000-str-later\endcsname{$-$6.1}
+\expandafter\def\csname num@later-d-fixed-4000-str-later-ci\endcsname{[$-$15.1, 0.4]}
+\expandafter\def\csname num@later-d-fixed-4000-str-stored\endcsname{$-$4.2}
+\expandafter\def\csname num@later-d-fixed-4000-str-stored-ci\endcsname{[$-$12.2, 1.0]}
+\expandafter\def\csname num@later-d-lr-250-pools\endcsname{$-$0.7}
+\expandafter\def\csname num@later-d-lr-250-pools-ci\endcsname{[$-$2.2, 0.7]}
+\expandafter\def\csname num@later-d-lr-250-str-later\endcsname{$-$0.6}
+\expandafter\def\csname num@later-d-lr-250-str-later-ci\endcsname{[$-$1.4, 0.0]}
+\expandafter\def\csname num@later-d-lr-250-str-later-abs\endcsname{0.6}
+\expandafter\def\csname num@later-d-lr-250-str-later-abs-ci\endcsname{[0.0, 1.4]}
+\expandafter\def\csname num@later-d-lr-250-str-stored\endcsname{$-$0.2}
+\expandafter\def\csname num@later-d-lr-250-str-stored-ci\endcsname{[$-$1.8, 1.3]}
+\expandafter\def\csname num@later-d-lr-1000-pools\endcsname{$-$1.4}
+\expandafter\def\csname num@later-d-lr-1000-pools-ci\endcsname{[$-$3.6, 0.2]}
+\expandafter\def\csname num@later-d-lr-1000-str-later\endcsname{$-$0.5}
+\expandafter\def\csname num@later-d-lr-1000-str-later-ci\endcsname{[$-$1.7, 0.3]}
+\expandafter\def\csname num@later-d-lr-1000-str-stored\endcsname{$-$0.3}
+\expandafter\def\csname num@later-d-lr-1000-str-stored-ci\endcsname{[$-$1.7, 0.6]}
+\expandafter\def\csname num@later-d-lr-4000-pools\endcsname{$-$2.2}
+\expandafter\def\csname num@later-d-lr-4000-pools-ci\endcsname{[$-$5.5, 0.1]}
+\expandafter\def\csname num@later-d-lr-4000-str-later\endcsname{0.0}
+\expandafter\def\csname num@later-d-lr-4000-str-later-ci\endcsname{[$-$1.1, 1.1]}
+\expandafter\def\csname num@later-d-lr-4000-str-stored\endcsname{$-$0.5}
+\expandafter\def\csname num@later-d-lr-4000-str-stored-ci\endcsname{[$-$1.6, 0.3]}
+\expandafter\def\csname num@later-d-lang-250-pools\endcsname{$-$0.5}
+\expandafter\def\csname num@later-d-lang-250-pools-ci\endcsname{[$-$1.2, 0.4]}
+\expandafter\def\csname num@later-d-lang-250-str-later\endcsname{9.5}
+\expandafter\def\csname num@later-d-lang-250-str-later-ci\endcsname{[$-$0.9, 15.5]}
+\expandafter\def\csname num@later-d-lang-250-str-stored\endcsname{9.7}
+\expandafter\def\csname num@later-d-lang-250-str-stored-ci\endcsname{[$-$1.1, 16.2]}
+\expandafter\def\csname num@later-d-lang-1000-pools\endcsname{$-$0.9}
+\expandafter\def\csname num@later-d-lang-1000-pools-ci\endcsname{[$-$2.2, 0.4]}
+\expandafter\def\csname num@later-d-lang-1000-str-later\endcsname{5.6}
+\expandafter\def\csname num@later-d-lang-1000-str-later-ci\endcsname{[$-$3.0, 10.3]}
+\expandafter\def\csname num@later-d-lang-1000-str-stored\endcsname{5.3}
+\expandafter\def\csname num@later-d-lang-1000-str-stored-ci\endcsname{[$-$3.0, 9.8]}
+\expandafter\def\csname num@later-d-lang-4000-pools\endcsname{$-$1.9}
+\expandafter\def\csname num@later-d-lang-4000-pools-ci\endcsname{[$-$5.0, 0.4]}
+\expandafter\def\csname num@later-d-lang-4000-str-later\endcsname{2.6}
+\expandafter\def\csname num@later-d-lang-4000-str-later-ci\endcsname{[$-$5.7, 8.6]}
+\expandafter\def\csname num@later-d-lang-4000-str-stored\endcsname{1.7}
+\expandafter\def\csname num@later-d-lang-4000-str-stored-ci\endcsname{[$-$6.0, 7.2]}
+\expandafter\def\csname num@later-d-rep-250-pools\endcsname{$-$0.7}
+\expandafter\def\csname num@later-d-rep-250-pools-ci\endcsname{[$-$3.8, 1.7]}
+\expandafter\def\csname num@later-d-rep-250-str-later\endcsname{$-$5.2}
+\expandafter\def\csname num@later-d-rep-250-str-later-ci\endcsname{[$-$10.3, $-$1.7]}
+\expandafter\def\csname num@later-d-rep-250-str-later-abs\endcsname{5.2}
+\expandafter\def\csname num@later-d-rep-250-str-later-abs-ci\endcsname{[1.7, 10.3]}
+\expandafter\def\csname num@later-d-rep-250-str-stored\endcsname{$-$4.8}
+\expandafter\def\csname num@later-d-rep-250-str-stored-ci\endcsname{[$-$10.2, 0.1]}
+\expandafter\def\csname num@later-d-rep-1000-pools\endcsname{$-$0.3}
+\expandafter\def\csname num@later-d-rep-1000-pools-ci\endcsname{[$-$3.5, 2.4]}
+\expandafter\def\csname num@later-d-rep-1000-str-later\endcsname{2.1}
+\expandafter\def\csname num@later-d-rep-1000-str-later-ci\endcsname{[$-$2.3, 5.0]}
+\expandafter\def\csname num@later-d-rep-1000-str-stored\endcsname{1.2}
+\expandafter\def\csname num@later-d-rep-1000-str-stored-ci\endcsname{[$-$3.7, 4.8]}
+\expandafter\def\csname num@later-d-rep-4000-pools\endcsname{$-$1.1}
+\expandafter\def\csname num@later-d-rep-4000-pools-ci\endcsname{[$-$4.4, 1.7]}
+\expandafter\def\csname num@later-d-rep-4000-str-later\endcsname{6.6}
+\expandafter\def\csname num@later-d-rep-4000-str-later-ci\endcsname{[2.7, 9.9]}
+\expandafter\def\csname num@later-d-rep-4000-str-stored\endcsname{5.0}
+\expandafter\def\csname num@later-d-rep-4000-str-stored-ci\endcsname{[0.5, 8.6]}
+\expandafter\def\csname num@later-d-check-250-pools\endcsname{$-$0.1}
+\expandafter\def\csname num@later-d-check-250-pools-ci\endcsname{[$-$1.7, 1.0]}
+\expandafter\def\csname num@later-d-check-250-str-later\endcsname{$-$3.0}
+\expandafter\def\csname num@later-d-check-250-str-later-ci\endcsname{[$-$4.8, $-$1.7]}
+\expandafter\def\csname num@later-d-check-250-str-later-abs\endcsname{3.0}
+\expandafter\def\csname num@later-d-check-250-str-later-abs-ci\endcsname{[1.7, 4.8]}
+\expandafter\def\csname num@later-d-check-250-str-stored\endcsname{$-$3.1}
+\expandafter\def\csname num@later-d-check-250-str-stored-ci\endcsname{[$-$5.3, $-$1.4]}
+\expandafter\def\csname num@later-d-check-250-str-stored-abs\endcsname{3.1}
+\expandafter\def\csname num@later-d-check-250-str-stored-abs-ci\endcsname{[1.4, 5.3]}
+\expandafter\def\csname num@later-d-check-1000-pools\endcsname{$-$1.8}
+\expandafter\def\csname num@later-d-check-1000-pools-ci\endcsname{[$-$5.0, 0.6]}
+\expandafter\def\csname num@later-d-check-1000-str-later\endcsname{$-$5.0}
+\expandafter\def\csname num@later-d-check-1000-str-later-ci\endcsname{[$-$10.3, $-$2.1]}
+\expandafter\def\csname num@later-d-check-1000-str-later-abs\endcsname{5.0}
+\expandafter\def\csname num@later-d-check-1000-str-later-abs-ci\endcsname{[2.1, 10.3]}
+\expandafter\def\csname num@later-d-check-1000-str-stored\endcsname{$-$4.4}
+\expandafter\def\csname num@later-d-check-1000-str-stored-ci\endcsname{[$-$8.7, $-$1.9]}
+\expandafter\def\csname num@later-d-check-1000-str-stored-abs\endcsname{4.4}
+\expandafter\def\csname num@later-d-check-1000-str-stored-abs-ci\endcsname{[1.9, 8.7]}
+\expandafter\def\csname num@later-d-check-4000-pools\endcsname{$-$3.3}
+\expandafter\def\csname num@later-d-check-4000-pools-ci\endcsname{[$-$6.5, $-$0.8]}
+\expandafter\def\csname num@later-d-check-4000-pools-abs\endcsname{3.3}
+\expandafter\def\csname num@later-d-check-4000-pools-abs-ci\endcsname{[0.8, 6.5]}
+\expandafter\def\csname num@later-d-check-4000-str-later\endcsname{$-$4.8}
+\expandafter\def\csname num@later-d-check-4000-str-later-ci\endcsname{[$-$9.9, $-$1.8]}
+\expandafter\def\csname num@later-d-check-4000-str-later-abs\endcsname{4.8}
+\expandafter\def\csname num@later-d-check-4000-str-later-abs-ci\endcsname{[1.8, 9.9]}
+\expandafter\def\csname num@later-d-check-4000-str-stored\endcsname{$-$4.2}
+\expandafter\def\csname num@later-d-check-4000-str-stored-ci\endcsname{[$-$9.7, $-$0.6]}
+\expandafter\def\csname num@later-d-check-4000-str-stored-abs\endcsname{4.2}
+\expandafter\def\csname num@later-d-check-4000-str-stored-abs-ci\endcsname{[0.6, 9.7]}
+\expandafter\def\csname num@later-d-repx-250-pools\endcsname{$-$1.8}
+\expandafter\def\csname num@later-d-repx-250-pools-ci\endcsname{[$-$5.2, 0.8]}
+\expandafter\def\csname num@later-d-repx-250-str-later\endcsname{$-$7.1}
+\expandafter\def\csname num@later-d-repx-250-str-later-ci\endcsname{[$-$13.4, $-$2.9]}
+\expandafter\def\csname num@later-d-repx-250-str-later-abs\endcsname{7.1}
+\expandafter\def\csname num@later-d-repx-250-str-later-abs-ci\endcsname{[2.9, 13.4]}
+\expandafter\def\csname num@later-d-repx-250-str-stored\endcsname{$-$5.6}
+\expandafter\def\csname num@later-d-repx-250-str-stored-ci\endcsname{[$-$11.7, $-$0.4]}
+\expandafter\def\csname num@later-d-repx-250-str-stored-abs\endcsname{5.6}
+\expandafter\def\csname num@later-d-repx-250-str-stored-abs-ci\endcsname{[0.4, 11.7]}
+\expandafter\def\csname num@later-d-repx-1000-pools\endcsname{$-$2.7}
+\expandafter\def\csname num@later-d-repx-1000-pools-ci\endcsname{[$-$8.4, 1.0]}
+\expandafter\def\csname num@later-d-repx-1000-str-later\endcsname{$-$2.5}
+\expandafter\def\csname num@later-d-repx-1000-str-later-ci\endcsname{[$-$10.5, 2.0]}
+\expandafter\def\csname num@later-d-repx-1000-str-stored\endcsname{$-$1.0}
+\expandafter\def\csname num@later-d-repx-1000-str-stored-ci\endcsname{[$-$7.7, 3.3]}
+\expandafter\def\csname num@later-d-repx-4000-pools\endcsname{$-$3.0}
+\expandafter\def\csname num@later-d-repx-4000-pools-ci\endcsname{[$-$8.5, 0.7]}
+\expandafter\def\csname num@later-d-repx-4000-str-later\endcsname{2.0}
+\expandafter\def\csname num@later-d-repx-4000-str-later-ci\endcsname{[$-$4.3, 6.3]}
+\expandafter\def\csname num@later-d-repx-4000-str-stored\endcsname{2.3}
+\expandafter\def\csname num@later-d-repx-4000-str-stored-ci\endcsname{[$-$4.1, 6.3]}
+\expandafter\def\csname num@later-d-pop-250-pools\endcsname{$-$0.1}
+\expandafter\def\csname num@later-d-pop-250-pools-ci\endcsname{[$-$1.4, 1.2]}
+\expandafter\def\csname num@later-d-pop-250-str-later\endcsname{7.8}
+\expandafter\def\csname num@later-d-pop-250-str-later-ci\endcsname{[$-$2.9, 14.1]}
+\expandafter\def\csname num@later-d-pop-250-str-stored\endcsname{7.6}
+\expandafter\def\csname num@later-d-pop-250-str-stored-ci\endcsname{[$-$1.7, 13.4]}
+\expandafter\def\csname num@later-d-pop-1000-pools\endcsname{$-$0.8}
+\expandafter\def\csname num@later-d-pop-1000-pools-ci\endcsname{[$-$4.8, 2.2]}
+\expandafter\def\csname num@later-d-pop-1000-str-later\endcsname{10.9}
+\expandafter\def\csname num@later-d-pop-1000-str-later-ci\endcsname{[$-$1.1, 19.6]}
+\expandafter\def\csname num@later-d-pop-1000-str-stored\endcsname{10.5}
+\expandafter\def\csname num@later-d-pop-1000-str-stored-ci\endcsname{[$-$0.9, 19.5]}
+\expandafter\def\csname num@later-d-pop-4000-pools\endcsname{$-$3.1}
+\expandafter\def\csname num@later-d-pop-4000-pools-ci\endcsname{[$-$10.6, 2.5]}
+\expandafter\def\csname num@later-d-pop-4000-str-later\endcsname{12.4}
+\expandafter\def\csname num@later-d-pop-4000-str-later-ci\endcsname{[$-$1.2, 22.8]}
+\expandafter\def\csname num@later-d-pop-4000-str-stored\endcsname{12.7}
+\expandafter\def\csname num@later-d-pop-4000-str-stored-ci\endcsname{[0.9, 23.6]}
+\expandafter\def\csname num@later-d-str-250-pools\endcsname{$-$0.3}
+\expandafter\def\csname num@later-d-str-250-pools-ci\endcsname{[$-$1.4, 0.9]}
+\expandafter\def\csname num@later-d-str-1000-pools\endcsname{$-$1.2}
+\expandafter\def\csname num@later-d-str-1000-pools-ci\endcsname{[$-$3.4, 0.5]}
+\expandafter\def\csname num@later-d-str-4000-pools\endcsname{$-$2.7}
+\expandafter\def\csname num@later-d-str-4000-pools-ci\endcsname{[$-$6.3, $-$0.2]}
+\expandafter\def\csname num@later-d-str-4000-pools-abs\endcsname{2.7}
+\expandafter\def\csname num@later-d-str-4000-pools-abs-ci\endcsname{[0.2, 6.3]}
+\expandafter\def\csname num@later-repeat-lo\endcsname{9}
+\expandafter\def\csname num@later-repeat-hi\endcsname{16}
+\expandafter\def\csname num@split-equal-250\endcsname{26.6}
+\expandafter\def\csname num@split-d-equal-250\endcsname{$-$0.7}
+\expandafter\def\csname num@split-d-equal-250-ci\endcsname{[$-$1.4, 0.0]}
+\expandafter\def\csname num@split-equal-1000\endcsname{17.1}
+\expandafter\def\csname num@split-d-equal-1000\endcsname{$-$1.5}
+\expandafter\def\csname num@split-d-equal-1000-ci\endcsname{[$-$2.5, $-$0.7]}
+\expandafter\def\csname num@split-equal-4000\endcsname{12.6}
+\expandafter\def\csname num@split-d-equal-4000\endcsname{$-$0.6}
+\expandafter\def\csname num@split-d-equal-4000-ci\endcsname{[$-$1.2, $-$0.1]}
+\expandafter\def\csname num@split-traffic-250\endcsname{28.1}
+\expandafter\def\csname num@split-d-traffic-250\endcsname{0.8}
+\expandafter\def\csname num@split-d-traffic-250-ci\endcsname{[$-$1.1, 2.1]}
+\expandafter\def\csname num@split-traffic-1000\endcsname{20.8}
+\expandafter\def\csname num@split-d-traffic-1000\endcsname{2.2}
+\expandafter\def\csname num@split-d-traffic-1000-ci\endcsname{[0.7, 3.8]}
+\expandafter\def\csname num@split-traffic-4000\endcsname{17.0}
+\expandafter\def\csname num@split-d-traffic-4000\endcsname{3.8}
+\expandafter\def\csname num@split-d-traffic-4000-ci\endcsname{[1.0, 7.3]}
+\expandafter\def\csname num@split-sample-250-lo\endcsname{50}
+\expandafter\def\csname num@split-sample-250-hi\endcsname{55}
+\expandafter\def\csname num@split-sample-1000-lo\endcsname{61}
+\expandafter\def\csname num@split-sample-1000-hi\endcsname{66}
+\expandafter\def\csname num@split-sample-4000-lo\endcsname{79}
+\expandafter\def\csname num@split-sample-4000-hi\endcsname{88}
+\expandafter\def\csname num@split-en\endcsname{50}
+\expandafter\def\csname num@split-other\endcsname{12.5}
+\expandafter\def\csname num@dep-rep-lr\endcsname{$-$5.9}
+\expandafter\def\csname num@dep-rep-lr-conf-ci\endcsname{[$-$10.3, $-$1.3]}
+\expandafter\def\csname num@dep-rep-str\endcsname{7.3}
+\expandafter\def\csname num@dep-rep-str-conf-ci\endcsname{[2.9, 12.7]}
+\expandafter\def\csname num@dep-rep-str-block\endcsname{8.1}
+\expandafter\def\csname num@dep-rep-str-block-conf-ci\endcsname{[2.6, 16.1]}
+\expandafter\def\csname num@dep-pop-str-hidden\endcsname{57.8}
+\expandafter\def\csname num@dep-pop-str-hidden-conf-ci\endcsname{[29.9, 76.8]}
+\expandafter\def\csname num@dep-check-str\endcsname{$-$4.5}
+\expandafter\def\csname num@dep-check-str-conf-ci\endcsname{[$-$8.4, $-$1.4]}
+\expandafter\def\csname num@dep-fixed-check\endcsname{$-$1.5}
+\expandafter\def\csname num@dep-fixed-check-conf-ci\endcsname{[$-$4.5, 1.0]}
+\expandafter\def\csname num@dep-rep-lr-ck-ci\endcsname{[$-$8.4, $-$0.8]}
+\expandafter\def\csname num@dep-rep-str-ck-ci\endcsname{[3.7, 11.6]}
+\expandafter\def\csname num@dep-rep-str-block-ck-ci\endcsname{[4.6, 16.8]}
+\expandafter\def\csname num@dep-pop-str-hidden-ck-ci\endcsname{[27.6, 72.3]}
+\expandafter\def\csname num@dep-check-str-ck-ci\endcsname{[$-$10.4, $-$0.5]}
+\expandafter\def\csname num@dep-fixed-check-ck-ci\endcsname{[$-$2.9, 0.0]}
+\expandafter\def\csname num@dep-rep-lr-pair-ci\endcsname{[$-$10.0, $-$0.4]}
+\expandafter\def\csname num@dep-rep-str-pair-ci\endcsname{[3.0, 12.4]}
+\expandafter\def\csname num@dep-rep-str-block-pair-ci\endcsname{[3.4, 15.5]}
+\expandafter\def\csname num@dep-pop-str-hidden-pair-ci\endcsname{[33.0, 75.9]}
+\expandafter\def\csname num@dep-check-str-pair-ci\endcsname{[$-$8.4, $-$1.4]}
+\expandafter\def\csname num@dep-fixed-check-pair-ci\endcsname{[$-$4.1, 0.8]}
+\expandafter\def\csname num@dep-fixed-check-min\endcsname{$-$2.6}
+\expandafter\def\csname num@dep-fixed-check-max\endcsname{0.5}
+\expandafter\def\csname num@dep-rep-lr-min\endcsname{$-$9.4}
+\expandafter\def\csname num@dep-rep-lr-max\endcsname{$-$4.5}
+\expandafter\def\csname num@dep-rep-str-block-min\endcsname{3.5}
+\expandafter\def\csname num@dep-rep-str-block-max\endcsname{11.9}
+\expandafter\def\csname num@dep-rep-str-min\endcsname{1.9}
+\expandafter\def\csname num@dep-rep-str-max\endcsname{10.3}
+\expandafter\def\csname num@dep-check-str-min\endcsname{$-$6.5}
+\expandafter\def\csname num@dep-check-str-max\endcsname{$-$2.7}
+\expandafter\def\csname num@dep-pop-str-hidden-min\endcsname{33.0}
+\expandafter\def\csname num@dep-pop-str-hidden-max\endcsname{63.3}
+\expandafter\def\csname num@dep-parts\endcsname{20}

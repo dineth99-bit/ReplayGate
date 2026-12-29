@@ -1,6 +1,7 @@
 | Gate | Decision error, 250 calls | 1,000 calls | 4,000 calls | On certain labels | Harmful shipped | Harmless blocked | Unchanged blocked |
 |---|---|---|---|---|---|---|---|
-| replay + check (submitted) | 27.3 | **18.6** | **13.2** | 1.5 | 22.1 | 4.3 | 3.4 |
+| fixed questions (submitted) | 43.5 | 23.9 | **11.6** | 1.6 | 21.9 | 1.4 | 3.5 |
+| replay + check (submitted) | 27.3 | **18.6** | 13.2 | 1.5 | 22.1 | 4.3 | 3.4 |
 | stratified | 31.4 | 22.5 | 17.7 | 2.5 | 27.3 | 8.1 | 3.0 |
 | language+recurrence | 31.3 | 22.8 | 17.9 | 2.5 | 26.1 | 9.8 | 3.6 |
 | per-language | 39.8 | 27.0 | 19.1 | 5.1 | 36.1 | 2.0 | 4.0 |

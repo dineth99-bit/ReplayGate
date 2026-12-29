@@ -7,8 +7,8 @@ behind their suites come from it. Every decision is scored twice, with the label
 of the other half ("unseen"). Four splits, both directions. The labels of a half rest on half as many questions, so all
 errors are higher than in the main results. Compare the two columns, not the levels with the main table.
 
-FixedQuestions is a gate that is written to gain from fixed questions. It runs every question of a language at least twice, as
-far as the budget allows, and counts only the variation between runs as noise.
+examples/fixed_questions.py is a gate that is written to gain from fixed questions. It runs every question of a language at
+least twice, as far as the budget allows, and counts only the variation between runs as noise.
 
   unseen_questions.csv         per gate, budget and questions (same, unseen; and all = the official setting): scores with intervals
                                (bootstrap over candidate configurations), and the false-block rate
@@ -21,50 +21,16 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.stats import t as student
 
-from replaygate.benchmark import Decision, Gate
 from replaygate.benchmark.metrics import Scorer, interval, load_labels
 from replaygate.benchmark.runner import Settings, run_decisions
-from replaygate.benchmark.world import EPS, EPS_LANG, ROOT, release_table
+from replaygate.benchmark.world import ROOT, release_table
 from replaygate.stats import wilson_interval
 
 SPLITS, BUDGETS = 4, (250, 1000, 4000)
-CHECK, FIXED = str(ROOT / "examples/replay_check.py") + ":ReplayCheck", str(Path(__file__).resolve()) + ":FixedQuestions"
+CHECK, FIXED = str(ROOT / "examples/replay_check.py") + ":ReplayCheck", str(ROOT / "examples/fixed_questions.py") + ":FixedQuestions"
 GATES = ["replay", "representative", "balanced", "per-language", "language+recurrence", "stratified", CHECK, FIXED]
 SCORES = ("decision_error", "shipped_harm", "blocked_harmless")
-STORED = 2                                    # different gate runs of an item in the bank (our dataset has three)
-
-
-class FixedQuestions(Gate):
-    """One test per language with equal shares of the calls. Every version answers a question r >= 2 times. If the budget covers
-    all questions of a language, only the runs vary, so differences between questions do not count as noise. If it does not, a
-    random part of the questions is tested, and the finite-population formula applies. Blocks if a language is worse at the
-    corrected level and the measured change exceeds the limit for harm."""
-    name = "fixed questions"
-
-    def decide(self, ctx):
-        changes, L = [], len(ctx.languages)
-        for l in ctx.languages:
-            items, share = ctx.items(l), ctx.pairs_left(2000 * L) if ctx.budget is None else ctx.budget // (2 * L)
-            n = min(len(items), share // 2)
-            r = share // n
-            use = ctx.rng.choice(items, size=n, replace=False)
-            w = ctx.weight(use) / ctx.weight(use).sum()
-            base, cand = (x.reshape(r, n).astype(float) for x in ctx.run_pair(np.tile(use, r)))
-            d = cand.mean(axis=0) - base.mean(axis=0)
-            # runs are drawn from STORED stored ones, so the variance within the drawn runs is too small by 1 - 1/STORED
-            sigma2 = (base.var(axis=0, ddof=1) + cand.var(axis=0, ddof=1)) / (1 - 1 / STORED)
-            noise = sigma2 * (1 / STORED + (1 - 1 / STORED) / r)
-            left_out = 1 - n / len(items)
-            parts = w ** 2 * (noise + left_out * max(0.0, d.var(ddof=1) - noise.mean()))
-            var = parts.sum()
-            # t test with the degrees of freedom of Welch and Satterthwaite: every question brings 2 (r - 1)
-            p = student.sf(w @ d / np.sqrt(var), 2 * (r - 1) * var ** 2 / (parts ** 2).sum()) if var > 0 else 1.0
-            changes.append((l, float(w @ d), p <= ctx.alpha / L))
-        bad = [l for l, change, clear in changes if clear and change > EPS_LANG]
-        overall = sum(ctx.traffic[l] * change for l, change, _ in changes)
-        return Decision(bool(bad) or (overall > EPS and any(clear for *_, clear in changes)), ",".join(bad))
 
 
 if __name__ == "__main__":

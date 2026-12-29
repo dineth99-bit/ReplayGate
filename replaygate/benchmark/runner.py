@@ -20,7 +20,7 @@ import pandas as pd
 
 from . import gates as _reference  # noqa: F401  (registers the reference gates)
 from .api import Decision, make_gate
-from .world import (DATASETS, EPS, EPS_LANG, History, Scenario, dataset_name, load_fresh_world, load_world, releases, suite_sources, tag,
+from .world import (DATASETS, EPS, EPS_LANG, History, Scenario, dataset_name, load_fresh_world, load_later_world, load_world, releases, suite_sources, tag,
                     traffic_mix, with_mix)
 
 KINDS = ("unchanged", "release")
@@ -41,6 +41,7 @@ class Settings:
     jobs: int = 0                  # processes; 0 = all cores but two
     grading: str = "primary"
     fresh_runs: bool = False       # our benchmark only: gates see runs that were collected separately
+    later_runs: bool = False       # gates see 24 later runs per item (world.load_later_world)
     half: tuple | None = None      # gates see only one half of the questions (world.half_of_questions)
     returns: bool = False          # only transitions that go back to the earlier version, judged by a suite of its own bugs
     traffic: dict = field(default_factory=lambda: {"english-80": 0.80})
@@ -57,11 +58,17 @@ def decide(gate, ctx) -> tuple[bool, str]:
     return (bool(d.block), d.reason) if isinstance(d, Decision) else (bool(d), "")
 
 
+def _world(s: Settings, dataset: str):
+    if s.fresh_runs:
+        return load_fresh_world()
+    return load_later_world(dataset) if s.later_runs else load_world(dataset, grading=s.grading, half=s.half)
+
+
 def _decision_chunk(s: Settings, dataset: str, traffic: str, kind: str, index: int, budgets: tuple, specs: list,
                     alphas: tuple = ()) -> list[dict]:
     """All replicates of one transition (or one unchanged pair), at the level of the settings or at every level in
     `alphas`. A replicate draws the same suites, items and outcomes at every level."""
-    world = load_fresh_world() if s.fresh_runs else load_world(dataset, grading=s.grading, half=s.half)
+    world = _world(s, dataset)
     world, dataset = with_mix(world, traffic_mix(s.traffic[traffic])), dataset_name(dataset)
     rel = releases(world, kind)[index]
     gates = [make_gate(g) for g in specs]
@@ -150,7 +157,7 @@ def run_decisions(s: Settings, plan: list[dict], log=print) -> pd.DataFrame:
     tasks = []
     for p in plan:
         for ds in s.datasets:
-            w = load_world(ds, grading=s.grading)
+            w = _world(s, ds)
             for kind in KINDS:
                 for i, r in enumerate(releases(w, kind)):
                     if s.returns and suite_sources(w, r, returns=True) == suite_sources(w, r):
