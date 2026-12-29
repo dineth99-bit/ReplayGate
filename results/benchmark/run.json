@@ -132,7 +132,7 @@
   "levels": 60,
   "sequences": 200
  },
- "replaygate": "2.2.0",
+ "replaygate": "2.2.1",
  "numpy": "2.5.3",
  "pandas": "3.0.6",
  "python": "3.12.3"

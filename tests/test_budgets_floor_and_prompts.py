@@ -1,8 +1,9 @@
-"""The gate that may stop early, the size of the production sample, the lowest error that a gate can reach, the harmless transitions,
-and the prompts of the prompt track."""
+"""The gate that may stop early, the size of the production sample, the simulated error of a perfect gate, the harmless transitions,
+the prompts of the prompt track and its uncertain labels, and other costs of the two errors."""
 import hashlib
 import importlib.util
 import json
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -25,6 +26,14 @@ def script(path: str):
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
+
+
+def prompt_script(name: str):
+    sys.path.insert(0, str(ROOT / "experiments/prompt_changes"))                 # its scripts import score.py
+    try:
+        return script(f"experiments/prompt_changes/{name}")
+    finally:
+        sys.path.pop(0)
 
 
 early = script("examples/early_stopping.py")
@@ -187,6 +196,65 @@ def test_the_comparisons_that_were_chosen_later_agree_with_the_scores_and_are_ke
     assert (cut.groupby("without").size() == 9).all()
 
 
+def test_the_lead_with_other_labels_is_the_difference_of_the_decision_errors():
+    lc = prompt_script("label_changes.py")
+    # two harmful and two harmless transitions; the first gate blocks 0.9, 0.5, 0.2, 0 and the second 0.6, 0.5, 0.1, 0.1:
+    # errors ((0.1 + 0.5) / 2 + 0.2 / 2) / 2 = 0.2 and ((0.4 + 0.5) / 2 + 0.2 / 2) / 2 = 0.275
+    d = np.array([0.9, 0.5, 0.2, 0.0]) - np.array([0.6, 0.5, 0.1, 0.1])
+    h = np.array([[True, True, False, False], [True, True, True, False]])
+    assert lc.lead(d, h) == pytest.approx([0.075, (0.4 / 3 + 0.1) / 2])       # third label wrong: (0.3 + 0 + 0.1) / 3 and a block less by 0.1
+
+
+def test_the_stored_label_changes_agree_with_the_scores_and_with_a_direct_count():
+    T, P = (pd.read_csv(ROOT / f"results/prompt_changes/{f}.csv") for f in ("label_changes", "predictions"))
+    S = pd.read_csv(ROOT / "results/prompt_changes/scores.csv").set_index(["gate", "budget"])["decision_error"]
+    C = pd.read_csv(ROOT / "results/prompt_changes/labels.csv")
+    W = C.pivot(index=["dataset", "pair"], columns="quantity", values="class")
+    E = C.pivot(index=["dataset", "pair"], columns="quantity", values="estimate")
+    harm = pd.concat([E[q] > (0.01 if q == "d_pop" else 0.02) for q in E], axis=1).any(axis=1)
+    sure = np.where(harm, (W == "regression").any(axis=1), ((W == "absence") | W.isna()).all(axis=1))
+    assert (~sure).sum() == 32 and (sure & harm).sum() == 12 and (T["uncertain"] == 32).all() and (T["transitions"] == 45).all()
+    D = pd.read_csv(ROOT / "results/prompt_changes/decisions.csv").query("kind == 'release' and budget == 4000")
+    rate = (D.set_index(["dataset", "pair", "gate"])["blocks"] / D.set_index(["dataset", "pair", "gate"])["n"]).unstack().loc[harm.index]
+    error = lambda x, h: ((1 - x[h]).mean() + x[~h].mean()) / 2  # noqa: E731
+    for (g, k), x in T.groupby(["first", "second"]):
+        assert x["lead"].to_numpy() == pytest.approx(S[(k, 4000)] - S[(g, 4000)], abs=2e-5)
+        worst = x[x["part"] == "worst case"].set_index("changed")
+        assert worst["sets"].tolist() == [32, 496, 4960] and worst["value"].is_monotonic_decreasing and worst["value"].iloc[0] < x["lead"].iloc[0]
+        assert ((worst["value"] > 0) == (worst["not_positive"] == 0)).all()
+        one = []                                                    # every single wrong label, counted without the script
+        for i in np.flatnonzero(~sure):
+            h = harm.to_numpy().copy()
+            h[i] = ~h[i]
+            one.append(error(rate[k].to_numpy(), h) - error(rate[g].to_numpy(), h))
+        assert min(one) == pytest.approx(worst["value"].loc[1], abs=1e-5)
+        new = x[x["part"] == "redrawn"].iloc[0]
+        assert new["sets"] == 1000 and new["lo"] < new["value"] < new["hi"]
+    guide = (ROOT / "docs/BENCHMARK.md").read_text(encoding="utf-8").split("points at 4,000 calls:\n")[1].strip().split("\n\n")[0].splitlines()[2:]
+    assert len(guide) == 3
+    for line, (_, x) in zip(guide, T.groupby(["first", "second"], sort=False)):
+        v, new = [f"{100 * a:.1f}" for a in (x["lead"].iloc[0], *x[x["part"] == "worst case"]["value"])], x[x["part"] == "redrawn"].iloc[0]
+        assert [c.strip() for c in line.split("|")[2:-1]] == [*v, f"{100 * new['value']:.1f} ({100 * new['lo']:.1f} to {100 * new['hi']:.1f})", f"{100 - new['not_positive'] / 10:.0f}%"]
+    assert set(zip(P["first"], P["second"])) >= {("replay + check", "stratified"), ("fixed questions", "stratified")}
+
+
+# ------------------------------------------------------------------------------------------ other costs of the two errors
+def test_the_weighted_errors_of_the_submitted_gates_follow_from_their_scores():
+    T, W = pd.read_csv(RES / "tuning_costs.csv"), pd.read_csv(RES / "weights.csv")
+    assert set(T["gate"]) == {"replay + check", "fixed questions"} and not T.duplicated(["gate", "budget", "weight_harmful_shipped"]).any()
+    best = W.groupby(["budget", "harmful_share"])["wrong"].min()
+    for g, folder in (("replay + check", "replay_check"), ("fixed questions", "fixed_questions")):
+        s = pd.read_csv(ROOT / f"results/gates/{folder}/scores.csv").query("traffic == 'english-80'").set_index("budget")
+        for r in T[T["gate"] == g].itertuples():
+            w = r.weight_harmful_shipped
+            assert r.cost == pytest.approx(w * s.loc[r.budget, "shipped_harm"] + (1 - w) * s.loc[r.budget, "blocked_harmless"], abs=2e-5)
+            assert r.best_reference_cost == pytest.approx(best[(r.budget, w)], abs=2e-5) and r.difference == pytest.approx(r.cost - r.best_reference_cost, abs=2e-5)
+    t = T.set_index(["gate", "budget", "weight_harmful_shipped"])
+    fixed, check = t.loc["fixed questions"], t.loc["replay + check"]
+    assert (fixed.loc[4000, "cost"] < check.loc[4000, "cost"]).all() and (fixed.loc[4000, "difference"] < 0).all()      # lowest at every weight
+    assert (fixed.loc[250, "difference"] > 0).all()                                                                     # and not at 250 calls
+
+
 # ------------------------------------------------------------------------------------------ the documents
 def test_the_new_tables_of_the_guide_match_the_results():
     guide = (ROOT / "docs/BENCHMARK.md").read_text(encoding="utf-8")
@@ -225,7 +293,7 @@ def test_the_reproduction_script_and_its_guide_have_the_same_steps():
 
 
 def test_the_prompt_track_table_of_the_guide_matches_the_results():
-    guide = (ROOT / "docs/BENCHMARK.md").read_text(encoding="utf-8").split("All five predictions hold:\n")[1].strip().split("\n\n")[0].splitlines()[2:]
+    guide = (ROOT / "docs/BENCHMARK.md").read_text(encoding="utf-8").split("eight of the nine intervals behind them exclude zero:\n")[1].strip().split("\n\n")[0].splitlines()[2:]
     P = pd.read_csv(ROOT / "results/prompt_changes/predictions.csv")
     assert len(guide) == len(P) == 9
     for line, r in zip(guide, P.itertuples()):

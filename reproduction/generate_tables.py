@@ -49,7 +49,8 @@ SEP, SEQ, HIST = read("separation").set_index(["gate", "budget"]), read("sequenc
 HELD, GRID = read("tuning_heldout").set_index(["held_out_by", "budget", "gate"]).sort_index(), read("tuning_grid")
 FRESH, STRICT, RETURNS, PUBLIC = (read(f).set_index(["gate", "budget"]) for f in ("fresh", "strict", "returns", "public_only"))
 PARTS, TRANSFER = read("tuning_parts"), read("transfer").set_index("dataset")
-VAL, COSTS = read("validity"), read("tuning_costs")
+VAL, ALL_COSTS = read("validity"), read("tuning_costs")
+COSTS = ALL_COSTS[ALL_COSTS["gate"] == "replay + check"]
 GATE, MINE = ROOT / "results/gates/replay_check", "replay + check"         # the official run of the example gate
 OFF, OFF_D, OFF_DEC = (pd.read_csv(GATE / f"{f}.csv") for f in ("scores", "differences", "decisions"))
 OFF = OFF[OFF["traffic"] == MAIN].set_index("budget")
@@ -68,7 +69,8 @@ EARLY, ES = "early stopping", ROOT / "results/gates/early_stopping"          # a
 ES_S, ES_SEP = pd.read_csv(ES / "scores.csv").query("traffic == @MAIN").set_index("budget"), pd.read_csv(ES / "separation.csv").set_index("budget")
 LOOKS, FLOOR = read("early_stopping").set_index(["gate", "budget"]).sort_index(), read("noise_floor").set_index("labels")
 VOLUME, ALARM = read("production_volume").set_index(["budget", "answers", "largest_suite", "gate"]).sort_index(), read("alarm").set_index(["split", "alarm", "budget"]).sort_index()
-PT = {f: pd.read_csv(ROOT / f"results/prompt_changes/{f}.csv") for f in ("labels", "decisions", "scores", "predictions", "server_check", "after", "answer_length")}
+PT = {f: pd.read_csv(ROOT / f"results/prompt_changes/{f}.csv")
+      for f in ("labels", "decisions", "scores", "predictions", "server_check", "after", "answer_length", "label_changes")}
 PT_S = PT["scores"].set_index(["gate", "budget"])                            # new prompts: not part of the main scores
 CALM, WITHOUT = read("harmless").set_index(["gate", "budget"]), read("harmless_without").set_index(["without", "gate", "budget"]).sort_index()
 FIRST = pd.read_csv(ROOT / "data/benchmark/answer_first.csv")
@@ -505,7 +507,7 @@ for k, judge, m in (("change", "judge_c", "grade_change"), ("ff", "judge_c", "fa
     num(f"later-judge-{k}", pct(r["estimate"]), src + "/later_judges.csv", f"{m}, {judge}: weighted share of the bank")
     num(f"later-judge-{k}-ci", f"[{pct(r['lo'])}, {pct(r['hi'])}]", src + "/later_judges.csv", "its 95% interval (Wilson, effective sample size)")
 x = pd.read_csv(AUDIT3 / "later_judges_harm.csv")
-count("later-judge-inside", ((x["judged_from_v3_lo"] - 1e-9 <= x["harm_v3"]) & (x["harm_v3"] <= x["judged_from_v3_hi"] + 1e-9)).sum(), src + "/later_judges_harm.csv",
+count("later-judge-inside", ((x["judged_from_v3_wilson_lo"] <= x["harm_v3"]) & (x["harm_v3"] <= x["judged_from_v3_wilson_hi"])).sum(), src + "/later_judges_harm.csv",
       "comparisons (of 4) in which the harm under parser v3.0 lies in the interval of the later judge")
 HARM3 = pd.read_csv(AUDIT3 / "harm.csv")
 CASE = {("mgsm", "zh"): "mz", ("mgsm", "sw"): "ms", ("ours", "zh"): "oz", ("ours", "sw"): "os"}
@@ -515,10 +517,10 @@ for r in HARM3.to_dict("records"):
         num(f"harm-{k}-{name}", pct(r[f"harm_{name}"]), src + "/harm.csv", f"harm of 4-bit weights, {r['model']}, {r['language']}, {r['dataset']}, {text}, points")
         num(f"harm-{k}-{name}-0", pct(r[f"harm_{name}"], 0), src + "/harm.csv", "the same, rounded")
         num(f"harm-{k}-{name}-judged", sgn(r[f"judged_from_{name}"]), src + "/harm.csv", "the same as corrected by the judges")
-        num(f"harm-{k}-{name}-judged-ci", ci(r[f"judged_from_{name}_lo"], r[f"judged_from_{name}_hi"]), src + "/harm.csv", "its 95% interval")
+        num(f"harm-{k}-{name}-judged-ci", ci(r[f"judged_from_{name}_wilson_lo"], r[f"judged_from_{name}_wilson_hi"]), src + "/harm.csv", "its 95% interval (Wilson, Newcombe)")
 num("harm-diff-max", pct((HARM3["harm_v22"] - HARM3["harm_v3"]).max()), src + "/harm.csv", "largest fall of the measured harm of 4-bit weights from parser v2.2 to v3.0, points")
 count("dev-n", len(pd.read_csv(AUDIT3 / "development/sample.csv")), src + "/development/sample.csv", "further responses used to develop parser v3.0")
-inside = [r["judged_from_v3_lo"] - 1e-9 <= r["harm_v3"] <= r["judged_from_v3_hi"] + 1e-9 for r in HARM3.to_dict("records")]
+inside = [r["judged_from_v3_wilson_lo"] <= r["harm_v3"] <= r["judged_from_v3_wilson_hi"] for r in HARM3.to_dict("records")]
 count("harm-inside", sum(inside), src + "/harm.csv", "comparisons (of 4) in which the harm under parser v3.0 lies in the interval of the judges")
 
 src = "data/benchmark/answer_first.csv"
@@ -782,7 +784,10 @@ for key, x, how in (("n", PT_HARM.notna(), "transitions of the prompt track"), (
 PT_BANKS = [Bank.load(ROOT / f"data/banks/prompts_{d}.npz") for d in DATASETS]
 count("pt-responses", sum(b.fails["t"][0].size * len(b.manifest["collected_for_this_track"]) for b in PT_BANKS), "data/banks/prompts_*.npz", "responses collected for the prompt track")
 num("pt-largest", pct(PTE["d_pop"].abs().max()), src, "largest overall change in either direction, points")
-num("pt-median", pct(PTE["d_pop"].abs().median()), src, "median size of the overall change, points")
+num("pt-median", pct(PTE["d_pop"].abs().median()), src, "median absolute value of the overall change, points")
+num("pt-median-signed", sgn(PTE["d_pop"].median()), src, "median overall change with its sign, points")
+count("pt-uncertain", (~PT_CERT).sum(), src, "transitions with an uncertain label")
+count("pt-cert", PT_CERT.sum(), src, "transitions with a certain label")
 src = "results/prompt_changes/scores.csv"
 for (g, b), v in PT_S.iterrows():
     for k, c in (("err", "decision_error"), ("ship", "shipped_harm"), ("block", "blocked_harmless"), ("fb", "false_block"), ("hid", "shipped_hidden")):
@@ -822,7 +827,26 @@ w = w[(w["kind"] == "release") & (w["budget"] == 4000) & (w["gate"] == "replay")
 rate = (w["blocks"] / w["n"]).rename(index=lambda d: d.removeprefix("prompts_"), level=0)[~PT_HARM].sort_values(ascending=False)
 num("pt-calm-rep-4000-median", pct(rate.median()), src, "median rate at which replay blocks a harmless transition, 4000 calls, prompt track")
 num("pt-calm-rep-4000-top", pct(rate.iloc[:4].sum() / rate.sum(), 0), src, "share of the four most blocked harmless transitions in all these blocks")
+count("pt-calm-rep-4000-uncertain", (~PT_CERT[rate.index[:4]]).sum(), src, "of these four, those with an uncertain label")
 count("pt-calm-rep-4000-qwen", rate.index[:4].get_level_values("pair").str.startswith("qwen3-8b").sum(), src, "of these four, those that start from Qwen3-8B")
+src = "results/prompt_changes/label_changes.csv"                               # chosen after the outcomes were known
+for (part, n), x in PT["label_changes"].groupby(["part", "changed"]):            # the same for every pair of gates
+    assert x["sets"].nunique() == 1
+    if part == "worst case":
+        count(f"pt-flip-sets-{n:.0f}", x["sets"].iloc[0], src, f"choices of {n:.0f} of the uncertain labels")
+    else:
+        num("pt-flip-redrawn-changed", f"{n:.1f}", src, "mean number of labels of the track that differ in a label set that is drawn anew")
+        count("pt-flip-draws", x["sets"].iloc[0], src, "label sets drawn anew")
+for (g, h), x in PT["label_changes"].groupby(["first", "second"], sort=False):
+    k, worst, new = f"pt-flip-{KEY3[g]}-{KEY3[h]}", x[x["part"] == "worst case"].set_index("changed"), x[x["part"] == "redrawn"].iloc[0]
+    num(k, sgn(new["lead"]), src, f"lead of {g} over {h}: decision error of the second minus the first, 4,000 calls, points")
+    for n, v in worst.iterrows():
+        num(f"{k}-{n:.0f}", sgn(v["value"]), src, f"the same with {n:.0f} of the uncertain labels wrong, for the choice that hurts most")
+        count(f"{k}-{n:.0f}-lost", v["not_positive"], src, f"choices of {n:.0f} of the uncertain labels that turn the lead around")
+    count(f"{k}-lasts", max(n for n, v in worst.iterrows() if v["value"] > 0), src, "largest number of wrong uncertain labels at which the lead stays positive for every choice")
+    num(f"{k}-redrawn", sgn(new["value"]), src, "mean lead over label sets drawn anew from the failure rates of all stored runs")
+    num(f"{k}-redrawn-ci", ci(new["lo"], new["hi"]), src, "95% range of the lead over these label sets")
+    num(f"{k}-redrawn-share", pct(1 - new["not_positive"] / new["sets"], 0), src, "share of these label sets in which the lead is positive")
 src = "results/prompt_changes/server_check.csv"
 for c, x in PT["server_check"].groupby("configuration"):
     d = (x["difference"] * x["items"]).sum() / x["items"].sum()
@@ -880,7 +904,7 @@ def both(sc: str, b: int) -> pd.Series:
     return pd.concat([col(sc, b), pd.Series({g: SCORE2[g].loc[b, sc] for g in SUBMITTED})])
 
 
-NAME |= {MINE: "\\emph{replay + check}", FIXED: "\\emph{fixed questions}", EARLY: "early stopping"}
+NAME |= {MINE: "\\emph{replay + check}", FIXED: "\\emph{fixed questions}", EARLY: "\\emph{early stopping}"}
 SUBMITTED = [*NEW, EARLY]
 SCORE2[EARLY] = ES_S
 for g in SUBMITTED:
@@ -905,7 +929,7 @@ for b in (250, 4000):
     rows += ["\\midrule"] if b == 250 else []
 table("volume", rows)
 rows = []                                                          # the same tests with one look and with a look after every batch
-for g, name in (("one look", "one look at the end"), (EARLY, "\\emph{early stopping}"), ("peeking", "repeated ordinary test")):
+for g, name in (("one look", "one look at the end"), (EARLY, nm(EARLY)), ("peeking", "repeated ordinary test")):
     cells = []
     for b in SHOWN:
         v = LOOKS.loc[(g, b)]
@@ -1048,16 +1072,19 @@ table("changes", rows)
 src_rows = []
 for b in SHOWN:
     w = WEIGHTS[WEIGHTS["budget"] == b].pivot(index="gate", columns="harmful_share", values="wrong")
-    mine = COSTS[COSTS["budget"] == b].set_index("weight_harmful_shipped")
-    assert list(mine.index) == list(w.columns)
-    low = np.minimum(w.min(), mine["cost"])
+    own = {g: ALL_COSTS[(ALL_COSTS["budget"] == b) & (ALL_COSTS["gate"] == g)].set_index("weight_harmful_shipped") for g in NEW}
+    assert all(list(x.index) == list(w.columns) for x in own.values())
+    low = np.minimum(w.min(), np.minimum(*(x["cost"] for x in own.values())))
     for i, g in enumerate(VALID):
         src_rows.append(row(f"{b:,}" if i == 0 else "", nm(g), *(bold(pct(w.loc[g, p]), round(w.loc[g, p], 3) == round(low[p], 3)) for p in w.columns)))
-    src_rows.append(row("", "\\emph{replay + check}", *(bold(pct(mine.loc[p, "cost"]), round(mine.loc[p, "cost"], 3) == round(low[p], 3)) for p in w.columns)))
-    src_rows.append(row("", "\\quad minus best above", *(sgn(mine.loc[p, "difference"]) + ("$^*$" if mine.loc[p, "lo"] * mine.loc[p, "hi"] > 0 else "") for p in w.columns)))
+    for g, x in own.items():
+        src_rows.append(row("", nm(g), *(bold(pct(x.loc[p, "cost"]), round(x.loc[p, "cost"], 3) == round(low[p], 3)) for p in w.columns)))
+        src_rows.append(row("", "\\quad minus best reference", *(sgn(x.loc[p, "difference"]) + ("$^*$" if x.loc[p, "lo"] * x.loc[p, "hi"] > 0 else "") for p in w.columns)))
     if b != SHOWN[-1]:
         src_rows.append("\\addlinespace")
 table("weights", src_rows)
+table("labelchanges", [row(f"{nm(g)} over {nm(h)}", *(NUM[f"pt-flip-{KEY3[g]}-{KEY3[h]}{x}"]["value"] for x in ("", "-1", "-2", "-3", "-redrawn", "-redrawn-ci", "-redrawn-share")))
+                       for g, h in PT["label_changes"][["first", "second"]].drop_duplicates().itertuples(index=False)])
 
 # the rate of blocked unchanged pairs under both criteria: upper ends of the intervals, and the highest rate on one dataset
 rows = []
@@ -1098,7 +1125,7 @@ table("audit3", rows)
 rows = []                                                          # harm of 4-bit weights where the parser matters most
 for ds, l in CASE:
     r, k = HARM3.set_index(["dataset", "language"]).loc[(ds, l)], CASE[(ds, l)]
-    judged = lambda v: f"{sgn(r[f'judged_from_{v}'])} {ci(r[f'judged_from_{v}_lo'], r[f'judged_from_{v}_hi'])}"  # noqa: E731
+    judged = lambda v: f"{sgn(r[f'judged_from_{v}'])} {ci(r[f'judged_from_{v}_wilson_lo'], r[f'judged_from_{v}_wilson_hi'])}"  # noqa: E731
     rows.append(row(f"{GROUP[r['model']]}, {NAMES_L[l]}", DATA[ds], *(NUM[f"first-{k}-{b}"]["value"] for b in (16, 4)), pct(r["harm_v22"]), pct(r["harm_v3"]), judged("v3")))
 table("answerfirst", rows)
 cells = columns(UGATES, [({g: UNSEEN.loc[(g, b, q), "decision_error"] for g in UGATES}, True) for b in SHOWN for q in ("same", "unseen")])

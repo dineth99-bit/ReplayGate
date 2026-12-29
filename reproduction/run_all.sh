@@ -20,13 +20,13 @@ echo "11/24 production volume";           $PY experiments/benchmark/production_v
 echo "12/24 robustness";                  $PY experiments/benchmark/robustness.py --jobs "$JOBS" > /dev/null
 echo "13/24 unseen questions";            $PY experiments/benchmark/unseen_questions.py --jobs "$JOBS" > /dev/null
 echo "14/24 noise of the labels";         $PY experiments/benchmark/label_noise.py > /dev/null
-echo "15/24 lowest possible error";       $PY experiments/benchmark/noise_floor.py > /dev/null
+echo "15/24 error of a perfect gate";       $PY experiments/benchmark/noise_floor.py > /dev/null
 echo "16/24 checks of the labels";        $PY experiments/benchmark/label_checks.py > /dev/null
 echo "17/24 harmless transitions";        $PY experiments/benchmark/harmless.py > /dev/null
 echo "18/24 shared models";               $PY experiments/benchmark/dependence.py > /dev/null
 echo "19/24 repeated responses";          $PY experiments/benchmark/repeated_responses.py > /dev/null
 echo "20/24 later runs";                  $PY experiments/benchmark/later_runs.py --jobs "$JOBS" > /dev/null
 echo "21/24 tests that ignore repeats";   $PY experiments/calibration/pool_resampled_aa.py --out results/benchmark --jobs "$JOBS" > /dev/null
-echo "22/24 prompt track";                $PY experiments/prompt_changes/score.py --jobs "$JOBS" > /dev/null; $PY experiments/prompt_changes/after.py > /dev/null
+echo "22/24 prompt track";                $PY experiments/prompt_changes/score.py --jobs "$JOBS" > /dev/null; $PY experiments/prompt_changes/after.py > /dev/null; $PY experiments/prompt_changes/label_changes.py > /dev/null
 echo "23/24 grading audits";              $PY experiments/benchmark/grading_audit.py analyze > /dev/null; $PY experiments/benchmark/grading_audit_v3.py analyze > /dev/null
 echo "24/24 leaderboard, tables and figures"; $PY reproduction/leaderboard.py; $PY reproduction/generate_tables.py

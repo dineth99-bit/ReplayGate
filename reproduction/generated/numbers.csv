@@ -9263,35 +9263,35 @@ later-judge-inside,4,data/grading_audit/v3/later_judges_harm.csv,comparisons (of
 harm-os-v3,11.1,data/grading_audit/v3/harm.csv,"harm of 4-bit weights, qwen3-8b, sw, ours, parser v3.0, points"
 harm-os-v3-0,11,data/grading_audit/v3/harm.csv,"the same, rounded"
 harm-os-v3-judged,9.5,data/grading_audit/v3/harm.csv,the same as corrected by the judges
-harm-os-v3-judged-ci,"[6.2, 12.7]",data/grading_audit/v3/harm.csv,its 95% interval
+harm-os-v3-judged-ci,"[0.1, 18.1]",data/grading_audit/v3/harm.csv,"its 95% interval (Wilson, Newcombe)"
 harm-os-v22,16.3,data/grading_audit/v3/harm.csv,"harm of 4-bit weights, qwen3-8b, sw, ours, parser v2.2, points"
 harm-os-v22-0,16,data/grading_audit/v3/harm.csv,"the same, rounded"
 harm-os-v22-judged,18.0,data/grading_audit/v3/harm.csv,the same as corrected by the judges
-harm-os-v22-judged-ci,"[14.7, 21.3]",data/grading_audit/v3/harm.csv,its 95% interval
+harm-os-v22-judged-ci,"[9.4, 27.4]",data/grading_audit/v3/harm.csv,"its 95% interval (Wilson, Newcombe)"
 harm-oz-v3,1.9,data/grading_audit/v3/harm.csv,"harm of 4-bit weights, llama31-8b, zh, ours, parser v3.0, points"
 harm-oz-v3-0,2,data/grading_audit/v3/harm.csv,"the same, rounded"
 harm-oz-v3-judged,0.3,data/grading_audit/v3/harm.csv,the same as corrected by the judges
-harm-oz-v3-judged-ci,"[$-$3.0, 3.5]",data/grading_audit/v3/harm.csv,its 95% interval
+harm-oz-v3-judged-ci,"[$-$9.1, 8.9]",data/grading_audit/v3/harm.csv,"its 95% interval (Wilson, Newcombe)"
 harm-oz-v22,6.4,data/grading_audit/v3/harm.csv,"harm of 4-bit weights, llama31-8b, zh, ours, parser v2.2, points"
 harm-oz-v22-0,6,data/grading_audit/v3/harm.csv,"the same, rounded"
 harm-oz-v22-judged,$-$3.6,data/grading_audit/v3/harm.csv,the same as corrected by the judges
-harm-oz-v22-judged-ci,"[$-$11.2, 4.1]",data/grading_audit/v3/harm.csv,its 95% interval
+harm-oz-v22-judged-ci,"[$-$15.4, 6.5]",data/grading_audit/v3/harm.csv,"its 95% interval (Wilson, Newcombe)"
 harm-mz-v3,16.1,data/grading_audit/v3/harm.csv,"harm of 4-bit weights, llama31-8b, zh, mgsm, parser v3.0, points"
 harm-mz-v3-0,16,data/grading_audit/v3/harm.csv,"the same, rounded"
 harm-mz-v3-judged,16.1,data/grading_audit/v3/harm.csv,the same as corrected by the judges
-harm-mz-v3-judged-ci,"[16.1, 16.1]",data/grading_audit/v3/harm.csv,its 95% interval
+harm-mz-v3-judged-ci,"[7.6, 24.6]",data/grading_audit/v3/harm.csv,"its 95% interval (Wilson, Newcombe)"
 harm-mz-v22,39.3,data/grading_audit/v3/harm.csv,"harm of 4-bit weights, llama31-8b, zh, mgsm, parser v2.2, points"
 harm-mz-v22-0,39,data/grading_audit/v3/harm.csv,"the same, rounded"
 harm-mz-v22-judged,16.0,data/grading_audit/v3/harm.csv,the same as corrected by the judges
-harm-mz-v22-judged-ci,"[1.6, 30.4]",data/grading_audit/v3/harm.csv,its 95% interval
+harm-mz-v22-judged-ci,"[1.5, 31.7]",data/grading_audit/v3/harm.csv,"its 95% interval (Wilson, Newcombe)"
 harm-ms-v3,16.1,data/grading_audit/v3/harm.csv,"harm of 4-bit weights, qwen3-8b, sw, mgsm, parser v3.0, points"
 harm-ms-v3-0,16,data/grading_audit/v3/harm.csv,"the same, rounded"
 harm-ms-v3-judged,12.8,data/grading_audit/v3/harm.csv,the same as corrected by the judges
-harm-ms-v3-judged-ci,"[8.2, 17.4]",data/grading_audit/v3/harm.csv,its 95% interval
+harm-ms-v3-judged-ci,"[2.8, 21.6]",data/grading_audit/v3/harm.csv,"its 95% interval (Wilson, Newcombe)"
 harm-ms-v22,22.8,data/grading_audit/v3/harm.csv,"harm of 4-bit weights, qwen3-8b, sw, mgsm, parser v2.2, points"
 harm-ms-v22-0,23,data/grading_audit/v3/harm.csv,"the same, rounded"
 harm-ms-v22-judged,14.5,data/grading_audit/v3/harm.csv,the same as corrected by the judges
-harm-ms-v22-judged-ci,"[7.3, 21.6]",data/grading_audit/v3/harm.csv,its 95% interval
+harm-ms-v22-judged-ci,"[2.7, 24.0]",data/grading_audit/v3/harm.csv,"its 95% interval (Wilson, Newcombe)"
 harm-diff-max,23.3,data/grading_audit/v3/harm.csv,"largest fall of the measured harm of 4-bit weights from parser v2.2 to v3.0, points"
 dev-n,140,data/grading_audit/v3/development/sample.csv,further responses used to develop parser v3.0
 harm-inside,4,data/grading_audit/v3/harm.csv,comparisons (of 4) in which the harm under parser v3.0 lies in the interval of the judges
@@ -11606,7 +11606,10 @@ pt-harmless-cert,1,results/prompt_changes/labels.csv,harmless ones with a certai
 pt-better,13,results/prompt_changes/labels.csv,transitions that improve the average by more than one point
 pt-responses,"450,040",data/banks/prompts_*.npz,responses collected for the prompt track
 pt-largest,25.6,results/prompt_changes/labels.csv,"largest overall change in either direction, points"
-pt-median,1.4,results/prompt_changes/labels.csv,"median size of the overall change, points"
+pt-median,1.4,results/prompt_changes/labels.csv,"median absolute value of the overall change, points"
+pt-median-signed,0.3,results/prompt_changes/labels.csv,"median overall change with its sign, points"
+pt-uncertain,32,results/prompt_changes/labels.csv,transitions with an uncertain label
+pt-cert,13,results/prompt_changes/labels.csv,transitions with a certain label
 pt-err-all-250,50.0,results/prompt_changes/scores.csv,"decision_error, all-pass, 250 calls, prompt track"
 pt-ship-all-250,0.0,results/prompt_changes/scores.csv,"shipped_harm, all-pass, 250 calls, prompt track"
 pt-block-all-250,100.0,results/prompt_changes/scores.csv,"blocked_harmless, all-pass, 250 calls, prompt track"
@@ -11947,7 +11950,46 @@ pt-long-short-lo,33,results/prompt_changes/answer_length.csv,"XQuAD answers more
 pt-long-short-hi,34,results/prompt_changes/answer_length.csv,"the same, highest of three models"
 pt-calm-rep-4000-median,1.0,results/prompt_changes/decisions.csv,"median rate at which replay blocks a harmless transition, 4000 calls, prompt track"
 pt-calm-rep-4000-top,96,results/prompt_changes/decisions.csv,share of the four most blocked harmless transitions in all these blocks
+pt-calm-rep-4000-uncertain,4,results/prompt_changes/decisions.csv,"of these four, those with an uncertain label"
 pt-calm-rep-4000-qwen,3,results/prompt_changes/decisions.csv,"of these four, those that start from Qwen3-8B"
+pt-flip-redrawn-changed,4.9,results/prompt_changes/label_changes.csv,mean number of labels of the track that differ in a label set that is drawn anew
+pt-flip-draws,"1,000",results/prompt_changes/label_changes.csv,label sets drawn anew
+pt-flip-sets-1,32,results/prompt_changes/label_changes.csv,choices of 1 of the uncertain labels
+pt-flip-sets-2,496,results/prompt_changes/label_changes.csv,choices of 2 of the uncertain labels
+pt-flip-sets-3,"4,960",results/prompt_changes/label_changes.csv,choices of 3 of the uncertain labels
+pt-flip-check-str,6.0,results/prompt_changes/label_changes.csv,"lead of replay + check over stratified: decision error of the second minus the first, 4,000 calls, points"
+pt-flip-check-str-1,3.6,results/prompt_changes/label_changes.csv,"the same with 1 of the uncertain labels wrong, for the choice that hurts most"
+pt-flip-check-str-1-lost,0,results/prompt_changes/label_changes.csv,choices of 1 of the uncertain labels that turn the lead around
+pt-flip-check-str-2,1.2,results/prompt_changes/label_changes.csv,"the same with 2 of the uncertain labels wrong, for the choice that hurts most"
+pt-flip-check-str-2-lost,0,results/prompt_changes/label_changes.csv,choices of 2 of the uncertain labels that turn the lead around
+pt-flip-check-str-3,$-$0.7,results/prompt_changes/label_changes.csv,"the same with 3 of the uncertain labels wrong, for the choice that hurts most"
+pt-flip-check-str-3-lost,9,results/prompt_changes/label_changes.csv,choices of 3 of the uncertain labels that turn the lead around
+pt-flip-check-str-lasts,2,results/prompt_changes/label_changes.csv,largest number of wrong uncertain labels at which the lead stays positive for every choice
+pt-flip-check-str-redrawn,5.9,results/prompt_changes/label_changes.csv,mean lead over label sets drawn anew from the failure rates of all stored runs
+pt-flip-check-str-redrawn-ci,"[3.7, 7.5]",results/prompt_changes/label_changes.csv,95% range of the lead over these label sets
+pt-flip-check-str-redrawn-share,100,results/prompt_changes/label_changes.csv,share of these label sets in which the lead is positive
+pt-flip-fixed-str,5.2,results/prompt_changes/label_changes.csv,"lead of fixed questions over stratified: decision error of the second minus the first, 4,000 calls, points"
+pt-flip-fixed-str-1,1.3,results/prompt_changes/label_changes.csv,"the same with 1 of the uncertain labels wrong, for the choice that hurts most"
+pt-flip-fixed-str-1-lost,0,results/prompt_changes/label_changes.csv,choices of 1 of the uncertain labels that turn the lead around
+pt-flip-fixed-str-2,$-$1.9,results/prompt_changes/label_changes.csv,"the same with 2 of the uncertain labels wrong, for the choice that hurts most"
+pt-flip-fixed-str-2-lost,10,results/prompt_changes/label_changes.csv,choices of 2 of the uncertain labels that turn the lead around
+pt-flip-fixed-str-3,$-$5.0,results/prompt_changes/label_changes.csv,"the same with 3 of the uncertain labels wrong, for the choice that hurts most"
+pt-flip-fixed-str-3-lost,259,results/prompt_changes/label_changes.csv,choices of 3 of the uncertain labels that turn the lead around
+pt-flip-fixed-str-lasts,1,results/prompt_changes/label_changes.csv,largest number of wrong uncertain labels at which the lead stays positive for every choice
+pt-flip-fixed-str-redrawn,3.2,results/prompt_changes/label_changes.csv,mean lead over label sets drawn anew from the failure rates of all stored runs
+pt-flip-fixed-str-redrawn-ci,"[$-$0.1, 8.9]",results/prompt_changes/label_changes.csv,95% range of the lead over these label sets
+pt-flip-fixed-str-redrawn-share,97,results/prompt_changes/label_changes.csv,share of these label sets in which the lead is positive
+pt-flip-check-repx,4.4,results/prompt_changes/label_changes.csv,"lead of replay + check over replay x3: decision error of the second minus the first, 4,000 calls, points"
+pt-flip-check-repx-1,1.4,results/prompt_changes/label_changes.csv,"the same with 1 of the uncertain labels wrong, for the choice that hurts most"
+pt-flip-check-repx-1-lost,0,results/prompt_changes/label_changes.csv,choices of 1 of the uncertain labels that turn the lead around
+pt-flip-check-repx-2,$-$1.2,results/prompt_changes/label_changes.csv,"the same with 2 of the uncertain labels wrong, for the choice that hurts most"
+pt-flip-check-repx-2-lost,3,results/prompt_changes/label_changes.csv,choices of 2 of the uncertain labels that turn the lead around
+pt-flip-check-repx-3,$-$3.7,results/prompt_changes/label_changes.csv,"the same with 3 of the uncertain labels wrong, for the choice that hurts most"
+pt-flip-check-repx-3-lost,79,results/prompt_changes/label_changes.csv,choices of 3 of the uncertain labels that turn the lead around
+pt-flip-check-repx-lasts,1,results/prompt_changes/label_changes.csv,largest number of wrong uncertain labels at which the lead stays positive for every choice
+pt-flip-check-repx-redrawn,4.1,results/prompt_changes/label_changes.csv,mean lead over label sets drawn anew from the failure rates of all stored runs
+pt-flip-check-repx-redrawn-ci,"[$-$0.8, 8.3]",results/prompt_changes/label_changes.csv,95% range of the lead over these label sets
+pt-flip-check-repx-redrawn-share,92,results/prompt_changes/label_changes.csv,share of these label sets in which the lead is positive
 pt-server-gemma3-n,"1,000",results/prompt_changes/server_check.csv,items that gemma3-12b-qat answered again with the old prompt and seed
 pt-server-gemma3,$-$0.1,results/prompt_changes/server_check.csv,"failure rate of the repeated runs minus that of the stored runs, points"
 pt-server-gemma3-ci,"[$-$1.1, 0.9]",results/prompt_changes/server_check.csv,95% interval of the difference above

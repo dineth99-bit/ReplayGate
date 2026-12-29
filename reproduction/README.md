@@ -28,14 +28,14 @@ number of processes (default: all cores but two); the results do not depend on i
 | 12. Later runs on our items, strict grading, returns to the earlier version | `experiments/benchmark/robustness.py` | `fresh.csv`, `strict.csv`, `returns.csv`, `histories_check.csv` |
 | 13. Labels from questions that a gate never saw | `experiments/benchmark/unseen_questions.py` | `unseen_questions.csv`, `unseen_questions_splits.csv`, `unseen_questions_differences.csv` |
 | 14. Noise of the labels | `experiments/benchmark/label_noise.py` | `label_noise.csv` |
-| 15. Lowest error that a gate can expect | `experiments/benchmark/noise_floor.py` | `noise_floor.csv` |
+| 15. Simulated error of a gate that knows the true classes | `experiments/benchmark/noise_floor.py` | `noise_floor.csv` |
 | 16. Labels from more runs, joint intervals, certain and uncertain labels apart | `experiments/benchmark/label_checks.py` | `labels_30_runs.csv`, `label_checks.csv`, `certain_only.csv` |
 | 17. Harmless transitions one by one, and scores without each deployed model | `experiments/benchmark/harmless.py` | `harmless.csv`, `harmless_pairs.csv`, `harmless_without.csv` |
 | 18. Main comparisons with other units resampled, and without each model or dataset | `experiments/benchmark/dependence.py` | `clusters.csv`, `leave_out.csv` |
 | 19. Repeated responses at each budget | `experiments/benchmark/repeated_responses.py` | `repeated_responses.csv` |
 | 20. Gates that draw from 24 later runs per item, public datasets | `experiments/benchmark/later_runs.py` | `later_runs.csv`, `later_runs_differences.csv` |
 | 21. Tests that ignore repeated items | `experiments/calibration/pool_resampled_aa.py --out results/benchmark` | `pool_resampled_aa_summary.csv` |
-| 22. The prompt track | `experiments/prompt_changes/score.py`, `after.py` | `results/prompt_changes/{labels,decisions,scores,predictions,after}.csv` |
+| 22. The prompt track | `experiments/prompt_changes/score.py`, `after.py`, `label_changes.py` | `results/prompt_changes/{labels,decisions,scores,predictions,after,label_changes}.csv` |
 | 23. The two audits of the grader, from the stored judgments | `experiments/benchmark/grading_audit.py analyze`, `grading_audit_v3.py analyze` | `data/grading_audit/v2/{results,summary,disagreements}.csv`; the same, `harm.csv`, `parsers.csv`, `later_judges.csv` and `later_judges_harm.csv` in `data/grading_audit/v3/` |
 | 24. Leaderboard, tables, figures and numbers | `reproduction/leaderboard.py`, `reproduction/generate_tables.py` (figures: `figures.py`) | `LEADERBOARD.md`, `reproduction/generated/` |
 
@@ -68,26 +68,27 @@ computed.
 | Table 15, what *early stopping* saves and costs | `tab_early.tex` |
 | Table 16, the transitions of the prompt track | `tab_prompts.tex` |
 | Table 17, the predictions of the prompt track | `tab_predictions.tex` |
-| Table 18, all gates on the prompt track | `tab_promptscores.tex` |
-| Table 19, decision error and unchanged pairs at every budget | `tab_budgets_err.tex`, `tab_budgets_fb.tex` |
-| Table 20, both kinds of error at every budget | `tab_budgets_ship.tex`, `tab_budgets_block.tex` |
-| Table 21, mix-ups | `tab_mixups.tex` |
-| Table 22, graded production answers behind a suite | `tab_volume.tex` |
-| Table 23, harmless transitions that are blocked | `tab_harmless.tex` |
-| Table 24, missed regressions by language | `tab_perlanguage.tex` |
-| Table 25, the main comparison under other choices | `tab_checkbest.tex` |
-| Table 26, traffic mixes | `tab_traffic.tex` |
-| Table 27, thresholds for harm | `tab_thresholds.tex` |
-| Table 28, other costs of the two errors | `tab_weights.tex` |
-| Table 29, datasets and baselines | `tab_stability.tex` |
-| Table 30, questions that the gate never saw | `tab_unseen.tex` |
-| Table 31, the stricter validity check | `tab_validity.tex` |
-| Table 32, strict grader and later runs on our items | `tab_checks.tex` |
-| Table 33, later runs on the public datasets | `tab_laterruns.tex` |
-| Table 34, main comparisons without each model or dataset | `tab_dependence.tex` |
-| Table 35, sequences, histories, returns | `tab_sequences.tex` |
-| Table 36, case study | `tab_case.tex` |
-| Table 37, case study in detail | `tab_caselong.tex` |
+| Table 18, leads on the prompt track with other labels | `tab_labelchanges.tex` |
+| Table 19, all gates on the prompt track | `tab_promptscores.tex` |
+| Table 20, decision error and unchanged pairs at every budget | `tab_budgets_err.tex`, `tab_budgets_fb.tex` |
+| Table 21, both kinds of error at every budget | `tab_budgets_ship.tex`, `tab_budgets_block.tex` |
+| Table 22, mix-ups | `tab_mixups.tex` |
+| Table 23, graded production answers behind a suite | `tab_volume.tex` |
+| Table 24, harmless transitions that are blocked | `tab_harmless.tex` |
+| Table 25, missed regressions by language | `tab_perlanguage.tex` |
+| Table 26, the main comparison under other choices | `tab_checkbest.tex` |
+| Table 27, traffic mixes | `tab_traffic.tex` |
+| Table 28, thresholds for harm | `tab_thresholds.tex` |
+| Table 29, other costs of the two errors | `tab_weights.tex` |
+| Table 30, datasets and baselines | `tab_stability.tex` |
+| Table 31, questions that the gate never saw | `tab_unseen.tex` |
+| Table 32, the stricter validity check | `tab_validity.tex` |
+| Table 33, strict grader and later runs on our items | `tab_checks.tex` |
+| Table 34, later runs on the public datasets | `tab_laterruns.tex` |
+| Table 35, main comparisons without each model or dataset | `tab_dependence.tex` |
+| Table 36, sequences, histories, returns | `tab_sequences.tex` |
+| Table 37, case study | `tab_case.tex` |
+| Table 38, case study in detail | `tab_caselong.tex` |
 | Numbers in the text | `numbers.tex`, `numbers.csv` |
 
 The other tables in this folder hold scores that the paper does not show.
@@ -97,7 +98,7 @@ The other tables in this folder hold scores that the paper does not show.
 ```bash
 (cd data/banks && sha256sum -c SHA256SUMS)                   # the outcome banks are the released ones
 (cd data/grading_audit/v2 && sha256sum -c FROZEN.sha256)     # the sample and packets of the audits are the frozen ones
-pytest -q                                                    # 409 tests
+pytest -q                                                    # 413 tests
 ```
 
 `FROZEN.sha256` reports one mismatch, `PROTOCOL.md`: its section "Deviations" was filled in after the judges ran, as

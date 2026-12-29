@@ -143,8 +143,23 @@ def sample(raw: str) -> None:
     print(pd.DataFrame(cells).round(3).to_string(index=False))
 
 
+def shift_interval(gap: dict[str, pd.Series]) -> tuple[float, float, float]:
+    """The correction (mean change of the grades with 4 bits minus that with 16 bits) and its interval, from the Wilson
+    intervals of the four rates behind it: changes to a fail and to a pass, with 4 and with 16 bits. The distances to their
+    ends are squared and added (Newcombe's method for differences). A Wilson interval has a width when no change was seen: 0 of 60
+    gives 0 to 6%. The normal interval of the plan has none then, so this one was added (PROTOCOL.md, Deviations)."""
+    value, down, up = 0.0, 0.0, 0.0
+    for version, sign in (("q4", 1), ("bf16", -1)):
+        g = gap[version]
+        for k, s in ((g.clip(lower=0).sum(), sign), ((-g).clip(lower=0).sum(), -sign)):
+            p, (lo, hi) = k / len(g), ga.wilson(k / len(g), len(g))
+            value, down, up = value + s * p, down + (p - lo if s > 0 else hi - p) ** 2, up + (hi - p if s > 0 else p - lo) ** 2
+    return value, value - math.sqrt(down), value + math.sqrt(up)
+
+
 def harm(s: pd.DataFrame) -> pd.DataFrame:
-    """Harm of 4-bit quantization in the four comparisons under both parsers, and as corrected by the judges."""
+    """Harm of 4-bit quantization in the four comparisons under both parsers, and as corrected by the judges, with the
+    planned normal interval (lo, hi) and with the one of shift_interval (wilson_lo, wilson_hi)."""
     judges = sorted(c.removesuffix("_pass") for c in s if c.endswith("_pass") and c.startswith("judge_"))
     s = s[s["part"] == "harm"].copy()
     s["judged_fail"] = 1 - s[[f"{j}_pass" for j in judges]].astype(float).mean(axis=1)           # one half where the judges differ
@@ -157,8 +172,10 @@ def harm(s: pd.DataFrame) -> pd.DataFrame:
             measured = b["fail_rate" + ("_v22" if name == "v22" else "")] - a["fail_rate" + ("_v22" if name == "v22" else "")]
             shift = gap["q4"].mean() - gap["bf16"].mean()
             half = 1.959964 * math.sqrt(sum(g.var(ddof=1) / len(g) for g in gap.values()))
+            _, lo, hi = shift_interval(gap)
             row |= {f"harm_{name}": measured, f"judged_from_{name}": measured + shift, f"judged_from_{name}_lo": measured + shift - half,
-                    f"judged_from_{name}_hi": measured + shift + half, f"grade_changes_{name}": int(sum((g != 0).sum() for g in gap.values()))}
+                    f"judged_from_{name}_hi": measured + shift + half, f"grade_changes_{name}": int(sum((g != 0).sum() for g in gap.values())),
+                    f"judged_from_{name}_wilson_lo": measured + lo, f"judged_from_{name}_wilson_hi": measured + hi}
         rows.append(row)
     return pd.DataFrame(rows)
 

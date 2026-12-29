@@ -5,6 +5,22 @@ change to the outcome bank, to the pools of runs, to the thresholds for harm, to
 score raises the major version, and all result files are regenerated. New gates, new analyses and corrections of the
 documents raise the minor or the patch version. Corrections of the data are also listed in `data/DATA_CARD.md`.
 
+## 2.2.1
+
+Corrections of the wording and four additions to the analyses, after a third review of a draft of the paper. All banks, labels, gates and
+scores are the same as in 2.2.0, and the raw responses of the prompt track stay a file of the release `v2.2.0`.
+
+- **Labels of the prompt track** (`experiments/prompt_changes/label_changes.py`): how many wrong labels turn a lead around, and the leads
+  when all labels are drawn anew. 32 of the 45 labels are uncertain. The lead of `replay + check` over `stratified` survives any two
+  wrong labels, but 9 of the 4,960 choices of three turn it around. For two other leads, two labels can be enough.
+- **Audit of the grader.** `harm.csv` and `later_judges_harm.csv` have a second interval for the corrected harm, from Wilson intervals. The planned
+  normal interval has no width when the judges change no sampled grade. The planned one is still there, and the protocol lists the addition.
+- **Other costs of the two errors.** `tuning_costs.csv` now has `fixed questions` as well as `replay + check`.
+- **More exact wording.** The 5.3% of a gate that knows the true classes is the mean of a simulation, not the lowest possible error. The bound
+  on false blocks of `early stopping` needs a condition on every next question, which an unchanged model meets but a version that
+  is no worse on average need not. The predictions of the prompt track are described by their sign and by the number of clear
+  comparisons. Past failures are recommended only to teams that already grade many production answers, with a check on their own data.
+
 ## 2.2.0
 
 A third submitted gate, a track with new changes of the prompt, and further analyses, after a second review of a draft of the

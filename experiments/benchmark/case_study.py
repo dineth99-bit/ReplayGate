@@ -15,7 +15,8 @@ the alarm and blocks only if a multilingual sample also measures harm. Three que
      family that played no part in the choice.
   4. Do other costs of the two errors change the picture? The gate with its default settings in the official run
      (results/gates/replay_check, the replicates of the reference gates) against the best reference gate when a harmful
-     transition that ships weighs w and a harmless transition that is blocked weighs 1 - w (tuning_costs.csv).
+     transition that ships weighs w and a harmless transition that is blocked weighs 1 - w (tuning_costs.csv, which has the
+     same rows for the gate of fixed questions, results/gates/fixed_questions).
 
 This tests the choice of settings. It is not an independent test of the idea: the idea came from results on all five
 datasets and all models, so no part of this benchmark is new to it.
@@ -36,7 +37,7 @@ from replaygate.stats import wilson_interval
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results/benchmark"
-OFFICIAL = ROOT / "results/gates/replay_check"
+OFFICIAL = {"replay_check": "replay_check.py:ReplayCheck", "fixed_questions": "fixed_questions.py:FixedQuestions"}
 BUDGETS = [250, 500, 1000, 2000, 4000]
 WEIGHTS = (0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9)
 FILE = str(ROOT / "examples/replay_check.py") + ":ReplayCheck"
@@ -130,22 +131,26 @@ P.to_csv(OUT / "tuning_parts.csv", index=False, float_format="%.6g")
 print(P.round(3).to_string())
 
 # other costs of the two errors, in the official run of the gate with its default settings
-if not (OFFICIAL / "decisions.csv").exists():
-    raise SystemExit(f"{OFFICIAL} is missing. Run: python -m replaygate benchmark --gate examples/replay_check.py:ReplayCheck --out {OFFICIAL}")
-run, ref_run = (json.loads((x / "run.json").read_text()) for x in (OFFICIAL, OUT))
-assert not run["quick"] and all(run[k] == ref_run[k] for k in ("config", "grading", "datasets", "replicates")), "the two runs use different settings"
-official, ref = (pd.read_csv(x / "decisions.csv").query("traffic == 'english-80' and kind == 'release'") for x in (OFFICIAL, OUT))
-mine = official["gate"].iloc[0]
+ref, ref_run = pd.read_csv(OUT / "decisions.csv").query("traffic == 'english-80' and kind == 'release'"), json.loads((OUT / "run.json").read_text())
 sc, rows = Scorer(load_labels(), n_boot=2000), []
-for b in sorted(official["budget"].unique()):
-    dr = {g: sc.draws(sc.align(x[(x["gate"] == g) & (x["budget"] == b)])) for x, gates in ((official, [mine]), (ref, NAMES)) for g in gates}
-    for w in WEIGHTS:
-        cost = {g: w * d["shipped_harm"] + (1 - w) * d["blocked_harmless"] for g, d in dr.items()}
-        best = min(NAMES, key=lambda g: cost[g][0])
-        d = cost[mine] - cost[best]
-        lo, hi = interval(d)
-        rows.append({"budget": b, "weight_harmful_shipped": w, "gate": mine, "cost": float(cost[mine][0]), "best_reference": best,
-                     "best_reference_cost": float(cost[best][0]), "difference": float(d[0]), "lo": lo, "hi": hi})
+dr = {(g, b): sc.draws(sc.align(ref[(ref["gate"] == g) & (ref["budget"] == b)])) for g in NAMES for b in sorted(ref["budget"].unique())}
+for folder, file in OFFICIAL.items():
+    path = ROOT / "results/gates" / folder
+    if not (path / "decisions.csv").exists():
+        raise SystemExit(f"{path} is missing. Run: python -m replaygate benchmark --gate examples/{file} --out {path}")
+    run = json.loads((path / "run.json").read_text())
+    assert not run["quick"] and all(run[k] == ref_run[k] for k in ("config", "grading", "datasets", "replicates")), "the two runs use different settings"
+    official = pd.read_csv(path / "decisions.csv").query("traffic == 'english-80' and kind == 'release'")
+    gate = official["gate"].iloc[0]
+    for b in sorted(official["budget"].unique()):
+        own = sc.draws(sc.align(official[official["budget"] == b]))
+        for w in WEIGHTS:
+            cost = {g: w * d["shipped_harm"] + (1 - w) * d["blocked_harmless"] for g, d in (("own", own), *((n, dr[(n, b)]) for n in NAMES))}
+            best = min(NAMES, key=lambda g: cost[g][0])
+            d = cost["own"] - cost[best]
+            lo, hi = interval(d)
+            rows.append({"budget": b, "weight_harmful_shipped": w, "gate": gate, "cost": float(cost["own"][0]), "best_reference": best,
+                         "best_reference_cost": float(cost[best][0]), "difference": float(d[0]), "lo": lo, "hi": hi})
 W = pd.DataFrame(rows)
 W.to_csv(OUT / "tuning_costs.csv", index=False, float_format="%.6g")
 print(W[W["budget"].isin([250, 1000, 4000])].round(3).to_string())

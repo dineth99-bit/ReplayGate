@@ -101,13 +101,13 @@ versions and languages, so that it inflated some of the largest measured harms:
 
 | 4-bit instead of 16-bit weights | Answer before the working, 16-bit | 4-bit | Harm, version 1.0.0 | Harm, version 2.0.0 | Harm as corrected by two judges |
 |---|---|---|---|---|---|
-| Llama-3.1-8B, Chinese, MGSM-Rev2 | 9% | 66% | 39.3 points | 16.1 points | 16.1 [16.1, 16.1] |
-| Qwen3-8B, Swahili, MGSM-Rev2 | 3% | 68% | 22.8 points | 16.1 points | 12.8 [8.2, 17.4] |
-| Llama-3.1-8B, Chinese, our items | 12% | 58% | 6.4 points | 1.9 points | 0.3 [-3.0, 3.5] |
-| Qwen3-8B, Swahili, our items | 7% | 47% | 16.3 points | 11.1 points | 9.5 [6.2, 12.7] |
+| Llama-3.1-8B, Chinese, MGSM-Rev2 | 9% | 66% | 39.3 points | 16.1 points | 16.1 [7.6, 24.6] |
+| Qwen3-8B, Swahili, MGSM-Rev2 | 3% | 68% | 22.8 points | 16.1 points | 12.8 [2.8, 21.6] |
+| Llama-3.1-8B, Chinese, our items | 12% | 58% | 6.4 points | 1.9 points | 0.3 [-9.1, 8.9] |
+| Qwen3-8B, Swahili, our items | 7% | 47% | 16.3 points | 11.1 points | 9.5 [0.1, 18.1] |
 
-(Used items, temperature 0.7, all stored runs. In the first row the judges changed no grade of the sample, so the interval has
-no width.) Parser v3.0 changed 11,643 readings (1.2%) and 6,191 grades (0.7%): 4,559 from wrong to right and 1,632 from
+(Used items, temperature 0.7, all stored runs. The intervals combine the Wilson intervals of the rates of changed grades in 120
+responses per row, so they are wide, also in the first row, where the judges changed no grade of the sample.) Parser v3.0 changed 11,643 readings (1.2%) and 6,191 grades (0.7%): 4,559 from wrong to right and 1,632 from
 right to wrong. Four of the 105 transitions are no longer harmful.
 
 That the 4-bit versions answer first so often is a finding of its own. It is limited to some pairs of model and language.
@@ -275,6 +275,8 @@ Llama 3.2. Gemma outputs are subject to the Gemma Terms of Use.
 A change of the data, of the grader or of the reference gates gives a new version number and regenerated result files.
 Corrections are listed here with their date:
 
+- **2.2.1 (29 December 2026): no change of the banks, the labels or the scores.** New are a second interval for the corrected harm in the audit
+  of the grader (`grading_audit/v3/harm.csv`) and a test of how the results of the prompt track depend on its uncertain labels.
 - **2.2.0 (29 December 2026): new banks for the prompt track, no change of the main bank.** The labels and the scores of the reference gates
   on the 105 transitions are those of 2.0.0. New are `banks/prompts_<dataset>.npz`, `protocol/`, `results/prompt_changes/` and one
   submitted gate.

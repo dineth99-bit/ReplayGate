@@ -199,8 +199,27 @@ def test_the_harm_under_both_parsers_follows_from_the_cells():
         for name, col in (("harm_v22", "fail_rate_v22"), ("harm_v3", "fail_rate")):
             assert r[name] == pytest.approx(c.loc[(ds, l, "q4"), col] - c.loc[(ds, l, "bf16"), col], abs=2e-6)
         assert r["judged_from_v3_lo"] - 1e-9 <= r["harm_v3"] <= r["judged_from_v3_hi"] + 1e-9        # in line with the judges
+        for v in ("v3", "v22"):                                                                    # the second interval has a width
+            assert r[f"judged_from_{v}_wilson_hi"] - r[f"judged_from_{v}"] > 0.05 < r[f"judged_from_{v}"] - r[f"judged_from_{v}_wilson_lo"]
+        assert r["judged_from_v3_wilson_lo"] < r["harm_v3"] < r["judged_from_v3_wilson_hi"]
     # Llama-3.1-8B, Chinese, MGSM-Rev2: 0.726 - 0.332667 under parser v2.2 and 0.454667 - 0.294 under v3.0
     assert h.loc[("mgsm", "zh"), ["harm_v22", "harm_v3"]].astype(float).tolist() == pytest.approx([0.393333, 0.160667], abs=2e-6)
+
+
+def test_the_interval_of_a_correction_has_a_width_when_no_grade_changes():
+    none = pd.Series(np.zeros(60))
+    # 0 of 60: the upper end of the Wilson interval is z^2 / (n + z^2) = 3.8415 / 63.8415 = 0.06017; two such rates can move each end
+    assert ga.wilson(0, 60) == pytest.approx((0, 0.060172), abs=1e-5)
+    assert g3.shift_interval({"q4": none, "bf16": none}) == pytest.approx((0, -0.060172 * 2 ** 0.5, 0.060172 * 2 ** 0.5), abs=1e-5)
+    # 6 of 60 grades of the 4-bit version change to a fail: Wilson 0.04663 to 0.20146, the other three rates are 0
+    six = pd.Series([1.0] * 6 + [0.0] * 54)
+    value, lo, hi = g3.shift_interval({"q4": six, "bf16": none})
+    assert value == pytest.approx(0.1)
+    assert (value - lo) ** 2 == pytest.approx((0.1 - 0.04663) ** 2 + 2 * 0.060172 ** 2, abs=1e-5)
+    assert (hi - value) ** 2 == pytest.approx((0.20149 - 0.1) ** 2 + 0.060172 ** 2, abs=1e-5)
+    # the same change in both versions does not move the correction, and the signs of the two versions are opposite
+    assert g3.shift_interval({"q4": six, "bf16": six})[0] == pytest.approx(0)
+    assert g3.shift_interval({"q4": none, "bf16": six})[1:] == pytest.approx((-hi, -lo))
 
 
 # ------------------------------------------------------------------------------------------ the leaderboard

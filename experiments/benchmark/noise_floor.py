@@ -1,4 +1,5 @@
 """How low can the decision error of a gate be? The labels are estimates, so even a perfect gate disagrees with some of them.
+The values below are estimates for this bank. None of them is a lower bound for every gate.
 
   noise_floor.csv   the decision error against the released labels of
     separate runs    the rule for harm applied to all runs that are not reference runs (five per item on our dataset, four on

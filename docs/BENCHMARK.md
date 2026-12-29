@@ -206,7 +206,8 @@ certainty of their label: most quantized versions that ship at 4,000 calls have 
 
 If harmful transitions are rarer or more common than one in two, or if one kind of error costs more, weight the two
 rates differently. `experiments/benchmark/sensitivity.py` does this for the reference gates (`weights.csv`), and
-`experiments/benchmark/case_study.py` for the example gate, with paired intervals (`tuning_costs.csv`).
+`experiments/benchmark/case_study.py` for `replay + check` and `fixed questions`, with paired intervals (`tuning_costs.csv`). With
+4,000 calls, `fixed questions` has the lowest weighted error at every weight; with 250 calls, it is above the best reference gate at every weight.
 
 The 105 transitions are not independent: they share 19 configurations. Intervals for the scores therefore come from a
 bootstrap over candidate configurations, not over transitions. All gates share the bootstrap draws, so differences between gates can be
@@ -227,6 +228,10 @@ suite, not per decision. They are reported separately in `decisions.csv` (`suite
 | labels that are estimated again from the runs outside the reference | 7.8% (1.8 to 14.4) |
 | the rule for harm on all gate runs of the bank, without a budget | 12.0% (2.4 to 21.8) |
 | `fixed questions`, the best gate at 4,000 calls | 11.6% |
+
+The first value is a mean over 1,000 simulated label sets, with their 95% range. The failure rates of all stored runs serve as the
+truth there, and the labels are drawn from as many runs as the reference has. All of these are estimates for this bank, not lower
+bounds for every gate.
 
 **Few harmless transitions.** *Harmless blocked* is a mean over 31 transitions: 12 start from Qwen3-8B, 11 from Llama-3.1-8B, 7 from
 Gemma-3-12B and one from Qwen3-30B-A3B. For the gates with a suite, a few of them carry most of the blocks. `replay` at 4,000 calls
@@ -250,7 +255,8 @@ this work is not part of the budget. `experiments/benchmark/production_volume.py
 
 A suite has 25, 39, 55, 103 and 157 tests on average. With 250 calls, the lead of `replay` over `balanced` is 4.4 points with
 1,000 answers (-3.6 to 10.0), 8.0 with 4,000 (-2.7 to 15.2) and 9.9 with 40,000 (0.0 to 16.4). So past failures are a good choice
-for few calls only if many answers are graded already.
+for few calls only if many answers are graded already. There is no clear cutoff: with 1,000 answers the interval of the lead still
+includes zero, so check on your own data that past failures help.
 
 ### Questions that the gate never saw
 
@@ -430,7 +436,9 @@ test needs new transitions, models or items. The [prompt track](#the-prompt-trac
   real model.
 - **`early stopping`** (`examples/early_stopping.py`). A balanced set of questions, each used once, with a look at the results after
   every 100 calls. An ordinary test must not be used in this way: repeated after every batch, it blocks 12.5% of the unchanged
-  pairs at a budget of 4,000 calls. The gate uses a sequential version of McNemar's test (an e-process) that may be read at any time. It
+  pairs at a budget of 4,000 calls. The gate uses a sequential version of McNemar's test (an e-process) that may be read at any time. Its bound on
+  false blocks assumes that, given all earlier outcomes, the next question on which the versions differ is newly wrong with
+  probability at most 1/2. An unchanged model meets this; a version that is no worse on average need not. It
   blocks 0.9%, and it spends 985 calls on a harmful transition instead of 1,684 for the same tests with one look at the end.
   The price is a decision error of 22.1% instead of 18.0%.
 
@@ -452,9 +460,11 @@ python experiments/prompt_changes/score.py        # writes results/prompt_change
 | `predictions.csv` | the five predictions, with the difference, its interval and the verdict |
 | `server_check.csv` | two present prompts, run again with the old seeds, against the stored responses |
 | `after.csv` | comparisons chosen after the outcomes were known: the predictions without each dataset and each deployed model, and other pairs of gates (`after.py`) |
+| `label_changes.csv` | how three leads depend on the labels (`label_changes.py`, chosen after the outcomes were known) |
 | `answer_length.csv` | how long the answers on XQuAD are under each prompt (written by `export.py` from the raw responses) |
 
-28 of the 45 transitions are harmful, 12 of them with hidden harm, and 17 are harmless. All five predictions hold:
+28 of the 45 transitions are harmful, 12 of them with hidden harm, and 17 are harmless. All five predictions have the right sign, and
+eight of the nine intervals behind them exclude zero:
 
 | Prediction | Calls | First | Second | Difference, 95% interval | Verdict |
 |---|---|---|---|---|---|
@@ -472,11 +482,27 @@ python experiments/prompt_changes/score.py        # writes results/prompt_change
 configurations, so they rest on few units. Without any one dataset or deployed model, all signs stay the same.
 
 What does not repeat: with 4,000 calls, `replay` has a clearly higher decision error than `stratified` on the main track, but not here
-(0.8 points, -5.3 to 8.0). `replay x3` is even the best reference gate, without a clear lead (-1.7 points, -10.0 to 8.5). Every
+(0.8 points, -5.3 to 8.0). `replay x3` is even the best reference gate (27.4%), without a clear lead over `stratified` (-1.7 points,
+-10.0 to 8.5), and the lead of `replay + check` over it is not clear either (-4.4 points, -12.8 to 2.0). Every
 valid gate has a higher decision error than on the main track.
 
 The largest changes are on XQuAD, up to 25.6 points. The task asks for a short phrase, and the prompt decides how often a
 model answers with a whole sentence instead.
+
+**Most labels of this track are uncertain.** Only 13 of the 45 are certain, 12 of the harmful ones and one of the harmless ones. The four
+transitions that make up 96% of the blocks of harmless transitions by `replay` at 4,000 calls all have uncertain labels.
+`label_changes.py` keeps all decisions and changes only the labels. This test was chosen after the outcomes were known. Lead in
+points at 4,000 calls:
+
+| Lead | As released | One wrong label | Two | Three | Labels drawn anew, 95% range | Sets with a positive lead |
+|---|---|---|---|---|---|---|
+| `replay + check` over `stratified` | 6.0 | 3.6 | 1.2 | -0.7 | 5.9 (3.7 to 7.5) | 100% |
+| `fixed questions` over `stratified` | 5.2 | 1.3 | -1.9 | -5.0 | 3.2 (-0.1 to 8.9) | 97% |
+| `replay + check` over `replay x3` | 4.4 | 1.4 | -1.2 | -3.7 | 4.1 (-0.8 to 8.3) | 92% |
+
+The columns with wrong labels show the choice among the 32 uncertain labels that hurts the lead most. For the first lead, 9 of the
+4,960 choices of three labels turn it around. The last two columns draw all labels anew from the failure rates of all stored
+runs, 1,000 times; on average, 4.9 of the 45 labels then differ.
 
 **Where the replay suites come from.** The bugs are failures of an earlier version, here a smaller model of the same
 family, that the baseline passes in a verification run. In 20 of the 105 transitions the candidate is that very model. Its own

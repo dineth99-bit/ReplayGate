@@ -1,0 +1,13 @@
+part,first,second,budget,transitions,uncertain,lead,changed,sets,value,not_positive,lo,hi
+worst case,replay + check,stratified,4000,45,32,0.0604202,1,32,0.0356019,0,,
+worst case,replay + check,stratified,4000,45,32,0.0604202,2,496,0.0120597,0,,
+worst case,replay + check,stratified,4000,45,32,0.0604202,3,4960,-0.0074,9,,
+redrawn,replay + check,stratified,4000,45,32,0.0604202,4.918,1000,0.0588589,0,0.0374905,0.0747038
+worst case,fixed questions,stratified,4000,45,32,0.0518803,1,32,0.0134375,0,,
+worst case,fixed questions,stratified,4000,45,32,0.0518803,2,496,-0.0190231,10,,
+worst case,fixed questions,stratified,4000,45,32,0.0518803,3,4960,-0.0498611,259,,
+redrawn,fixed questions,stratified,4000,45,32,0.0518803,4.918,1000,0.0324806,30,-0.000774338,0.0885991
+worst case,replay + check,replay x3,4000,45,32,0.0438078,1,32,0.0137015,0,,
+worst case,replay + check,replay x3,4000,45,32,0.0438078,2,496,-0.0120833,3,,
+worst case,replay + check,replay x3,4000,45,32,0.0438078,3,4960,-0.0373733,79,,
+redrawn,replay + check,replay x3,4000,45,32,0.0438078,4.918,1000,0.0410107,80,-0.00756373,0.0827514

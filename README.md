@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-2.2.0-blue" alt="Version 2.2.0"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-2.2.1-blue" alt="Version 2.2.1"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python 3.10 or later"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-Apache--2.0-green" alt="Code licence: Apache 2.0"></a>
   <a href="#licences"><img src="https://img.shields.io/badge/data-CC%20BY%204.0%20%7C%20CC%20BY--SA%204.0%20%7C%20Apache--2.0-green" alt="Data licences: CC BY 4.0, CC BY-SA 4.0 and Apache 2.0"></a>
@@ -46,7 +46,7 @@ a change does to users. Every decision is therefore scored against runs that the
 under the same budget of model calls. A run takes seconds to minutes on a CPU. It needs no GPU, no model server and no
 download.
 
-| | In version 2.2.0 |
+| | In version 2.2.1 |
 |---|---|
 | **Decisions** | 105 transitions between model configurations and 85 unchanged pairs. Every gate decides 200 times on each transition and 100 times on each unchanged pair |
 | **Kinds of change** | quantization (40), another model (35), a smaller model (20), weaker retrieval (9), a prompt fix (1) |
@@ -156,7 +156,7 @@ interface, three statistical traps to avoid, and the steps to run the benchmark 
 
 ## Leaderboard
 
-Benchmark version 2.2.0, error level 5%, 80% English traffic. All rates are in percent, and lower is better. The last
+Benchmark version 2.2.1, error level 5%, 80% English traffic. All rates are in percent, and lower is better. The last
 four columns are at 4,000 model calls per decision.
 
 | Gate | Decision error, 250 calls | 1,000 calls | 4,000 calls | On certain labels | Harmful shipped | Harmless blocked | Unchanged blocked |
@@ -204,9 +204,11 @@ four columns are at 4,000 model calls per decision.
   | *replay + check* | +2.1 (-3.3 to 6.4) | -3.5 (-7.8 to 2.8) | **-4.5 (-8.4 to -1.4)** |
   | *fixed questions* | **+18.3 (7.5 to 27.1)** | +1.9 (-1.3 to 6.1) | **-6.0 (-12.1 to -1.5)** |
   | *early stopping* | **+16.4 (5.2 to 24.5)** | **+4.4 (0.9 to 8.8)** | +4.4 (-1.7 to 9.6) |
-- **No gate can reach zero.** The labels are estimates. A simulated gate that knows the true class of every transition has a
-  decision error of 5.3%, and labels that are estimated a second time from other runs disagree with the released ones like a
-  gate with an error of 7.8% (1.8 to 14.4). The best gate reaches 11.6% (`results/benchmark/noise_floor.csv`).
+- **Even a perfect gate does not reach zero.** The labels are estimates. In a simulation that takes the failure rates of all
+  stored runs as the truth, a gate that knows the true classes has a mean decision error of 5.3% (95% range 2.0 to 9.1). This
+  is an estimate, not a lower bound for every gate. Labels that are estimated a second time from other runs disagree with the
+  released ones like a gate with an error of 7.8% (1.8 to 14.4). The best gate reaches 11.6%
+  (`results/benchmark/noise_floor.csv`).
 - **Large budgets repeat responses.** On the public datasets, a pair of versions has only 1,600 to 3,000 different stored
   responses that a gate can see. At 4,000 calls more than half of the calls of `stratified` return a response that it has
   already seen. With 24 later runs per item instead of two, which exist for 52 of the 82 public transitions, most errors
@@ -247,7 +249,8 @@ python reproduction/leaderboard.py
   error at 4,000 calls is then no longer clearly higher (2.6 points, -1.2 to 5.9). `results/benchmark/harmless*.csv`
 - **Replay needs many graded production answers.** The suites come from 4,000 production answers whose correctness is known.
   With 250 of them, `replay` at 250 calls is no better than `balanced`, which needs no past failures (35.5% against 33.3%).
-  With 1,000 it is 4.4 points better (-3.6 to 10.0), with 4,000 8.0 (-2.7 to 15.2) and with 40,000 9.9 (0.0 to 16.4).
+  With 1,000 it is 4.4 points better (-3.6 to 10.0), with 4,000 8.0 (-2.7 to 15.2) and with 40,000 9.9 (0.0 to 16.4). So try
+  past failures if you already grade many production answers, and check on your own data that they help.
   *replay + check* at 4,000 calls is clearly ahead of every gate without a suite from 500 answers on.
   `results/benchmark/production_volume.csv`
 - **The best reference gate depends on the budget.** With 250 calls the two replay gates are best (25.2% and 25.3%).
@@ -279,13 +282,17 @@ python reproduction/leaderboard.py
   significant result blocks 12.5% of the unchanged pairs at a budget of 4,000 calls. *early stopping* uses an anytime-valid
   test: it blocks 0.9% and spends 42% fewer calls on harmful transitions than the same tests with one look at the end. Its
   decision error is higher (22.1% against 18.0%). `results/benchmark/early_stopping.csv`
-- **The main findings hold on 45 new changes of the prompt.** Five predictions were fixed before the first of the 450,040 new
-  responses existed ([data/protocol/PROMPT_TRACK.md](data/protocol/PROMPT_TRACK.md)). All five hold, four of them clearly. With
+- **The main findings point the same way on 45 further changes of the prompt.** Five predictions were fixed before the first of the
+  450,040 new responses existed ([data/protocol/PROMPT_TRACK.md](data/protocol/PROMPT_TRACK.md)). All five have the right sign, and
+  eight of the nine intervals behind them exclude zero. With
   4,000 calls, the decision error of *replay + check* is 23.0% against 29.1% for `stratified` (6.0 points lower, 3.4 to 9.0), and
   that of *fixed questions* is 23.9% (5.2 points lower, -0.7 to 12.2, not clear). With 250 calls, `replay` ships 41.9% of the
   harmful transitions, and `representative`, `balanced` and `per-language` ship 78% to 88%. With 4,000 calls it blocks 20.1% of
   the harmless ones, and those three at most 2.3%. One finding does not repeat: with 4,000 calls, `replay` is not clearly worse
-  than `stratified` (0.8 points, -5.3 to 8.0). The intervals rest on nine new configurations.
+  than `stratified` (0.8 points, -5.3 to 8.0). The best reference gate is `replay x3` (27.4%), and the lead of *replay + check*
+  over it is not clear (4.4 points, -2.0 to 12.8). The intervals rest on nine new configurations of the same models and
+  questions, and 32 of the 45 labels are uncertain: the lead of *replay + check* over `stratified` survives any two wrong
+  labels, but some choices of three turn it around.
   `results/prompt_changes/`, [guide](docs/BENCHMARK.md#the-prompt-track)
 
 <p align="center">
@@ -539,15 +546,15 @@ The [data card](data/DATA_CARD.md) has the complete list.
 
 ```bash
 pip install -e ".[test]"
-pytest -q                 # 409 tests, about a minute
+pytest -q                 # 413 tests, about a minute
 ```
 
 The tests include an end-to-end run against a fake model server. Python 3.10 or later is required. With the pinned
 versions of `requirements.txt`, a rerun gives byte-identical result files.
 
-This is version 2.2.0 of the benchmark, the version of the paper. Results are comparable within a major version: a
+This is version 2.2.1 of the benchmark, the version of the paper. Results are comparable within a major version: a
 change to the bank, the grader, the pools, the thresholds or the scores raises it. Versions 2.1.0,
-2.1.1 and 2.2.0 have the same main bank and the same reference scores as 2.0.0. They add submitted gates, analyses, a third
+2.1.1, 2.2.0 and 2.2.1 have the same main bank and the same reference scores as 2.0.0. They add submitted gates, analyses, a third
 judge in the audit of the grader, and the prompt track with banks of its own. Version 2.0.0 corrected the grader, so the scores
 of 1.0.0 are not comparable. [CHANGELOG.md](CHANGELOG.md) lists the changes.
 
@@ -561,7 +568,7 @@ machine-readable form.
   title        = {{ReplayGate}: A Benchmark for Reliable Multilingual {LLM} Release Decisions},
   author       = {Jayakody, Dineth},
   year         = {2026},
-  note         = {Version 2.2.0},
+  note         = {Version 2.2.1},
   howpublished = {\url{https://github.com/dineth99-bit/ReplayGate}}
 }
 ```

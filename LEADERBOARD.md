@@ -102,4 +102,4 @@ paper. They were designed with results of this benchmark, so their scores are op
   It saves calls and has a higher decision error than the same tests with one look at the end
   (`experiments/benchmark/early_stopping.py`).
 
-Benchmark version 2.2.0. Written by `reproduction/leaderboard.py` from `results/benchmark/` and `results/gates/`. Every gate decides 200 times on each transition and 100 times on each unchanged pair, with the same call budget. A transition is a change from one stored model configuration to another: the responses are real, the traffic and the decisions are replayed, and no configuration was deployed to users.
+Benchmark version 2.2.1. Written by `reproduction/leaderboard.py` from `results/benchmark/` and `results/gates/`. Every gate decides 200 times on each transition and 100 times on each unchanged pair, with the same call budget. A transition is a change from one stored model configuration to another: the responses are real, the traffic and the decisions are replayed, and no configuration was deployed to users.

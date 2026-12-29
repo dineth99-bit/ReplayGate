@@ -77,4 +77,8 @@ None at the time of freezing. Later:
   the other two judges, so it is not documented that every packet had a fresh context. Its judgments are in `later_judges/`
   and are scored apart (`later_judges.csv`, `later_judges_harm.csv`). The main results stay those of the two planned judges:
   asking for the agreement of three judges instead of two can only lower the rate of changed grades.
+- **A second interval for question 2 was added after the results were known.** The normal interval of the plan has no width when
+  the judges change no sampled grade, as for Llama-3.1-8B in Chinese on MGSM-Rev2. `harm.csv` keeps it, and next to it gives an
+  interval from the Wilson intervals of the four rates of changed grades behind each correction (to a fail and to a pass, with 4
+  and with 16 bits), combined by Newcombe's method. The paper reports the second one, which is wider wherever few grades change.
 - Nothing else changed: no judgment, no weight and no line of the parser.

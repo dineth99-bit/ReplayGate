@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "replaygate"
-version = "2.2.0"
+version = "2.2.1"
 description = "A benchmark for LLM release gates: false blocks, missed regressions and evaluation cost, replayed from stored outcomes"
 readme = "README.md"
 requires-python = ">=3.10"

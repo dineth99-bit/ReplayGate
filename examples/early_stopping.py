@@ -4,8 +4,11 @@ A test with a fixed sample must not be read before the sample is complete: whoev
 p-value below 5% blocks far more than 5% of unchanged models. An anytime-valid test may be read after every batch. This gate
 uses the sequential version of the exact McNemar test. Among the questions on which the two versions differ, an unchanged
 model is newly wrong with probability 1/2. The evidence is the likelihood ratio against that, averaged over all probabilities
-above 1/2 (a mixture e-process). Its expected value never exceeds 1 if the new version is not worse, whenever one stops, so
-evidence of 1/alpha is reached with probability at most alpha (Ville's inequality).
+above 1/2 (a mixture e-process). Its expected value never exceeds 1, whenever one stops, if the following holds: given all
+earlier outcomes, the next question on which the versions differ is newly wrong with probability at most 1/2. Evidence of
+1/alpha is then reached with probability at most alpha (Ville's inequality). An unchanged model meets this condition. A new
+version that is no worse on average need not meet it, because the questions are drawn without replacement and the change can
+differ between them.
 
 One process per language and one for all languages together are averaged, which again gives a valid process, and the gate blocks when
 the average reaches 1/alpha. Every language gets the same number of questions. Each question is used once, because the bank stores
