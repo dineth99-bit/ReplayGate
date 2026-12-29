@@ -6,8 +6,9 @@ measured harm most.
 
   sample    draws the sample from the raw response databases of release 1.0.0, whose stored readings are those of parser
             v2.2, and writes sample.csv, population.csv, population.json, cells.csv, packets/ and FROZEN.sha256
-  analyze   scores all judgments under judgments/<judge>/ and writes results.csv, summary.csv, disagreements.csv, harm.csv
-            and parsers.csv
+  analyze   scores the judgments of the two planned judges under judgments/<judge>/ and writes results.csv, summary.csv,
+            disagreements.csv, harm.csv and parsers.csv; judges that were added later, under later_judges/<judge>/, are
+            scored apart, in later_judges.csv and later_judges_harm.csv, so the planned results do not change
 
 Usage: python experiments/benchmark/grading_audit_v3.py sample --raw data/raw
        python experiments/benchmark/grading_audit_v3.py analyze"""
@@ -176,6 +177,33 @@ def parsers(s: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def later_judges(s: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Every judge that was added after the two planned ones: alone, against each planned judge, and together with both.
+    "confirmed": all three give the same final answer, and it changes the grade."""
+    planned, rows, harms = sorted(d.name for d in (OUT / "judgments").iterdir() if d.is_dir()), [], []
+    kind, lang = s["answer_type"].tolist(), s["language"].tolist()
+    parsed = [None if pd.isna(p) else p for p in s["parsed"]]
+    read = {j: [v or None for v in s[j]] for j in planned}
+    bank, w = (s["part"] == "bank").to_numpy(), s.loc[s["part"] == "bank", "weight"]
+    for d in sorted(d for d in (OUT / "later_judges").iterdir() if d.is_dir()):
+        name, got = d.name, ga.read_judgments(d)
+        assert name.startswith("judge_") and name not in planned and sorted(got["id"]) == sorted(s["id"]), f"{d}: name or responses are wrong"
+        mine = [ga.canon(a, t) for a, t in zip(got.set_index("id").reindex(s["id"])["answer"], kind)]
+        same = lambda other: np.array([ga.same(a, b, t, l) for a, b, t, l in zip(other, mine, kind, lang)])  # noqa: E731
+        right = np.array([bool(v is not None and answers._correct({"answer_type": t, "answer": g, "language": l}, v))
+                          for v, t, g, l in zip(mine, kind, s["gold"], lang)])
+        fail = (s["fail"] == 1).to_numpy()
+        change, everyone = right == fail, s["judges_agree"].to_numpy(bool) & np.all([same(read[j]) for j in planned], axis=0)
+        confirmed = everyone & change & s["consensus_grade_change"].to_numpy(bool)
+        for judge, what, x in ((name, "misread", ~same(parsed)), (name, "grade_change", change), (name, "false_pass", change & ~fail),
+                               (name, "false_fail", change & fail), (name, "no_final_answer", np.array([v is None for v in mine])),
+                               *((f"{j}+{name}", "grade_agreement", right == s[f"{j}_pass"].to_numpy(bool)) for j in planned),
+                               ("+".join((*planned, name)), "judges_agree", everyone), ("+".join((*planned, name)), "confirmed_grade_change", confirmed)):
+            rows.append({"judge": judge, "measure": what} | ga.rate(x[bank], w))
+        harms.append(harm(s.drop(columns=[f"{j}_pass" for j in planned]).assign(**{f"{name}_pass": right})).assign(judge=name))
+    return pd.DataFrame(rows), pd.concat(harms, ignore_index=True)
+
+
 def analyze() -> None:
     ga.OUT = OUT
     s = ga.analyze(only="bank")
@@ -185,6 +213,10 @@ def analyze() -> None:
     H = harm(s)
     H.to_csv(OUT / "harm.csv", index=False, float_format="%.6g")
     print(H.round(3).T.to_string())
+    if (OUT / "later_judges").exists():
+        for x, f in zip(later_judges(s), ("later_judges.csv", "later_judges_harm.csv")):
+            x.to_csv(OUT / f, index=False, float_format="%.6g")
+            print(x.round(4).to_string(index=False))
 
 
 if __name__ == "__main__":

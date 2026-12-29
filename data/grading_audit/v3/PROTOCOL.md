@@ -72,4 +72,9 @@ None at the time of freezing. Later:
   `judge_a` and `judge_b` therefore stand for different models in the folders `v2/` and `v3/`.
 - **One comparison was added after the results were known.** `parsers.csv` gives the share of changed grades for parser v2.2 on the same 520 responses, next
   to that of parser v3.0. The plan had only the rate of v3.0. The definition of a changed grade is the one of the plan.
+- **A judge of another provider was added after the results were known.** `judge_c` read all 1,000 responses on 28 December
+  2026, with the same instructions and packets. It was started by hand in an interface of its provider and not by the setup of
+  the other two judges, so it is not documented that every packet had a fresh context. Its judgments are in `later_judges/`
+  and are scored apart (`later_judges.csv`, `later_judges_harm.csv`). The main results stay those of the two planned judges:
+  asking for the agreement of three judges instead of two can only lower the rate of changed grades.
 - Nothing else changed: no judgment, no weight and no line of the parser.

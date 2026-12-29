@@ -173,6 +173,24 @@ def test_the_results_of_the_third_audit_follow_from_the_stored_judgments(tmp_pat
         assert (tmp_path / f).read_bytes() == (AUDIT3 / f).read_bytes(), f
 
 
+def test_a_later_judge_is_scored_apart_and_leaves_the_planned_results_alone(tmp_path, monkeypatch):
+    for f in ("sample.csv", "cells.csv", "population.csv", "population.json"):
+        (tmp_path / f).write_bytes((AUDIT3 / f).read_bytes())
+    for d in ("judgments", "later_judges"):
+        (tmp_path / d).symlink_to(AUDIT3 / d)
+    monkeypatch.setattr(g3, "OUT", tmp_path)
+    monkeypatch.setattr(g3.ga, "OUT", tmp_path)
+    g3.analyze()
+    for f in ("summary.csv", "harm.csv", "parsers.csv", "later_judges.csv", "later_judges_harm.csv"):
+        assert (tmp_path / f).read_bytes() == (AUDIT3 / f).read_bytes(), f
+    x = pd.read_csv(tmp_path / "later_judges.csv").set_index(["judge", "measure"])
+    planned = pd.read_csv(tmp_path / "summary.csv").set_index(["by", "level", "judge", "measure"]).loc[("all", "all")]
+    assert x.loc[("judge_c", "false_pass"), "events"] + x.loc[("judge_c", "false_fail"), "events"] == x.loc[("judge_c", "grade_change"), "events"] == 29
+    three = "judge_a+judge_b+judge_c"                       # more judges can only agree less often, so they are not merged with the planned two
+    assert x.loc[(three, "judges_agree"), "estimate"] <= planned.loc[("all", "judges_agree"), "estimate"]
+    assert x.loc[(three, "confirmed_grade_change"), "estimate"] <= planned.loc[("consensus", "grade_change"), "estimate"]
+
+
 def test_the_harm_under_both_parsers_follows_from_the_cells():
     c = pd.read_csv(AUDIT3 / "cells.csv").set_index(["dataset", "language", "bits"])
     h = pd.read_csv(AUDIT3 / "harm.csv").set_index(["dataset", "language"])

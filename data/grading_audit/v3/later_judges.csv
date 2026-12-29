@@ -1,0 +1,10 @@
+judge,measure,estimate,lo,hi,n,events,n_eff
+judge_c,misread,0.0418926,0.0209187,0.0821317,520,68,178.85
+judge_c,grade_change,0.0190359,0.00690222,0.0513961,520,29,178.85
+judge_c,false_pass,0.00342756,0.000421025,0.027317,520,9,178.85
+judge_c,false_fail,0.0156084,0.00513417,0.0464532,520,20,178.85
+judge_c,no_final_answer,0.0464791,0.0240336,0.087997,520,66,178.85
+judge_a+judge_c,grade_agreement,0.993731,0.967897,0.998802,520,511,178.85
+judge_b+judge_c,grade_agreement,0.994092,0.96849,0.998916,520,510,178.85
+judge_a+judge_b+judge_c,judges_agree,0.988997,0.960424,0.997005,520,500,178.85
+judge_a+judge_b+judge_c,confirmed_grade_change,0.0138937,0.00430193,0.0439282,520,21,178.85

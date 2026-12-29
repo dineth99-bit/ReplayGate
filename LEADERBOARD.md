@@ -93,4 +93,4 @@ paper. Both were designed with results of this benchmark, so their scores are op
   runs as noise. It was written to exploit that the questions of a gate also define the labels. With 4,000 calls it has the
   lowest decision error, and also on questions that it never saw. There its error is 4.3 points higher.
 
-Benchmark version 2.1.0. Written by `reproduction/leaderboard.py` from `results/benchmark/` and `results/gates/`. Every gate decides 200 times on each transition and 100 times on each unchanged pair, with the same call budget. A transition is a change from one stored model configuration to another: the responses are real, the traffic and the decisions are replayed, and no configuration was deployed to users.
+Benchmark version 2.1.1. Written by `reproduction/leaderboard.py` from `results/benchmark/` and `results/gates/`. Every gate decides 200 times on each transition and 100 times on each unchanged pair, with the same call budget. A transition is a change from one stored model configuration to another: the responses are real, the traffic and the decisions are replayed, and no configuration was deployed to users.

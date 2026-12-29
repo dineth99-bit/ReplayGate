@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-2.1.0-blue" alt="Version 2.1.0"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-2.1.1-blue" alt="Version 2.1.1"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python 3.10 or later"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-Apache--2.0-green" alt="Code licence: Apache 2.0"></a>
   <a href="#licences"><img src="https://img.shields.io/badge/data-CC%20BY%204.0%20%7C%20CC%20BY--SA%204.0%20%7C%20Apache--2.0-green" alt="Data licences: CC BY 4.0, CC BY-SA 4.0 and Apache 2.0"></a>
@@ -46,7 +46,7 @@ a change does to users. Every decision is therefore scored against runs that the
 under the same budget of model calls. A run takes seconds to minutes on a CPU. It needs no GPU, no model server and no
 download.
 
-| | In version 2.1.0 |
+| | In version 2.1.1 |
 |---|---|
 | **Decisions** | 105 transitions between model configurations and 85 unchanged pairs. Every gate decides 200 times on each transition and 100 times on each unchanged pair |
 | **Kinds of change** | quantization (40), another model (35), a smaller model (20), weaker retrieval (9), a prompt fix (1) |
@@ -156,7 +156,7 @@ interface, three statistical traps to avoid, and the steps to run the benchmark 
 
 ## Leaderboard
 
-Benchmark version 2.1.0, error level 5%, 80% English traffic. All rates are in percent, and lower is better. The last
+Benchmark version 2.1.1, error level 5%, 80% English traffic. All rates are in percent, and lower is better. The last
 four columns are at 4,000 model calls per decision.
 
 | Gate | Decision error, 250 calls | 1,000 calls | 4,000 calls | On certain labels | Harmful shipped | Harmless blocked | Unchanged blocked |
@@ -377,10 +377,9 @@ every file and column.
 **What the grades rest on.** A deterministic program grades every response, and it stays the only grader. It reads the last
 answer that a response states. In a blinded audit of 1,000 responses that played no part in its development, two
 language-model judges from one provider agree on the final answer in 99.0% of the bank, and their shared reading changes
-the grade of 1.5% (95% interval 0.5 to 4.5): 1.1% are false fails and 0.3% false passes. No person checked the grades or
-the translations. Version 1.0.0 used an older grader that took some first guesses for final answers. The
-[data card](data/DATA_CARD.md#grading) describes the correction and its effect, and explains how to add a judge from
-another provider.
+the grade of 1.5% (95% interval 0.5 to 4.5): 1.1% are false fails and 0.3% false passes. A judge from a second provider,
+added later, would change 1.9% (0.7 to 5.1). No person checked the grades or the translations. Version 1.0.0 used an older grader that took some first guesses for final answers. The
+[data card](data/DATA_CARD.md#grading) describes the correction and its effect, and explains how to add another judge.
 
 **Raw responses.** Everything that the benchmark needs is in this repository (about 50 MB). The response texts behind the
 outcome banks are a separate download of the release `v2.0.0`:
@@ -494,8 +493,8 @@ budgets. It is not made for ranking models. Keep in mind:
   `results/benchmark/leave_out.csv` shows the main comparisons without each of them.
 - **The bank is finite.** Above 1,000 calls, many calls on the public datasets return a response that the gate has already
   seen. The gates are also tested on the questions that define the labels.
-- **The grader is a program.** Two language-model judges from one provider would change about 1.5% of its grades. No person
-  has checked the grades or the translations of our items.
+- **The grader is a program.** Two language-model judges from one provider would change about 1.5% of its grades, and a
+  judge from another provider 1.9%. No person has checked the grades or the translations of our items.
 - **Short answers, five languages.** All tasks have answers that code can check, and Swahili is the only language here
   that is usually called low-resource.
 
@@ -505,15 +504,15 @@ The [data card](data/DATA_CARD.md) has the complete list.
 
 ```bash
 pip install -e ".[test]"
-pytest -q                 # 388 tests, less than a minute
+pytest -q                 # 389 tests, less than a minute
 ```
 
 The tests include an end-to-end run against a fake model server. Python 3.10 or later is required. With the pinned
 versions of `requirements.txt`, a rerun gives byte-identical result files.
 
-This is version 2.1.0 of the benchmark, the version of the paper. Results are comparable within a major version: a
-change to the bank, the grader, the pools, the thresholds or the scores raises it. Version 2.1.0 has the same data and
-the same reference scores as 2.0.0, and adds a gate and several analyses. Version 2.0.0 corrected the grader, so the scores
+This is version 2.1.1 of the benchmark, the version of the paper. Results are comparable within a major version: a
+change to the bank, the grader, the pools, the thresholds or the scores raises it. Versions 2.1.0 and 2.1.1 have the same
+data and the same reference scores as 2.0.0, and add a gate, several analyses and a third judge in the audit of the grader. Version 2.0.0 corrected the grader, so the scores
 of 1.0.0 are not comparable. [CHANGELOG.md](CHANGELOG.md) lists the changes.
 
 ## Citation
@@ -526,7 +525,7 @@ machine-readable form.
   title        = {{ReplayGate}: A Benchmark for Reliable Multilingual {LLM} Release Decisions},
   author       = {Jayakody, Dineth},
   year         = {2026},
-  note         = {Version 2.1.0},
+  note         = {Version 2.1.1},
   howpublished = {\url{https://github.com/dineth99-bit/ReplayGate}}
 }
 ```

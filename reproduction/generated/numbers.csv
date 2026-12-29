@@ -9241,6 +9241,21 @@ parser-old-revised-n,140,data/grading_audit/v3/parsers.csv,sampled responses
 parser-new-revised,3.6,data/grading_audit/v3/parsers.csv,"changed grades on which both judges agree, parser v3.0, revised responses"
 parser-new-revised-k,5,data/grading_audit/v3/parsers.csv,"the same, sampled responses of 140"
 parser-new-revised-n,140,data/grading_audit/v3/parsers.csv,sampled responses
+later-judge-change,1.9,data/grading_audit/v3/later_judges.csv,"grade_change, judge_c: weighted share of the bank"
+later-judge-change-ci,"[0.7, 5.1]",data/grading_audit/v3/later_judges.csv,"its 95% interval (Wilson, effective sample size)"
+later-judge-ff,1.6,data/grading_audit/v3/later_judges.csv,"false_fail, judge_c: weighted share of the bank"
+later-judge-ff-ci,"[0.5, 4.6]",data/grading_audit/v3/later_judges.csv,"its 95% interval (Wilson, effective sample size)"
+later-judge-fp,0.3,data/grading_audit/v3/later_judges.csv,"false_pass, judge_c: weighted share of the bank"
+later-judge-fp-ci,"[0.0, 2.7]",data/grading_audit/v3/later_judges.csv,"its 95% interval (Wilson, effective sample size)"
+later-judge-grade-a,99.4,data/grading_audit/v3/later_judges.csv,"grade_agreement, judge_a+judge_c: weighted share of the bank"
+later-judge-grade-a-ci,"[96.8, 99.9]",data/grading_audit/v3/later_judges.csv,"its 95% interval (Wilson, effective sample size)"
+later-judge-grade-b,99.4,data/grading_audit/v3/later_judges.csv,"grade_agreement, judge_b+judge_c: weighted share of the bank"
+later-judge-grade-b-ci,"[96.8, 99.9]",data/grading_audit/v3/later_judges.csv,"its 95% interval (Wilson, effective sample size)"
+later-judge-agree,98.9,data/grading_audit/v3/later_judges.csv,"judges_agree, judge_a+judge_b+judge_c: weighted share of the bank"
+later-judge-agree-ci,"[96.0, 99.7]",data/grading_audit/v3/later_judges.csv,"its 95% interval (Wilson, effective sample size)"
+later-judge-all,1.4,data/grading_audit/v3/later_judges.csv,"confirmed_grade_change, judge_a+judge_b+judge_c: weighted share of the bank"
+later-judge-all-ci,"[0.4, 4.4]",data/grading_audit/v3/later_judges.csv,"its 95% interval (Wilson, effective sample size)"
+later-judge-inside,4,data/grading_audit/v3/later_judges_harm.csv,comparisons (of 4) in which the harm under parser v3.0 lies in the interval of the later judge
 harm-os-v3,11.1,data/grading_audit/v3/harm.csv,"harm of 4-bit weights, qwen3-8b, sw, ours, parser v3.0, points"
 harm-os-v3-0,11,data/grading_audit/v3/harm.csv,"the same, rounded"
 harm-os-v3-judged,9.5,data/grading_audit/v3/harm.csv,the same as corrected by the judges

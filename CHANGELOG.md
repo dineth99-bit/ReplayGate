@@ -5,6 +5,18 @@ change to the outcome bank, to the pools of runs, to the thresholds for harm, to
 score raises the major version, and all result files are regenerated. New gates, new analyses and corrections of the
 documents raise the minor or the patch version. Corrections of the data are also listed in `data/DATA_CARD.md`.
 
+## 2.1.1
+
+The banks, the labels, the grader and all scores are the same as in 2.1.0. The raw responses stay a file of the release
+`v2.0.0`.
+
+- **Audit of the grader.** A judge from another provider (`judge_c`) read the 1,000 responses of the third audit. Alone it
+  would change 1.9% of the grades (95% interval 0.7 to 5.1); the two planned judges would change 1.6% and 1.5%. All three
+  report the same final answer in 98.9% of the bank. The judge was added after the results were known, so it is scored apart
+  (`later_judges.csv`, `later_judges_harm.csv`) and the main results stay those of the two planned judges.
+- `grading_audit_v3.py analyze` scores every folder under `data/grading_audit/v3/later_judges/` in this way.
+- No person has filled in the sheet of `human_audit/grading_check.py` yet.
+
 ## 2.1.0
 
 New analyses, a second submitted gate and corrections of the documents, after a review of a draft of the paper. The banks,

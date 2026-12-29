@@ -487,6 +487,16 @@ for r in pd.read_csv(AUDIT3 / "parsers.csv").itertuples():
         num(k, pct(r.estimate), src + "/parsers.csv", f"changed grades on which both judges agree, parser {r.parser}, {r.layer} responses")
         count(f"{k}-k", r.events, src + "/parsers.csv", f"the same, sampled responses of {r.n}")
         count(f"{k}-n", r.n, src + "/parsers.csv", "sampled responses")
+later = pd.read_csv(AUDIT3 / "later_judges.csv").set_index(["judge", "measure"])      # a judge of another provider, added after the results were known
+for k, judge, m in (("change", "judge_c", "grade_change"), ("ff", "judge_c", "false_fail"), ("fp", "judge_c", "false_pass"),
+                    ("grade-a", "judge_a+judge_c", "grade_agreement"), ("grade-b", "judge_b+judge_c", "grade_agreement"),
+                    ("agree", "judge_a+judge_b+judge_c", "judges_agree"), ("all", "judge_a+judge_b+judge_c", "confirmed_grade_change")):
+    r = later.loc[(judge, m)]
+    num(f"later-judge-{k}", pct(r["estimate"]), src + "/later_judges.csv", f"{m}, {judge}: weighted share of the bank")
+    num(f"later-judge-{k}-ci", f"[{pct(r['lo'])}, {pct(r['hi'])}]", src + "/later_judges.csv", "its 95% interval (Wilson, effective sample size)")
+x = pd.read_csv(AUDIT3 / "later_judges_harm.csv")
+count("later-judge-inside", ((x["judged_from_v3_lo"] - 1e-9 <= x["harm_v3"]) & (x["harm_v3"] <= x["judged_from_v3_hi"] + 1e-9)).sum(), src + "/later_judges_harm.csv",
+      "comparisons (of 4) in which the harm under parser v3.0 lies in the interval of the later judge")
 HARM3 = pd.read_csv(AUDIT3 / "harm.csv")
 CASE = {("mgsm", "zh"): "mz", ("mgsm", "sw"): "ms", ("ours", "zh"): "oz", ("ours", "sw"): "os"}
 for r in HARM3.to_dict("records"):

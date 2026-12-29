@@ -29,11 +29,11 @@ number of processes (default: all cores but two); the results do not depend on i
 | 13. Repeated responses at each budget | `experiments/benchmark/repeated_responses.py` | `repeated_responses.csv` |
 | 14. Gates that draw from 24 later runs per item, public datasets | `experiments/benchmark/later_runs.py` | `later_runs.csv`, `later_runs_differences.csv` |
 | 15. Tests that ignore repeated items | `experiments/calibration/pool_resampled_aa.py --out results/benchmark` | `pool_resampled_aa_summary.csv` |
-| 16. The two audits of the grader, from the stored judgments | `experiments/benchmark/grading_audit.py analyze`, `grading_audit_v3.py analyze` | `data/grading_audit/v2/{results,summary,disagreements}.csv`; the same, `harm.csv` and `parsers.csv` in `data/grading_audit/v3/` |
+| 16. The two audits of the grader, from the stored judgments | `experiments/benchmark/grading_audit.py analyze`, `grading_audit_v3.py analyze` | `data/grading_audit/v2/{results,summary,disagreements}.csv`; the same, `harm.csv`, `parsers.csv`, `later_judges.csv` and `later_judges_harm.csv` in `data/grading_audit/v3/` |
 | 17. Leaderboard, tables, figures and numbers | `reproduction/leaderboard.py`, `reproduction/generate_tables.py` (figures: `figures.py`) | `LEADERBOARD.md`, `reproduction/generated/` |
 
 Files without a folder are in `results/benchmark/`. Step 16 makes no model calls: it scores the judgments that are stored
-under `data/grading_audit/v2/judgments/` and `v3/judgments/`. The samples of the audits were drawn from the raw responses,
+under `data/grading_audit/v2/judgments/`, `v3/judgments/` and `v3/later_judges/`. The samples of the audits were drawn from the raw responses,
 which are a separate file of the release (see below).
 
 `reproduction/generated/numbers.csv` lists every number that the text can quote, with its source file and how it is

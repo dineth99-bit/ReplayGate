@@ -1,0 +1,5 @@
+dataset,language,model,n,harm_v3,judged_from_v3,judged_from_v3_lo,judged_from_v3_hi,grade_changes_v3,harm_v22,judged_from_v22,judged_from_v22_lo,judged_from_v22_hi,grade_changes_v22,judge
+ours,sw,qwen3-8b,120,0.111389,0.0947223,0.0620563,0.127388,1,0.163333,0.18,0.147334,0.212666,1,judge_c
+ours,zh,llama31-8b,120,0.019445,-0.0138883,-0.059692,0.0319153,2,0.064445,-0.0522217,-0.134136,0.0296923,7,judge_c
+mgsm,zh,llama31-8b,120,0.160667,0.160667,0.160667,0.160667,0,0.393333,0.16,0.0162841,0.303715,24,judge_c
+mgsm,sw,qwen3-8b,120,0.161334,0.128001,0.082197,0.173804,2,0.228,0.144667,0.0731242,0.216209,5,judge_c

@@ -89,5 +89,5 @@ excluded, as in the LLM review.
 ## A small check of the grader
 
 `grading/grading_check.xlsx` holds responses in Chinese and Swahili in which the grader and its predecessor read
-different answers. All answers are whole numbers. Nobody has filled it in yet. `python human_audit/grading_check.py score`
+different answers. All answers are whole numbers. No person has filled it in yet. `python human_audit/grading_check.py score`
 compares a filled sheet in `completed/` with the grader, its predecessor and the two language-model judges.

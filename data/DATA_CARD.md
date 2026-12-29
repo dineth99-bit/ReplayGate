@@ -129,6 +129,20 @@ check the four comparisons of the table above.
 | of which: the program passes a response that the judges fail | 0.3% [0.0, 2.7] |
 | The same rate for parser v2.2 on the same responses (comparison added after the results were known) | 2.1% [0.8, 5.4] |
 
+**A judge from another provider.** `judge_c`, a model of a second provider, read the same 1,000 responses with the same
+instructions after these results were known. It is scored apart (`later_judges.csv`), so the table above does not change:
+
+| Measure (share of the bank) | Rate |
+|---|---|
+| `judge_c` arrives at another grade than the program | 1.9% [0.7, 5.1] |
+| of which: false fails, false passes | 1.6% [0.5, 4.6], 0.3% [0.0, 2.7] |
+| `judge_c` gives the same grade as `judge_a`, as `judge_b` | 99.4% [96.8, 99.9], 99.4% [96.8, 99.9] |
+| All three judges report the same final answer | 98.9% [96.0, 99.7] |
+| All three agree with each other and arrive at another grade than the program | 1.4% [0.4, 4.4] |
+
+In the four comparisons above, the measured harm lies inside the interval that follows from the readings of `judge_c`
+(`later_judges_harm.csv`). This judge was started by hand, so it is not documented that every packet had a fresh context.
+
 The two parsers differ only where they read another answer. In the sample there are 140 such responses. Both judges reject
 the grade of parser v2.2 for 77 of them and that of parser v3.0 for 5. About half of the remaining 1.5% are XQuAD answers in
 which the text span stands in a longer sentence, which the program rejects by design. Most others are long responses that
@@ -140,12 +154,13 @@ reported an average over the bank and missed that the errors were concentrated i
 responses, and a packet of 140 unclear ones (`v3/development/`), were then used to develop parser v3.0, so agreement on
 them says little about new responses.
 
-**Limits of the audits.** The program remains the only grader. All judges come from one provider, so their agreement can
-overstate their accuracy; the two audits used three models in all. No person has checked the grades. The interval of the third
+**Limits of the audits.** The program remains the only grader. The planned judges come from one provider, so their agreement
+can overstate their accuracy. The later judge comes from another one, but it is a language model too. The two audits used
+four models in all. No person has checked the grades. The interval of the third
 audit is wide, because a few responses stand for large parts of the bank. An earlier check read 480 of the 371,600 responses
 that the bank held at the time: one language model that knew the key noted the intended answer, and 0.25% of the grades
 changed (`grading_audit/GRADING_AUDIT.csv`). It differs in population, sample, reader and blinding, and we do not rely on it.
-To add a judge, give it `PROMPT.md` and the packets, store its answers under `judgments/<name>/` and run
+To add a judge, give it `PROMPT.md` and the packets, store its answers under `v3/later_judges/judge_<name>/` and run
 `python experiments/benchmark/grading_audit_v3.py analyze`.
 
 Details: `grading_audit/v3/PROTOCOL.md`, `grading_audit/v2/PROTOCOL.md`, `replaygate/answers.py`.
@@ -257,6 +272,8 @@ Llama 3.2. Gemma outputs are subject to the Gemma Terms of Use.
 A change of the data, of the grader or of the reference gates gives a new version number and regenerated result files.
 Corrections are listed here with their date:
 
+- **2.1.1 (29 December 2026): no change of the banks, the labels or the scores.** New are the judgments of a third judge, from
+  another provider, in the audit of the grader (`grading_audit/v3/later_judges/`).
 - **2.1.0 (28 December 2026): no change of the data.** The banks, the labels and the scores of the reference gates are those of
   2.0.0. New are analyses of the labels and of the later runs, and one submitted gate.
 - **2.0.0 (28 December 2026): all responses graded again with parser v3.0.** 6,191 of 944,450 grades changed (0.7%). 74
