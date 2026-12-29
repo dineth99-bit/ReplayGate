@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import random
 import re
 import sys
 import time
@@ -47,9 +48,13 @@ def main():
     ap.add_argument("--temperature", type=float, default=0.7)
     ap.add_argument("--workers", type=int, default=24)
     ap.add_argument("--port-offset", type=int, default=0)
+    ap.add_argument("--used-only", action="store_true", help="skip the items that the translation review excluded")
+    ap.add_argument("--sample", type=int, default=0, help="a random part of this many items (seed 0)")
     a = ap.parse_args()
 
     items = [json.loads(l) for l in open(ROOT / a.items)]
+    items = [it for it in items if not a.used_only or it.get("validated") is not False]
+    items = random.Random(0).sample(items, a.sample) if a.sample else items
     doc = load_configs(ROOT / a.configs)
     cfg = dict(next(c for c in doc["configs"] if c["name"] == a.config))
     if a.port_offset:

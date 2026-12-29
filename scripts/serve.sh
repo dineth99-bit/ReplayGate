@@ -19,11 +19,11 @@ declare -A FILE=(
   [gemma3-12b-bf16]=gemma3-12b-bf16.gguf    [gemma3-12b-q8]=gemma3-12b-q8_0.gguf  [gemma3-12b-q4]=gemma3-12b-q4_k_m.gguf
   [gemma3-12b-qat]=gemma-3-12b-it-q4_0.gguf [gemma3-4b-bf16]=gemma3-4b-bf16.gguf
   [llama31-8b-bf16]=llama31-8b-bf16.gguf    [llama31-8b-q8]=llama31-8b-q8_0.gguf  [llama31-8b-q4]=llama31-8b-q4_k_m.gguf
-  [llama32-3b-bf16]=llama32-3b-bf16.gguf
+  [llama32-3b-bf16]=llama32-3b-bf16.gguf    [llama31-8b-q8d]=llama31-8b-q8d.gguf
   [qwen3-30b-a3b-q8]=qwen3-30b-a3b-q8_0.gguf [qwen3-30b-a3b-q4]=qwen3-30b-a3b-q4_k_m.gguf )
 declare -A PORT=( [qwen3-8b-bf16]=8001 [qwen3-8b-q8]=8002 [qwen3-8b-q4]=8003 [qwen3-4b-bf16]=8004
   [gemma3-12b-bf16]=8011 [gemma3-12b-q8]=8012 [gemma3-12b-q4]=8013 [gemma3-12b-qat]=8014 [gemma3-4b-bf16]=8015
-  [llama31-8b-bf16]=8021 [llama31-8b-q8]=8035 [llama31-8b-q4]=8023 [llama32-3b-bf16]=8024
+  [llama31-8b-bf16]=8021 [llama31-8b-q8]=8035 [llama31-8b-q4]=8023 [llama32-3b-bf16]=8024 [llama31-8b-q8d]=8036
   [qwen3-30b-a3b-q8]=8041 [qwen3-30b-a3b-q4]=8042 )
 FLAGS=(-ngl all --jinja --reasoning-format none -np 24 -c 98304 --seed 0 -fa on --host 127.0.0.1)
 

@@ -1,7 +1,10 @@
 """Build chat messages for an item under a release config.
 
 Config keys used here (release mechanisms):
-    prompt       "v1" (direct) or "v2" (step by step)
+    prompt       "v1" (direct), "v2" (step by step) or "format-only" (only the sentences about the answer format)
+    instruction_language  a language code = write the instruction and the labels in this language for every item; the
+                 question, the options and the context stay in the language of the item. Default: the item's language.
+    instruction_last  True = put the instruction paragraph after the question and its options. Default: first.
     retrieval_k  None = give the whole context; k = keep only the k context lines a simple
                  lexical retriever ranks highest. Lookup records are ranked by the product code
                  in the question; passages (Belebele, XQuAD) by word overlap, or character-bigram
@@ -51,12 +54,13 @@ def retrieve(item: dict, k: int | None) -> list[str]:
 def build_messages(item: dict, config: dict) -> list[dict]:
     # Languages without hand-written instructions (e.g. added by llm_render, or MGSM/XQuAD
     # languages outside our five) fall back to English instructions; state this if you report them.
-    lang = item["language"] if item["language"] in INSTRUCTIONS else "en"
+    lang = config.get("instruction_language") or (item["language"] if item["language"] in INSTRUCTIONS else "en")
     ins, lab = INSTRUCTIONS[lang], LABELS[lang]
     atype = item["answer_type"]
     fmt = {"int": f"{ins['final']} {ins['digits']}", "id": ins["final"], "choice": ins["choice"],
            "span": ins["span"]}[atype]
-    parts = [f"{ins[config.get('prompt', 'v1')]} {fmt}"]
+    variant = config.get("prompt", "v1")
+    parts = [fmt if variant == "format-only" else f"{ins[variant]} {fmt}"]
     if config.get("lookup_rule") and item["task"] == "lookup":
         parts[0] += " " + LOOKUP_RULE[lang]
     for patch in config.get("instruction_patches") or ():
@@ -74,4 +78,6 @@ def build_messages(item: dict, config: dict) -> list[dict]:
     parts.append(f"{lab['question']} {item['question']}")
     if atype == "choice":
         parts.append(lab["options"] + "\n" + "\n".join(f"{c}. {o}" for c, o in zip("ABCD", item["options"])))
+    if config.get("instruction_last"):
+        parts = [*parts[1:], parts[0]]
     return [{"role": "user", "content": "\n\n".join(parts)}]
