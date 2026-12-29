@@ -6411,6 +6411,10 @@ gain-str-1000,13,results/benchmark/decisions.csv,"blocks of harmless transitions
 every-str-4000,12,results/benchmark/decisions.csv,"blocks of transitions that are not worse in any language, stratified, 4000 calls"
 gain-str-4000,12,results/benchmark/decisions.csv,"blocks of harmless transitions with d_pop < -0.01, stratified, 4000 calls"
 n-gain,17,data/tables/release_pairs.csv,harmless transitions with d_pop < -0.01
+n-harmless-gemma3-12b,7,data/tables/release_pairs.csv,harmless transitions with the deployed model of group gemma3-12b
+n-harmless-llama31-8b,11,data/tables/release_pairs.csv,harmless transitions with the deployed model of group llama31-8b
+n-harmless-qwen3-30b-a3b,1,data/tables/release_pairs.csv,harmless transitions with the deployed model of group qwen3-30b-a3b
+n-harmless-qwen3-8b,12,data/tables/release_pairs.csv,harmless transitions with the deployed model of group qwen3-8b
 info-suite-one,32,results/benchmark/information.csv,"replay suite: mean share of paired runs in which exactly one version fails, harmful transitions"
 info-suite-pairs,61,results/benchmark/information.csv,"replay suite: median paired runs for 80% power, harmful transitions"
 info-suite-worse,89,results/benchmark/information.csv,replay suite: transitions (of 105) with an expected worsening on these items
@@ -10526,3 +10530,1431 @@ dep-check-str-max,$-$2.7,results/benchmark/leave_out.csv,"the same, highest valu
 dep-pop-str-hidden-min,33.0,results/benchmark/leave_out.csv,"shipped_hidden, representative minus stratified, lowest value without one deployed model, family, checkpoint or dataset, points"
 dep-pop-str-hidden-max,63.3,results/benchmark/leave_out.csv,"the same, highest value"
 dep-parts,20,results/benchmark/leave_out.csv,parts that are left out one at a time
+calm-rep-250,15.8,results/benchmark/harmless.csv,"blocked_harmless, replay, 250 calls: mean over the harmless transitions"
+calm-rep-250-ci,"[3.9, 33.2]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-rep-250-median,2.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-rep-250-certain,1.1,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-rep-250-top,59,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-rep-1000,15.9,results/benchmark/harmless.csv,"blocked_harmless, replay, 1000 calls: mean over the harmless transitions"
+calm-rep-1000-ci,"[4.1, 33.5]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-rep-1000-median,1.5,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-rep-1000-certain,1.3,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-rep-1000-top,58,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-rep-4000,16.2,results/benchmark/harmless.csv,"blocked_harmless, replay, 4000 calls: mean over the harmless transitions"
+calm-rep-4000-ci,"[4.6, 33.4]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-rep-4000-median,2.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-rep-4000-certain,1.8,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-rep-4000-top,56,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-repx-250,17.7,results/benchmark/harmless.csv,"blocked_harmless, replay x3, 250 calls: mean over the harmless transitions"
+calm-repx-250-ci,"[5.4, 35.8]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-repx-250-median,2.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-repx-250-certain,2.0,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-repx-250-top,54,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-repx-1000,20.3,results/benchmark/harmless.csv,"blocked_harmless, replay x3, 1000 calls: mean over the harmless transitions"
+calm-repx-1000-ci,"[6.6, 40.7]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-repx-1000-median,2.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-repx-1000-certain,2.6,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-repx-1000-top,47,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-repx-4000,20.4,results/benchmark/harmless.csv,"blocked_harmless, replay x3, 4000 calls: mean over the harmless transitions"
+calm-repx-4000-ci,"[6.5, 40.9]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-repx-4000-median,2.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-repx-4000-certain,1.9,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-repx-4000-top,47,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-pop-250,1.7,results/benchmark/harmless.csv,"blocked_harmless, representative, 250 calls: mean over the harmless transitions"
+calm-pop-250-ci,"[0.4, 3.0]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-pop-250-median,0.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-pop-250-certain,1.1,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-pop-250-top,50,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-pop-1000,1.0,results/benchmark/harmless.csv,"blocked_harmless, representative, 1000 calls: mean over the harmless transitions"
+calm-pop-1000-ci,"[0.2, 1.9]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-pop-1000-median,0.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-pop-1000-certain,0.9,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-pop-1000-top,61,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-pop-4000,0.3,results/benchmark/harmless.csv,"blocked_harmless, representative, 4000 calls: mean over the harmless transitions"
+calm-pop-4000-ci,"[0.0, 0.7]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-pop-4000-median,0.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-pop-4000-certain,0.2,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-pop-4000-top,94,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-bal-250,1.0,results/benchmark/harmless.csv,"blocked_harmless, balanced, 250 calls: mean over the harmless transitions"
+calm-bal-250-ci,"[0.2, 1.8]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-bal-250-median,0.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-bal-250-certain,1.2,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-bal-250-top,43,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-bal-1000,1.2,results/benchmark/harmless.csv,"blocked_harmless, balanced, 1000 calls: mean over the harmless transitions"
+calm-bal-1000-ci,"[0.2, 2.3]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-bal-1000-median,0.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-bal-1000-certain,1.4,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-bal-1000-top,48,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-bal-4000,1.1,results/benchmark/harmless.csv,"blocked_harmless, balanced, 4000 calls: mean over the harmless transitions"
+calm-bal-4000-ci,"[0.1, 2.4]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-bal-4000-median,0.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-bal-4000-certain,1.0,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-bal-4000-top,60,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-lang-250,0.5,results/benchmark/harmless.csv,"blocked_harmless, per-language, 250 calls: mean over the harmless transitions"
+calm-lang-250-ci,"[0.2, 0.8]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-lang-250-median,0.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-lang-250-certain,0.3,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-lang-250-top,50,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-lang-1000,1.0,results/benchmark/harmless.csv,"blocked_harmless, per-language, 1000 calls: mean over the harmless transitions"
+calm-lang-1000-ci,"[0.4, 1.7]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-lang-1000-median,0.5,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-lang-1000-certain,0.8,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-lang-1000-top,44,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-lang-4000,2.0,results/benchmark/harmless.csv,"blocked_harmless, per-language, 4000 calls: mean over the harmless transitions"
+calm-lang-4000-ci,"[0.4, 4.1]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-lang-4000-median,0.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-lang-4000-certain,1.9,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-lang-4000-top,67,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-lr-250,8.1,results/benchmark/harmless.csv,"blocked_harmless, language+recurrence, 250 calls: mean over the harmless transitions"
+calm-lr-250-ci,"[0.8, 17.8]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-lr-250-median,0.5,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-lr-250-certain,0.3,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-lr-250-top,78,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-lr-1000,9.6,results/benchmark/harmless.csv,"blocked_harmless, language+recurrence, 1000 calls: mean over the harmless transitions"
+calm-lr-1000-ci,"[1.8, 21.3]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-lr-1000-median,1.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-lr-1000-certain,0.4,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-lr-1000-top,74,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-lr-4000,9.8,results/benchmark/harmless.csv,"blocked_harmless, language+recurrence, 4000 calls: mean over the harmless transitions"
+calm-lr-4000-ci,"[2.5, 21.3]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-lr-4000-median,0.5,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-lr-4000-certain,1.6,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-lr-4000-top,70,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-str-250,6.7,results/benchmark/harmless.csv,"blocked_harmless, stratified, 250 calls: mean over the harmless transitions"
+calm-str-250-ci,"[0.9, 15.6]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-str-250-median,0.5,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-str-250-certain,0.3,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-str-250-top,78,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-str-1000,8.0,results/benchmark/harmless.csv,"blocked_harmless, stratified, 1000 calls: mean over the harmless transitions"
+calm-str-1000-ci,"[1.4, 18.0]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-str-1000-median,0.5,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-str-1000-certain,0.7,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-str-1000-top,75,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-str-4000,8.1,results/benchmark/harmless.csv,"blocked_harmless, stratified, 4000 calls: mean over the harmless transitions"
+calm-str-4000-ci,"[1.9, 17.9]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-str-4000-median,0.5,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-str-4000-certain,1.5,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-str-4000-top,74,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-check-250,6.7,results/benchmark/harmless.csv,"blocked_harmless, replay + check, 250 calls: mean over the harmless transitions"
+calm-check-250-ci,"[1.3, 15.6]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-check-250-median,0.5,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-check-250-certain,0.8,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-check-250-top,71,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-check-1000,7.9,results/benchmark/harmless.csv,"blocked_harmless, replay + check, 1000 calls: mean over the harmless transitions"
+calm-check-1000-ci,"[2.3, 17.0]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-check-1000-median,1.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-check-1000-certain,1.0,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-check-1000-top,60,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-check-4000,4.3,results/benchmark/harmless.csv,"blocked_harmless, replay + check, 4000 calls: mean over the harmless transitions"
+calm-check-4000-ci,"[1.7, 8.2]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-check-4000-median,0.5,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-check-4000-certain,1.6,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-check-4000-top,54,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-fixed-250,0.1,results/benchmark/harmless.csv,"blocked_harmless, fixed questions, 250 calls: mean over the harmless transitions"
+calm-fixed-250-ci,"[0.0, 0.2]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-fixed-250-median,0.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-fixed-250-certain,0.0,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-fixed-250-top,67,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-fixed-1000,0.8,results/benchmark/harmless.csv,"blocked_harmless, fixed questions, 1000 calls: mean over the harmless transitions"
+calm-fixed-1000-ci,"[0.4, 1.2]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-fixed-1000-median,0.5,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-fixed-1000-certain,0.4,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-fixed-1000-top,35,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+calm-fixed-4000,1.4,results/benchmark/harmless.csv,"blocked_harmless, fixed questions, 4000 calls: mean over the harmless transitions"
+calm-fixed-4000-ci,"[0.3, 2.9]",results/benchmark/harmless.csv,95% interval of the mean above
+calm-fixed-4000-median,0.0,results/benchmark/harmless.csv,the median over the harmless transitions
+calm-fixed-4000-certain,0.9,results/benchmark/harmless.csv,the mean over the 8 harmless transitions with a certain label
+calm-fixed-4000-top,70,results/benchmark/harmless.csv,share of these blocks on the three transitions that are blocked most
+without-n,71,results/benchmark/harmless_without.csv,transitions whose deployed model is not Qwen3-8B
+without-harmless,19,results/benchmark/harmless_without.csv,"the same, harmless"
+without-err-rep-250,19.0,results/benchmark/harmless_without.csv,"decision_error, replay, 250 calls, without the transitions from Qwen3-8B"
+without-err-rep-250-ci,"[12.4, 27.8]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-rep-250,$-$10.2,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-rep-250-abs,10.2,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-rep-250-ci,"[$-$13.7, $-$6.6]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-rep-250,4.1,results/benchmark/harmless_without.csv,"blocked_harmless, replay, 250 calls, without the transitions from Qwen3-8B"
+without-block-rep-250-ci,"[1.4, 10.1]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-rep-250,3.3,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-rep-250-abs,3.3,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-rep-250-ci,"[0.9, 9.0]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-rep-1000,18.4,results/benchmark/harmless_without.csv,"decision_error, replay, 1000 calls, without the transitions from Qwen3-8B"
+without-err-rep-1000-ci,"[11.8, 27.4]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-rep-1000,$-$2.1,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-rep-1000-abs,2.1,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-rep-1000-ci,"[$-$5.0, 0.7]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-rep-1000,4.9,results/benchmark/harmless_without.csv,"blocked_harmless, replay, 1000 calls, without the transitions from Qwen3-8B"
+without-block-rep-1000-ci,"[1.7, 12.7]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-rep-1000,3.8,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-rep-1000-abs,3.8,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-rep-1000-ci,"[1.1, 10.2]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-rep-4000,18.6,results/benchmark/harmless_without.csv,"decision_error, replay, 4000 calls, without the transitions from Qwen3-8B"
+without-err-rep-4000-ci,"[11.8, 27.7]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-rep-4000,2.6,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-rep-4000-abs,2.6,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-rep-4000-ci,"[$-$1.2, 5.9]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-rep-4000,5.1,results/benchmark/harmless_without.csv,"blocked_harmless, replay, 4000 calls, without the transitions from Qwen3-8B"
+without-block-rep-4000-ci,"[1.7, 13.0]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-rep-4000,3.5,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-rep-4000-abs,3.5,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-rep-4000-ci,"[0.6, 10.1]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-repx-250,18.7,results/benchmark/harmless_without.csv,"decision_error, replay x3, 250 calls, without the transitions from Qwen3-8B"
+without-err-repx-250-ci,"[11.8, 28.4]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-repx-250,$-$10.5,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-repx-250-abs,10.5,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-repx-250-ci,"[$-$14.3, $-$6.2]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-repx-250,5.6,results/benchmark/harmless_without.csv,"blocked_harmless, replay x3, 250 calls, without the transitions from Qwen3-8B"
+without-block-repx-250-ci,"[2.0, 14.3]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-repx-250,4.8,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-repx-250-abs,4.8,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-repx-250-ci,"[1.6, 13.2]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-repx-1000,16.6,results/benchmark/harmless_without.csv,"decision_error, replay x3, 1000 calls, without the transitions from Qwen3-8B"
+without-err-repx-1000-ci,"[10.3, 25.7]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-repx-1000,$-$3.8,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-repx-1000-abs,3.8,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-repx-1000-ci,"[$-$7.8, 0.8]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-repx-1000,8.3,results/benchmark/harmless_without.csv,"blocked_harmless, replay x3, 1000 calls, without the transitions from Qwen3-8B"
+without-block-repx-1000-ci,"[2.8, 21.8]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-repx-1000,7.2,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-repx-1000-abs,7.2,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-repx-1000-ci,"[2.2, 19.4]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-repx-4000,16.5,results/benchmark/harmless_without.csv,"decision_error, replay x3, 4000 calls, without the transitions from Qwen3-8B"
+without-err-repx-4000-ci,"[10.1, 25.7]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-repx-4000,0.5,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-repx-4000-abs,0.5,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-repx-4000-ci,"[$-$4.5, 5.4]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-repx-4000,8.6,results/benchmark/harmless_without.csv,"blocked_harmless, replay x3, 4000 calls, without the transitions from Qwen3-8B"
+without-block-repx-4000-ci,"[2.6, 23.0]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-repx-4000,6.9,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-repx-4000-abs,6.9,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-repx-4000-ci,"[1.2, 19.8]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-pop-250,33.6,results/benchmark/harmless_without.csv,"decision_error, representative, 250 calls, without the transitions from Qwen3-8B"
+without-err-pop-250-ci,"[26.2, 39.9]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-pop-250,4.4,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-pop-250-abs,4.4,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-pop-250-ci,"[$-$2.1, 9.5]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-pop-250,1.5,results/benchmark/harmless_without.csv,"blocked_harmless, representative, 250 calls, without the transitions from Qwen3-8B"
+without-block-pop-250-ci,"[0.2, 3.2]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-pop-250,0.8,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-pop-250-abs,0.8,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-pop-250-ci,"[$-$0.3, 1.8]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-pop-1000,28.2,results/benchmark/harmless_without.csv,"decision_error, representative, 1000 calls, without the transitions from Qwen3-8B"
+without-err-pop-1000-ci,"[20.3, 35.4]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-pop-1000,7.8,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-pop-1000-abs,7.8,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-pop-1000-ci,"[1.1, 13.7]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-pop-1000,0.9,results/benchmark/harmless_without.csv,"blocked_harmless, representative, 1000 calls, without the transitions from Qwen3-8B"
+without-block-pop-1000-ci,"[0.1, 2.1]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-pop-1000,$-$0.2,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-pop-1000-abs,0.2,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-pop-1000-ci,"[$-$1.3, 0.4]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-pop-4000,26.0,results/benchmark/harmless_without.csv,"decision_error, representative, 4000 calls, without the transitions from Qwen3-8B"
+without-err-pop-4000-ci,"[17.8, 33.6]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-pop-4000,9.9,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-pop-4000-abs,9.9,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-pop-4000-ci,"[2.0, 17.0]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-pop-4000,0.3,results/benchmark/harmless_without.csv,"blocked_harmless, representative, 4000 calls, without the transitions from Qwen3-8B"
+without-block-pop-4000-ci,"[0.0, 1.0]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-pop-4000,$-$1.3,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-pop-4000-abs,1.3,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-pop-4000-ci,"[$-$3.4, $-$0.3]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-bal-250,32.3,results/benchmark/harmless_without.csv,"decision_error, balanced, 250 calls, without the transitions from Qwen3-8B"
+without-err-bal-250-ci,"[24.6, 39.9]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-bal-250,3.0,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-bal-250-abs,3.0,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-bal-250-ci,"[$-$1.2, 6.3]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-bal-250,0.8,results/benchmark/harmless_without.csv,"blocked_harmless, balanced, 250 calls, without the transitions from Qwen3-8B"
+without-block-bal-250-ci,"[0.1, 1.4]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-bal-250,0.0,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-bal-250-abs,0.0,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-bal-250-ci,"[$-$0.8, 0.6]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-bal-1000,21.4,results/benchmark/harmless_without.csv,"decision_error, balanced, 1000 calls, without the transitions from Qwen3-8B"
+without-err-bal-1000-ci,"[13.5, 30.4]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-bal-1000,0.9,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-bal-1000-abs,0.9,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-bal-1000-ci,"[$-$3.5, 4.2]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-bal-1000,0.9,results/benchmark/harmless_without.csv,"blocked_harmless, balanced, 1000 calls, without the transitions from Qwen3-8B"
+without-block-bal-1000-ci,"[0.0, 2.1]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-bal-1000,$-$0.2,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-bal-1000-abs,0.2,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-bal-1000-ci,"[$-$1.8, 0.6]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-bal-4000,19.0,results/benchmark/harmless_without.csv,"decision_error, balanced, 4000 calls, without the transitions from Qwen3-8B"
+without-err-bal-4000-ci,"[11.2, 28.5]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-bal-4000,3.0,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-bal-4000-abs,3.0,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-bal-4000-ci,"[$-$2.0, 7.2]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-bal-4000,0.7,results/benchmark/harmless_without.csv,"blocked_harmless, balanced, 4000 calls, without the transitions from Qwen3-8B"
+without-block-bal-4000-ci,"[0.0, 1.8]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-bal-4000,$-$0.9,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-bal-4000-abs,0.9,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-bal-4000-ci,"[$-$2.7, $-$0.1]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-lang-250,40.0,results/benchmark/harmless_without.csv,"decision_error, per-language, 250 calls, without the transitions from Qwen3-8B"
+without-err-lang-250-ci,"[33.8, 45.5]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-lang-250,10.8,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-lang-250-abs,10.8,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-lang-250-ci,"[5.1, 15.0]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-lang-250,0.6,results/benchmark/harmless_without.csv,"blocked_harmless, per-language, 250 calls, without the transitions from Qwen3-8B"
+without-block-lang-250-ci,"[0.2, 1.1]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-lang-250,$-$0.1,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-lang-250-abs,0.1,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-lang-250-ci,"[$-$0.5, 0.1]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-lang-1000,27.6,results/benchmark/harmless_without.csv,"decision_error, per-language, 1000 calls, without the transitions from Qwen3-8B"
+without-err-lang-1000-ci,"[18.6, 37.4]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-lang-1000,7.1,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-lang-1000-abs,7.1,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-lang-1000-ci,"[3.6, 9.7]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-lang-1000,1.2,results/benchmark/harmless_without.csv,"blocked_harmless, per-language, 1000 calls, without the transitions from Qwen3-8B"
+without-block-lang-1000-ci,"[0.4, 2.2]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-lang-1000,0.0,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-lang-1000-abs,0.0,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-lang-1000-ci,"[$-$1.3, 0.7]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-lang-4000,19.9,results/benchmark/harmless_without.csv,"decision_error, per-language, 4000 calls, without the transitions from Qwen3-8B"
+without-err-lang-4000-ci,"[11.6, 31.3]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-lang-4000,3.9,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-lang-4000-abs,3.9,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-lang-4000-ci,"[1.5, 5.8]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-lang-4000,2.2,results/benchmark/harmless_without.csv,"blocked_harmless, per-language, 4000 calls, without the transitions from Qwen3-8B"
+without-block-lang-4000-ci,"[0.1, 5.5]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-lang-4000,0.5,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-lang-4000-abs,0.5,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-lang-4000-ci,"[$-$1.3, 2.6]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-lr-250,28.4,results/benchmark/harmless_without.csv,"decision_error, language+recurrence, 250 calls, without the transitions from Qwen3-8B"
+without-err-lr-250-ci,"[19.4, 39.0]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-lr-250,$-$0.9,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-lr-250-abs,0.9,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-lr-250-ci,"[$-$1.6, $-$0.1]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-lr-250,0.7,results/benchmark/harmless_without.csv,"blocked_harmless, language+recurrence, 250 calls, without the transitions from Qwen3-8B"
+without-block-lr-250-ci,"[0.3, 1.5]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-lr-250,0.0,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-lr-250-abs,0.0,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-lr-250-ci,"[$-$0.5, 0.5]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-lr-1000,20.1,results/benchmark/harmless_without.csv,"decision_error, language+recurrence, 1000 calls, without the transitions from Qwen3-8B"
+without-err-lr-1000-ci,"[12.4, 30.4]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-lr-1000,$-$0.4,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-lr-1000-abs,0.4,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-lr-1000-ci,"[$-$0.8, 0.0]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-lr-1000,1.6,results/benchmark/harmless_without.csv,"blocked_harmless, language+recurrence, 1000 calls, without the transitions from Qwen3-8B"
+without-block-lr-1000-ci,"[0.7, 3.1]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-lr-1000,0.4,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-lr-1000-abs,0.4,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-lr-1000-ci,"[0.0, 0.8]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-lr-4000,15.6,results/benchmark/harmless_without.csv,"decision_error, language+recurrence, 4000 calls, without the transitions from Qwen3-8B"
+without-err-lr-4000-ci,"[7.8, 26.7]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-lr-4000,$-$0.5,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-lr-4000-abs,0.5,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-lr-4000-ci,"[$-$1.1, 0.4]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-lr-4000,2.1,results/benchmark/harmless_without.csv,"blocked_harmless, language+recurrence, 4000 calls, without the transitions from Qwen3-8B"
+without-block-lr-4000-ci,"[0.6, 4.8]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-lr-4000,0.4,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-lr-4000-abs,0.4,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-lr-4000-ci,"[$-$0.3, 1.3]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-str-250,29.2,results/benchmark/harmless_without.csv,"decision_error, stratified, 250 calls, without the transitions from Qwen3-8B"
+without-err-str-250-ci,"[20.2, 39.4]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-block-str-250,0.7,results/benchmark/harmless_without.csv,"blocked_harmless, stratified, 250 calls, without the transitions from Qwen3-8B"
+without-block-str-250-ci,"[0.3, 1.5]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-err-str-1000,20.5,results/benchmark/harmless_without.csv,"decision_error, stratified, 1000 calls, without the transitions from Qwen3-8B"
+without-err-str-1000-ci,"[12.7, 30.9]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-block-str-1000,1.2,results/benchmark/harmless_without.csv,"blocked_harmless, stratified, 1000 calls, without the transitions from Qwen3-8B"
+without-block-str-1000-ci,"[0.4, 2.7]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-err-str-4000,16.0,results/benchmark/harmless_without.csv,"decision_error, stratified, 4000 calls, without the transitions from Qwen3-8B"
+without-err-str-4000-ci,"[8.1, 27.5]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-block-str-4000,1.7,results/benchmark/harmless_without.csv,"blocked_harmless, stratified, 4000 calls, without the transitions from Qwen3-8B"
+without-block-str-4000-ci,"[0.5, 3.8]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-err-check-250,25.2,results/benchmark/harmless_without.csv,"decision_error, replay + check, 250 calls, without the transitions from Qwen3-8B"
+without-err-check-250-ci,"[16.8, 35.4]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-check-250,$-$4.0,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-check-250-abs,4.0,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-check-250-ci,"[$-$5.5, $-$2.6]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-check-250,1.3,results/benchmark/harmless_without.csv,"blocked_harmless, replay + check, 250 calls, without the transitions from Qwen3-8B"
+without-block-check-250-ci,"[0.6, 2.5]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-check-250,0.5,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-check-250-abs,0.5,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-check-250-ci,"[0.2, 1.3]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-check-1000,16.1,results/benchmark/harmless_without.csv,"decision_error, replay + check, 1000 calls, without the transitions from Qwen3-8B"
+without-err-check-1000-ci,"[9.4, 25.5]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-check-1000,$-$4.4,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-check-1000-abs,4.4,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-check-1000-ci,"[$-$7.0, $-$2.3]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-check-1000,2.5,results/benchmark/harmless_without.csv,"blocked_harmless, replay + check, 1000 calls, without the transitions from Qwen3-8B"
+without-block-check-1000-ci,"[0.9, 6.0]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-check-1000,1.3,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-check-1000-abs,1.3,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-check-1000-ci,"[0.4, 3.6]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-check-4000,13.3,results/benchmark/harmless_without.csv,"decision_error, replay + check, 4000 calls, without the transitions from Qwen3-8B"
+without-err-check-4000-ci,"[6.7, 22.9]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-check-4000,$-$2.8,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-check-4000-abs,2.8,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-check-4000-ci,"[$-$6.0, $-$0.3]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-check-4000,2.5,results/benchmark/harmless_without.csv,"blocked_harmless, replay + check, 4000 calls, without the transitions from Qwen3-8B"
+without-block-check-4000-ci,"[0.9, 5.2]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-check-4000,0.8,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-check-4000-abs,0.8,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-check-4000-ci,"[0.0, 2.0]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-fixed-250,43.5,results/benchmark/harmless_without.csv,"decision_error, fixed questions, 250 calls, without the transitions from Qwen3-8B"
+without-err-fixed-250-ci,"[40.1, 47.4]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-fixed-250,14.2,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-fixed-250-abs,14.2,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-fixed-250-ci,"[7.4, 20.3]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-fixed-250,0.1,results/benchmark/harmless_without.csv,"blocked_harmless, fixed questions, 250 calls, without the transitions from Qwen3-8B"
+without-block-fixed-250-ci,"[0.0, 0.1]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-fixed-250,$-$0.7,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-fixed-250-abs,0.7,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-fixed-250-ci,"[$-$1.4, $-$0.2]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-fixed-1000,25.0,results/benchmark/harmless_without.csv,"decision_error, fixed questions, 1000 calls, without the transitions from Qwen3-8B"
+without-err-fixed-1000-ci,"[15.7, 36.3]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-fixed-1000,4.5,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-fixed-1000-abs,4.5,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-fixed-1000-ci,"[1.4, 7.5]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-fixed-1000,0.7,results/benchmark/harmless_without.csv,"blocked_harmless, fixed questions, 1000 calls, without the transitions from Qwen3-8B"
+without-block-fixed-1000-ci,"[0.2, 1.2]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-fixed-1000,$-$0.5,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-fixed-1000-abs,0.5,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-fixed-1000-ci,"[$-$2.0, 0.1]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-err-fixed-4000,13.7,results/benchmark/harmless_without.csv,"decision_error, fixed questions, 4000 calls, without the transitions from Qwen3-8B"
+without-err-fixed-4000-ci,"[6.8, 23.5]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-err-fixed-4000,$-$2.3,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-err-fixed-4000-abs,2.3,results/benchmark/harmless_without.csv,size of the difference above
+without-d-err-fixed-4000-ci,"[$-$5.1, $-$0.3]",results/benchmark/harmless_without.csv,95% interval of the difference above
+without-block-fixed-4000,1.7,results/benchmark/harmless_without.csv,"blocked_harmless, fixed questions, 4000 calls, without the transitions from Qwen3-8B"
+without-block-fixed-4000-ci,"[0.2, 4.1]",results/benchmark/harmless_without.csv,95% interval of the value above
+without-d-block-fixed-4000,0.0,results/benchmark/harmless_without.csv,"the value minus that of stratified, points"
+without-d-block-fixed-4000-abs,0.0,results/benchmark/harmless_without.csv,size of the difference above
+without-d-block-fixed-4000-ci,"[$-$1.6, 1.4]",results/benchmark/harmless_without.csv,95% interval of the difference above
+vol-lr-250-250,36.9,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 250 calls, suite from 250 graded production answers"
+vol-d-lr-250-250,3.6,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-250-250-ci,"[1.3, 6.2]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-250-250,$-$3.6,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-250-250-ci,"[$-$6.2, $-$1.3]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-250-250,35.5,results/benchmark/production_volume.csv,"decision_error, replay, 250 calls, suite from 250 graded production answers"
+vol-d-rep-250-250,2.2,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-250-250-ci,"[$-$2.1, 8.0]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-250-250,$-$2.2,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-250-250-ci,"[$-$8.0, 2.1]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-250-250,32.1,results/benchmark/production_volume.csv,"decision_error, replay + check, 250 calls, suite from 250 graded production answers"
+vol-d-check-250-250,$-$1.2,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-250-250-ci,"[$-$4.9, 3.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-250-250,1.2,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-250-250-ci,"[$-$3.4, 4.9]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-250-250,31.0,results/benchmark/production_volume.csv,"decision_error, replay x3, 250 calls, suite from 250 graded production answers"
+vol-d-repx-250-250,$-$2.3,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-250-250-ci,"[$-$7.8, 5.2]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-250-250,2.3,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-250-250-ci,"[$-$5.2, 7.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-250-250,35.5,results/benchmark/production_volume.csv,"decision_error, stratified, 250 calls, suite from 250 graded production answers"
+vol-d-str-250-250,2.1,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-250-250-ci,"[$-$0.1, 4.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-250-250,$-$2.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-250-250-ci,"[$-$4.4, 0.1]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-250-500,33.8,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 250 calls, suite from 500 graded production answers"
+vol-d-lr-250-500,0.5,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-250-500-ci,"[$-$2.2, 4.0]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-250-500,$-$0.5,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-250-500-ci,"[$-$4.0, 2.2]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-250-500,31.5,results/benchmark/production_volume.csv,"decision_error, replay, 250 calls, suite from 500 graded production answers"
+vol-d-rep-250-500,$-$1.8,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-250-500-ci,"[$-$6.8, 4.8]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-250-500,1.8,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-250-500-ci,"[$-$4.8, 6.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-250-500,30.5,results/benchmark/production_volume.csv,"decision_error, replay + check, 250 calls, suite from 500 graded production answers"
+vol-d-check-250-500,$-$2.8,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-250-500-ci,"[$-$7.0, 2.7]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-250-500,2.8,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-250-500-ci,"[$-$2.7, 7.0]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-250-500,28.7,results/benchmark/production_volume.csv,"decision_error, replay x3, 250 calls, suite from 500 graded production answers"
+vol-d-repx-250-500,$-$4.6,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-250-500-ci,"[$-$10.8, 4.2]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-250-500,4.6,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-250-500-ci,"[$-$4.2, 10.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-250-500,33.4,results/benchmark/production_volume.csv,"decision_error, stratified, 250 calls, suite from 500 graded production answers"
+vol-d-str-250-500,0.1,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-250-500-ci,"[$-$2.5, 3.3]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-250-500,$-$0.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-250-500-ci,"[$-$3.3, 2.5]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-250-1000,31.6,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 250 calls, suite from 1000 graded production answers"
+vol-d-lr-250-1000,$-$1.7,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-250-1000-ci,"[$-$5.3, 3.1]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-250-1000,1.7,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-250-1000-ci,"[$-$3.1, 5.3]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-250-1000,28.9,results/benchmark/production_volume.csv,"decision_error, replay, 250 calls, suite from 1000 graded production answers"
+vol-d-rep-250-1000,$-$4.4,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-250-1000-ci,"[$-$10.0, 3.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-250-1000,4.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-250-1000-ci,"[$-$3.6, 10.0]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-250-1000,28.8,results/benchmark/production_volume.csv,"decision_error, replay + check, 250 calls, suite from 1000 graded production answers"
+vol-d-check-250-1000,$-$4.5,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-250-1000-ci,"[$-$8.7, 1.3]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-250-1000,4.5,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-250-1000-ci,"[$-$1.3, 8.7]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-250-1000,27.3,results/benchmark/production_volume.csv,"decision_error, replay x3, 250 calls, suite from 1000 graded production answers"
+vol-d-repx-250-1000,$-$6.0,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-250-1000-ci,"[$-$12.5, 3.5]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-250-1000,6.0,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-250-1000-ci,"[$-$3.5, 12.5]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-250-1000,31.8,results/benchmark/production_volume.csv,"decision_error, stratified, 250 calls, suite from 1000 graded production answers"
+vol-d-str-250-1000,$-$1.5,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-250-1000-ci,"[$-$4.7, 2.7]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-250-1000,1.5,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-250-1000-ci,"[$-$2.7, 4.7]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-250-2000,31.0,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 250 calls, suite from 2000 graded production answers"
+vol-d-lr-250-2000,$-$2.4,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-250-2000-ci,"[$-$6.8, 4.0]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-250-2000,2.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-250-2000-ci,"[$-$4.0, 6.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-250-2000,26.8,results/benchmark/production_volume.csv,"decision_error, replay, 250 calls, suite from 2000 graded production answers"
+vol-d-rep-250-2000,$-$6.5,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-250-2000-ci,"[$-$12.9, 3.1]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-250-2000,6.5,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-250-2000-ci,"[$-$3.1, 12.9]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-250-2000,27.8,results/benchmark/production_volume.csv,"decision_error, replay + check, 250 calls, suite from 2000 graded production answers"
+vol-d-check-250-2000,$-$5.6,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-250-2000-ci,"[$-$9.8, 0.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-250-2000,5.6,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-250-2000-ci,"[$-$0.4, 9.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-250-2000,26.5,results/benchmark/production_volume.csv,"decision_error, replay x3, 250 calls, suite from 2000 graded production answers"
+vol-d-repx-250-2000,$-$6.8,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-250-2000-ci,"[$-$13.6, 3.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-250-2000,6.8,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-250-2000-ci,"[$-$3.6, 13.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-250-2000,31.3,results/benchmark/production_volume.csv,"decision_error, stratified, 250 calls, suite from 2000 graded production answers"
+vol-d-str-250-2000,$-$2.0,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-250-2000-ci,"[$-$5.9, 3.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-250-2000,2.0,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-250-2000-ci,"[$-$3.4, 5.9]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-250-4000,31.3,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 250 calls, suite from 4000 graded production answers"
+vol-d-lr-250-4000,$-$2.1,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-250-4000-ci,"[$-$7.2, 5.3]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-250-4000,2.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-250-4000-ci,"[$-$5.3, 7.2]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-250-4000,25.3,results/benchmark/production_volume.csv,"decision_error, replay, 250 calls, suite from 4000 graded production answers"
+vol-d-rep-250-4000,$-$8.0,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-250-4000-ci,"[$-$15.2, 2.7]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-250-4000,8.0,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-250-4000-ci,"[$-$2.7, 15.2]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-250-4000,27.3,results/benchmark/production_volume.csv,"decision_error, replay + check, 250 calls, suite from 4000 graded production answers"
+vol-d-check-250-4000,$-$6.0,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-250-4000-ci,"[$-$10.6, 0.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-250-4000,6.0,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-250-4000-ci,"[$-$0.6, 10.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-250-4000,25.2,results/benchmark/production_volume.csv,"decision_error, replay x3, 250 calls, suite from 4000 graded production answers"
+vol-d-repx-250-4000,$-$8.1,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-250-4000-ci,"[$-$15.3, 2.9]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-250-4000,8.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-250-4000-ci,"[$-$2.9, 15.3]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-250-4000,31.4,results/benchmark/production_volume.csv,"decision_error, stratified, 250 calls, suite from 4000 graded production answers"
+vol-d-str-250-4000,$-$1.9,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-250-4000-ci,"[$-$6.5, 4.7]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-250-4000,1.9,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-250-4000-ci,"[$-$4.7, 6.5]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-250-10000,31.3,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 250 calls, suite from 10000 graded production answers"
+vol-d-lr-250-10000,$-$2.0,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-250-10000-ci,"[$-$7.4, 6.0]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-250-10000,2.0,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-250-10000-ci,"[$-$6.0, 7.4]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-250-10000,23.9,results/benchmark/production_volume.csv,"decision_error, replay, 250 calls, suite from 10000 graded production answers"
+vol-d-rep-250-10000,$-$9.4,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-250-10000-ci,"[$-$16.4, 0.9]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-250-10000,9.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-250-10000-ci,"[$-$0.9, 16.4]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-250-10000,27.3,results/benchmark/production_volume.csv,"decision_error, replay + check, 250 calls, suite from 10000 graded production answers"
+vol-d-check-250-10000,$-$6.0,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-250-10000-ci,"[$-$10.4, 0.5]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-250-10000,6.0,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-250-10000-ci,"[$-$0.5, 10.4]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-250-10000,23.3,results/benchmark/production_volume.csv,"decision_error, replay x3, 250 calls, suite from 10000 graded production answers"
+vol-d-repx-250-10000,$-$10.1,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-250-10000-ci,"[$-$16.9, $-$0.1]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-250-10000,10.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-250-10000-ci,"[0.1, 16.9]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-250-10000,31.4,results/benchmark/production_volume.csv,"decision_error, stratified, 250 calls, suite from 10000 graded production answers"
+vol-d-str-250-10000,$-$1.9,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-250-10000-ci,"[$-$6.8, 5.3]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-250-10000,1.9,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-250-10000-ci,"[$-$5.3, 6.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-250-40000,30.2,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 250 calls, suite from 40000 graded production answers"
+vol-d-lr-250-40000,$-$3.1,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-250-40000-ci,"[$-$8.7, 5.2]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-250-40000,3.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-250-40000-ci,"[$-$5.2, 8.7]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-250-40000,23.4,results/benchmark/production_volume.csv,"decision_error, replay, 250 calls, suite from 40000 graded production answers"
+vol-d-rep-250-40000,$-$9.9,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-250-40000-ci,"[$-$16.4, 0.0]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-250-40000,9.9,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-250-40000-ci,"[0.0, 16.4]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-250-40000,26.6,results/benchmark/production_volume.csv,"decision_error, replay + check, 250 calls, suite from 40000 graded production answers"
+vol-d-check-250-40000,$-$6.7,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-250-40000-ci,"[$-$11.1, $-$0.2]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-250-40000,6.7,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-250-40000-ci,"[0.2, 11.1]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-250-40000,22.6,results/benchmark/production_volume.csv,"decision_error, replay x3, 250 calls, suite from 40000 graded production answers"
+vol-d-repx-250-40000,$-$10.7,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-250-40000-ci,"[$-$17.3, $-$1.1]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-250-40000,10.7,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-250-40000-ci,"[1.1, 17.3]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-250-40000,30.9,results/benchmark/production_volume.csv,"decision_error, stratified, 250 calls, suite from 40000 graded production answers"
+vol-d-str-250-40000,$-$2.4,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-250-40000-ci,"[$-$7.8, 5.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-250-40000,2.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-250-40000-ci,"[$-$5.4, 7.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-1000-250,26.1,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 1000 calls, suite from 250 graded production answers"
+vol-d-lr-1000-250,4.1,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-1000-250-ci,"[1.2, 7.8]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-1000-250,$-$4.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-1000-250-ci,"[$-$7.8, $-$1.2]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-1000-250,35.7,results/benchmark/production_volume.csv,"decision_error, replay, 1000 calls, suite from 250 graded production answers"
+vol-d-rep-1000-250,13.7,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-1000-250-ci,"[8.9, 20.3]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-1000-250,$-$13.7,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-1000-250-ci,"[$-$20.3, $-$8.9]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-1000-250,23.5,results/benchmark/production_volume.csv,"decision_error, replay + check, 1000 calls, suite from 250 graded production answers"
+vol-d-check-1000-250,1.4,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-1000-250-ci,"[$-$1.8, 6.2]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-1000-250,$-$1.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-1000-250-ci,"[$-$6.2, 1.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-1000-250,30.8,results/benchmark/production_volume.csv,"decision_error, replay x3, 1000 calls, suite from 250 graded production answers"
+vol-d-repx-1000-250,8.7,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-1000-250-ci,"[3.6, 16.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-1000-250,$-$8.7,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-1000-250-ci,"[$-$16.4, $-$3.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-1000-250,25.4,results/benchmark/production_volume.csv,"decision_error, stratified, 1000 calls, suite from 250 graded production answers"
+vol-d-str-1000-250,3.3,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-1000-250-ci,"[1.1, 5.9]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-1000-250,$-$3.3,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-1000-250-ci,"[$-$5.9, $-$1.1]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-1000-500,24.6,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 1000 calls, suite from 500 graded production answers"
+vol-d-lr-1000-500,2.5,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-1000-500-ci,"[$-$0.6, 6.9]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-1000-500,$-$2.5,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-1000-500-ci,"[$-$6.9, 0.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-1000-500,31.5,results/benchmark/production_volume.csv,"decision_error, replay, 1000 calls, suite from 500 graded production answers"
+vol-d-rep-1000-500,9.4,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-1000-500-ci,"[4.6, 16.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-1000-500,$-$9.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-1000-500-ci,"[$-$16.6, $-$4.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-1000-500,21.8,results/benchmark/production_volume.csv,"decision_error, replay + check, 1000 calls, suite from 500 graded production answers"
+vol-d-check-1000-500,$-$0.3,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-1000-500-ci,"[$-$3.8, 5.1]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-1000-500,0.3,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-1000-500-ci,"[$-$5.1, 3.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-1000-500,28.0,results/benchmark/production_volume.csv,"decision_error, replay x3, 1000 calls, suite from 500 graded production answers"
+vol-d-repx-1000-500,6.0,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-1000-500-ci,"[0.3, 14.8]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-1000-500,$-$6.0,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-1000-500-ci,"[$-$14.8, $-$0.3]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-1000-500,24.1,results/benchmark/production_volume.csv,"decision_error, stratified, 1000 calls, suite from 500 graded production answers"
+vol-d-str-1000-500,2.1,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-1000-500-ci,"[$-$0.4, 5.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-1000-500,$-$2.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-1000-500-ci,"[$-$5.4, 0.4]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-1000-1000,23.6,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 1000 calls, suite from 1000 graded production answers"
+vol-d-lr-1000-1000,1.6,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-1000-1000-ci,"[$-$2.2, 6.8]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-1000-1000,$-$1.6,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-1000-1000-ci,"[$-$6.8, 2.2]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-1000-1000,28.7,results/benchmark/production_volume.csv,"decision_error, replay, 1000 calls, suite from 1000 graded production answers"
+vol-d-rep-1000-1000,6.7,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-1000-1000-ci,"[1.6, 14.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-1000-1000,$-$6.7,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-1000-1000-ci,"[$-$14.4, $-$1.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-1000-1000,20.3,results/benchmark/production_volume.csv,"decision_error, replay + check, 1000 calls, suite from 1000 graded production answers"
+vol-d-check-1000-1000,$-$1.7,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-1000-1000-ci,"[$-$5.5, 3.7]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-1000-1000,1.7,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-1000-1000-ci,"[$-$3.7, 5.5]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-1000-1000,26.9,results/benchmark/production_volume.csv,"decision_error, replay x3, 1000 calls, suite from 1000 graded production answers"
+vol-d-repx-1000-1000,4.9,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-1000-1000-ci,"[$-$1.3, 14.8]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-1000-1000,$-$4.9,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-1000-1000-ci,"[$-$14.8, 1.3]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-1000-1000,23.1,results/benchmark/production_volume.csv,"decision_error, stratified, 1000 calls, suite from 1000 graded production answers"
+vol-d-str-1000-1000,1.1,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-1000-1000-ci,"[$-$2.1, 5.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-1000-1000,$-$1.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-1000-1000-ci,"[$-$5.4, 2.1]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-1000-2000,22.8,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 1000 calls, suite from 2000 graded production answers"
+vol-d-lr-1000-2000,0.8,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-1000-2000-ci,"[$-$3.7, 6.9]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-1000-2000,$-$0.8,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-1000-2000-ci,"[$-$6.9, 3.7]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-1000-2000,26.4,results/benchmark/production_volume.csv,"decision_error, replay, 1000 calls, suite from 2000 graded production answers"
+vol-d-rep-1000-2000,4.3,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-1000-2000-ci,"[$-$1.6, 13.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-1000-2000,$-$4.3,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-1000-2000-ci,"[$-$13.4, 1.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-1000-2000,19.5,results/benchmark/production_volume.csv,"decision_error, replay + check, 1000 calls, suite from 2000 graded production answers"
+vol-d-check-1000-2000,$-$2.6,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-1000-2000-ci,"[$-$6.6, 3.5]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-1000-2000,2.6,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-1000-2000-ci,"[$-$3.5, 6.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-1000-2000,25.0,results/benchmark/production_volume.csv,"decision_error, replay x3, 1000 calls, suite from 2000 graded production answers"
+vol-d-repx-1000-2000,3.0,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-1000-2000-ci,"[$-$3.9, 14.0]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-1000-2000,$-$3.0,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-1000-2000-ci,"[$-$14.0, 3.9]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-1000-2000,22.4,results/benchmark/production_volume.csv,"decision_error, stratified, 1000 calls, suite from 2000 graded production answers"
+vol-d-str-1000-2000,0.4,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-1000-2000-ci,"[$-$3.6, 5.9]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-1000-2000,$-$0.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-1000-2000-ci,"[$-$5.9, 3.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-1000-4000,22.8,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 1000 calls, suite from 4000 graded production answers"
+vol-d-lr-1000-4000,0.8,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-1000-4000-ci,"[$-$4.7, 8.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-1000-4000,$-$0.8,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-1000-4000-ci,"[$-$8.4, 4.7]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-1000-4000,24.7,results/benchmark/production_volume.csv,"decision_error, replay, 1000 calls, suite from 4000 graded production answers"
+vol-d-rep-1000-4000,2.6,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-1000-4000-ci,"[$-$4.1, 13.1]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-1000-4000,$-$2.6,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-1000-4000-ci,"[$-$13.1, 4.1]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-1000-4000,18.6,results/benchmark/production_volume.csv,"decision_error, replay + check, 1000 calls, suite from 4000 graded production answers"
+vol-d-check-1000-4000,$-$3.5,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-1000-4000-ci,"[$-$7.8, 2.8]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-1000-4000,3.5,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-1000-4000-ci,"[$-$2.8, 7.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-1000-4000,23.6,results/benchmark/production_volume.csv,"decision_error, replay x3, 1000 calls, suite from 4000 graded production answers"
+vol-d-repx-1000-4000,1.5,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-1000-4000-ci,"[$-$5.6, 13.2]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-1000-4000,$-$1.5,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-1000-4000-ci,"[$-$13.2, 5.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-1000-4000,22.5,results/benchmark/production_volume.csv,"decision_error, stratified, 1000 calls, suite from 4000 graded production answers"
+vol-d-str-1000-4000,0.5,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-1000-4000-ci,"[$-$4.5, 7.3]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-1000-4000,$-$0.5,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-1000-4000-ci,"[$-$7.3, 4.5]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-1000-10000,22.4,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 1000 calls, suite from 10000 graded production answers"
+vol-d-lr-1000-10000,0.4,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-1000-10000-ci,"[$-$5.9, 9.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-1000-10000,$-$0.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-1000-10000-ci,"[$-$9.4, 5.9]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-1000-10000,23.1,results/benchmark/production_volume.csv,"decision_error, replay, 1000 calls, suite from 10000 graded production answers"
+vol-d-rep-1000-10000,1.1,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-1000-10000-ci,"[$-$5.8, 11.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-1000-10000,$-$1.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-1000-10000-ci,"[$-$11.6, 5.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-1000-10000,18.1,results/benchmark/production_volume.csv,"decision_error, replay + check, 1000 calls, suite from 10000 graded production answers"
+vol-d-check-1000-10000,$-$3.9,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-1000-10000-ci,"[$-$8.3, 2.5]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-1000-10000,3.9,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-1000-10000-ci,"[$-$2.5, 8.3]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-1000-10000,21.7,results/benchmark/production_volume.csv,"decision_error, replay x3, 1000 calls, suite from 10000 graded production answers"
+vol-d-repx-1000-10000,$-$0.3,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-1000-10000-ci,"[$-$7.5, 10.7]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-1000-10000,0.3,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-1000-10000-ci,"[$-$10.7, 7.5]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-1000-10000,22.4,results/benchmark/production_volume.csv,"decision_error, stratified, 1000 calls, suite from 10000 graded production answers"
+vol-d-str-1000-10000,0.4,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-1000-10000-ci,"[$-$5.4, 8.8]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-1000-10000,$-$0.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-1000-10000-ci,"[$-$8.8, 5.4]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-1000-40000,21.5,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 1000 calls, suite from 40000 graded production answers"
+vol-d-lr-1000-40000,$-$0.6,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-lr-1000-40000-ci,"[$-$7.0, 8.8]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-1000-40000,0.6,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-1000-40000-ci,"[$-$8.8, 7.0]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-1000-40000,21.7,results/benchmark/production_volume.csv,"decision_error, replay, 1000 calls, suite from 40000 graded production answers"
+vol-d-rep-1000-40000,$-$0.4,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-rep-1000-40000-ci,"[$-$7.1, 9.0]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-1000-40000,0.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-1000-40000-ci,"[$-$9.0, 7.1]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-1000-40000,17.2,results/benchmark/production_volume.csv,"decision_error, replay + check, 1000 calls, suite from 40000 graded production answers"
+vol-d-check-1000-40000,$-$4.9,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-check-1000-40000-ci,"[$-$9.2, 0.9]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-1000-40000,4.9,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-1000-40000-ci,"[$-$0.9, 9.2]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-1000-40000,20.2,results/benchmark/production_volume.csv,"decision_error, replay x3, 1000 calls, suite from 40000 graded production answers"
+vol-d-repx-1000-40000,$-$1.8,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-repx-1000-40000-ci,"[$-$9.3, 7.9]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-1000-40000,1.8,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-1000-40000-ci,"[$-$7.9, 9.3]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-1000-40000,21.4,results/benchmark/production_volume.csv,"decision_error, stratified, 1000 calls, suite from 40000 graded production answers"
+vol-d-str-1000-40000,$-$0.6,results/benchmark/production_volume.csv,"the same minus balanced, the best reference gate without a suite, points"
+vol-d-str-1000-40000-ci,"[$-$7.0, 8.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-1000-40000,0.6,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-1000-40000-ci,"[$-$8.6, 7.0]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-4000-250,18.5,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 4000 calls, suite from 250 graded production answers"
+vol-d-lr-4000-250,$-$0.6,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-lr-4000-250-ci,"[$-$1.4, 0.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-4000-250,0.6,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-4000-250-ci,"[$-$0.4, 1.4]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-4000-250,35.5,results/benchmark/production_volume.csv,"decision_error, replay, 4000 calls, suite from 250 graded production answers"
+vol-d-rep-4000-250,16.5,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-rep-4000-250-ci,"[11.3, 21.8]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-4000-250,$-$16.5,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-4000-250-ci,"[$-$21.8, $-$11.3]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-4000-250,17.3,results/benchmark/production_volume.csv,"decision_error, replay + check, 4000 calls, suite from 250 graded production answers"
+vol-d-check-4000-250,$-$1.8,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-check-4000-250-ci,"[$-$3.7, 0.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-4000-250,1.8,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-4000-250-ci,"[$-$0.6, 3.7]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-4000-250,30.7,results/benchmark/production_volume.csv,"decision_error, replay x3, 4000 calls, suite from 250 graded production answers"
+vol-d-repx-4000-250,11.6,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-repx-4000-250-ci,"[6.0, 18.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-4000-250,$-$11.6,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-4000-250-ci,"[$-$18.6, $-$6.0]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-4000-250,18.0,results/benchmark/production_volume.csv,"decision_error, stratified, 4000 calls, suite from 250 graded production answers"
+vol-d-str-4000-250,$-$1.0,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-str-4000-250-ci,"[$-$2.0, $-$0.1]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-4000-250,1.0,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-4000-250-ci,"[0.1, 2.0]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-4000-500,17.6,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 4000 calls, suite from 500 graded production answers"
+vol-d-lr-4000-500,$-$1.4,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-lr-4000-500-ci,"[$-$2.8, 0.2]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-4000-500,1.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-4000-500-ci,"[$-$0.2, 2.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-4000-500,31.6,results/benchmark/production_volume.csv,"decision_error, replay, 4000 calls, suite from 500 graded production answers"
+vol-d-rep-4000-500,12.5,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-rep-4000-500-ci,"[7.5, 18.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-4000-500,$-$12.5,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-4000-500-ci,"[$-$18.6, $-$7.5]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-4000-500,16.1,results/benchmark/production_volume.csv,"decision_error, replay + check, 4000 calls, suite from 500 graded production answers"
+vol-d-check-4000-500,$-$3.0,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-check-4000-500-ci,"[$-$5.3, $-$0.3]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-4000-500,3.0,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-4000-500-ci,"[0.3, 5.3]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-4000-500,28.2,results/benchmark/production_volume.csv,"decision_error, replay x3, 4000 calls, suite from 500 graded production answers"
+vol-d-repx-4000-500,9.1,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-repx-4000-500-ci,"[2.7, 18.0]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-4000-500,$-$9.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-4000-500-ci,"[$-$18.0, $-$2.7]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-4000-500,17.6,results/benchmark/production_volume.csv,"decision_error, stratified, 4000 calls, suite from 500 graded production answers"
+vol-d-str-4000-500,$-$1.4,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-str-4000-500-ci,"[$-$2.6, $-$0.1]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-4000-500,1.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-4000-500-ci,"[0.1, 2.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-4000-1000,17.7,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 4000 calls, suite from 1000 graded production answers"
+vol-d-lr-4000-1000,$-$1.4,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-lr-4000-1000-ci,"[$-$3.4, 1.5]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-4000-1000,1.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-4000-1000-ci,"[$-$1.5, 3.4]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-4000-1000,28.5,results/benchmark/production_volume.csv,"decision_error, replay, 4000 calls, suite from 1000 graded production answers"
+vol-d-rep-4000-1000,9.4,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-rep-4000-1000-ci,"[3.9, 16.8]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-4000-1000,$-$9.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-4000-1000-ci,"[$-$16.8, $-$3.9]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-4000-1000,15.0,results/benchmark/production_volume.csv,"decision_error, replay + check, 4000 calls, suite from 1000 graded production answers"
+vol-d-check-4000-1000,$-$4.1,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-check-4000-1000-ci,"[$-$6.9, $-$1.0]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-4000-1000,4.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-4000-1000-ci,"[1.0, 6.9]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-4000-1000,26.7,results/benchmark/production_volume.csv,"decision_error, replay x3, 4000 calls, suite from 1000 graded production answers"
+vol-d-repx-4000-1000,7.7,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-repx-4000-1000-ci,"[0.7, 17.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-4000-1000,$-$7.7,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-4000-1000-ci,"[$-$17.4, $-$0.7]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-4000-1000,17.2,results/benchmark/production_volume.csv,"decision_error, stratified, 4000 calls, suite from 1000 graded production answers"
+vol-d-str-4000-1000,$-$1.9,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-str-4000-1000-ci,"[$-$3.5, 0.3]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-4000-1000,1.9,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-4000-1000-ci,"[$-$0.3, 3.5]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-4000-2000,17.9,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 4000 calls, suite from 2000 graded production answers"
+vol-d-lr-4000-2000,$-$1.2,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-lr-4000-2000-ci,"[$-$4.6, 3.7]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-4000-2000,1.2,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-4000-2000-ci,"[$-$3.7, 4.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-4000-2000,26.6,results/benchmark/production_volume.csv,"decision_error, replay, 4000 calls, suite from 2000 graded production answers"
+vol-d-rep-4000-2000,7.5,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-rep-4000-2000-ci,"[1.0, 16.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-4000-2000,$-$7.5,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-4000-2000-ci,"[$-$16.6, $-$1.0]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-4000-2000,14.0,results/benchmark/production_volume.csv,"decision_error, replay + check, 4000 calls, suite from 2000 graded production answers"
+vol-d-check-4000-2000,$-$5.1,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-check-4000-2000-ci,"[$-$8.7, $-$1.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-4000-2000,5.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-4000-2000-ci,"[1.6, 8.7]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-4000-2000,24.8,results/benchmark/production_volume.csv,"decision_error, replay x3, 4000 calls, suite from 2000 graded production answers"
+vol-d-repx-4000-2000,5.8,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-repx-4000-2000-ci,"[$-$1.8, 16.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-4000-2000,$-$5.8,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-4000-2000-ci,"[$-$16.4, 1.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-4000-2000,17.3,results/benchmark/production_volume.csv,"decision_error, stratified, 4000 calls, suite from 2000 graded production answers"
+vol-d-str-4000-2000,$-$1.7,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-str-4000-2000-ci,"[$-$4.7, 2.5]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-4000-2000,1.7,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-4000-2000-ci,"[$-$2.5, 4.7]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-4000-4000,17.9,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 4000 calls, suite from 4000 graded production answers"
+vol-d-lr-4000-4000,$-$1.1,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-lr-4000-4000-ci,"[$-$6.1, 5.5]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-4000-4000,1.1,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-4000-4000-ci,"[$-$5.5, 6.1]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-4000-4000,25.0,results/benchmark/production_volume.csv,"decision_error, replay, 4000 calls, suite from 4000 graded production answers"
+vol-d-rep-4000-4000,6.0,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-rep-4000-4000-ci,"[$-$1.5, 15.9]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-4000-4000,$-$6.0,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-4000-4000-ci,"[$-$15.9, 1.5]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-4000-4000,13.2,results/benchmark/production_volume.csv,"decision_error, replay + check, 4000 calls, suite from 4000 graded production answers"
+vol-d-check-4000-4000,$-$5.9,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-check-4000-4000-ci,"[$-$9.8, $-$2.1]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-4000-4000,5.9,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-4000-4000-ci,"[2.1, 9.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-4000-4000,23.5,results/benchmark/production_volume.csv,"decision_error, replay x3, 4000 calls, suite from 4000 graded production answers"
+vol-d-repx-4000-4000,4.4,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-repx-4000-4000-ci,"[$-$3.7, 15.8]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-4000-4000,$-$4.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-4000-4000-ci,"[$-$15.8, 3.7]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-4000-4000,17.7,results/benchmark/production_volume.csv,"decision_error, stratified, 4000 calls, suite from 4000 graded production answers"
+vol-d-str-4000-4000,$-$1.4,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-str-4000-4000-ci,"[$-$5.8, 4.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-4000-4000,1.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-4000-4000-ci,"[$-$4.4, 5.8]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-4000-10000,18.6,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 4000 calls, suite from 10000 graded production answers"
+vol-d-lr-4000-10000,$-$0.4,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-lr-4000-10000-ci,"[$-$6.4, 7.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-4000-10000,0.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-4000-10000-ci,"[$-$7.6, 6.4]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-4000-10000,23.4,results/benchmark/production_volume.csv,"decision_error, replay, 4000 calls, suite from 10000 graded production answers"
+vol-d-rep-4000-10000,4.4,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-rep-4000-10000-ci,"[$-$3.4, 14.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-4000-10000,$-$4.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-4000-10000-ci,"[$-$14.4, 3.4]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-4000-10000,12.8,results/benchmark/production_volume.csv,"decision_error, replay + check, 4000 calls, suite from 10000 graded production answers"
+vol-d-check-4000-10000,$-$6.3,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-check-4000-10000-ci,"[$-$10.6, $-$2.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-4000-10000,6.3,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-4000-10000-ci,"[2.4, 10.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-4000-10000,21.4,results/benchmark/production_volume.csv,"decision_error, replay x3, 4000 calls, suite from 10000 graded production answers"
+vol-d-repx-4000-10000,2.4,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-repx-4000-10000-ci,"[$-$6.1, 13.0]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-4000-10000,$-$2.4,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-4000-10000-ci,"[$-$13.0, 6.1]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-4000-10000,18.3,results/benchmark/production_volume.csv,"decision_error, stratified, 4000 calls, suite from 10000 graded production answers"
+vol-d-str-4000-10000,$-$0.8,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-str-4000-10000-ci,"[$-$6.5, 6.9]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-4000-10000,0.8,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-4000-10000-ci,"[$-$6.9, 6.5]",results/benchmark/production_volume.csv,95% interval of that value
+vol-lr-4000-40000,18.4,results/benchmark/production_volume.csv,"decision_error, language+recurrence, 4000 calls, suite from 40000 graded production answers"
+vol-d-lr-4000-40000,$-$0.6,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-lr-4000-40000-ci,"[$-$7.0, 7.6]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-lr-4000-40000,0.6,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-lr-4000-40000-ci,"[$-$7.6, 7.0]",results/benchmark/production_volume.csv,95% interval of that value
+vol-rep-4000-40000,21.7,results/benchmark/production_volume.csv,"decision_error, replay, 4000 calls, suite from 40000 graded production answers"
+vol-d-rep-4000-40000,2.6,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-rep-4000-40000-ci,"[$-$5.6, 12.2]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-rep-4000-40000,$-$2.6,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-rep-4000-40000-ci,"[$-$12.2, 5.6]",results/benchmark/production_volume.csv,95% interval of that value
+vol-check-4000-40000,12.8,results/benchmark/production_volume.csv,"decision_error, replay + check, 4000 calls, suite from 40000 graded production answers"
+vol-d-check-4000-40000,$-$6.3,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-check-4000-40000-ci,"[$-$11.1, $-$2.3]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-check-4000-40000,6.3,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-check-4000-40000-ci,"[2.3, 11.1]",results/benchmark/production_volume.csv,95% interval of that value
+vol-repx-4000-40000,20.6,results/benchmark/production_volume.csv,"decision_error, replay x3, 4000 calls, suite from 40000 graded production answers"
+vol-d-repx-4000-40000,1.5,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-repx-4000-40000-ci,"[$-$7.5, 11.4]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-repx-4000-40000,$-$1.5,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-repx-4000-40000-ci,"[$-$11.4, 7.5]",results/benchmark/production_volume.csv,95% interval of that value
+vol-str-4000-40000,18.2,results/benchmark/production_volume.csv,"decision_error, stratified, 4000 calls, suite from 40000 graded production answers"
+vol-d-str-4000-40000,$-$0.9,results/benchmark/production_volume.csv,"the same minus per-language, the best reference gate without a suite, points"
+vol-d-str-4000-40000-ci,"[$-$7.0, 7.3]",results/benchmark/production_volume.csv,95% interval of the difference above
+vol-lead-str-4000-40000,0.9,results/benchmark/production_volume.csv,the difference above with the opposite sign
+vol-lead-str-4000-40000-ci,"[$-$7.3, 7.0]",results/benchmark/production_volume.csv,95% interval of that value
+vol-tests-250,25,results/benchmark/production_volume.csv,"tests in a suite from 250 graded production answers, mean"
+vol-tests-500,39,results/benchmark/production_volume.csv,"tests in a suite from 500 graded production answers, mean"
+vol-tests-1000,55,results/benchmark/production_volume.csv,"tests in a suite from 1000 graded production answers, mean"
+vol-tests-4000,103,results/benchmark/production_volume.csv,"tests in a suite from 4000 graded production answers, mean"
+vol-tests-40000,157,results/benchmark/production_volume.csv,"tests in a suite from 40000 graded production answers, mean"
+vol-none-250,33.3,results/benchmark/production_volume.csv,"lowest decision error of a reference gate without a suite, 250 calls (balanced)"
+vol-none-1000,22.0,results/benchmark/production_volume.csv,"lowest decision error of a reference gate without a suite, 1000 calls (balanced)"
+vol-none-4000,19.1,results/benchmark/production_volume.csv,"lowest decision error of a reference gate without a suite, 4000 calls (per-language)"
+vol-cap-move,0.2,results/benchmark/production_volume.csv,"largest change of a decision error if the suite may have 5,000 instead of 300 tests, 40,000 production answers, points"
+floor-separate,7.8,results/benchmark/noise_floor.csv,decision error against the labels: separate runs
+floor-separate-ci,"[1.8, 14.4]",results/benchmark/noise_floor.csv,95% interval of the value above
+floor-gate,12.0,results/benchmark/noise_floor.csv,decision error against the labels: all gate runs
+floor-gate-ci,"[2.4, 21.8]",results/benchmark/noise_floor.csv,95% interval of the value above
+floor-true,5.3,results/benchmark/noise_floor.csv,decision error against the labels: true classes
+floor-true-ci,"[2.0, 9.1]",results/benchmark/noise_floor.csv,95% interval of the value above
+look-early-err-250,41.6,results/benchmark/early_stopping.csv,"decision_error, early stopping, 250 calls"
+look-early-fb-250,0.1,results/benchmark/early_stopping.csv,"false_block, early stopping, 250 calls"
+look-early-ship-250,83.2,results/benchmark/early_stopping.csv,"shipped_harm, early stopping, 250 calls"
+look-early-block-250,0.0,results/benchmark/early_stopping.csv,"blocked_harmless, early stopping, 250 calls"
+look-early-calls-harmful-250,241,results/benchmark/early_stopping.csv,"mean calls on harmful transitions, early stopping, budget of 250 calls"
+look-early-calls-harmless-250,250,results/benchmark/early_stopping.csv,"mean calls on harmless transitions, early stopping, budget of 250 calls"
+look-early-err-1000,26.5,results/benchmark/early_stopping.csv,"decision_error, early stopping, 1000 calls"
+look-early-fb-1000,0.7,results/benchmark/early_stopping.csv,"false_block, early stopping, 1000 calls"
+look-early-ship-1000,52.7,results/benchmark/early_stopping.csv,"shipped_harm, early stopping, 1000 calls"
+look-early-block-1000,0.2,results/benchmark/early_stopping.csv,"blocked_harmless, early stopping, 1000 calls"
+look-early-calls-harmful-1000,711,results/benchmark/early_stopping.csv,"mean calls on harmful transitions, early stopping, budget of 1000 calls"
+look-early-calls-harmless-1000,960,results/benchmark/early_stopping.csv,"mean calls on harmless transitions, early stopping, budget of 1000 calls"
+look-early-err-4000,22.1,results/benchmark/early_stopping.csv,"decision_error, early stopping, 4000 calls"
+look-early-fb-4000,0.9,results/benchmark/early_stopping.csv,"false_block, early stopping, 4000 calls"
+look-early-ship-4000,43.6,results/benchmark/early_stopping.csv,"shipped_harm, early stopping, 4000 calls"
+look-early-block-4000,0.6,results/benchmark/early_stopping.csv,"blocked_harmless, early stopping, 4000 calls"
+look-early-calls-harmful-4000,985,results/benchmark/early_stopping.csv,"mean calls on harmful transitions, early stopping, budget of 4000 calls"
+look-early-calls-harmless-4000,"1,730",results/benchmark/early_stopping.csv,"mean calls on harmless transitions, early stopping, budget of 4000 calls"
+look-one-err-250,36.6,results/benchmark/early_stopping.csv,"decision_error, one look, 250 calls"
+look-one-fb-250,0.5,results/benchmark/early_stopping.csv,"false_block, one look, 250 calls"
+look-one-ship-250,72.8,results/benchmark/early_stopping.csv,"shipped_harm, one look, 250 calls"
+look-one-block-250,0.3,results/benchmark/early_stopping.csv,"blocked_harmless, one look, 250 calls"
+look-one-calls-harmful-250,250,results/benchmark/early_stopping.csv,"mean calls on harmful transitions, one look, budget of 250 calls"
+look-one-calls-harmless-250,250,results/benchmark/early_stopping.csv,"mean calls on harmless transitions, one look, budget of 250 calls"
+look-one-err-1000,21.3,results/benchmark/early_stopping.csv,"decision_error, one look, 1000 calls"
+look-one-fb-1000,1.8,results/benchmark/early_stopping.csv,"false_block, one look, 1000 calls"
+look-one-ship-1000,41.8,results/benchmark/early_stopping.csv,"shipped_harm, one look, 1000 calls"
+look-one-block-1000,0.9,results/benchmark/early_stopping.csv,"blocked_harmless, one look, 1000 calls"
+look-one-calls-harmful-1000,957,results/benchmark/early_stopping.csv,"mean calls on harmful transitions, one look, budget of 1000 calls"
+look-one-calls-harmless-1000,961,results/benchmark/early_stopping.csv,"mean calls on harmless transitions, one look, budget of 1000 calls"
+look-one-err-4000,18.0,results/benchmark/early_stopping.csv,"decision_error, one look, 4000 calls"
+look-one-fb-4000,2.3,results/benchmark/early_stopping.csv,"false_block, one look, 4000 calls"
+look-one-ship-4000,34.6,results/benchmark/early_stopping.csv,"shipped_harm, one look, 4000 calls"
+look-one-block-4000,1.4,results/benchmark/early_stopping.csv,"blocked_harmless, one look, 4000 calls"
+look-one-calls-harmful-4000,"1,684",results/benchmark/early_stopping.csv,"mean calls on harmful transitions, one look, budget of 4000 calls"
+look-one-calls-harmless-4000,"1,740",results/benchmark/early_stopping.csv,"mean calls on harmless transitions, one look, budget of 4000 calls"
+look-peek-err-250,31.8,results/benchmark/early_stopping.csv,"decision_error, peeking, 250 calls"
+look-peek-fb-250,3.7,results/benchmark/early_stopping.csv,"false_block, peeking, 250 calls"
+look-peek-ship-250,61.8,results/benchmark/early_stopping.csv,"shipped_harm, peeking, 250 calls"
+look-peek-block-250,1.9,results/benchmark/early_stopping.csv,"blocked_harmless, peeking, 250 calls"
+look-peek-calls-harmful-250,214,results/benchmark/early_stopping.csv,"mean calls on harmful transitions, peeking, budget of 250 calls"
+look-peek-calls-harmless-250,249,results/benchmark/early_stopping.csv,"mean calls on harmless transitions, peeking, budget of 250 calls"
+look-peek-err-1000,20.9,results/benchmark/early_stopping.csv,"decision_error, peeking, 1000 calls"
+look-peek-fb-1000,10.1,results/benchmark/early_stopping.csv,"false_block, peeking, 1000 calls"
+look-peek-ship-1000,37.1,results/benchmark/early_stopping.csv,"shipped_harm, peeking, 1000 calls"
+look-peek-block-1000,4.7,results/benchmark/early_stopping.csv,"blocked_harmless, peeking, 1000 calls"
+look-peek-calls-harmful-1000,556,results/benchmark/early_stopping.csv,"mean calls on harmful transitions, peeking, budget of 1000 calls"
+look-peek-calls-harmless-1000,935,results/benchmark/early_stopping.csv,"mean calls on harmless transitions, peeking, budget of 1000 calls"
+look-peek-err-4000,18.5,results/benchmark/early_stopping.csv,"decision_error, peeking, 4000 calls"
+look-peek-fb-4000,12.5,results/benchmark/early_stopping.csv,"false_block, peeking, 4000 calls"
+look-peek-ship-4000,31.3,results/benchmark/early_stopping.csv,"shipped_harm, peeking, 4000 calls"
+look-peek-block-4000,5.7,results/benchmark/early_stopping.csv,"blocked_harmless, peeking, 4000 calls"
+look-peek-calls-harmful-4000,779,results/benchmark/early_stopping.csv,"mean calls on harmful transitions, peeking, budget of 4000 calls"
+look-peek-calls-harmless-4000,"1,647",results/benchmark/early_stopping.csv,"mean calls on harmless transitions, peeking, budget of 4000 calls"
+look-saved-250,4,results/benchmark/early_stopping.csv,"calls saved on harmful transitions by stopping early, budget of 250 calls"
+look-d-250,5.0,results/benchmark/early_stopping.csv,"decision error of early stopping minus that of the same tests with one look, points"
+look-d-250-ci,"[2.7, 7.1]",results/benchmark/early_stopping.csv,95% interval of the difference above
+look-saved-1000,26,results/benchmark/early_stopping.csv,"calls saved on harmful transitions by stopping early, budget of 1000 calls"
+look-d-1000,5.1,results/benchmark/early_stopping.csv,"decision error of early stopping minus that of the same tests with one look, points"
+look-d-1000-ci,"[3.4, 7.0]",results/benchmark/early_stopping.csv,95% interval of the difference above
+look-saved-4000,42,results/benchmark/early_stopping.csv,"calls saved on harmful transitions by stopping early, budget of 4000 calls"
+look-d-4000,4.1,results/benchmark/early_stopping.csv,"decision error of early stopping minus that of the same tests with one look, points"
+look-d-4000-ci,"[2.5, 6.3]",results/benchmark/early_stopping.csv,95% interval of the difference above
+early-err-250,41.6,results/gates/early_stopping/scores.csv,"decision_error, early stopping, 250 calls"
+early-ship-250,83.2,results/gates/early_stopping/scores.csv,"shipped_harm, early stopping, 250 calls"
+early-block-250,0.0,results/gates/early_stopping/scores.csv,"blocked_harmless, early stopping, 250 calls"
+early-fb-250,0.1,results/gates/early_stopping/scores.csv,"false_block, early stopping, 250 calls"
+early-hid-250,94.4,results/gates/early_stopping/scores.csv,"shipped_hidden, early stopping, 250 calls"
+early-err-1000,26.5,results/gates/early_stopping/scores.csv,"decision_error, early stopping, 1000 calls"
+early-ship-1000,52.7,results/gates/early_stopping/scores.csv,"shipped_harm, early stopping, 1000 calls"
+early-block-1000,0.2,results/gates/early_stopping/scores.csv,"blocked_harmless, early stopping, 1000 calls"
+early-fb-1000,0.7,results/gates/early_stopping/scores.csv,"false_block, early stopping, 1000 calls"
+early-hid-1000,73.3,results/gates/early_stopping/scores.csv,"shipped_hidden, early stopping, 1000 calls"
+early-err-4000,22.1,results/gates/early_stopping/scores.csv,"decision_error, early stopping, 4000 calls"
+early-ship-4000,43.6,results/gates/early_stopping/scores.csv,"shipped_harm, early stopping, 4000 calls"
+early-block-4000,0.6,results/gates/early_stopping/scores.csv,"blocked_harmless, early stopping, 4000 calls"
+early-fb-4000,0.9,results/gates/early_stopping/scores.csv,"false_block, early stopping, 4000 calls"
+early-hid-4000,60.8,results/gates/early_stopping/scores.csv,"shipped_hidden, early stopping, 4000 calls"
+alarm-none-250-equal,41.4,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: none, equal shares, 250 calls"
+alarm-none-250-equal-d,14.9,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-none-250-equal-d-ci,"[7.9, 20.7]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-none-1000-equal,27.1,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: none, equal shares, 1000 calls"
+alarm-none-1000-equal-d,10.0,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-none-1000-equal-d-ci,"[4.4, 15.4]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-none-4000-equal,20.6,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: none, equal shares, 4000 calls"
+alarm-none-4000-equal-d,7.9,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-none-4000-equal-d-ci,"[3.3, 13.1]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-past-250-equal,26.5,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: past failures, equal shares, 250 calls"
+alarm-past-1000-equal,17.1,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: past failures, equal shares, 1000 calls"
+alarm-past-4000-equal,12.8,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: past failures, equal shares, 4000 calls"
+alarm-plain-250-equal,33.9,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: sample, equal weights, equal shares, 250 calls"
+alarm-plain-250-equal-d,7.4,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-plain-250-equal-d-ci,"[1.1, 11.8]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-plain-1000-equal,22.4,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: sample, equal weights, equal shares, 1000 calls"
+alarm-plain-1000-equal-d,5.3,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-plain-1000-equal-d-ci,"[0.1, 9.7]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-plain-4000-equal,16.7,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: sample, equal weights, equal shares, 4000 calls"
+alarm-plain-4000-equal-d,3.9,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-plain-4000-equal-d-ci,"[0.3, 8.0]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-sample-250-equal,37.6,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: sample, traffic weights, equal shares, 250 calls"
+alarm-sample-250-equal-d,11.2,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-sample-250-equal-d-ci,"[4.8, 15.9]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-sample-1000-equal,24.9,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: sample, traffic weights, equal shares, 1000 calls"
+alarm-sample-1000-equal-d,7.8,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-sample-1000-equal-d-ci,"[2.2, 12.4]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-sample-4000-equal,18.0,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: sample, traffic weights, equal shares, 4000 calls"
+alarm-sample-4000-equal-d,5.2,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-sample-4000-equal-d-ci,"[1.6, 9.2]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-none-250,42.1,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: none, released split, 250 calls"
+alarm-none-250-d,14.8,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-none-250-d-ci,"[7.6, 20.5]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-none-1000,29.3,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: none, released split, 1000 calls"
+alarm-none-1000-d,10.7,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-none-1000-d-ci,"[4.1, 15.9]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-none-4000,21.1,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: none, released split, 4000 calls"
+alarm-none-4000-d,7.9,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-none-4000-d-ci,"[3.5, 12.8]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-past-250,27.3,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: past failures, released split, 250 calls"
+alarm-past-1000,18.6,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: past failures, released split, 1000 calls"
+alarm-past-4000,13.2,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: past failures, released split, 4000 calls"
+alarm-plain-250,34.7,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: sample, equal weights, released split, 250 calls"
+alarm-plain-250-d,7.4,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-plain-250-d-ci,"[0.7, 11.8]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-plain-1000,24.1,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: sample, equal weights, released split, 1000 calls"
+alarm-plain-1000-d,5.5,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-plain-1000-d-ci,"[$-$0.5, 10.0]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-plain-4000,16.6,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: sample, equal weights, released split, 4000 calls"
+alarm-plain-4000-d,3.4,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-plain-4000-d-ci,"[$-$0.2, 7.2]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-sample-250,36.3,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: sample, traffic weights, released split, 250 calls"
+alarm-sample-250-d,9.0,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-sample-250-d-ci,"[2.3, 13.6]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-sample-1000,24.9,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: sample, traffic weights, released split, 1000 calls"
+alarm-sample-1000-d,6.3,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-sample-1000-d-ci,"[0.2, 10.7]",results/benchmark/alarm.csv,95% interval of the difference above
+alarm-sample-4000,17.6,results/benchmark/alarm.csv,"decision_error, replay + check, alarm: sample, traffic weights, released split, 4000 calls"
+alarm-sample-4000-d,4.4,results/benchmark/alarm.csv,"the same minus the gate with past failures, points"
+alarm-sample-4000-d-ci,"[0.7, 8.2]",results/benchmark/alarm.csv,95% interval of the difference above
+pt-n,45,results/prompt_changes/labels.csv,transitions of the prompt track
+pt-harm,28,results/prompt_changes/labels.csv,harmful ones
+pt-harmless,17,results/prompt_changes/labels.csv,harmless ones
+pt-hidden,12,results/prompt_changes/labels.csv,harmful ones with neither the average nor English above its threshold
+pt-harm-cert,12,results/prompt_changes/labels.csv,harmful ones with a certain label
+pt-harmless-cert,1,results/prompt_changes/labels.csv,harmless ones with a certain label
+pt-better,13,results/prompt_changes/labels.csv,transitions that improve the average by more than one point
+pt-responses,"450,040",data/banks/prompts_*.npz,responses collected for the prompt track
+pt-largest,25.6,results/prompt_changes/labels.csv,"largest overall change in either direction, points"
+pt-median,1.4,results/prompt_changes/labels.csv,"median size of the overall change, points"
+pt-err-all-250,50.0,results/prompt_changes/scores.csv,"decision_error, all-pass, 250 calls, prompt track"
+pt-ship-all-250,0.0,results/prompt_changes/scores.csv,"shipped_harm, all-pass, 250 calls, prompt track"
+pt-block-all-250,100.0,results/prompt_changes/scores.csv,"blocked_harmless, all-pass, 250 calls, prompt track"
+pt-fb-all-250,99.6,results/prompt_changes/scores.csv,"false_block, all-pass, 250 calls, prompt track"
+pt-hid-all-250,0.0,results/prompt_changes/scores.csv,"shipped_hidden, all-pass, 250 calls, prompt track"
+pt-err-all-1000,50.0,results/prompt_changes/scores.csv,"decision_error, all-pass, 1000 calls, prompt track"
+pt-ship-all-1000,0.0,results/prompt_changes/scores.csv,"shipped_harm, all-pass, 1000 calls, prompt track"
+pt-block-all-1000,100.0,results/prompt_changes/scores.csv,"blocked_harmless, all-pass, 1000 calls, prompt track"
+pt-fb-all-1000,99.6,results/prompt_changes/scores.csv,"false_block, all-pass, 1000 calls, prompt track"
+pt-hid-all-1000,0.0,results/prompt_changes/scores.csv,"shipped_hidden, all-pass, 1000 calls, prompt track"
+pt-err-all-4000,50.0,results/prompt_changes/scores.csv,"decision_error, all-pass, 4000 calls, prompt track"
+pt-ship-all-4000,0.0,results/prompt_changes/scores.csv,"shipped_harm, all-pass, 4000 calls, prompt track"
+pt-block-all-4000,100.0,results/prompt_changes/scores.csv,"blocked_harmless, all-pass, 4000 calls, prompt track"
+pt-fb-all-4000,99.6,results/prompt_changes/scores.csv,"false_block, all-pass, 4000 calls, prompt track"
+pt-hid-all-4000,0.0,results/prompt_changes/scores.csv,"shipped_hidden, all-pass, 4000 calls, prompt track"
+pt-err-ship-250,50.0,results/prompt_changes/scores.csv,"decision_error, always-ship, 250 calls, prompt track"
+pt-ship-ship-250,100.0,results/prompt_changes/scores.csv,"shipped_harm, always-ship, 250 calls, prompt track"
+pt-block-ship-250,0.0,results/prompt_changes/scores.csv,"blocked_harmless, always-ship, 250 calls, prompt track"
+pt-fb-ship-250,0.0,results/prompt_changes/scores.csv,"false_block, always-ship, 250 calls, prompt track"
+pt-hid-ship-250,100.0,results/prompt_changes/scores.csv,"shipped_hidden, always-ship, 250 calls, prompt track"
+pt-err-ship-1000,50.0,results/prompt_changes/scores.csv,"decision_error, always-ship, 1000 calls, prompt track"
+pt-ship-ship-1000,100.0,results/prompt_changes/scores.csv,"shipped_harm, always-ship, 1000 calls, prompt track"
+pt-block-ship-1000,0.0,results/prompt_changes/scores.csv,"blocked_harmless, always-ship, 1000 calls, prompt track"
+pt-fb-ship-1000,0.0,results/prompt_changes/scores.csv,"false_block, always-ship, 1000 calls, prompt track"
+pt-hid-ship-1000,100.0,results/prompt_changes/scores.csv,"shipped_hidden, always-ship, 1000 calls, prompt track"
+pt-err-ship-4000,50.0,results/prompt_changes/scores.csv,"decision_error, always-ship, 4000 calls, prompt track"
+pt-ship-ship-4000,100.0,results/prompt_changes/scores.csv,"shipped_harm, always-ship, 4000 calls, prompt track"
+pt-block-ship-4000,0.0,results/prompt_changes/scores.csv,"blocked_harmless, always-ship, 4000 calls, prompt track"
+pt-fb-ship-4000,0.0,results/prompt_changes/scores.csv,"false_block, always-ship, 4000 calls, prompt track"
+pt-hid-ship-4000,100.0,results/prompt_changes/scores.csv,"shipped_hidden, always-ship, 4000 calls, prompt track"
+pt-err-bal-250,39.6,results/prompt_changes/scores.csv,"decision_error, balanced, 250 calls, prompt track"
+pt-ship-bal-250,77.9,results/prompt_changes/scores.csv,"shipped_harm, balanced, 250 calls, prompt track"
+pt-block-bal-250,1.3,results/prompt_changes/scores.csv,"blocked_harmless, balanced, 250 calls, prompt track"
+pt-fb-bal-250,2.7,results/prompt_changes/scores.csv,"false_block, balanced, 250 calls, prompt track"
+pt-hid-bal-250,88.8,results/prompt_changes/scores.csv,"shipped_hidden, balanced, 250 calls, prompt track"
+pt-err-bal-1000,33.2,results/prompt_changes/scores.csv,"decision_error, balanced, 1000 calls, prompt track"
+pt-ship-bal-1000,64.7,results/prompt_changes/scores.csv,"shipped_harm, balanced, 1000 calls, prompt track"
+pt-block-bal-1000,1.6,results/prompt_changes/scores.csv,"blocked_harmless, balanced, 1000 calls, prompt track"
+pt-fb-bal-1000,3.6,results/prompt_changes/scores.csv,"false_block, balanced, 1000 calls, prompt track"
+pt-hid-bal-1000,71.2,results/prompt_changes/scores.csv,"shipped_hidden, balanced, 1000 calls, prompt track"
+pt-err-bal-4000,28.1,results/prompt_changes/scores.csv,"decision_error, balanced, 4000 calls, prompt track"
+pt-ship-bal-4000,55.1,results/prompt_changes/scores.csv,"shipped_harm, balanced, 4000 calls, prompt track"
+pt-block-bal-4000,1.0,results/prompt_changes/scores.csv,"blocked_harmless, balanced, 4000 calls, prompt track"
+pt-fb-bal-4000,3.4,results/prompt_changes/scores.csv,"false_block, balanced, 4000 calls, prompt track"
+pt-hid-bal-4000,63.3,results/prompt_changes/scores.csv,"shipped_hidden, balanced, 4000 calls, prompt track"
+pt-err-early-250,44.7,results/prompt_changes/scores.csv,"decision_error, early stopping, 250 calls, prompt track"
+pt-ship-early-250,89.3,results/prompt_changes/scores.csv,"shipped_harm, early stopping, 250 calls, prompt track"
+pt-block-early-250,0.1,results/prompt_changes/scores.csv,"blocked_harmless, early stopping, 250 calls, prompt track"
+pt-fb-early-250,0.1,results/prompt_changes/scores.csv,"false_block, early stopping, 250 calls, prompt track"
+pt-hid-early-250,97.1,results/prompt_changes/scores.csv,"shipped_hidden, early stopping, 250 calls, prompt track"
+pt-err-early-1000,38.5,results/prompt_changes/scores.csv,"decision_error, early stopping, 1000 calls, prompt track"
+pt-ship-early-1000,76.9,results/prompt_changes/scores.csv,"shipped_harm, early stopping, 1000 calls, prompt track"
+pt-block-early-1000,0.2,results/prompt_changes/scores.csv,"blocked_harmless, early stopping, 1000 calls, prompt track"
+pt-fb-early-1000,0.5,results/prompt_changes/scores.csv,"false_block, early stopping, 1000 calls, prompt track"
+pt-hid-early-1000,87.8,results/prompt_changes/scores.csv,"shipped_hidden, early stopping, 1000 calls, prompt track"
+pt-err-early-4000,34.2,results/prompt_changes/scores.csv,"decision_error, early stopping, 4000 calls, prompt track"
+pt-ship-early-4000,67.7,results/prompt_changes/scores.csv,"shipped_harm, early stopping, 4000 calls, prompt track"
+pt-block-early-4000,0.6,results/prompt_changes/scores.csv,"blocked_harmless, early stopping, 4000 calls, prompt track"
+pt-fb-early-4000,0.7,results/prompt_changes/scores.csv,"false_block, early stopping, 4000 calls, prompt track"
+pt-hid-early-4000,79.6,results/prompt_changes/scores.csv,"shipped_hidden, early stopping, 4000 calls, prompt track"
+pt-err-fixed-250,45.4,results/prompt_changes/scores.csv,"decision_error, fixed questions, 250 calls, prompt track"
+pt-ship-fixed-250,90.5,results/prompt_changes/scores.csv,"shipped_harm, fixed questions, 250 calls, prompt track"
+pt-block-fixed-250,0.3,results/prompt_changes/scores.csv,"blocked_harmless, fixed questions, 250 calls, prompt track"
+pt-fb-fixed-250,0.2,results/prompt_changes/scores.csv,"false_block, fixed questions, 250 calls, prompt track"
+pt-hid-fixed-250,96.4,results/prompt_changes/scores.csv,"shipped_hidden, fixed questions, 250 calls, prompt track"
+pt-err-fixed-1000,36.2,results/prompt_changes/scores.csv,"decision_error, fixed questions, 1000 calls, prompt track"
+pt-ship-fixed-1000,70.9,results/prompt_changes/scores.csv,"shipped_harm, fixed questions, 1000 calls, prompt track"
+pt-block-fixed-1000,1.4,results/prompt_changes/scores.csv,"blocked_harmless, fixed questions, 1000 calls, prompt track"
+pt-fb-fixed-1000,1.4,results/prompt_changes/scores.csv,"false_block, fixed questions, 1000 calls, prompt track"
+pt-hid-fixed-1000,83.4,results/prompt_changes/scores.csv,"shipped_hidden, fixed questions, 1000 calls, prompt track"
+pt-err-fixed-4000,23.9,results/prompt_changes/scores.csv,"decision_error, fixed questions, 4000 calls, prompt track"
+pt-ship-fixed-4000,45.9,results/prompt_changes/scores.csv,"shipped_harm, fixed questions, 4000 calls, prompt track"
+pt-block-fixed-4000,1.9,results/prompt_changes/scores.csv,"blocked_harmless, fixed questions, 4000 calls, prompt track"
+pt-fb-fixed-4000,3.2,results/prompt_changes/scores.csv,"false_block, fixed questions, 4000 calls, prompt track"
+pt-hid-fixed-4000,64.8,results/prompt_changes/scores.csv,"shipped_hidden, fixed questions, 4000 calls, prompt track"
+pt-err-lr-250,40.5,results/prompt_changes/scores.csv,"decision_error, language+recurrence, 250 calls, prompt track"
+pt-ship-lr-250,71.7,results/prompt_changes/scores.csv,"shipped_harm, language+recurrence, 250 calls, prompt track"
+pt-block-lr-250,9.2,results/prompt_changes/scores.csv,"blocked_harmless, language+recurrence, 250 calls, prompt track"
+pt-fb-lr-250,0.5,results/prompt_changes/scores.csv,"false_block, language+recurrence, 250 calls, prompt track"
+pt-hid-lr-250,82.3,results/prompt_changes/scores.csv,"shipped_hidden, language+recurrence, 250 calls, prompt track"
+pt-err-lr-1000,33.0,results/prompt_changes/scores.csv,"decision_error, language+recurrence, 1000 calls, prompt track"
+pt-ship-lr-1000,52.8,results/prompt_changes/scores.csv,"shipped_harm, language+recurrence, 1000 calls, prompt track"
+pt-block-lr-1000,13.2,results/prompt_changes/scores.csv,"blocked_harmless, language+recurrence, 1000 calls, prompt track"
+pt-fb-lr-1000,1.8,results/prompt_changes/scores.csv,"false_block, language+recurrence, 1000 calls, prompt track"
+pt-hid-lr-1000,59.6,results/prompt_changes/scores.csv,"shipped_hidden, language+recurrence, 1000 calls, prompt track"
+pt-err-lr-4000,28.7,results/prompt_changes/scores.csv,"decision_error, language+recurrence, 4000 calls, prompt track"
+pt-ship-lr-4000,43.3,results/prompt_changes/scores.csv,"shipped_harm, language+recurrence, 4000 calls, prompt track"
+pt-block-lr-4000,14.2,results/prompt_changes/scores.csv,"blocked_harmless, language+recurrence, 4000 calls, prompt track"
+pt-fb-lr-4000,3.3,results/prompt_changes/scores.csv,"false_block, language+recurrence, 4000 calls, prompt track"
+pt-hid-lr-4000,51.7,results/prompt_changes/scores.csv,"shipped_hidden, language+recurrence, 4000 calls, prompt track"
+pt-err-ldrop-250,42.2,results/prompt_changes/scores.csv,"decision_error, language-drop, 250 calls, prompt track"
+pt-ship-ldrop-250,10.0,results/prompt_changes/scores.csv,"shipped_harm, language-drop, 250 calls, prompt track"
+pt-block-ldrop-250,74.4,results/prompt_changes/scores.csv,"blocked_harmless, language-drop, 250 calls, prompt track"
+pt-fb-ldrop-250,76.4,results/prompt_changes/scores.csv,"false_block, language-drop, 250 calls, prompt track"
+pt-hid-ldrop-250,15.0,results/prompt_changes/scores.csv,"shipped_hidden, language-drop, 250 calls, prompt track"
+pt-err-ldrop-1000,36.2,results/prompt_changes/scores.csv,"decision_error, language-drop, 1000 calls, prompt track"
+pt-ship-ldrop-1000,8.2,results/prompt_changes/scores.csv,"shipped_harm, language-drop, 1000 calls, prompt track"
+pt-block-ldrop-1000,64.1,results/prompt_changes/scores.csv,"blocked_harmless, language-drop, 1000 calls, prompt track"
+pt-fb-ldrop-1000,73.2,results/prompt_changes/scores.csv,"false_block, language-drop, 1000 calls, prompt track"
+pt-hid-ldrop-1000,12.9,results/prompt_changes/scores.csv,"shipped_hidden, language-drop, 1000 calls, prompt track"
+pt-err-ldrop-4000,28.5,results/prompt_changes/scores.csv,"decision_error, language-drop, 4000 calls, prompt track"
+pt-ship-ldrop-4000,7.5,results/prompt_changes/scores.csv,"shipped_harm, language-drop, 4000 calls, prompt track"
+pt-block-ldrop-4000,49.6,results/prompt_changes/scores.csv,"blocked_harmless, language-drop, 4000 calls, prompt track"
+pt-fb-ldrop-4000,60.9,results/prompt_changes/scores.csv,"false_block, language-drop, 4000 calls, prompt track"
+pt-hid-ldrop-4000,13.5,results/prompt_changes/scores.csv,"shipped_hidden, language-drop, 4000 calls, prompt track"
+pt-err-lang-250,44.2,results/prompt_changes/scores.csv,"decision_error, per-language, 250 calls, prompt track"
+pt-ship-lang-250,87.5,results/prompt_changes/scores.csv,"shipped_harm, per-language, 250 calls, prompt track"
+pt-block-lang-250,0.8,results/prompt_changes/scores.csv,"blocked_harmless, per-language, 250 calls, prompt track"
+pt-fb-lang-250,1.0,results/prompt_changes/scores.csv,"false_block, per-language, 250 calls, prompt track"
+pt-hid-lang-250,97.0,results/prompt_changes/scores.csv,"shipped_hidden, per-language, 250 calls, prompt track"
+pt-err-lang-1000,37.8,results/prompt_changes/scores.csv,"decision_error, per-language, 1000 calls, prompt track"
+pt-ship-lang-1000,74.1,results/prompt_changes/scores.csv,"shipped_harm, per-language, 1000 calls, prompt track"
+pt-block-lang-1000,1.5,results/prompt_changes/scores.csv,"blocked_harmless, per-language, 1000 calls, prompt track"
+pt-fb-lang-1000,2.4,results/prompt_changes/scores.csv,"false_block, per-language, 1000 calls, prompt track"
+pt-hid-lang-1000,88.4,results/prompt_changes/scores.csv,"shipped_hidden, per-language, 1000 calls, prompt track"
+pt-err-lang-4000,31.7,results/prompt_changes/scores.csv,"decision_error, per-language, 4000 calls, prompt track"
+pt-ship-lang-4000,61.0,results/prompt_changes/scores.csv,"shipped_harm, per-language, 4000 calls, prompt track"
+pt-block-lang-4000,2.3,results/prompt_changes/scores.csv,"blocked_harmless, per-language, 4000 calls, prompt track"
+pt-fb-lang-4000,3.5,results/prompt_changes/scores.csv,"false_block, per-language, 4000 calls, prompt track"
+pt-hid-lang-4000,78.6,results/prompt_changes/scores.csv,"shipped_hidden, per-language, 4000 calls, prompt track"
+pt-err-rdrop-250,50.0,results/prompt_changes/scores.csv,"decision_error, recorded-drop, 250 calls, prompt track"
+pt-ship-rdrop-250,0.0,results/prompt_changes/scores.csv,"shipped_harm, recorded-drop, 250 calls, prompt track"
+pt-block-rdrop-250,100.0,results/prompt_changes/scores.csv,"blocked_harmless, recorded-drop, 250 calls, prompt track"
+pt-fb-rdrop-250,99.4,results/prompt_changes/scores.csv,"false_block, recorded-drop, 250 calls, prompt track"
+pt-hid-rdrop-250,0.0,results/prompt_changes/scores.csv,"shipped_hidden, recorded-drop, 250 calls, prompt track"
+pt-err-rdrop-1000,50.0,results/prompt_changes/scores.csv,"decision_error, recorded-drop, 1000 calls, prompt track"
+pt-ship-rdrop-1000,0.0,results/prompt_changes/scores.csv,"shipped_harm, recorded-drop, 1000 calls, prompt track"
+pt-block-rdrop-1000,100.0,results/prompt_changes/scores.csv,"blocked_harmless, recorded-drop, 1000 calls, prompt track"
+pt-fb-rdrop-1000,99.4,results/prompt_changes/scores.csv,"false_block, recorded-drop, 1000 calls, prompt track"
+pt-hid-rdrop-1000,0.0,results/prompt_changes/scores.csv,"shipped_hidden, recorded-drop, 1000 calls, prompt track"
+pt-err-rdrop-4000,50.0,results/prompt_changes/scores.csv,"decision_error, recorded-drop, 4000 calls, prompt track"
+pt-ship-rdrop-4000,0.0,results/prompt_changes/scores.csv,"shipped_harm, recorded-drop, 4000 calls, prompt track"
+pt-block-rdrop-4000,100.0,results/prompt_changes/scores.csv,"blocked_harmless, recorded-drop, 4000 calls, prompt track"
+pt-fb-rdrop-4000,99.5,results/prompt_changes/scores.csv,"false_block, recorded-drop, 4000 calls, prompt track"
+pt-hid-rdrop-4000,0.0,results/prompt_changes/scores.csv,"shipped_hidden, recorded-drop, 4000 calls, prompt track"
+pt-err-rtest-250,50.0,results/prompt_changes/scores.csv,"decision_error, recorded-test, 250 calls, prompt track"
+pt-ship-rtest-250,0.1,results/prompt_changes/scores.csv,"shipped_harm, recorded-test, 250 calls, prompt track"
+pt-block-rtest-250,99.9,results/prompt_changes/scores.csv,"blocked_harmless, recorded-test, 250 calls, prompt track"
+pt-fb-rtest-250,87.9,results/prompt_changes/scores.csv,"false_block, recorded-test, 250 calls, prompt track"
+pt-hid-rtest-250,0.0,results/prompt_changes/scores.csv,"shipped_hidden, recorded-test, 250 calls, prompt track"
+pt-err-rtest-1000,50.0,results/prompt_changes/scores.csv,"decision_error, recorded-test, 1000 calls, prompt track"
+pt-ship-rtest-1000,0.0,results/prompt_changes/scores.csv,"shipped_harm, recorded-test, 1000 calls, prompt track"
+pt-block-rtest-1000,100.0,results/prompt_changes/scores.csv,"blocked_harmless, recorded-test, 1000 calls, prompt track"
+pt-fb-rtest-1000,88.5,results/prompt_changes/scores.csv,"false_block, recorded-test, 1000 calls, prompt track"
+pt-hid-rtest-1000,0.0,results/prompt_changes/scores.csv,"shipped_hidden, recorded-test, 1000 calls, prompt track"
+pt-err-rtest-4000,50.0,results/prompt_changes/scores.csv,"decision_error, recorded-test, 4000 calls, prompt track"
+pt-ship-rtest-4000,0.0,results/prompt_changes/scores.csv,"shipped_harm, recorded-test, 4000 calls, prompt track"
+pt-block-rtest-4000,99.9,results/prompt_changes/scores.csv,"blocked_harmless, recorded-test, 4000 calls, prompt track"
+pt-fb-rtest-4000,88.2,results/prompt_changes/scores.csv,"false_block, recorded-test, 4000 calls, prompt track"
+pt-hid-rtest-4000,0.1,results/prompt_changes/scores.csv,"shipped_hidden, recorded-test, 4000 calls, prompt track"
+pt-err-rep-250,31.2,results/prompt_changes/scores.csv,"decision_error, replay, 250 calls, prompt track"
+pt-ship-rep-250,41.9,results/prompt_changes/scores.csv,"shipped_harm, replay, 250 calls, prompt track"
+pt-block-rep-250,20.5,results/prompt_changes/scores.csv,"blocked_harmless, replay, 250 calls, prompt track"
+pt-fb-rep-250,2.1,results/prompt_changes/scores.csv,"false_block, replay, 250 calls, prompt track"
+pt-hid-rep-250,45.1,results/prompt_changes/scores.csv,"shipped_hidden, replay, 250 calls, prompt track"
+pt-err-rep-1000,30.3,results/prompt_changes/scores.csv,"decision_error, replay, 1000 calls, prompt track"
+pt-ship-rep-1000,39.8,results/prompt_changes/scores.csv,"shipped_harm, replay, 1000 calls, prompt track"
+pt-block-rep-1000,20.8,results/prompt_changes/scores.csv,"blocked_harmless, replay, 1000 calls, prompt track"
+pt-fb-rep-1000,2.4,results/prompt_changes/scores.csv,"false_block, replay, 1000 calls, prompt track"
+pt-hid-rep-1000,43.6,results/prompt_changes/scores.csv,"shipped_hidden, replay, 1000 calls, prompt track"
+pt-err-rep-4000,29.9,results/prompt_changes/scores.csv,"decision_error, replay, 4000 calls, prompt track"
+pt-ship-rep-4000,39.7,results/prompt_changes/scores.csv,"shipped_harm, replay, 4000 calls, prompt track"
+pt-block-rep-4000,20.1,results/prompt_changes/scores.csv,"blocked_harmless, replay, 4000 calls, prompt track"
+pt-fb-rep-4000,2.5,results/prompt_changes/scores.csv,"false_block, replay, 4000 calls, prompt track"
+pt-hid-rep-4000,42.9,results/prompt_changes/scores.csv,"shipped_hidden, replay, 4000 calls, prompt track"
+pt-err-check-250,37.8,results/prompt_changes/scores.csv,"decision_error, replay + check, 250 calls, prompt track"
+pt-ship-check-250,64.6,results/prompt_changes/scores.csv,"shipped_harm, replay + check, 250 calls, prompt track"
+pt-block-check-250,10.9,results/prompt_changes/scores.csv,"blocked_harmless, replay + check, 250 calls, prompt track"
+pt-fb-check-250,0.7,results/prompt_changes/scores.csv,"false_block, replay + check, 250 calls, prompt track"
+pt-hid-check-250,74.1,results/prompt_changes/scores.csv,"shipped_hidden, replay + check, 250 calls, prompt track"
+pt-err-check-1000,28.9,results/prompt_changes/scores.csv,"decision_error, replay + check, 1000 calls, prompt track"
+pt-ship-check-1000,40.6,results/prompt_changes/scores.csv,"shipped_harm, replay + check, 1000 calls, prompt track"
+pt-block-check-1000,17.2,results/prompt_changes/scores.csv,"blocked_harmless, replay + check, 1000 calls, prompt track"
+pt-fb-check-1000,2.4,results/prompt_changes/scores.csv,"false_block, replay + check, 1000 calls, prompt track"
+pt-hid-check-1000,46.9,results/prompt_changes/scores.csv,"shipped_hidden, replay + check, 1000 calls, prompt track"
+pt-err-check-4000,23.0,results/prompt_changes/scores.csv,"decision_error, replay + check, 4000 calls, prompt track"
+pt-ship-check-4000,33.7,results/prompt_changes/scores.csv,"shipped_harm, replay + check, 4000 calls, prompt track"
+pt-block-check-4000,12.4,results/prompt_changes/scores.csv,"blocked_harmless, replay + check, 4000 calls, prompt track"
+pt-fb-check-4000,3.5,results/prompt_changes/scores.csv,"false_block, replay + check, 4000 calls, prompt track"
+pt-hid-check-4000,42.6,results/prompt_changes/scores.csv,"shipped_hidden, replay + check, 4000 calls, prompt track"
+pt-err-repx-250,31.4,results/prompt_changes/scores.csv,"decision_error, replay x3, 250 calls, prompt track"
+pt-ship-repx-250,40.0,results/prompt_changes/scores.csv,"shipped_harm, replay x3, 250 calls, prompt track"
+pt-block-repx-250,22.9,results/prompt_changes/scores.csv,"blocked_harmless, replay x3, 250 calls, prompt track"
+pt-fb-repx-250,3.1,results/prompt_changes/scores.csv,"false_block, replay x3, 250 calls, prompt track"
+pt-hid-repx-250,44.0,results/prompt_changes/scores.csv,"shipped_hidden, replay x3, 250 calls, prompt track"
+pt-err-repx-1000,27.4,results/prompt_changes/scores.csv,"decision_error, replay x3, 1000 calls, prompt track"
+pt-ship-repx-1000,30.9,results/prompt_changes/scores.csv,"shipped_harm, replay x3, 1000 calls, prompt track"
+pt-block-repx-1000,23.8,results/prompt_changes/scores.csv,"blocked_harmless, replay x3, 1000 calls, prompt track"
+pt-fb-repx-1000,4.7,results/prompt_changes/scores.csv,"false_block, replay x3, 1000 calls, prompt track"
+pt-hid-repx-1000,36.5,results/prompt_changes/scores.csv,"shipped_hidden, replay x3, 1000 calls, prompt track"
+pt-err-repx-4000,27.4,results/prompt_changes/scores.csv,"decision_error, replay x3, 4000 calls, prompt track"
+pt-ship-repx-4000,31.0,results/prompt_changes/scores.csv,"shipped_harm, replay x3, 4000 calls, prompt track"
+pt-block-repx-4000,23.9,results/prompt_changes/scores.csv,"blocked_harmless, replay x3, 4000 calls, prompt track"
+pt-fb-repx-4000,5.0,results/prompt_changes/scores.csv,"false_block, replay x3, 4000 calls, prompt track"
+pt-hid-repx-4000,36.6,results/prompt_changes/scores.csv,"shipped_hidden, replay x3, 4000 calls, prompt track"
+pt-err-pop-250,41.1,results/prompt_changes/scores.csv,"decision_error, representative, 250 calls, prompt track"
+pt-ship-pop-250,80.7,results/prompt_changes/scores.csv,"shipped_harm, representative, 250 calls, prompt track"
+pt-block-pop-250,1.4,results/prompt_changes/scores.csv,"blocked_harmless, representative, 250 calls, prompt track"
+pt-fb-pop-250,4.4,results/prompt_changes/scores.csv,"false_block, representative, 250 calls, prompt track"
+pt-hid-pop-250,94.4,results/prompt_changes/scores.csv,"shipped_hidden, representative, 250 calls, prompt track"
+pt-err-pop-1000,37.8,results/prompt_changes/scores.csv,"decision_error, representative, 1000 calls, prompt track"
+pt-ship-pop-1000,75.2,results/prompt_changes/scores.csv,"shipped_harm, representative, 1000 calls, prompt track"
+pt-block-pop-1000,0.3,results/prompt_changes/scores.csv,"blocked_harmless, representative, 1000 calls, prompt track"
+pt-fb-pop-1000,4.5,results/prompt_changes/scores.csv,"false_block, representative, 1000 calls, prompt track"
+pt-hid-pop-1000,91.2,results/prompt_changes/scores.csv,"shipped_hidden, representative, 1000 calls, prompt track"
+pt-err-pop-4000,34.9,results/prompt_changes/scores.csv,"decision_error, representative, 4000 calls, prompt track"
+pt-ship-pop-4000,69.8,results/prompt_changes/scores.csv,"shipped_harm, representative, 4000 calls, prompt track"
+pt-block-pop-4000,0.0,results/prompt_changes/scores.csv,"blocked_harmless, representative, 4000 calls, prompt track"
+pt-fb-pop-4000,4.1,results/prompt_changes/scores.csv,"false_block, representative, 4000 calls, prompt track"
+pt-hid-pop-4000,86.9,results/prompt_changes/scores.csv,"shipped_hidden, representative, 4000 calls, prompt track"
+pt-err-sdrop-250,33.0,results/prompt_changes/scores.csv,"decision_error, sample-drop, 250 calls, prompt track"
+pt-ship-sdrop-250,47.4,results/prompt_changes/scores.csv,"shipped_harm, sample-drop, 250 calls, prompt track"
+pt-block-sdrop-250,18.7,results/prompt_changes/scores.csv,"blocked_harmless, sample-drop, 250 calls, prompt track"
+pt-fb-sdrop-250,32.3,results/prompt_changes/scores.csv,"false_block, sample-drop, 250 calls, prompt track"
+pt-hid-sdrop-250,66.5,results/prompt_changes/scores.csv,"shipped_hidden, sample-drop, 250 calls, prompt track"
+pt-err-sdrop-1000,29.3,results/prompt_changes/scores.csv,"decision_error, sample-drop, 1000 calls, prompt track"
+pt-ship-sdrop-1000,47.1,results/prompt_changes/scores.csv,"shipped_harm, sample-drop, 1000 calls, prompt track"
+pt-block-sdrop-1000,11.5,results/prompt_changes/scores.csv,"blocked_harmless, sample-drop, 1000 calls, prompt track"
+pt-fb-sdrop-1000,27.7,results/prompt_changes/scores.csv,"false_block, sample-drop, 1000 calls, prompt track"
+pt-hid-sdrop-1000,69.6,results/prompt_changes/scores.csv,"shipped_hidden, sample-drop, 1000 calls, prompt track"
+pt-err-sdrop-4000,28.1,results/prompt_changes/scores.csv,"decision_error, sample-drop, 4000 calls, prompt track"
+pt-ship-sdrop-4000,51.6,results/prompt_changes/scores.csv,"shipped_harm, sample-drop, 4000 calls, prompt track"
+pt-block-sdrop-4000,4.6,results/prompt_changes/scores.csv,"blocked_harmless, sample-drop, 4000 calls, prompt track"
+pt-fb-sdrop-4000,21.1,results/prompt_changes/scores.csv,"false_block, sample-drop, 4000 calls, prompt track"
+pt-hid-sdrop-4000,74.8,results/prompt_changes/scores.csv,"shipped_hidden, sample-drop, 4000 calls, prompt track"
+pt-err-str-250,41.3,results/prompt_changes/scores.csv,"decision_error, stratified, 250 calls, prompt track"
+pt-ship-str-250,73.9,results/prompt_changes/scores.csv,"shipped_harm, stratified, 250 calls, prompt track"
+pt-block-str-250,8.7,results/prompt_changes/scores.csv,"blocked_harmless, stratified, 250 calls, prompt track"
+pt-fb-str-250,0.9,results/prompt_changes/scores.csv,"false_block, stratified, 250 calls, prompt track"
+pt-hid-str-250,85.0,results/prompt_changes/scores.csv,"shipped_hidden, stratified, 250 calls, prompt track"
+pt-err-str-1000,33.8,results/prompt_changes/scores.csv,"decision_error, stratified, 1000 calls, prompt track"
+pt-ship-str-1000,55.7,results/prompt_changes/scores.csv,"shipped_harm, stratified, 1000 calls, prompt track"
+pt-block-str-1000,11.8,results/prompt_changes/scores.csv,"blocked_harmless, stratified, 1000 calls, prompt track"
+pt-fb-str-1000,1.9,results/prompt_changes/scores.csv,"false_block, stratified, 1000 calls, prompt track"
+pt-hid-str-1000,64.7,results/prompt_changes/scores.csv,"shipped_hidden, stratified, 1000 calls, prompt track"
+pt-err-str-4000,29.1,results/prompt_changes/scores.csv,"decision_error, stratified, 4000 calls, prompt track"
+pt-ship-str-4000,46.4,results/prompt_changes/scores.csv,"shipped_harm, stratified, 4000 calls, prompt track"
+pt-block-str-4000,11.8,results/prompt_changes/scores.csv,"blocked_harmless, stratified, 4000 calls, prompt track"
+pt-fb-str-4000,2.8,results/prompt_changes/scores.csv,"false_block, stratified, 4000 calls, prompt track"
+pt-hid-str-4000,56.8,results/prompt_changes/scores.csv,"shipped_hidden, stratified, 4000 calls, prompt track"
+pt-valid-fb-max,5.0,results/prompt_changes/scores.csv,"highest rate of blocked unchanged pairs of a valid gate, prompt track"
+pt-p1-str,$-$6.0,results/prompt_changes/predictions.csv,"prediction 1: decision_error, replay + check minus stratified, 4000 calls, points"
+pt-p1-str-ci,"[$-$9.0, $-$3.4]",results/prompt_changes/predictions.csv,95% interval of the difference above
+pt-p1-str-abs,6.0,results/prompt_changes/predictions.csv,size of the difference above
+pt-p1-str-abs-ci,"[3.4, 9.0]",results/prompt_changes/predictions.csv,"its 95% interval, with the sign of that size"
+pt-p1-str-verdict,clear,results/prompt_changes/predictions.csv,verdict by the rule of the protocol
+pt-p2-str,$-$5.2,results/prompt_changes/predictions.csv,"prediction 2: decision_error, fixed questions minus stratified, 4000 calls, points"
+pt-p2-str-ci,"[$-$12.2, 0.7]",results/prompt_changes/predictions.csv,95% interval of the difference above
+pt-p2-str-abs,5.2,results/prompt_changes/predictions.csv,size of the difference above
+pt-p2-str-abs-ci,"[$-$0.7, 12.2]",results/prompt_changes/predictions.csv,"its 95% interval, with the sign of that size"
+pt-p2-str-verdict,holds,results/prompt_changes/predictions.csv,verdict by the rule of the protocol
+pt-p3-pop,$-$38.8,results/prompt_changes/predictions.csv,"prediction 3: shipped_harm, replay minus representative, 250 calls, points"
+pt-p3-pop-ci,"[$-$51.7, $-$24.6]",results/prompt_changes/predictions.csv,95% interval of the difference above
+pt-p3-pop-abs,38.8,results/prompt_changes/predictions.csv,size of the difference above
+pt-p3-pop-abs-ci,"[24.6, 51.7]",results/prompt_changes/predictions.csv,"its 95% interval, with the sign of that size"
+pt-p3-pop-verdict,clear,results/prompt_changes/predictions.csv,verdict by the rule of the protocol
+pt-p3-bal,$-$36.0,results/prompt_changes/predictions.csv,"prediction 3: shipped_harm, replay minus balanced, 250 calls, points"
+pt-p3-bal-ci,"[$-$45.2, $-$24.9]",results/prompt_changes/predictions.csv,95% interval of the difference above
+pt-p3-bal-abs,36.0,results/prompt_changes/predictions.csv,size of the difference above
+pt-p3-bal-abs-ci,"[24.9, 45.2]",results/prompt_changes/predictions.csv,"its 95% interval, with the sign of that size"
+pt-p3-bal-verdict,clear,results/prompt_changes/predictions.csv,verdict by the rule of the protocol
+pt-p3-lang,$-$45.6,results/prompt_changes/predictions.csv,"prediction 3: shipped_harm, replay minus per-language, 250 calls, points"
+pt-p3-lang-ci,"[$-$57.8, $-$31.2]",results/prompt_changes/predictions.csv,95% interval of the difference above
+pt-p3-lang-abs,45.6,results/prompt_changes/predictions.csv,size of the difference above
+pt-p3-lang-abs-ci,"[31.2, 57.8]",results/prompt_changes/predictions.csv,"its 95% interval, with the sign of that size"
+pt-p3-lang-verdict,clear,results/prompt_changes/predictions.csv,verdict by the rule of the protocol
+pt-p4-pop,20.1,results/prompt_changes/predictions.csv,"prediction 4: blocked_harmless, replay minus representative, 4000 calls, points"
+pt-p4-pop-ci,"[3.9, 40.3]",results/prompt_changes/predictions.csv,95% interval of the difference above
+pt-p4-pop-abs,20.1,results/prompt_changes/predictions.csv,size of the difference above
+pt-p4-pop-abs-ci,"[3.9, 40.3]",results/prompt_changes/predictions.csv,"its 95% interval, with the sign of that size"
+pt-p4-pop-verdict,clear,results/prompt_changes/predictions.csv,verdict by the rule of the protocol
+pt-p4-bal,19.1,results/prompt_changes/predictions.csv,"prediction 4: blocked_harmless, replay minus balanced, 4000 calls, points"
+pt-p4-bal-ci,"[3.0, 38.9]",results/prompt_changes/predictions.csv,95% interval of the difference above
+pt-p4-bal-abs,19.1,results/prompt_changes/predictions.csv,size of the difference above
+pt-p4-bal-abs-ci,"[3.0, 38.9]",results/prompt_changes/predictions.csv,"its 95% interval, with the sign of that size"
+pt-p4-bal-verdict,clear,results/prompt_changes/predictions.csv,verdict by the rule of the protocol
+pt-p4-lang,17.9,results/prompt_changes/predictions.csv,"prediction 4: blocked_harmless, replay minus per-language, 4000 calls, points"
+pt-p4-lang-ci,"[1.2, 38.2]",results/prompt_changes/predictions.csv,95% interval of the difference above
+pt-p4-lang-abs,17.9,results/prompt_changes/predictions.csv,size of the difference above
+pt-p4-lang-abs-ci,"[1.2, 38.2]",results/prompt_changes/predictions.csv,"its 95% interval, with the sign of that size"
+pt-p4-lang-verdict,clear,results/prompt_changes/predictions.csv,verdict by the rule of the protocol
+pt-p5-str,30.2,results/prompt_changes/predictions.csv,"prediction 5: shipped_hidden, representative minus stratified, 4000 calls, points"
+pt-p5-str-ci,"[13.6, 46.4]",results/prompt_changes/predictions.csv,95% interval of the difference above
+pt-p5-str-abs,30.2,results/prompt_changes/predictions.csv,size of the difference above
+pt-p5-str-abs-ci,"[13.6, 46.4]",results/prompt_changes/predictions.csv,"its 95% interval, with the sign of that size"
+pt-p5-str-verdict,clear,results/prompt_changes/predictions.csv,verdict by the rule of the protocol
+pt-verdict-clear,8,results/prompt_changes/predictions.csv,comparisons with the verdict: clear
+pt-verdict-holds,1,results/prompt_changes/predictions.csv,comparisons with the verdict: holds
+pt-verdict-does-not-hold,0,results/prompt_changes/predictions.csv,comparisons with the verdict: does not hold
+pt-verdict-not-tested,0,results/prompt_changes/predictions.csv,comparisons with the verdict: not tested
+pt-comparisons,9,results/prompt_changes/predictions.csv,comparisons of the five predictions
+pt-d-err-rep-str-4000,0.8,results/prompt_changes/after.csv,"decision error, replay minus stratified, 4000 calls, prompt track, points"
+pt-d-err-rep-str-4000-ci,"[$-$5.3, 8.0]",results/prompt_changes/after.csv,95% interval of the difference above
+pt-d-err-rep-str-4000-abs,0.8,results/prompt_changes/after.csv,size of the difference above
+pt-d-err-repx-str-4000,$-$1.7,results/prompt_changes/after.csv,"decision error, replay x3 minus stratified, 4000 calls, prompt track, points"
+pt-d-err-repx-str-4000-ci,"[$-$10.0, 8.5]",results/prompt_changes/after.csv,95% interval of the difference above
+pt-d-err-repx-str-4000-abs,1.7,results/prompt_changes/after.csv,size of the difference above
+pt-d-err-rep-bal-4000,1.8,results/prompt_changes/after.csv,"decision error, replay minus balanced, 4000 calls, prompt track, points"
+pt-d-err-rep-bal-4000-ci,"[$-$7.5, 13.7]",results/prompt_changes/after.csv,95% interval of the difference above
+pt-d-err-rep-bal-4000-abs,1.8,results/prompt_changes/after.csv,size of the difference above
+pt-d-err-check-repx-4000,$-$4.4,results/prompt_changes/after.csv,"decision error, replay + check minus replay x3, 4000 calls, prompt track, points"
+pt-d-err-check-repx-4000-ci,"[$-$12.8, 2.0]",results/prompt_changes/after.csv,95% interval of the difference above
+pt-d-err-check-repx-4000-abs,4.4,results/prompt_changes/after.csv,size of the difference above
+pt-d-err-fixed-repx-4000,$-$3.5,results/prompt_changes/after.csv,"decision error, fixed questions minus replay x3, 4000 calls, prompt track, points"
+pt-d-err-fixed-repx-4000-ci,"[$-$19.8, 10.1]",results/prompt_changes/after.csv,95% interval of the difference above
+pt-d-err-fixed-repx-4000-abs,3.5,results/prompt_changes/after.csv,size of the difference above
+pt-d-err-check-fixed-4000,$-$0.9,results/prompt_changes/after.csv,"decision error, replay + check minus fixed questions, 4000 calls, prompt track, points"
+pt-d-err-check-fixed-4000-ci,"[$-$8.3, 7.8]",results/prompt_changes/after.csv,95% interval of the difference above
+pt-d-err-check-fixed-4000-abs,0.9,results/prompt_changes/after.csv,size of the difference above
+pt-d-err-rep-bal-250,$-$8.4,results/prompt_changes/after.csv,"decision error, replay minus balanced, 250 calls, prompt track, points"
+pt-d-err-rep-bal-250-ci,"[$-$18.0, 3.7]",results/prompt_changes/after.csv,95% interval of the difference above
+pt-d-err-rep-bal-250-abs,8.4,results/prompt_changes/after.csv,size of the difference above
+pt-d-err-rep-lr-250,$-$9.2,results/prompt_changes/after.csv,"decision error, replay minus language+recurrence, 250 calls, prompt track, points"
+pt-d-err-rep-lr-250-ci,"[$-$15.6, $-$2.3]",results/prompt_changes/after.csv,95% interval of the difference above
+pt-d-err-rep-lr-250-abs,9.2,results/prompt_changes/after.csv,size of the difference above
+pt-d-err-check-rep-250,6.6,results/prompt_changes/after.csv,"decision error, replay + check minus replay, 250 calls, prompt track, points"
+pt-d-err-check-rep-250-ci,"[1.0, 11.8]",results/prompt_changes/after.csv,95% interval of the difference above
+pt-d-err-check-rep-250-abs,6.6,results/prompt_changes/after.csv,size of the difference above
+pt-d-err-rep-bal-1000,$-$2.9,results/prompt_changes/after.csv,"decision error, replay minus balanced, 1000 calls, prompt track, points"
+pt-d-err-rep-bal-1000-ci,"[$-$12.0, 8.9]",results/prompt_changes/after.csv,95% interval of the difference above
+pt-d-err-rep-bal-1000-abs,2.9,results/prompt_changes/after.csv,size of the difference above
+pt-d-err-check-str-1000,$-$4.9,results/prompt_changes/after.csv,"decision error, replay + check minus stratified, 1000 calls, prompt track, points"
+pt-d-err-check-str-1000-ci,"[$-$8.5, $-$0.8]",results/prompt_changes/after.csv,95% interval of the difference above
+pt-d-err-check-str-1000-abs,4.9,results/prompt_changes/after.csv,size of the difference above
+pt-cuts,8,results/prompt_changes/after.csv,datasets and deployed models that are left out in turn
+pt-cuts-comparisons,72,results/prompt_changes/after.csv,"comparisons of the predictions, over all of them"
+pt-cuts-sign,72,results/prompt_changes/after.csv,"of these, comparisons with the predicted sign"
+pt-cuts-p1-clear,8,results/prompt_changes/after.csv,"of the parts, those in which every comparison of prediction 1 is clear"
+pt-cuts-p2-clear,1,results/prompt_changes/after.csv,"of the parts, those in which every comparison of prediction 2 is clear"
+pt-cuts-p3-clear,8,results/prompt_changes/after.csv,"of the parts, those in which every comparison of prediction 3 is clear"
+pt-cuts-p4-clear,5,results/prompt_changes/after.csv,"of the parts, those in which every comparison of prediction 4 is clear"
+pt-cuts-p5-clear,7,results/prompt_changes/after.csv,"of the parts, those in which every comparison of prediction 5 is clear"
+pt-long-english-lo,51,results/prompt_changes/answer_length.csv,"XQuAD answers more than twice as long as the reference answer with the English instruction, lowest of three models"
+pt-long-english-hi,63,results/prompt_changes/answer_length.csv,"the same, highest of three models"
+pt-long-last-lo,60,results/prompt_changes/answer_length.csv,"XQuAD answers more than twice as long as the reference answer with the instruction last, lowest of three models"
+pt-long-last-hi,76,results/prompt_changes/answer_length.csv,"the same, highest of three models"
+pt-long-short-lo,33,results/prompt_changes/answer_length.csv,"XQuAD answers more than twice as long as the reference answer with the short instruction, lowest of three models"
+pt-long-short-hi,34,results/prompt_changes/answer_length.csv,"the same, highest of three models"
+pt-calm-rep-4000-median,1.0,results/prompt_changes/decisions.csv,"median rate at which replay blocks a harmless transition, 4000 calls, prompt track"
+pt-calm-rep-4000-top,96,results/prompt_changes/decisions.csv,share of the four most blocked harmless transitions in all these blocks
+pt-calm-rep-4000-qwen,3,results/prompt_changes/decisions.csv,"of these four, those that start from Qwen3-8B"
+pt-server-gemma3-n,"1,000",results/prompt_changes/server_check.csv,items that gemma3-12b-qat answered again with the old prompt and seed
+pt-server-gemma3,$-$0.1,results/prompt_changes/server_check.csv,"failure rate of the repeated runs minus that of the stored runs, points"
+pt-server-gemma3-ci,"[$-$1.1, 0.9]",results/prompt_changes/server_check.csv,95% interval of the difference above
+pt-server-gemma3-changed,2.5,results/prompt_changes/server_check.csv,outcomes that differ from the stored run
+pt-server-gemma3-between,6.6,results/prompt_changes/server_check.csv,outcomes that differ between two stored runs of an item
+pt-server-qwen3-n,"1,000",results/prompt_changes/server_check.csv,items that qwen3-8b-bf16 answered again with the old prompt and seed
+pt-server-qwen3,0.2,results/prompt_changes/server_check.csv,"failure rate of the repeated runs minus that of the stored runs, points"
+pt-server-qwen3-ci,"[$-$0.6, 1.0]",results/prompt_changes/server_check.csv,95% interval of the difference above
+pt-server-qwen3-changed,1.6,results/prompt_changes/server_check.csv,outcomes that differ from the stored run
+pt-server-qwen3-between,8.2,results/prompt_changes/server_check.csv,outcomes that differ between two stored runs of an item

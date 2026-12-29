@@ -2,6 +2,7 @@
 
   data/banks/prompts_<dataset>.npz        the deployed models, their nine new prompts and the smaller models whose bugs fill the suites
   results/prompt_changes/server_check.csv the present prompts of two models, run again with the old seeds, against the stored outcomes
+  results/prompt_changes/answer_length.csv how long the answers on XQuAD are under each prompt, compared with the reference answers
 
 Two deployed models and the three smaller models have their responses in the main bank; the others come from data/raw/prompts_<model>.sqlite.
 Usage: python experiments/prompt_changes/export.py [--raw data/raw]"""
@@ -68,6 +69,20 @@ def server_check(raw: Path) -> pd.DataFrame:
     return pd.DataFrame(out)
 
 
+def answer_length(raw: Path, doc: dict) -> pd.DataFrame:
+    """XQuAD asks for a short phrase. How often is the answer that the grader reads more than twice as long as the reference answer?"""
+    gold = {x["item_id"]: len(str(x["answer"])) for x in map(json.loads, (ROOT / "data/items/xquad.jsonl").read_text(encoding="utf-8").splitlines())}
+    out = []
+    for g in doc["groups"]:
+        with sqlite3.connect(f"file:{raw / ('prompts_' + g['baseline'] + '.sqlite')}?mode=ro", uri=True) as con:
+            t = pd.DataFrame(con.execute("SELECT config, item_id, fail, parsed FROM runs WHERE temp = 0.7").fetchall(), columns=["configuration", "item", "fail", "parsed"])
+        t = t[t["item"].isin(gold)]
+        ratio = t["parsed"].fillna("").astype(str).str.len() / t["item"].map(gold)
+        t = t.assign(ratio=ratio, long=ratio > 2)
+        out.append(t.groupby("configuration").agg(responses=("fail", "size"), failure_rate=("fail", "mean"), more_than_twice=("long", "mean"), median_ratio=("ratio", "median")))
+    return pd.concat(out).reset_index()
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--raw", type=Path, default=ROOT / "data/raw")
@@ -83,3 +98,6 @@ if __name__ == "__main__":
     S = server_check(raw)
     S.to_csv(out / "server_check.csv", index=False, float_format="%.6g")
     print(S.round(3).to_string(index=False))
+    A = answer_length(raw, doc)
+    A.to_csv(out / "answer_length.csv", index=False, float_format="%.6g")
+    print(A.round(3).to_string(index=False))

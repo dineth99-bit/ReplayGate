@@ -17,22 +17,29 @@ number of processes (default: all cores but two); the results do not depend on i
 | 1. Reference gates on all tracks | `python -m replaygate benchmark` | `results/benchmark/{releases,decisions,scores,differences,tradeoff,separation,sequences,histories,histories_by_proposal}.csv`, `run.json`, `leaderboard.md` |
 | 2. *replay + check*, as a submitted gate | `python -m replaygate benchmark --gate examples/replay_check.py:ReplayCheck --out results/gates/replay_check` | `results/gates/replay_check/` |
 | 3. *fixed questions*, as a submitted gate | `python -m replaygate benchmark --gate examples/fixed_questions.py:FixedQuestions --out results/gates/fixed_questions` | `results/gates/fixed_questions/` |
-| 4. Thresholds, costs, stability, public data only, kinds of change, validity | `experiments/benchmark/sensitivity.py` | `thresholds.csv`, `weights.csv`, `stability.csv`, `public_only.csv`, `transfer.csv`, `by_change.csv`, `by_change_differences.csv`, `validity.csv` |
-| 5. Information per paired run | `experiments/benchmark/information.py` | `information.csv` |
-| 6. Case study: settings, hold-outs by dataset and by model family, costs | `experiments/benchmark/case_study.py` | `tuning_grid.csv`, `tuning_choices.csv`, `tuning_heldout.csv`, `tuning_parts.csv`, `tuning_costs.csv` |
-| 7. Where the calls of *replay + check* go, and other language shares | `experiments/benchmark/check_sample.py` | `check_calls.csv`, `check_sample.csv` |
-| 8. Later runs on our items, strict grading, returns to the earlier version | `experiments/benchmark/robustness.py` | `fresh.csv`, `strict.csv`, `returns.csv`, `histories_check.csv` |
-| 9. Labels from questions that a gate never saw | `experiments/benchmark/unseen_questions.py` | `unseen_questions.csv`, `unseen_questions_splits.csv`, `unseen_questions_differences.csv` |
-| 10. Noise of the labels | `experiments/benchmark/label_noise.py` | `label_noise.csv` |
-| 11. Labels from more runs, joint intervals, certain and uncertain labels apart | `experiments/benchmark/label_checks.py` | `labels_30_runs.csv`, `label_checks.csv`, `certain_only.csv` |
-| 12. Main comparisons with other units resampled, and without each model or dataset | `experiments/benchmark/dependence.py` | `clusters.csv`, `leave_out.csv` |
-| 13. Repeated responses at each budget | `experiments/benchmark/repeated_responses.py` | `repeated_responses.csv` |
-| 14. Gates that draw from 24 later runs per item, public datasets | `experiments/benchmark/later_runs.py` | `later_runs.csv`, `later_runs_differences.csv` |
-| 15. Tests that ignore repeated items | `experiments/calibration/pool_resampled_aa.py --out results/benchmark` | `pool_resampled_aa_summary.csv` |
-| 16. The two audits of the grader, from the stored judgments | `experiments/benchmark/grading_audit.py analyze`, `grading_audit_v3.py analyze` | `data/grading_audit/v2/{results,summary,disagreements}.csv`; the same, `harm.csv`, `parsers.csv`, `later_judges.csv` and `later_judges_harm.csv` in `data/grading_audit/v3/` |
-| 17. Leaderboard, tables, figures and numbers | `reproduction/leaderboard.py`, `reproduction/generate_tables.py` (figures: `figures.py`) | `LEADERBOARD.md`, `reproduction/generated/` |
+| 4. *early stopping*, as a submitted gate | `python -m replaygate benchmark --gate examples/early_stopping.py:EarlyStopping --out results/gates/early_stopping` | `results/gates/early_stopping/` |
+| 5. Thresholds, costs, stability, public data only, kinds of change, validity | `experiments/benchmark/sensitivity.py` | `thresholds.csv`, `weights.csv`, `stability.csv`, `public_only.csv`, `transfer.csv`, `by_change.csv`, `by_change_differences.csv`, `validity.csv` |
+| 6. Information per paired run | `experiments/benchmark/information.py` | `information.csv` |
+| 7. Case study: settings, hold-outs by dataset and by model family, costs | `experiments/benchmark/case_study.py` | `tuning_grid.csv`, `tuning_choices.csv`, `tuning_heldout.csv`, `tuning_parts.csv`, `tuning_costs.csv` |
+| 8. Where the calls of *replay + check* go, and other language shares | `experiments/benchmark/check_sample.py` | `check_calls.csv`, `check_sample.csv` |
+| 9. Other sources for the alarm of *replay + check* | `experiments/benchmark/alarm.py` | `alarm.csv` |
+| 10. What *early stopping* saves and costs | `experiments/benchmark/early_stopping.py` | `early_stopping.csv` |
+| 11. Suites from fewer or more graded production answers | `experiments/benchmark/production_volume.py` | `production_volume.csv` |
+| 12. Later runs on our items, strict grading, returns to the earlier version | `experiments/benchmark/robustness.py` | `fresh.csv`, `strict.csv`, `returns.csv`, `histories_check.csv` |
+| 13. Labels from questions that a gate never saw | `experiments/benchmark/unseen_questions.py` | `unseen_questions.csv`, `unseen_questions_splits.csv`, `unseen_questions_differences.csv` |
+| 14. Noise of the labels | `experiments/benchmark/label_noise.py` | `label_noise.csv` |
+| 15. Lowest error that a gate can expect | `experiments/benchmark/noise_floor.py` | `noise_floor.csv` |
+| 16. Labels from more runs, joint intervals, certain and uncertain labels apart | `experiments/benchmark/label_checks.py` | `labels_30_runs.csv`, `label_checks.csv`, `certain_only.csv` |
+| 17. Harmless transitions one by one, and scores without each deployed model | `experiments/benchmark/harmless.py` | `harmless.csv`, `harmless_pairs.csv`, `harmless_without.csv` |
+| 18. Main comparisons with other units resampled, and without each model or dataset | `experiments/benchmark/dependence.py` | `clusters.csv`, `leave_out.csv` |
+| 19. Repeated responses at each budget | `experiments/benchmark/repeated_responses.py` | `repeated_responses.csv` |
+| 20. Gates that draw from 24 later runs per item, public datasets | `experiments/benchmark/later_runs.py` | `later_runs.csv`, `later_runs_differences.csv` |
+| 21. Tests that ignore repeated items | `experiments/calibration/pool_resampled_aa.py --out results/benchmark` | `pool_resampled_aa_summary.csv` |
+| 22. The prompt track | `experiments/prompt_changes/score.py`, `after.py` | `results/prompt_changes/{labels,decisions,scores,predictions,after}.csv` |
+| 23. The two audits of the grader, from the stored judgments | `experiments/benchmark/grading_audit.py analyze`, `grading_audit_v3.py analyze` | `data/grading_audit/v2/{results,summary,disagreements}.csv`; the same, `harm.csv`, `parsers.csv`, `later_judges.csv` and `later_judges_harm.csv` in `data/grading_audit/v3/` |
+| 24. Leaderboard, tables, figures and numbers | `reproduction/leaderboard.py`, `reproduction/generate_tables.py` (figures: `figures.py`) | `LEADERBOARD.md`, `reproduction/generated/` |
 
-Files without a folder are in `results/benchmark/`. Step 16 makes no model calls: it scores the judgments that are stored
+Files without a folder are in `results/benchmark/`. Step 23 makes no model calls: it scores the judgments that are stored
 under `data/grading_audit/v2/judgments/`, `v3/judgments/` and `v3/later_judges/`. The samples of the audits were drawn from the raw responses,
 which are a separate file of the release (see below).
 
@@ -57,23 +64,30 @@ computed.
 | Table 11, answers before the working | `tab_answerfirst.tex` |
 | Table 12, generated against public data | `tab_transfer.tex` |
 | Table 13, *replay + check* with other language shares | `tab_split.tex` |
-| Table 14, decision error and unchanged pairs at every budget | `tab_budgets_err.tex`, `tab_budgets_fb.tex` |
-| Table 15, both kinds of error at every budget | `tab_budgets_ship.tex`, `tab_budgets_block.tex` |
-| Table 16, mix-ups | `tab_mixups.tex` |
-| Table 17, missed regressions by language | `tab_perlanguage.tex` |
-| Table 18, the main comparison under other choices | `tab_checkbest.tex` |
-| Table 19, traffic mixes | `tab_traffic.tex` |
-| Table 20, thresholds for harm | `tab_thresholds.tex` |
-| Table 21, other costs of the two errors | `tab_weights.tex` |
-| Table 22, datasets and baselines | `tab_stability.tex` |
-| Table 23, questions that the gate never saw | `tab_unseen.tex` |
-| Table 24, the stricter validity check | `tab_validity.tex` |
-| Table 25, strict grader and later runs on our items | `tab_checks.tex` |
-| Table 26, later runs on the public datasets | `tab_laterruns.tex` |
-| Table 27, main comparisons without each model or dataset | `tab_dependence.tex` |
-| Table 28, sequences, histories, returns | `tab_sequences.tex` |
-| Table 29, case study | `tab_case.tex` |
-| Table 30, case study in detail | `tab_caselong.tex` |
+| Table 14, *replay + check* with other sources for the alarm | `tab_alarm.tex` |
+| Table 15, what *early stopping* saves and costs | `tab_early.tex` |
+| Table 16, the transitions of the prompt track | `tab_prompts.tex` |
+| Table 17, the predictions of the prompt track | `tab_predictions.tex` |
+| Table 18, all gates on the prompt track | `tab_promptscores.tex` |
+| Table 19, decision error and unchanged pairs at every budget | `tab_budgets_err.tex`, `tab_budgets_fb.tex` |
+| Table 20, both kinds of error at every budget | `tab_budgets_ship.tex`, `tab_budgets_block.tex` |
+| Table 21, mix-ups | `tab_mixups.tex` |
+| Table 22, graded production answers behind a suite | `tab_volume.tex` |
+| Table 23, harmless transitions that are blocked | `tab_harmless.tex` |
+| Table 24, missed regressions by language | `tab_perlanguage.tex` |
+| Table 25, the main comparison under other choices | `tab_checkbest.tex` |
+| Table 26, traffic mixes | `tab_traffic.tex` |
+| Table 27, thresholds for harm | `tab_thresholds.tex` |
+| Table 28, other costs of the two errors | `tab_weights.tex` |
+| Table 29, datasets and baselines | `tab_stability.tex` |
+| Table 30, questions that the gate never saw | `tab_unseen.tex` |
+| Table 31, the stricter validity check | `tab_validity.tex` |
+| Table 32, strict grader and later runs on our items | `tab_checks.tex` |
+| Table 33, later runs on the public datasets | `tab_laterruns.tex` |
+| Table 34, main comparisons without each model or dataset | `tab_dependence.tex` |
+| Table 35, sequences, histories, returns | `tab_sequences.tex` |
+| Table 36, case study | `tab_case.tex` |
+| Table 37, case study in detail | `tab_caselong.tex` |
 | Numbers in the text | `numbers.tex`, `numbers.csv` |
 
 The other tables in this folder hold scores that the paper does not show.
@@ -83,7 +97,7 @@ The other tables in this folder hold scores that the paper does not show.
 ```bash
 (cd data/banks && sha256sum -c SHA256SUMS)                   # the outcome banks are the released ones
 (cd data/grading_audit/v2 && sha256sum -c FROZEN.sha256)     # the sample and packets of the audits are the frozen ones
-pytest -q                                                    # 388 tests
+pytest -q                                                    # 409 tests
 ```
 
 `FROZEN.sha256` reports one mismatch, `PROTOCOL.md`: its section "Deviations" was filled in after the judges ran, as
@@ -103,6 +117,10 @@ python experiments/benchmark/labels.py                # intervals and classes of
 python scripts/export_tables.py                       # the open tables
 python experiments/benchmark/answer_first.py          # answers before the working
 ```
+
+The responses of the prompt track are in a second file, `ReplayGate-raw-responses-prompts.zip` of the release `v2.2.0`.
+`python experiments/prompt_changes/export.py` turns them into `data/banks/prompts_<dataset>.npz`, `server_check.csv` and
+`answer_length.csv`.
 
 The outcomes, labels and tables come out as released. The `.npz` files differ in their bytes, because they also store the
 time of the export.

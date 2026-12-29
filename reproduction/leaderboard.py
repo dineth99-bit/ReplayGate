@@ -38,13 +38,16 @@ HOW = """## Add your gate
 5. Open a pull request with the gate file and the folder `results/gates/my_gate`. A run is deterministic: we repeat it
    and list the gate if the files agree.
 
-Gates marked "(submitted)" are not reference gates. The first two come with the benchmark and are the case study of the
-paper. Both were designed with results of this benchmark, so their scores are optimistic:
+Gates marked "(submitted)" are not reference gates. The first three come with the benchmark and are the case study of the
+paper. They were designed with results of this benchmark, so their scores are optimistic:
 
 - replay + check (`examples/replay_check.py`): past failures raise the alarm, a multilingual sample decides.
 - fixed questions (`examples/fixed_questions.py`): repeats a balanced set of questions and counts only the variation between
   runs as noise. It was written to exploit that the questions of a gate also define the labels. With 4,000 calls it has the
   lowest decision error, and also on questions that it never saw. There its error is 4.3 points higher.
+- early stopping (`examples/early_stopping.py`): an anytime-valid test that may stop as soon as the new version is clearly worse.
+  It saves calls and has a higher decision error than the same tests with one look at the end
+  (`experiments/benchmark/early_stopping.py`).
 """
 
 

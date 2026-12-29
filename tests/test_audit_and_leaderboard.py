@@ -233,7 +233,7 @@ def test_the_leaderboard_file_follows_from_the_stored_results():
     assert [t.split(" model calls")[0] for t in tables] == ["250", "1,000", "4,000"]
     for t in tables:
         rows = [l for l in t.splitlines() if l.startswith("| ") and not l.startswith("| Rank")]
-        assert len(rows) == 15 and sum("(submitted)" in r for r in rows) == 2 and sum("not valid" in r for r in rows) == 5
+        assert len(rows) == 16 and sum("(submitted)" in r for r in rows) == 3 and sum("not valid" in r for r in rows) == 5
         assert "replay + check (submitted) minus " in t and "fixed questions (submitted) minus " in t
     assert f"Benchmark version {__version__}." in text and "74 harmful and 31 harmless transitions, of which 49 and 8 have a certain label" in text
 

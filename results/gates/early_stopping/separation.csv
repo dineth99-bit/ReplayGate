@@ -1,0 +1,4 @@
+gate,budget,mixup_harmless,mixup_harmless_lo,mixup_harmless_hi,mixup_unchanged,mixup_unchanged_lo,mixup_unchanged_hi
+early stopping,250,0.206347,0.142541,0.279158,0.251043,0.179807,0.328969
+early stopping,1000,0.127341,0.0720551,0.199019,0.169001,0.10136,0.252092
+early stopping,4000,0.108897,0.0572853,0.178441,0.147738,0.0828903,0.228422

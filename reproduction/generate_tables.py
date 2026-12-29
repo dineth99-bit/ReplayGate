@@ -6,7 +6,7 @@
   numbers.tex            every number quoted in the text, as \\N{key}
   numbers.csv            the same numbers with their source file and how they are computed
   readme_table.md        the summary table of the README
-Reads results/benchmark/, results/gates/replay_check/, data/benchmark/, data/tables/, data/grading_audit/v2/ and v3/, and
+Reads results/benchmark/, results/gates/, results/prompt_changes/, data/benchmark/, data/tables/, data/grading_audit/v2/ and v3/, and
 results/calibration/. Takes a few seconds."""
 from __future__ import annotations
 
@@ -18,6 +18,7 @@ import figures
 import numpy as np
 import pandas as pd
 
+from replaygate.bank.store import Bank
 from replaygate.benchmark.metrics import LANGS, load_labels
 from replaygate.benchmark.world import DATASETS, load_world
 
@@ -63,6 +64,13 @@ MORE = read("labels_30_runs")
 LR, LRD = read("later_runs").set_index(["pool", "gate", "budget"]).sort_index(), read("later_runs_differences").set_index(["gate", "budget", "what", "score"]).sort_index()
 SPLIT, CALLS = read("check_sample").set_index(["split", "budget"]).sort_index(), read("check_calls").set_index(["dataset", "budget"]).sort_index()
 CLUST, LEAVE = read("clusters"), read("leave_out")
+EARLY, ES = "early stopping", ROOT / "results/gates/early_stopping"          # an anytime-valid gate that may stop early
+ES_S, ES_SEP = pd.read_csv(ES / "scores.csv").query("traffic == @MAIN").set_index("budget"), pd.read_csv(ES / "separation.csv").set_index("budget")
+LOOKS, FLOOR = read("early_stopping").set_index(["gate", "budget"]).sort_index(), read("noise_floor").set_index("labels")
+VOLUME, ALARM = read("production_volume").set_index(["budget", "answers", "largest_suite", "gate"]).sort_index(), read("alarm").set_index(["split", "alarm", "budget"]).sort_index()
+PT = {f: pd.read_csv(ROOT / f"results/prompt_changes/{f}.csv") for f in ("labels", "decisions", "scores", "predictions", "server_check", "after", "answer_length")}
+PT_S = PT["scores"].set_index(["gate", "budget"])                            # new prompts: not part of the main scores
+CALM, WITHOUT = read("harmless").set_index(["gate", "budget"]), read("harmless_without").set_index(["without", "gate", "budget"]).sort_index()
 FIRST = pd.read_csv(ROOT / "data/benchmark/answer_first.csv")
 AUDIT3 = ROOT / "data/grading_audit/v3"                                     # the audit of the current parser
 AUDIT_DIR = ROOT / "data/grading_audit/v2"                                 # the audit of its predecessor
@@ -211,6 +219,8 @@ for g in VALID:
         num(f"every-{KEY[g]}-{b}", pct(y[y["everywhere"]]["rate"].mean(), 0), src, f"blocks of transitions that are not worse in any language, {g}, {b} calls")
         num(f"gain-{KEY[g]}-{b}", pct(y[y["better"]]["rate"].mean(), 0), src, f"blocks of harmless transitions with d_pop < -0.01, {g}, {b} calls")
 count("n-gain", (better & ~harm).sum(), "data/tables/release_pairs.csv", "harmless transitions with d_pop < -0.01")
+for g, n in LAB[~harm].groupby("group").size().items():
+    count(f"n-harmless-{g}", n, "data/tables/release_pairs.csv", f"harmless transitions with the deployed model of group {g}")
 
 src = "results/benchmark/information.csv"
 for s, key in (("replay suite", "suite"), ("balanced test set", "bal"), ("traffic sample", "pop")):
@@ -683,6 +693,147 @@ for (f, g, sc_), x in LEAVE.groupby(["first", "second", "score"]):
     num(f"dep-{CLAIM[f, g, sc_]}-max", sgn(x["diff"].max()), src, "the same, highest value")
 count("dep-parts", LEAVE[["left_out", "part"]].drop_duplicates().shape[0], src, "parts that are left out one at a time")
 
+# ---- which harmless transitions replay blocks, how large its suite has to be, how low the error can be, and what early stopping saves
+src = "results/benchmark/harmless.csv"
+for g in (*VALID, *NEW):
+    for b in SHOWN:
+        v = CALM.loc[(g, b)]
+        num(f"calm-{KEY2[g]}-{b}", pct(v["mean"]), src, f"blocked_harmless, {g}, {b} calls: mean over the harmless transitions")
+        num(f"calm-{KEY2[g]}-{b}-ci", ci(v["lo"], v["hi"]), src, "95% interval of the mean above")
+        num(f"calm-{KEY2[g]}-{b}-median", pct(v["median"]), src, "the median over the harmless transitions")
+        num(f"calm-{KEY2[g]}-{b}-certain", pct(v["mean_certain"]), src, f"the mean over the {int(v['certain'])} harmless transitions with a certain label")
+        num(f"calm-{KEY2[g]}-{b}-top", pct(v["share_of_top_3"], 0), src, "share of these blocks on the three transitions that are blocked most")
+assert set(CALM.loc[("replay", 4000), "top_5_deployed"].split(", ")) == {"qwen3-8b-bf16"}        # the text says so
+src = "results/benchmark/harmless_without.csv"
+v = WITHOUT.loc[("qwen3-8b-bf16", "replay", 4000)]
+count("without-n", v["transitions"], src, "transitions whose deployed model is not Qwen3-8B")
+count("without-harmless", v["harmless"], src, "the same, harmless")
+for g in (*VALID, *NEW):
+    for b in SHOWN:
+        v = WITHOUT.loc[("qwen3-8b-bf16", g, b)]
+        for k, c in (("err", "decision_error"), ("block", "blocked_harmless")):
+            num(f"without-{k}-{KEY2[g]}-{b}", pct(v[c]), src, f"{c}, {g}, {b} calls, without the transitions from Qwen3-8B")
+            num(f"without-{k}-{KEY2[g]}-{b}-ci", ci(v[f"{c}_lo"], v[f"{c}_hi"]), src, "95% interval of the value above")
+            if g != "stratified":
+                num(f"without-d-{k}-{KEY2[g]}-{b}", sgn(v[f"{c}_minus_stratified"]), src, "the value minus that of stratified, points")
+                num(f"without-d-{k}-{KEY2[g]}-{b}-abs", pct(abs(v[f"{c}_minus_stratified"])), src, "size of the difference above")
+                num(f"without-d-{k}-{KEY2[g]}-{b}-ci", ci(v[f"{c}_minus_stratified_lo"], v[f"{c}_minus_stratified_hi"]), src, "95% interval of the difference above")
+src = "results/benchmark/production_volume.csv"
+VKEY = {"replay": "rep", "replay x3": "repx", "language+recurrence": "lr", "stratified": "str", MINE: "check"}
+for (b, n, size, g), v in VOLUME.iterrows():
+    if size == 300:
+        num(f"vol-{VKEY[g]}-{b}-{n}", pct(v["decision_error"]), src, f"decision_error, {g}, {b} calls, suite from {n} graded production answers")
+        num(f"vol-d-{VKEY[g]}-{b}-{n}", sgn(v["difference"]), src, f"the same minus {v['best_without_suite']}, the best reference gate without a suite, points")
+        num(f"vol-d-{VKEY[g]}-{b}-{n}-ci", ci(v["difference_lo"], v["difference_hi"]), src, "95% interval of the difference above")
+        num(f"vol-lead-{VKEY[g]}-{b}-{n}", sgn(-v["difference"]), src, "the difference above with the opposite sign")
+        num(f"vol-lead-{VKEY[g]}-{b}-{n}-ci", ci(-v["difference_hi"], -v["difference_lo"]), src, "95% interval of that value")
+for n in (250, 500, 1000, 4000, 40000):
+    v = VOLUME.loc[(250, n, 300, "replay")]
+    count(f"vol-tests-{n}", round(v["tests"]), src, f"tests in a suite from {n} graded production answers, mean")
+for b in SHOWN:
+    v = VOLUME.loc[(b, 4000, 300, "replay")]
+    num(f"vol-none-{b}", pct(v["best_without_suite_error"]), src, f"lowest decision error of a reference gate without a suite, {b} calls ({v['best_without_suite']})")
+num("vol-cap-move", pct(max(abs(VOLUME.loc[(b, 40000, 5000, g), "decision_error"] - VOLUME.loc[(b, 40000, 300, g), "decision_error"]) for b in SHOWN for g in VKEY)), src,
+    "largest change of a decision error if the suite may have 5,000 instead of 300 tests, 40,000 production answers, points")
+src = "results/benchmark/noise_floor.csv"
+for k, name in (("separate", "separate runs"), ("gate", "all gate runs"), ("true", "true classes")):
+    v = FLOOR.loc[name]
+    num(f"floor-{k}", pct(v["decision_error"]), src, f"decision error against the labels: {name}")
+    num(f"floor-{k}-ci", ci(v["decision_error_lo"], v["decision_error_hi"]), src, "95% interval of the value above")
+src = "results/benchmark/early_stopping.csv"
+for g, k in ((EARLY, "early"), ("one look", "one"), ("peeking", "peek")):
+    for b in SHOWN:
+        v = LOOKS.loc[(g, b)]
+        for c, name in (("err", "decision_error"), ("fb", "false_block"), ("ship", "shipped_harm"), ("block", "blocked_harmless")):
+            num(f"look-{k}-{c}-{b}", pct(v[name]), src, f"{name}, {g}, {b} calls")
+        for c in ("harmful", "harmless"):
+            count(f"look-{k}-calls-{c}-{b}", round(v[f"calls_{c}"]), src, f"mean calls on {c} transitions, {g}, budget of {b} calls")
+for b in SHOWN:
+    v, one = LOOKS.loc[(EARLY, b)], LOOKS.loc[("one look", b)]
+    num(f"look-saved-{b}", pct(1 - v["calls_harmful"] / one["calls_harmful"], 0), src, f"calls saved on harmful transitions by stopping early, budget of {b} calls")
+    num(f"look-d-{b}", sgn(v["minus_one_look"]), src, "decision error of early stopping minus that of the same tests with one look, points")
+    num(f"look-d-{b}-ci", ci(v["minus_one_look_lo"], v["minus_one_look_hi"]), src, "95% interval of the difference above")
+src = "results/gates/early_stopping/scores.csv"
+for b in SHOWN:
+    for k, c in (("err", "decision_error"), ("ship", "shipped_harm"), ("block", "blocked_harmless"), ("fb", "false_block"), ("hid", "shipped_hidden")):
+        num(f"early-{k}-{b}", pct(ES_S.loc[b, c]), src, f"{c}, early stopping, {b} calls")
+src = "results/benchmark/alarm.csv"
+AKEY = {"past failures": "past", "sample, traffic weights": "sample", "sample, equal weights": "plain", "none": "none"}
+for (split, alarm, b), v in ALARM.iterrows():
+    if b in SHOWN:
+        k = f"alarm-{AKEY[alarm]}-{b}" + ("-equal" if split == "equal shares" else "")
+        num(k, pct(v["decision_error"]), src, f"decision_error, replay + check, alarm: {alarm}, {split}, {b} calls")
+        if alarm != "past failures":
+            num(f"{k}-d", sgn(v["minus_past_failures"]), src, "the same minus the gate with past failures, points")
+            num(f"{k}-d-ci", ci(v["minus_past_failures_lo"], v["minus_past_failures_hi"]), src, "95% interval of the difference above")
+
+# ---- the prompt track: transitions that played no part in the design of a gate, with predictions that were fixed before
+src, KEY3 = "results/prompt_changes/labels.csv", {**KEY2, EARLY: "early", **{g: KEY[g] for g in INVALID}, "always-ship": "ship"}
+PTL = PT["labels"].assign(dataset=PT["labels"]["dataset"].str.removeprefix("prompts_"))
+PTE, PTC = (PTL.pivot(index=["dataset", "pair"], columns="quantity", values=v) for v in ("estimate", "class"))
+over = pd.DataFrame({q: PTE[q] > (0.01 if q == "d_pop" else 0.02) for q in PTE})
+PT_HARM = over.any(axis=1)
+PT_HIDDEN = PT_HARM & ~over["d_pop"] & ~over["d_en"]
+PT_CERT = pd.Series(np.where(PT_HARM, (PTC == "regression").any(axis=1), ((PTC == "absence") | PTC.isna()).all(axis=1)), index=PTC.index)
+for key, x, how in (("n", PT_HARM.notna(), "transitions of the prompt track"), ("harm", PT_HARM, "harmful ones"), ("harmless", ~PT_HARM, "harmless ones"),
+                    ("hidden", PT_HIDDEN, "harmful ones with neither the average nor English above its threshold"), ("harm-cert", PT_HARM & PT_CERT, "harmful ones with a certain label"),
+                    ("harmless-cert", ~PT_HARM & PT_CERT, "harmless ones with a certain label"), ("better", PTE["d_pop"] < -0.01, "transitions that improve the average by more than one point")):
+    count(f"pt-{key}", x.sum(), src, how)
+PT_BANKS = [Bank.load(ROOT / f"data/banks/prompts_{d}.npz") for d in DATASETS]
+count("pt-responses", sum(b.fails["t"][0].size * len(b.manifest["collected_for_this_track"]) for b in PT_BANKS), "data/banks/prompts_*.npz", "responses collected for the prompt track")
+num("pt-largest", pct(PTE["d_pop"].abs().max()), src, "largest overall change in either direction, points")
+num("pt-median", pct(PTE["d_pop"].abs().median()), src, "median size of the overall change, points")
+src = "results/prompt_changes/scores.csv"
+for (g, b), v in PT_S.iterrows():
+    for k, c in (("err", "decision_error"), ("ship", "shipped_harm"), ("block", "blocked_harmless"), ("fb", "false_block"), ("hid", "shipped_hidden")):
+        num(f"pt-{k}-{KEY3[g]}-{b}", pct(v[c]), src, f"{c}, {g}, {b} calls, prompt track")
+num("pt-valid-fb-max", pct(max(PT_S.loc[(g, b), "false_block"] for g in (*VALID, *NEW, EARLY) for b in SHOWN)), src, "highest rate of blocked unchanged pairs of a valid gate, prompt track")
+src = "results/prompt_changes/predictions.csv"
+for v in PT["predictions"].to_dict("records"):
+    k = f"pt-p{v['prediction']}-{KEY3[v['second']]}"
+    num(k, sgn(v["difference"]), src, f"prediction {v['prediction']}: {v['score']}, {v['first']} minus {v['second']}, {v['budget']} calls, points")
+    num(f"{k}-ci", ci(v["lo"], v["hi"]), src, "95% interval of the difference above")
+    num(f"{k}-abs", pct(abs(v["difference"])), src, "size of the difference above")
+    num(f"{k}-abs-ci", ci(*sorted((v["lo"], v["hi"]))) if v["difference"] >= 0 else ci(-v["hi"], -v["lo"]), src, "its 95% interval, with the sign of that size")
+    num(f"{k}-verdict", v["verdict"], src, "verdict by the rule of the protocol")
+for k in ("clear", "holds", "does not hold", "not tested"):
+    count(f"pt-verdict-{k.replace(' ', '-')}", (PT["predictions"]["verdict"] == k).sum(), src, f"comparisons with the verdict: {k}")
+count("pt-comparisons", len(PT["predictions"]), src, "comparisons of the five predictions")
+src = "results/prompt_changes/after.csv"                                       # chosen after the outcomes were known
+PTA = PT["after"]
+for v in PTA[PTA["part"] == "comparison"].to_dict("records"):
+    k = f"pt-d-err-{KEY3[v['first']]}-{KEY3[v['second']]}-{v['budget']}"
+    num(k, sgn(v["difference"]), src, f"decision error, {v['first']} minus {v['second']}, {v['budget']} calls, prompt track, points")
+    num(f"{k}-ci", ci(v["lo"], v["hi"]), src, "95% interval of the difference above")
+    num(f"{k}-abs", pct(abs(v["difference"])), src, "size of the difference above")
+cut = PTA[PTA["part"] == "leave out"]
+count("pt-cuts", cut["without"].nunique(), src, "datasets and deployed models that are left out in turn")
+count("pt-cuts-comparisons", len(cut), src, "comparisons of the predictions, over all of them")
+count("pt-cuts-sign", cut["verdict"].isin(["clear", "holds"]).sum(), src, "of these, comparisons with the predicted sign")
+for p in sorted(cut["prediction"].unique()):
+    count(f"pt-cuts-p{int(float(p))}-clear", cut[cut["prediction"] == p].groupby("without")["verdict"].agg(lambda x: (x == "clear").all()).sum(), src, f"of the parts, those in which every comparison of prediction {int(float(p))} is clear")
+src, X = "results/prompt_changes/answer_length.csv", PT["answer_length"].set_index("configuration")["more_than_twice"]
+for k, what in (("english", "the English instruction"), ("last", "the instruction last"), ("short", "the short instruction")):
+    x = X[X.index.str.endswith(f"-{k}")]
+    num(f"pt-long-{k}-lo", pct(x.min(), 0), src, f"XQuAD answers more than twice as long as the reference answer with {what}, lowest of three models")
+    num(f"pt-long-{k}-hi", pct(x.max(), 0), src, "the same, highest of three models")
+src, w = "results/prompt_changes/decisions.csv", PT["decisions"]
+w = w[(w["kind"] == "release") & (w["budget"] == 4000) & (w["gate"] == "replay")].set_index(["dataset", "pair"])
+rate = (w["blocks"] / w["n"]).rename(index=lambda d: d.removeprefix("prompts_"), level=0)[~PT_HARM].sort_values(ascending=False)
+num("pt-calm-rep-4000-median", pct(rate.median()), src, "median rate at which replay blocks a harmless transition, 4000 calls, prompt track")
+num("pt-calm-rep-4000-top", pct(rate.iloc[:4].sum() / rate.sum(), 0), src, "share of the four most blocked harmless transitions in all these blocks")
+count("pt-calm-rep-4000-qwen", rate.index[:4].get_level_values("pair").str.startswith("qwen3-8b").sum(), src, "of these four, those that start from Qwen3-8B")
+src = "results/prompt_changes/server_check.csv"
+for c, x in PT["server_check"].groupby("configuration"):
+    d = (x["difference"] * x["items"]).sum() / x["items"].sum()
+    se = ((x["standard_error"] * x["items"]) ** 2).sum() ** 0.5 / x["items"].sum()
+    k = f"pt-server-{c.split('-')[0]}"
+    count(f"{k}-n", x["items"].sum(), src, f"items that {c} answered again with the old prompt and seed")
+    num(k, sgn(d), src, "failure rate of the repeated runs minus that of the stored runs, points")
+    num(f"{k}-ci", ci(d - 1.96 * se, d + 1.96 * se), src, "95% interval of the difference above")
+    num(f"{k}-changed", pct((x["different_outcomes"] * x["items"]).sum() / x["items"].sum()), src, "outcomes that differ from the stored run")
+    num(f"{k}-between", pct((x["different_between_stored_runs"] * x["items"]).sum() / x["items"].sum()), src, "outcomes that differ between two stored runs of an item")
+
 (OUT / "numbers.tex").write_text("% generated by reproduction/generate_tables.py; do not edit\n" + "".join(
     f"\\expandafter\\def\\csname num@{k}\\endcsname{{{n['value']}}}\n" for k, n in NUM.items()))
 pd.DataFrame(NUM.values()).to_csv(OUT / "numbers.csv", index=False)
@@ -723,23 +874,63 @@ for ds in DATASETS:
 table("bank", [*rows, "\\midrule", row("All", 5, f"{int(ITEMS['used'].sum()):,}", NUM["n-config"]["value"], "", f"{sum(n_resp.values()):,}", len(LAB), int(harm.sum()))])
 
 def both(sc: str, b: int) -> pd.Series:
-    """A score of the reference gates and of the two gates of the case study."""
+    """A score of the reference gates and of the submitted gates."""
     if sc.startswith("mixup"):
-        return pd.concat([col(sc, b, SEP), pd.Series({MINE: OFF_SEP.loc[b, sc], FIXED: FIX_SEP.loc[b, sc]})])
-    return pd.concat([col(sc, b), pd.Series({g: SCORE2[g].loc[b, sc] for g in NEW})])
+        return pd.concat([col(sc, b, SEP), pd.Series({MINE: OFF_SEP.loc[b, sc], FIXED: FIX_SEP.loc[b, sc], EARLY: ES_SEP.loc[b, sc]})])
+    return pd.concat([col(sc, b), pd.Series({g: SCORE2[g].loc[b, sc] for g in SUBMITTED})])
 
 
-NAME |= {MINE: "\\emph{replay + check}", FIXED: "\\emph{fixed questions}"}
-for g in NEW:
-    assert all(SCORE2[g].loc[b, "false_block_lo"] <= 0.05 for b in SHOWN), g        # both are empirically valid
+NAME |= {MINE: "\\emph{replay + check}", FIXED: "\\emph{fixed questions}", EARLY: "early stopping"}
+SUBMITTED = [*NEW, EARLY]
+SCORE2[EARLY] = ES_S
+for g in SUBMITTED:
+    assert all(SCORE2[g].loc[b, "false_block_lo"] <= 0.05 for b in SHOWN), g        # all are empirically valid
 out = []
-for gates, mark in (([*VALID, *NEW], True), (INVALID, False)):
+for gates, mark in (([*VALID, *SUBMITTED], True), (INVALID, False)):
     spec = [(both(sc, b), sc != "false_block") for b in SHOWN for sc in ("false_block", "shipped_harm", "blocked_harmless", "decision_error", "decision_error_certified")]
     c = columns(gates, spec, mark)
     mix = columns(gates, [(both("mixup_harmless", b), True) for b in (250, 4000)], mark)
     lines = [row(nm(g), *c[g], *mix[g], f"{both('calls', 4000)[g]:,.0f}") for g in gates]
-    out += [*lines[:-2], "\\midrule", *lines[-2:], "\\midrule"] if mark else lines
+    out += [*lines[:-3], "\\midrule", *lines[-3:], "\\midrule"] if mark else lines
 table("main", out)
+
+# suites from less or more production data: decision error, and the best reference gate that needs no suite
+VOL = (250, 500, 1000, 4000, 40000)
+rows = []
+for b in (250, 4000):
+    for g in ("replay", "replay x3", MINE):
+        rows.append(row(f"{b:,}" if g == "replay" else "", nm(g), *(
+            bold(pct(v), v < VOLUME.loc[(b, 4000, 300, "replay"), "best_without_suite_error"]) for v in (VOLUME.loc[(b, n, 300, g), "decision_error"] for n in VOL)),
+            pct(VOLUME.loc[(b, 4000, 300, "replay"), "best_without_suite_error"]) if g == "replay" else ""))
+    rows += ["\\midrule"] if b == 250 else []
+table("volume", rows)
+rows = []                                                          # the same tests with one look and with a look after every batch
+for g, name in (("one look", "one look at the end"), (EARLY, "\\emph{early stopping}"), ("peeking", "repeated ordinary test")):
+    cells = []
+    for b in SHOWN:
+        v = LOOKS.loc[(g, b)]
+        cells += [pct(v["false_block"]), pct(v["decision_error"]), f"{v['calls_harmful']:,.0f}"]
+    rows.append(row(name, *cells))
+table("early", rows)
+rows = []
+for split in ("released split", "equal shares"):
+    for alarm, name in (("past failures", "past failures"), ("sample, traffic weights", "the sample, traffic weights"), ("sample, equal weights", "the sample, equal weights"), ("none", "no alarm")):
+        cells = []
+        for b in SHOWN:
+            v = ALARM.loc[(split, alarm, b)]
+            cells += [pct(v["decision_error"]), "" if alarm == "past failures" else f"{sgn(v['minus_past_failures'])} {ci(v['minus_past_failures_lo'], v['minus_past_failures_hi'])}"]
+        rows.append(row(split.replace(" split", "") if alarm == "past failures" else "", name, *cells))
+    rows += ["\\midrule"] if split == "released split" else []
+table("alarm", rows)
+rows = []                                                          # blocked harmless transitions: mean, interval, median, and without one model
+for g in (*VALID, *NEW):
+    cells = []
+    for b in (250, 4000):
+        v, w = CALM.loc[(g, b)], WITHOUT.loc[("qwen3-8b-bf16", g, b)]
+        d = "" if g == "stratified" else f"{sgn(w['decision_error_minus_stratified'])} {ci(w['decision_error_minus_stratified_lo'], w['decision_error_minus_stratified_hi'])}"
+        cells += [f"{pct(v['mean'])} {ci(v['lo'], v['hi'])}", pct(v["median"]), pct(w["blocked_harmless"]), pct(w["decision_error"]), d]
+    rows.append(row(nm(g), *cells))
+table("harmless", [*rows[:-2], "\\midrule", *rows[-2:]])
 
 def grouped(c: dict) -> list[str]:
     """The rows of the valid reference gates, a line, and the rows of the two gates of the case study."""
@@ -933,10 +1124,34 @@ for (f, g, sc_), k in CLAIM.items():
                     *(f"{sgn(x.loc[u, 'min'])} to {sgn(x.loc[u, 'max'])}" for u in ("deployed model", "model family", "dataset"))))
 table("dependence", rows)
 
-# The summary table of the README: the 13 reference gates and the two submitted gates. Ranked gates come first,
+PROMPTS = {"english": "English instruction", "last": "Instruction last", "short": "Short instruction"}
+rows = []                                                          # overall change per transition; star: harmful, dagger: hidden harm
+for m, name in (("qwen3-8b-bf16", "Qwen3-8B"), ("gemma3-12b-qat", "Gemma-3-12B QAT"), ("llama31-8b-q8d", "Llama-3.1-8B, 8 bits")):
+    for k, prompt in PROMPTS.items():
+        keys = [(ds, f"{m}->{m}-{k}") for ds in DATASETS]
+        rows.append(row(name if k == "english" else "", prompt, *(
+            f"{sgn(PTE.loc[x, 'd_pop'])}" + ("$^\\dagger$" if PT_HIDDEN[x] else "$^*$" if PT_HARM[x] else "") for x in keys)))
+    rows += ["\\midrule"] if m != "llama31-8b-q8d" else []
+table("prompts", rows)
+out = []
+for gates, mark in (([*VALID, *SUBMITTED], True), (INVALID, False)):
+    c = columns(gates, [(PT_S.xs(b, level="budget")[sc], sc != "false_block") for b in SHOWN for sc in ("false_block", "shipped_harm", "blocked_harmless", "decision_error")], mark)
+    lines = [row(nm(g), *c[g]) for g in gates]
+    out += [*lines[:-3], "\\midrule", *lines[-3:], "\\midrule"] if mark else lines
+table("promptscores", out)
+SCORE_NAME = {"decision_error": "decision error", "shipped_harm": "harmful shipped", "blocked_harmless": "harmless blocked", "shipped_hidden": "hidden harm shipped"}
+rows, last = [], None
+for v in PT["predictions"].to_dict("records"):
+    new, last = v["prediction"] != last, v["prediction"]
+    head = (v["prediction"], f"{nm(v['first'])} {'above' if v['prediction'] in (4, 5) else 'below'}") if new else ("", "")
+    rows.append(row(*head, nm(v["second"]), SCORE_NAME[v["score"]] if new else "", f"{v['budget']:,}" if new else "", pct(v["first_value"]), pct(v["second_value"]),
+                    f"{sgn(v['difference'])} {ci(v['lo'], v['hi'])}", v["verdict"]))
+table("predictions", rows)
+
+# The summary table of the README: the 13 reference gates and the submitted gates. Ranked gates come first,
 # each group in the order of its decision error at 4,000 calls. Bold: the lowest decision error of a ranked gate at that budget.
-score = lambda g, b: SCORE2[g].loc[b] if g in NEW else S0.loc[(g, b)]  # noqa: E731
-RANKED = [*NEW, *VALID, "always-ship"]
+score = lambda g, b: SCORE2[g].loc[b] if g in SUBMITTED else S0.loc[(g, b)]  # noqa: E731
+RANKED = [*SUBMITTED, *VALID, "always-ship"]
 for g in [*RANKED, *INVALID]:                 # "valid" as on the leaderboard: not shown to block unchanged pairs above the error level
     assert all((score(g, b)["false_block_lo"] > cfg["alpha"]) == (g in INVALID) for b in SHOWN), g
 low = [min(score(h, b)["decision_error"] for h in RANKED) for b in SHOWN]
@@ -946,7 +1161,7 @@ for gates in (RANKED, INVALID):
     for g in sorted(gates, key=lambda h: score(h, 4000)["decision_error"]):
         r, err = score(g, 4000), [score(g, b)["decision_error"] for b in SHOWN]
         cells = [f"**{pct(e)}**" if g in RANKED and e == m else pct(e) for e, m in zip(err, low)]
-        mark = " (submitted)" if g in NEW else "" if g in RANKED else " (not valid)"
+        mark = " (submitted)" if g in SUBMITTED else "" if g in RANKED else " (not valid)"
         lines.append(f"| {g}{mark} | " + " | ".join(cells) + f" | {pct(r['decision_error_certified'])} | {pct(r['shipped_harm'])} | {pct(r['blocked_harmless'])} | {pct(r['false_block'])} |")
 (OUT / "readme_table.md").write_text("\n".join(lines) + "\n")
 

@@ -5,6 +5,28 @@ change to the outcome bank, to the pools of runs, to the thresholds for harm, to
 score raises the major version, and all result files are regenerated. New gates, new analyses and corrections of the
 documents raise the minor or the patch version. Corrections of the data are also listed in `data/DATA_CARD.md`.
 
+## 2.2.0
+
+A third submitted gate, a track with new changes of the prompt, and further analyses, after a second review of a draft of the
+paper. The main bank, its labels and all scores of the reference gates and of the first two submitted gates are the same as in 2.0.0.
+
+- **Prompt track** (`experiments/prompt_changes/`, `data/protocol/PROMPT_TRACK.md`). 45 transitions that played no part in the design of
+  a gate: three deployed models, three changes of the prompt and five datasets. The gates, the scores and five predictions were
+  fixed before the responses were analysed. All five predictions hold, four of them clearly. One finding of
+  the main track does not repeat: with 4,000 calls, `replay` is not clearly worse than `stratified`. The track has 450,040 new
+  responses, in the banks `prompts_<dataset>.npz`; `after.csv` has comparisons that were chosen after the outcomes were known.
+- **Gate `early stopping`** (`examples/early_stopping.py`). It looks at the results after every 100 calls and stops as soon as the new
+  version is clearly worse. Its test stays valid at every look. `experiments/benchmark/early_stopping.py` measures what this saves
+  (42% of the calls on harmful transitions at a budget of 4,000) and what it costs (a decision error of 22.1% instead of 18.0%).
+- **Harmless transitions** (`harmless.py`): the spread behind the mean, and all scores without each deployed model. Three of the 31
+  harmless transitions make up 56% of the blocks of `replay`, and without Qwen3-8B as the deployed model it blocks 5.1% instead of 16.2%.
+- **Production volume** (`production_volume.py`): suites from 250 to 40,000 graded production answers instead of 4,000.
+- **Lowest possible error** (`noise_floor.py`): labels that are estimated twice, and a simulated gate that knows the true classes.
+- **Alarm of `replay + check`** (`alarm.py`): the alarm from a test on the sample instead of the past failures, and no alarm.
+- `scripts/build_runs.py` has the options `--used-only` and `--sample`, and `replaygate/tasks/prompts.py` the three new prompts. The
+  old prompts are unchanged.
+- The reproduction script has 24 steps and takes about six minutes with 40 processes.
+
 ## 2.1.1
 
 The banks, the labels, the grader and all scores are the same as in 2.1.0. The raw responses stay a file of the release

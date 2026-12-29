@@ -8,12 +8,12 @@ configuration was deployed to users, and the 105 transitions are pairs of model 
 
 | | |
 |---|---|
-| Responses | 944,450 graded responses (main bank) |
+| Responses | 944,450 graded responses (main bank), and 450,040 in the prompt track |
 | Model versions | 19 configurations built from 8 open checkpoints (Qwen3, Gemma 3, Llama 3.1 and 3.2) |
 | Items | 4,500 items in five datasets; 4,167 are used after the translation review (862,199 of the responses answer them) |
 | Languages | English, Spanish, Chinese, Hindi, Swahili (MGSM without Hindi, XQuAD without Swahili) |
-| Transitions | 105 pairs of a deployed configuration and a candidate; 74 are harmful under the benchmark's thresholds (more than 1 point worse overall or 2 points in a language, by the reference runs) |
-| Size | 1.2 MB as `.npz` banks, 0.25 MB as one parquet file; raw responses 240 MB (1.5 GB unpacked), a separate file of the release `v2.0.0` |
+| Transitions | 105 pairs of a deployed configuration and a candidate, and 45 changes of the prompt in a track of their own; 74 of the 105 are harmful under the benchmark's thresholds (more than 1 point worse overall or 2 points in a language, by the reference runs) |
+| Size | 1.2 MB as `.npz` banks, 0.25 MB as one parquet file; raw responses 240 MB (1.5 GB unpacked), a separate file of the release `v2.0.0`; those of the prompt track 44 MB (243 MB unpacked), a file of the release `v2.2.0` |
 | Licences | see [Licences](#licences); they differ by dataset |
 
 ## Files
@@ -28,13 +28,15 @@ configuration was deployed to users, and the 105 transitions are pairs of model 
 | `banks/bank_ours_fresh.npz` | three more runs per item of our benchmark, collected later with new seeds |
 | `banks/bank_sequential.npz` | the two development histories: a base model and five prompt changes each |
 | `banks/bank_validation.npz` | 24 more runs per item for the labels that were least certain. The benchmark uses them only for the intervals of these labels. Two checks use them as well: labels from more runs (`label_checks.py`) and gates that draw from a larger pool (`later_runs.py`) |
+| `banks/prompts_<dataset>.npz` | the prompt track: three deployed models with three new prompts each, and the smaller models whose failures fill the suites |
+| `protocol/PROMPT_TRACK.md`, `protocol/PROMPT_TRACK.sha256` | the protocol of the prompt track with its predictions, and the checksums of the files that it fixes |
 | `benchmark/labels.csv` | 95% intervals of the reference estimates and their class: regression, absence or uncertain |
 | `benchmark/answer_first.csv` | how often each configuration gives its answer before the working, and the failure rate if that first answer is graded |
 | `grading_audit/v3/`, `grading_audit/v2/` | audits of the current grader (parser v3.0) and of its predecessor (v2.2): protocol, sample, packets, judgments and results |
 | `items/*.jsonl` | the item texts, prompt parts and answers, with SHA-256 manifests |
-| `raw/` (separate file of the release: [ReplayGate-raw-responses.zip](https://github.com/dineth99-bit/ReplayGate/releases/download/v2.0.0/ReplayGate-raw-responses.zip)) | the response texts with grades, seeds and request settings |
+| `raw/` (separate files of the releases: [ReplayGate-raw-responses.zip](https://github.com/dineth99-bit/ReplayGate/releases/download/v2.0.0/ReplayGate-raw-responses.zip), and [ReplayGate-raw-responses-prompts.zip](https://github.com/dineth99-bit/ReplayGate/releases/download/v2.2.0/ReplayGate-raw-responses-prompts.zip) for the prompt track) | the response texts with grades, seeds and request settings |
 
-`scripts/export_banks.py` builds the banks from the raw responses, and `scripts/export_tables.py` the open tables from
+`scripts/export_banks.py` builds the banks from the raw responses, `experiments/prompt_changes/export.py` those of the prompt track, and `scripts/export_tables.py` the open tables from
 the banks. `banks/SHA256SUMS` lists checksums. A few more banks in `banks/` (`bank_ours_all*`, `bank_ours_r3*`) hold
 sensitivity variants used by the analyses in `experiments/`.
 
@@ -225,7 +227,8 @@ public questions in training.
 - The 105 transitions are built from 19 configurations of 8 checkpoints in three model families. They are not 105
   independent cases, so intervals resample configurations.
 - Harmful and harmless are labels under the benchmark's thresholds, from an estimate: 41 of the 105 overall changes lie
-  too close to the threshold to be certain, and only 31 transitions are harmless.
+  too close to the threshold to be certain, and only 31 transitions are harmless. 12 of these start from Qwen3-8B and only one from
+  Qwen3-30B-A3B.
 - The bank runs out of new responses at large budgets. The gate runs of a pair hold 10,002 different responses on our
   dataset and only 1,600 to 3,000 on a public one. At 4,000 calls, 54% to 69% of the calls of the stratified gate on a
   public dataset return a response that the gate has already seen (`results/benchmark/repeated_responses.csv`). The scores
@@ -251,8 +254,8 @@ were not screened for offensive content beyond the grading audit.
 ## Compute
 
 The main bank took 73.5 GPU hours on RTX 6000 Ada cards (48 GB), or about 12,800 responses per GPU hour. The three later
-runs per item took 14.3 more. The benchmark itself needs only a CPU: all reference gates on all tracks take one to two
-minutes with 24 to 44 processes, and the complete reproduction of the paper about four minutes on 64 cores.
+runs per item took 14.3 more, and the prompt track 28. The benchmark itself needs only a CPU: all reference gates on all tracks take one to two
+minutes with 24 to 44 processes, and the complete reproduction of the paper about six minutes with 40.
 
 ## Licences
 
@@ -272,6 +275,9 @@ Llama 3.2. Gemma outputs are subject to the Gemma Terms of Use.
 A change of the data, of the grader or of the reference gates gives a new version number and regenerated result files.
 Corrections are listed here with their date:
 
+- **2.2.0 (29 December 2026): new banks for the prompt track, no change of the main bank.** The labels and the scores of the reference gates
+  on the 105 transitions are those of 2.0.0. New are `banks/prompts_<dataset>.npz`, `protocol/`, `results/prompt_changes/` and one
+  submitted gate.
 - **2.1.1 (29 December 2026): no change of the banks, the labels or the scores.** New are the judgments of a third judge, from
   another provider, in the audit of the grader (`grading_audit/v3/later_judges/`).
 - **2.1.0 (28 December 2026): no change of the data.** The banks, the labels and the scores of the reference gates are those of

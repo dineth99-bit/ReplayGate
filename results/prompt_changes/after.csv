@@ -1,0 +1,84 @@
+part,without,prediction,first,second,budget,score,transitions,first_value,second_value,difference,lo,hi,verdict
+leave out,ours,1,replay + check,stratified,4000,decision_error,13,0.259883,0.327124,-0.0672408,-0.0981043,-0.037081,clear
+leave out,ours,2,fixed questions,stratified,4000,decision_error,13,0.252408,0.327124,-0.0747157,-0.150666,-0.00543216,clear
+leave out,ours,3,replay,representative,250,shipped_harm,23,0.37413,0.787609,-0.413478,-0.551667,-0.253475,clear
+leave out,ours,3,replay,balanced,250,shipped_harm,23,0.37413,0.758261,-0.38413,-0.490006,-0.261071,clear
+leave out,ours,3,replay,per-language,250,shipped_harm,23,0.37413,0.864783,-0.490652,-0.619476,-0.336573,clear
+leave out,ours,4,replay,representative,4000,blocked_harmless,13,0.262692,0.000384615,0.262308,0.0546393,0.486187,clear
+leave out,ours,4,replay,balanced,4000,blocked_harmless,13,0.262692,0.0130769,0.249615,0.0421226,0.470775,clear
+leave out,ours,4,replay,per-language,4000,blocked_harmless,13,0.262692,0.0223077,0.240385,0.029975,0.462901,clear
+leave out,ours,5,representative,stratified,4000,shipped_hidden,11,0.857273,0.606818,0.250455,0.0888333,0.408759,clear
+leave out,belebele,1,replay + check,stratified,4000,decision_error,12,0.211979,0.262083,-0.0501042,-0.0888796,-0.0151038,clear
+leave out,belebele,2,fixed questions,stratified,4000,decision_error,12,0.234479,0.262083,-0.0276042,-0.119938,0.0568914,holds
+leave out,belebele,3,replay,representative,250,shipped_harm,24,0.437083,0.788958,-0.351875,-0.464009,-0.238972,clear
+leave out,belebele,3,replay,balanced,250,shipped_harm,24,0.437083,0.755625,-0.318542,-0.391503,-0.236913,clear
+leave out,belebele,3,replay,per-language,250,shipped_harm,24,0.437083,0.854583,-0.4175,-0.51625,-0.308647,clear
+leave out,belebele,4,replay,representative,4000,blocked_harmless,12,0.0925,0.000416667,0.0920833,0.0031238,0.259172,clear
+leave out,belebele,4,replay,balanced,4000,blocked_harmless,12,0.0925,0.0145833,0.0779167,-0.00666964,0.236875,holds
+leave out,belebele,4,replay,per-language,4000,blocked_harmless,12,0.0925,0.0320833,0.0604167,-0.0305067,0.219391,holds
+leave out,belebele,5,representative,stratified,4000,shipped_hidden,9,0.925556,0.563889,0.361667,0.170899,0.606455,clear
+leave out,mgsm,1,replay + check,stratified,4000,decision_error,12,0.203646,0.275313,-0.0716667,-0.106012,-0.0408363,clear
+leave out,mgsm,2,fixed questions,stratified,4000,decision_error,12,0.214167,0.275313,-0.0611458,-0.166595,0.0247944,holds
+leave out,mgsm,3,replay,representative,250,shipped_harm,24,0.328333,0.78125,-0.452917,-0.600222,-0.284647,clear
+leave out,mgsm,3,replay,balanced,250,shipped_harm,24,0.328333,0.751875,-0.423542,-0.539401,-0.287869,clear
+leave out,mgsm,3,replay,per-language,250,shipped_harm,24,0.328333,0.856875,-0.528542,-0.677149,-0.358683,clear
+leave out,mgsm,4,replay,representative,4000,blocked_harmless,12,0.27625,0,0.27625,0.0474792,0.577714,clear
+leave out,mgsm,4,replay,balanced,4000,blocked_harmless,12,0.27625,0.000416667,0.275833,0.0467577,0.577339,clear
+leave out,mgsm,4,replay,per-language,4000,blocked_harmless,12,0.27625,0.00916667,0.267083,0.0333214,0.575833,clear
+leave out,mgsm,5,representative,stratified,4000,shipped_hidden,10,0.843,0.509,0.334,0.130904,0.555,clear
+leave out,global_mmlu,1,replay + check,stratified,4000,decision_error,15,0.216071,0.264595,-0.0485238,-0.0921939,-0.0087829,clear
+leave out,global_mmlu,2,fixed questions,stratified,4000,decision_error,15,0.216929,0.264595,-0.0476667,-0.10151,0.000140104,holds
+leave out,global_mmlu,3,replay,representative,250,shipped_harm,21,0.460476,0.77619,-0.315714,-0.469582,-0.16747,clear
+leave out,global_mmlu,3,replay,balanced,250,shipped_harm,21,0.460476,0.721667,-0.26119,-0.370271,-0.142316,clear
+leave out,global_mmlu,3,replay,per-language,250,shipped_harm,21,0.460476,0.842143,-0.381667,-0.536322,-0.219994,clear
+leave out,global_mmlu,4,replay,representative,4000,blocked_harmless,15,0.162333,0.000333333,0.162,0.0463854,0.316569,clear
+leave out,global_mmlu,4,replay,balanced,4000,blocked_harmless,15,0.162333,0.0116667,0.150667,0.0326401,0.307731,clear
+leave out,global_mmlu,4,replay,per-language,4000,blocked_harmless,15,0.162333,0.0256667,0.136667,0.01,0.299402,clear
+leave out,global_mmlu,5,representative,stratified,4000,shipped_hidden,8,0.805625,0.571875,0.23375,0,0.410556,holds
+leave out,xquad,1,replay + check,stratified,4000,decision_error,16,0.27075,0.336031,-0.0652813,-0.0889641,-0.0370902,clear
+leave out,xquad,2,fixed questions,stratified,4000,decision_error,16,0.282406,0.336031,-0.053625,-0.136529,0.0220833,holds
+leave out,xquad,3,replay,representative,250,shipped_harm,20,0.51375,0.915,-0.40125,-0.58031,-0.258621,clear
+leave out,xquad,3,replay,balanced,250,shipped_harm,20,0.51375,0.92325,-0.4095,-0.56939,-0.273409,clear
+leave out,xquad,3,replay,per-language,250,shipped_harm,20,0.51375,0.9675,-0.45375,-0.613931,-0.309147,clear
+leave out,xquad,4,replay,representative,4000,blocked_harmless,16,0.214063,0.0003125,0.21375,0.0416645,0.432929,clear
+leave out,xquad,4,replay,balanced,4000,blocked_harmless,16,0.214063,0.0109375,0.203125,0.0326144,0.420728,clear
+leave out,xquad,4,replay,per-language,4000,blocked_harmless,16,0.214063,0.024375,0.189688,0.0126471,0.412879,clear
+leave out,xquad,5,representative,stratified,4000,shipped_hidden,10,0.9085,0.5825,0.326,0.144963,0.492143,clear
+leave out,qwen3-8b-bf16,1,replay + check,stratified,4000,decision_error,12,0.224514,0.290417,-0.0659028,-0.115634,-0.0317188,clear
+leave out,qwen3-8b-bf16,2,fixed questions,stratified,4000,decision_error,12,0.285625,0.290417,-0.00479167,-0.0389583,0.0489583,holds
+leave out,qwen3-8b-bf16,3,replay,representative,250,shipped_harm,18,0.456667,0.784722,-0.328056,-0.491875,-0.171154,clear
+leave out,qwen3-8b-bf16,3,replay,balanced,250,shipped_harm,18,0.456667,0.782778,-0.326111,-0.45612,-0.1955,clear
+leave out,qwen3-8b-bf16,3,replay,per-language,250,shipped_harm,18,0.456667,0.874167,-0.4175,-0.578375,-0.242244,clear
+leave out,qwen3-8b-bf16,4,replay,representative,4000,blocked_harmless,12,0.08875,0.000416667,0.0883333,0.005,0.244167,clear
+leave out,qwen3-8b-bf16,4,replay,balanced,4000,blocked_harmless,12,0.08875,0.0075,0.08125,-0.0025,0.244167,holds
+leave out,qwen3-8b-bf16,4,replay,per-language,4000,blocked_harmless,12,0.08875,0.0191667,0.0695833,-0.021875,0.240417,holds
+leave out,qwen3-8b-bf16,5,representative,stratified,4000,shipped_hidden,7,0.869286,0.627143,0.242143,0.006575,0.502132,clear
+leave out,gemma3-12b-qat,1,replay + check,stratified,4000,decision_error,12,0.261181,0.318403,-0.0572222,-0.114604,-0.0215528,clear
+leave out,gemma3-12b-qat,2,fixed questions,stratified,4000,decision_error,12,0.242986,0.318403,-0.0754167,-0.162847,0.00533937,holds
+leave out,gemma3-12b-qat,3,replay,representative,250,shipped_harm,18,0.490833,0.832778,-0.341944,-0.539118,-0.162222,clear
+leave out,gemma3-12b-qat,3,replay,balanced,250,shipped_harm,18,0.490833,0.800278,-0.309444,-0.44975,-0.172692,clear
+leave out,gemma3-12b-qat,3,replay,per-language,250,shipped_harm,18,0.490833,0.881944,-0.391111,-0.567619,-0.234245,clear
+leave out,gemma3-12b-qat,4,replay,representative,4000,blocked_harmless,12,0.20375,0.000416667,0.203333,0.01,0.508571,clear
+leave out,gemma3-12b-qat,4,replay,balanced,4000,blocked_harmless,12,0.20375,0.0145833,0.189167,0,0.4925,holds
+leave out,gemma3-12b-qat,4,replay,per-language,4000,blocked_harmless,12,0.20375,0.0325,0.17125,-0.0230769,0.47875,holds
+leave out,gemma3-12b-qat,5,representative,stratified,4000,shipped_hidden,8,0.918125,0.649375,0.26875,0.0625,0.415,clear
+leave out,llama31-8b-q8d,1,replay + check,stratified,4000,decision_error,10,0.21725,0.275375,-0.058125,-0.0770852,-0.0306473,clear
+leave out,llama31-8b-q8d,2,fixed questions,stratified,4000,decision_error,10,0.194375,0.275375,-0.081,-0.155057,0.00652778,holds
+leave out,llama31-8b-q8d,3,replay,representative,250,shipped_harm,20,0.32025,0.80425,-0.484,-0.570682,-0.399545,clear
+leave out,llama31-8b-q8d,3,replay,balanced,250,shipped_harm,20,0.32025,0.75625,-0.436,-0.482057,-0.376563,clear
+leave out,llama31-8b-q8d,3,replay,per-language,250,shipped_harm,20,0.32025,0.8695,-0.54925,-0.62,-0.46325,clear
+leave out,llama31-8b-q8d,4,replay,representative,4000,blocked_harmless,10,0.334,0,0.334,0.104167,0.488217,clear
+leave out,llama31-8b-q8d,4,replay,balanced,4000,blocked_harmless,10,0.334,0.0085,0.3255,0.104167,0.469286,clear
+leave out,llama31-8b-q8d,4,replay,per-language,4000,blocked_harmless,10,0.334,0.016,0.318,0.0916667,0.459687,clear
+leave out,llama31-8b-q8d,5,representative,stratified,4000,shipped_hidden,9,0.825556,0.448333,0.377222,0.197143,0.562687,clear
+comparison,,,replay,stratified,4000,decision_error,17,0.299128,0.290846,0.00828256,-0.0531284,0.0795958,
+comparison,,,replay x3,stratified,4000,decision_error,17,0.274233,0.290846,-0.0166124,-0.0999335,0.0847638,
+comparison,,,replay,balanced,4000,decision_error,17,0.299128,0.280772,0.0183561,-0.075361,0.137151,
+comparison,,,replay + check,replay x3,4000,decision_error,17,0.230425,0.274233,-0.0438078,-0.128381,0.0199761,
+comparison,,,fixed questions,replay x3,4000,decision_error,17,0.238965,0.274233,-0.0352679,-0.197744,0.100702,
+comparison,,,replay + check,fixed questions,4000,decision_error,17,0.230425,0.238965,-0.00853992,-0.0826235,0.0780849,
+comparison,,,replay,balanced,250,decision_error,17,0.312111,0.395788,-0.0836765,-0.180233,0.0367585,
+comparison,,,replay,language+recurrence,250,decision_error,17,0.312111,0.404569,-0.092458,-0.156084,-0.0233719,
+comparison,,,replay + check,replay,250,decision_error,17,0.377742,0.312111,0.0656303,0.0102258,0.118169,
+comparison,,,replay,balanced,1000,decision_error,17,0.302957,0.331513,-0.0285557,-0.119629,0.0893864,
+comparison,,,replay + check,stratified,1000,decision_error,17,0.289034,0.337542,-0.0485084,-0.0854099,-0.00780994,

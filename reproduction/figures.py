@@ -44,7 +44,7 @@ def legend(fig, y: float) -> None:
 
 def cost(out, scores, budgets) -> str:
     """The two kinds of error, and their mean, against the call budget."""
-    H = 1.95                       # inches; the margins below are inches as well, so the type keeps its size
+    H = 1.78                       # inches; the margins below are inches as well, so the type keeps its size
     fig = plt.figure(figsize=(7.0, H))
     parts = (("shipped_harm", "a  Harmful transitions shipped", 100), ("blocked_harmless", "b  Harmless transitions blocked", 30),
              ("decision_error", "c  Decision error (mean of a and b)", 50))
@@ -70,7 +70,7 @@ def cost(out, scores, budgets) -> str:
 
 def tradeoff(out, curve, info, labels) -> str:
     """Both kinds of error at every error level, and what the replay suite shows against the reference estimate."""
-    H = 2.1
+    H = 1.92
     low, high = 0.364 / H, (H - 0.364 - 0.4465) / H
     fig = plt.figure(figsize=(7.0, H))
     for i, b in enumerate((250, 4000)):

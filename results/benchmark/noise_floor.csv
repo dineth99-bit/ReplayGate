@@ -1,0 +1,4 @@
+labels,decision_error,decision_error_lo,decision_error_hi,shipped_harm,shipped_harm_lo,shipped_harm_hi,blocked_harmless,blocked_harmless_lo,blocked_harmless_hi,decision_error_certified,decision_error_certified_lo,decision_error_certified_hi,different
+separate runs,0.0780296,0.0178571,0.143716,0.027027,0,0.0666667,0.129032,0.0322581,0.25,0,0,0,6
+all gate runs,0.11966,0.0241858,0.218384,0.0135135,0,0.036372,0.225806,0.0384259,0.424351,0.0625,0,0.285714,8
+true classes,0.0532564,0.0197368,0.0911978,0.0607237,0.0266667,0.101266,0.0457891,0,0.103448,,,,6.003

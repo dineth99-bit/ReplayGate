@@ -1,0 +1,3 @@
+gate,schedule,any_false_block,lo,hi,sequences,lowest_dataset,highest_dataset
+early stopping,constant,0.173,0.150819,0.197684,1000,0.125,0.225
+early stopping,spent,0.011,0.00615311,0.0195896,1000,0,0.02

@@ -21,7 +21,7 @@ reference runs (`--truth-only-from`).
 - [Scores](#scores)
 - [Add your gate](#add-your-gate)
 - [Output files](#output-files)
-- [Reference gates](#reference-gates)
+- [Reference gates](#reference-gates), [submitted gates](#the-submitted-gates) and the [prompt track](#the-prompt-track)
 - [Use your own models](#use-your-own-models)
 - [Rules for reporting results](#rules-for-reporting-results)
 - [Reproducibility](#reproducibility)
@@ -131,7 +131,7 @@ these 24 runs instead of the usual two, with the same suites and labels. At 4,00
 | replay + check (submitted) | 28.8 | 28.7 | 21.0 | 19.2 | 18.0 | 14.7 |
 | fixed questions (submitted) | 42.9 | 41.1 | 25.5 | 23.4 | 18.0 | 13.3 |
 
-Most errors at 4,000 calls fall, and both submitted gates stay ahead. The lead of `replay + check` over `stratified` is 4.8
+Most errors at 4,000 calls fall, and both of these submitted gates stay ahead. The lead of `replay + check` over `stratified` is 4.8
 points with the later runs (1.8 to 9.9). These transitions are not a random part: the later runs were collected where a
 label was close to a threshold. Compare the two columns of a budget, not the levels with the leaderboard.
 
@@ -213,10 +213,44 @@ bootstrap over candidate configurations, not over transitions. All gates share t
 computed as paired differences (`metrics.differences`). These intervals are conditional on the benchmark. They do not cover
 other deployed models, model families or datasets. `experiments/benchmark/dependence.py` repeats six main comparisons with
 checkpoints as the resampled unit (`clusters.csv`) and without each deployed model, model family, checkpoint and dataset
-(`leave_out.csv`). Five of the six keep their sign everywhere. The small difference between the two submitted gates does not.
+(`leave_out.csv`). Five of the six keep their sign everywhere. The small difference between `replay + check` and
+`fixed questions` does not.
 
 Building a suite also costs calls: one verification run of the baseline for each incident. These calls are paid once per
 suite, not per decision. They are reported separately in `decisions.csv` (`suite_setup_calls`, about 200 on average).
+
+**How low can the error go?** The labels are estimates, so no gate reaches zero (`experiments/benchmark/noise_floor.py`):
+
+| Compared with the released labels | Decision error |
+|---|---|
+| a simulated gate that knows the true class of every transition | 5.3% (2.0 to 9.1) |
+| labels that are estimated again from the runs outside the reference | 7.8% (1.8 to 14.4) |
+| the rule for harm on all gate runs of the bank, without a budget | 12.0% (2.4 to 21.8) |
+| `fixed questions`, the best gate at 4,000 calls | 11.6% |
+
+**Few harmless transitions.** *Harmless blocked* is a mean over 31 transitions: 12 start from Qwen3-8B, 11 from Llama-3.1-8B, 7 from
+Gemma-3-12B and one from Qwen3-30B-A3B. For the gates with a suite, a few of them carry most of the blocks. `replay` at 4,000 calls
+blocks 16.2% (4.6 to 33.4), the median transition 2.0%, and three transitions make up 56% of the blocks. The five that are blocked
+most all start from Qwen3-8B. Without this deployed model, the rate is 5.1% (1.7 to 13.0). `harmless.csv`,
+`harmless_pairs.csv` and `harmless_without.csv` have these values for every gate and for each deployed model that is left out.
+
+### How many graded production answers a suite needs
+
+The budget counts the calls of the release decision. The suites come from 4,000 production answers whose correctness is known, and
+this work is not part of the budget. `experiments/benchmark/production_volume.py` varies the number. Decision error in percent:
+
+| Calls | Gate | 250 answers | 500 | 1,000 | 4,000 | 40,000 | best gate without a suite |
+|---|---|---|---|---|---|---|---|
+| 250 | replay | 35.5 | 31.5 | 28.9 | 25.3 | 23.4 | 33.3 (balanced) |
+| 250 | replay x3 | 31.0 | 28.7 | 27.3 | 25.2 | 22.6 | |
+| 250 | replay + check | 32.1 | 30.5 | 28.8 | 27.3 | 26.6 | |
+| 4,000 | replay | 35.5 | 31.6 | 28.5 | 25.0 | 21.7 | 19.1 (per-language) |
+| 4,000 | replay x3 | 30.7 | 28.2 | 26.7 | 23.5 | 20.6 | |
+| 4,000 | replay + check | 17.3 | 16.1 | 15.0 | 13.2 | 12.8 | |
+
+A suite has 25, 39, 55, 103 and 157 tests on average. With 250 calls, the lead of `replay` over `balanced` is 4.4 points with
+1,000 answers (-3.6 to 10.0), 8.0 with 4,000 (-2.7 to 15.2) and 9.9 with 40,000 (0.0 to 16.4). So past failures are a good choice
+for few calls only if many answers are graded already.
 
 ### Questions that the gate never saw
 
@@ -335,8 +369,13 @@ Rates and changes are shares: 0.02 is 2% or 2 points. Columns that end in `_lo` 
 | `later_runs.csv`, `later_runs_differences.csv` | the scores on 52 public transitions when the gates draw from 24 later runs per item |
 | `labels_30_runs.csv`, `label_checks.csv` | labels that also use the later runs, labels with joint intervals, and the scores under each |
 | `certain_only.csv` | how often harmful transitions ship, with certain and with uncertain labels apart |
+| `noise_floor.csv` | the decision error of labels from other runs, and of a simulated gate that knows the true classes |
+| `harmless.csv`, `harmless_pairs.csv`, `harmless_without.csv` | which harmless transitions each gate blocks, and the scores without each deployed model |
+| `production_volume.csv` | the scores of the gates with a suite, for 250 to 40,000 graded production answers |
 | `clusters.csv`, `leave_out.csv` | main comparisons with other units resampled, and without each model, family, checkpoint or dataset |
 | `check_calls.csv`, `check_sample.csv` | where the calls of `replay + check` go, and its scores with other language shares |
+| `alarm.csv` | `replay + check` with an alarm from the sample instead of the past failures, and without an alarm |
+| `early_stopping.csv` | *early stopping*, the same tests with one look at the end, and an ordinary test that is repeated after every batch |
 | `pool_resampled_aa_summary.csv` | how often a test that ignores repeated items blocks unchanged pairs |
 
 To compare your own settings with each other at another traffic mix or budget, use the function behind `differences.csv`:
@@ -372,8 +411,8 @@ Without a budget, sampling gates use 2,000 paired runs and suite gates the whole
 
 ### The submitted gates
 
-Two gates on the leaderboard are not reference gates. Both were designed with results on this benchmark, so an independent
-test needs new models or items.
+Three gates on the leaderboard are not reference gates. They were designed with results on this benchmark, so an independent
+test needs new transitions, models or items. The [prompt track](#the-prompt-track) is a first test of this kind.
 
 - **`replay + check`** (`examples/replay_check.py`). The suite may use up to half of the calls and raises an alarm. The rest
   goes to a multilingual sample: 50% to 55% of the calls at a budget of 250, 61% to 66% at 1,000 and 79% to 88% at 4,000,
@@ -382,11 +421,62 @@ test needs new models or items.
   one language is significantly worse on the sample, or if the suite raises an alarm and the sample measures harm. The
   parameter `floor` changes the shares. Equal shares (`floor=1`) give slightly lower errors: 0.7, 1.5 and 0.6 points at
   250, 1,000 and 4,000 calls. Traffic shares (`floor=0`) give higher ones at 1,000 and 4,000 calls, by 2.2 and 3.8 points.
-  The submitted gate keeps its first setting, because we saw this on the benchmark itself.
+  The submitted gate keeps its first setting, because we saw this on the benchmark itself. If a test on the sample raises the
+  alarm instead of the suite, the error at 4,000 calls rises by 4.4 points (0.7 to 8.2), or by 3.4 (-0.2 to 7.2) if that test
+  weights all languages equally (`alarm.csv`).
 - **`fixed questions`** (`examples/fixed_questions.py`). A test set with equal language shares, in which every question runs at
   least twice. The gate counts only the variation between runs as noise, so its conclusion holds for these questions only.
   It has to know how many different runs of a question the bank can return (`stored`); set a large number for calls to a
   real model.
+- **`early stopping`** (`examples/early_stopping.py`). A balanced set of questions, each used once, with a look at the results after
+  every 100 calls. An ordinary test must not be used in this way: repeated after every batch, it blocks 12.5% of the unchanged
+  pairs at a budget of 4,000 calls. The gate uses a sequential version of McNemar's test (an e-process) that may be read at any time. It
+  blocks 0.9%, and it spends 985 calls on a harmful transition instead of 1,684 for the same tests with one look at the end.
+  The price is a decision error of 22.1% instead of 18.0%.
+
+### The prompt track
+
+The three submitted gates were designed after we had seen results on the 105 transitions, and only one of these is a change of
+the prompt. The prompt track has 45 new ones: three deployed models, three changes (the instruction in English, the instruction
+after the question, a shorter instruction) and the five datasets. The transitions, the gates, the scores and five predictions
+were fixed before the responses were analysed (`data/protocol/PROMPT_TRACK.md`). They do not enter the leaderboard.
+
+```bash
+python experiments/prompt_changes/score.py        # writes results/prompt_changes/
+```
+
+| File in `results/prompt_changes/` | Content |
+|---|---|
+| `labels.csv` | the reference estimates of the 45 transitions, with intervals |
+| `decisions.csv`, `scores.csv` | as on the main track, for all reference gates and submitted gates |
+| `predictions.csv` | the five predictions, with the difference, its interval and the verdict |
+| `server_check.csv` | two present prompts, run again with the old seeds, against the stored responses |
+| `after.csv` | comparisons chosen after the outcomes were known: the predictions without each dataset and each deployed model, and other pairs of gates (`after.py`) |
+| `answer_length.csv` | how long the answers on XQuAD are under each prompt (written by `export.py` from the raw responses) |
+
+28 of the 45 transitions are harmful, 12 of them with hidden harm, and 17 are harmless. All five predictions hold:
+
+| Prediction | Calls | First | Second | Difference, 95% interval | Verdict |
+|---|---|---|---|---|---|
+| 1. `replay + check` has a lower decision error than `stratified` | 4,000 | 23.0 | 29.1 | -6.0 (-9.0 to -3.4) | clear |
+| 2. `fixed questions` has a lower decision error than `stratified` | 4,000 | 23.9 | 29.1 | -5.2 (-12.2 to 0.7) | holds |
+| 3. `replay` ships fewer harmful transitions than `representative` | 250 | 41.9 | 80.7 | -38.8 (-51.7 to -24.6) | clear |
+| 3. ... than `balanced` | 250 | 41.9 | 77.9 | -36.0 (-45.2 to -24.9) | clear |
+| 3. ... than `per-language` | 250 | 41.9 | 87.5 | -45.6 (-57.8 to -31.2) | clear |
+| 4. `replay` blocks more harmless transitions than `representative` | 4,000 | 20.1 | 0.0 | 20.1 (3.9 to 40.3) | clear |
+| 4. ... than `balanced` | 4,000 | 20.1 | 1.0 | 19.1 (3.0 to 38.9) | clear |
+| 4. ... than `per-language` | 4,000 | 20.1 | 2.3 | 17.9 (1.2 to 38.2) | clear |
+| 5. `representative` ships more hidden harm than `stratified` | 4,000 | 86.9 | 56.8 | 30.2 (13.6 to 46.4) | clear |
+
+*Clear* means that the interval excludes zero, *holds* that only the sign is as predicted. The intervals resample nine new
+configurations, so they rest on few units. Without any one dataset or deployed model, all signs stay the same.
+
+What does not repeat: with 4,000 calls, `replay` has a clearly higher decision error than `stratified` on the main track, but not here
+(0.8 points, -5.3 to 8.0). `replay x3` is even the best reference gate, without a clear lead (-1.7 points, -10.0 to 8.5). Every
+valid gate has a higher decision error than on the main track.
+
+The largest changes are on XQuAD, up to 25.6 points. The task asks for a short phrase, and the prompt decides how often a
+model answers with a whole sentence instead.
 
 **Where the replay suites come from.** The bugs are failures of an earlier version, here a smaller model of the same
 family, that the baseline passes in a verification run. In 20 of the 105 transitions the candidate is that very model. Its own
@@ -436,7 +526,8 @@ it is good for a test run and not for a comparison of gates.
 5. **Tune on some data and report other data.** `experiments/benchmark/case_study.py` shows two ways: it chooses settings
    on four datasets and scores them on the fifth, and it chooses them without one model family and scores them on the
    transitions of that family. Both test the choice of settings. Neither is an independent test of a gate whose idea came
-   from results on this benchmark: that needs models or items that played no part in its design.
+   from results on this benchmark: that needs transitions, models or items that played no part in its design. For the gates of
+   this repository, the [prompt track](#the-prompt-track) is such a test.
    `experiments/benchmark/unseen_questions.py --gate` gives a partial answer for the questions.
 6. **Say which version of the bank you used.** `data/DATA_CARD.md` gives its size and checksums. Scores of version 1 and
    of version 2 are not comparable, because the grader changed.

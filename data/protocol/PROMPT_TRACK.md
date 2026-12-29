@@ -55,4 +55,14 @@ enter the main scores of the benchmark.
 
 ## Deviations
 
-None at the time of freezing.
+None at the time of freezing. Notes added after the responses were complete (29 December 2026):
+
+- All 450,040 responses exist, and none is missing or empty. Transitions, gates, settings, scores and predictions are as fixed above.
+- The checksums are dated 06:39 UTC, and the first response 06:41 UTC. The commit with these files followed at 06:50 UTC, before any
+  outcome was analysed. No third party has confirmed the times.
+- The gate `early stopping` was added before the outcomes were analysed, as "Gates and scores" allows. It is not part of the
+  predictions.
+- 16,668 responses of `gemma3-12b-qat-short` came from a second server on another card of the same type, with the same build, flags,
+  weights and seeds, to finish earlier.
+- The comparisons in `results/prompt_changes/after.csv` and the lengths in `answer_length.csv` were chosen after the outcomes were
+  known. They do not change a verdict.

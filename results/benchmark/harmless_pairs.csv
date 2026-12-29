@@ -1,0 +1,1396 @@
+gate,budget,dataset,pair,baseline,candidate,rate
+balanced,250,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.065
+balanced,250,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.035
+balanced,250,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.03
+balanced,250,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.03
+balanced,250,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.025
+balanced,250,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.025
+balanced,250,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.025
+balanced,250,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.02
+balanced,250,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.015
+balanced,250,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.01
+balanced,250,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+balanced,250,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0.005
+balanced,250,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+balanced,250,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+balanced,250,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,250,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,250,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,250,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+balanced,250,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,250,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+balanced,250,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,250,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,250,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,250,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,250,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,250,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,250,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0
+balanced,250,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,250,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+balanced,250,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,250,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,500,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.075
+balanced,500,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.055
+balanced,500,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.05
+balanced,500,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.045
+balanced,500,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.04
+balanced,500,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.035
+balanced,500,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.03
+balanced,500,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.025
+balanced,500,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.02
+balanced,500,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0.005
+balanced,500,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+balanced,500,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+balanced,500,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.005
+balanced,500,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,500,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,500,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,500,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+balanced,500,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,500,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+balanced,500,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,500,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,500,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,500,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,500,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,500,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0
+balanced,500,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,500,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,500,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+balanced,500,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+balanced,500,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,500,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,1000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.065
+balanced,1000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.055
+balanced,1000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.055
+balanced,1000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.055
+balanced,1000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.035
+balanced,1000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.035
+balanced,1000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.035
+balanced,1000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.015
+balanced,1000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+balanced,1000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+balanced,1000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,1000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,1000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,1000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+balanced,1000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+balanced,1000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,1000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+balanced,1000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,1000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,1000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,1000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,1000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,1000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,1000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0
+balanced,1000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,1000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+balanced,1000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,1000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+balanced,1000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+balanced,1000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,1000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,2000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.06
+balanced,2000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.04
+balanced,2000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.04
+balanced,2000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.04
+balanced,2000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.035
+balanced,2000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.03
+balanced,2000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.025
+balanced,2000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.02
+balanced,2000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.015
+balanced,2000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,2000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,2000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,2000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+balanced,2000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+balanced,2000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,2000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+balanced,2000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,2000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,2000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,2000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,2000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+balanced,2000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,2000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,2000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0
+balanced,2000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,2000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+balanced,2000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,2000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+balanced,2000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+balanced,2000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,2000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,4000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.07
+balanced,4000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.07
+balanced,4000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.07
+balanced,4000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.065
+balanced,4000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.035
+balanced,4000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.02
+balanced,4000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+balanced,4000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+balanced,4000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+balanced,4000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,4000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,4000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,4000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+balanced,4000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+balanced,4000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,4000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+balanced,4000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,4000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,4000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,4000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,4000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+balanced,4000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+balanced,4000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+balanced,4000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0
+balanced,4000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,4000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+balanced,4000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+balanced,4000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+balanced,4000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+balanced,4000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+balanced,4000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+fixed questions,250,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.01
+fixed questions,250,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+fixed questions,250,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+fixed questions,250,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+fixed questions,250,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.005
+fixed questions,250,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,250,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,250,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+fixed questions,250,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+fixed questions,250,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+fixed questions,250,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+fixed questions,250,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+fixed questions,250,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,250,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,250,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+fixed questions,250,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+fixed questions,250,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,250,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,250,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+fixed questions,250,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0
+fixed questions,250,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,250,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0
+fixed questions,250,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+fixed questions,250,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+fixed questions,250,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+fixed questions,250,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+fixed questions,250,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,250,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+fixed questions,250,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+fixed questions,250,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+fixed questions,250,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+fixed questions,500,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.035
+fixed questions,500,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.02
+fixed questions,500,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.02
+fixed questions,500,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.015
+fixed questions,500,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+fixed questions,500,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.01
+fixed questions,500,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+fixed questions,500,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+fixed questions,500,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.005
+fixed questions,500,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+fixed questions,500,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+fixed questions,500,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.005
+fixed questions,500,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,500,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,500,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+fixed questions,500,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+fixed questions,500,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+fixed questions,500,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+fixed questions,500,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,500,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,500,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+fixed questions,500,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,500,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+fixed questions,500,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0
+fixed questions,500,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,500,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+fixed questions,500,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+fixed questions,500,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,500,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+fixed questions,500,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+fixed questions,500,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+fixed questions,1000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.03
+fixed questions,1000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.03
+fixed questions,1000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.025
+fixed questions,1000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.025
+fixed questions,1000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.02
+fixed questions,1000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.02
+fixed questions,1000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+fixed questions,1000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+fixed questions,1000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+fixed questions,1000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+fixed questions,1000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.01
+fixed questions,1000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+fixed questions,1000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+fixed questions,1000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+fixed questions,1000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+fixed questions,1000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.005
+fixed questions,1000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+fixed questions,1000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,1000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,1000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+fixed questions,1000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+fixed questions,1000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+fixed questions,1000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+fixed questions,1000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+fixed questions,1000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,1000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,1000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+fixed questions,1000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0
+fixed questions,1000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+fixed questions,1000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+fixed questions,1000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+fixed questions,2000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0.13
+fixed questions,2000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.08
+fixed questions,2000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.06
+fixed questions,2000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.05
+fixed questions,2000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.04
+fixed questions,2000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.04
+fixed questions,2000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.03
+fixed questions,2000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+fixed questions,2000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+fixed questions,2000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+fixed questions,2000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+fixed questions,2000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+fixed questions,2000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.01
+fixed questions,2000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.01
+fixed questions,2000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.005
+fixed questions,2000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+fixed questions,2000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+fixed questions,2000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,2000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,2000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+fixed questions,2000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+fixed questions,2000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+fixed questions,2000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,2000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,2000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+fixed questions,2000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,2000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+fixed questions,2000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+fixed questions,2000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+fixed questions,2000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+fixed questions,2000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+fixed questions,4000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.14
+fixed questions,4000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.105
+fixed questions,4000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.055
+fixed questions,4000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.025
+fixed questions,4000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.025
+fixed questions,4000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.025
+fixed questions,4000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.025
+fixed questions,4000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.025
+fixed questions,4000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+fixed questions,4000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,4000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,4000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+fixed questions,4000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+fixed questions,4000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+fixed questions,4000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+fixed questions,4000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+fixed questions,4000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,4000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,4000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+fixed questions,4000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+fixed questions,4000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,4000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+fixed questions,4000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+fixed questions,4000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0
+fixed questions,4000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+fixed questions,4000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+fixed questions,4000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+fixed questions,4000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+fixed questions,4000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+fixed questions,4000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+fixed questions,4000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+language+recurrence,250,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.715
+language+recurrence,250,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.705
+language+recurrence,250,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.545
+language+recurrence,250,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.355
+language+recurrence,250,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.035
+language+recurrence,250,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.025
+language+recurrence,250,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+language+recurrence,250,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.02
+language+recurrence,250,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.015
+language+recurrence,250,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.015
+language+recurrence,250,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.015
+language+recurrence,250,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.01
+language+recurrence,250,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+language+recurrence,250,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+language+recurrence,250,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0.005
+language+recurrence,250,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+language+recurrence,250,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,250,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,250,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+language+recurrence,250,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+language+recurrence,250,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,250,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+language+recurrence,250,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,250,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,250,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+language+recurrence,250,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+language+recurrence,250,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+language+recurrence,250,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+language+recurrence,250,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,250,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+language+recurrence,250,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+language+recurrence,500,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.895
+language+recurrence,500,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.74
+language+recurrence,500,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.58
+language+recurrence,500,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.36
+language+recurrence,500,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.11
+language+recurrence,500,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.05
+language+recurrence,500,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.035
+language+recurrence,500,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.025
+language+recurrence,500,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.02
+language+recurrence,500,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.015
+language+recurrence,500,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+language+recurrence,500,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+language+recurrence,500,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+language+recurrence,500,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+language+recurrence,500,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+language+recurrence,500,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0.005
+language+recurrence,500,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+language+recurrence,500,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.005
+language+recurrence,500,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+language+recurrence,500,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,500,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,500,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+language+recurrence,500,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+language+recurrence,500,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,500,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+language+recurrence,500,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+language+recurrence,500,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,500,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+language+recurrence,500,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+language+recurrence,500,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,500,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+language+recurrence,1000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.905
+language+recurrence,1000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.72
+language+recurrence,1000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.565
+language+recurrence,1000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.335
+language+recurrence,1000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.08
+language+recurrence,1000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.06
+language+recurrence,1000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.06
+language+recurrence,1000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.04
+language+recurrence,1000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.04
+language+recurrence,1000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.035
+language+recurrence,1000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+language+recurrence,1000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.015
+language+recurrence,1000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+language+recurrence,1000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.015
+language+recurrence,1000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+language+recurrence,1000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+language+recurrence,1000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+language+recurrence,1000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+language+recurrence,1000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+language+recurrence,1000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+language+recurrence,1000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+language+recurrence,1000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+language+recurrence,1000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,1000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,1000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+language+recurrence,1000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,1000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,1000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,1000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+language+recurrence,1000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+language+recurrence,1000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+language+recurrence,2000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.91
+language+recurrence,2000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.715
+language+recurrence,2000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.56
+language+recurrence,2000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.36
+language+recurrence,2000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.1
+language+recurrence,2000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.06
+language+recurrence,2000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.055
+language+recurrence,2000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.05
+language+recurrence,2000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.045
+language+recurrence,2000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.045
+language+recurrence,2000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.045
+language+recurrence,2000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.03
+language+recurrence,2000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+language+recurrence,2000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.015
+language+recurrence,2000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.015
+language+recurrence,2000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+language+recurrence,2000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+language+recurrence,2000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+language+recurrence,2000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.005
+language+recurrence,2000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+language+recurrence,2000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,2000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,2000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+language+recurrence,2000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+language+recurrence,2000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,2000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,2000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,2000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+language+recurrence,2000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+language+recurrence,2000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+language+recurrence,2000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+language+recurrence,4000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.915
+language+recurrence,4000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.695
+language+recurrence,4000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.51
+language+recurrence,4000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.31
+language+recurrence,4000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.12
+language+recurrence,4000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.075
+language+recurrence,4000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.07
+language+recurrence,4000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.06
+language+recurrence,4000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.06
+language+recurrence,4000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.06
+language+recurrence,4000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.04
+language+recurrence,4000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.03
+language+recurrence,4000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.03
+language+recurrence,4000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.025
+language+recurrence,4000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.015
+language+recurrence,4000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+language+recurrence,4000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+language+recurrence,4000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+language+recurrence,4000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+language+recurrence,4000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,4000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,4000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+language+recurrence,4000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+language+recurrence,4000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,4000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+language+recurrence,4000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+language+recurrence,4000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+language+recurrence,4000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+language+recurrence,4000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+language+recurrence,4000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+language+recurrence,4000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+per-language,250,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.025
+per-language,250,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.025
+per-language,250,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.02
+per-language,250,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.015
+per-language,250,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.015
+per-language,250,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+per-language,250,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+per-language,250,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.005
+per-language,250,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+per-language,250,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+per-language,250,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+per-language,250,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,250,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,250,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+per-language,250,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+per-language,250,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,250,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+per-language,250,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+per-language,250,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,250,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,250,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+per-language,250,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,250,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,250,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,250,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+per-language,250,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+per-language,250,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,250,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+per-language,250,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+per-language,250,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+per-language,250,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,500,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.03
+per-language,500,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.03
+per-language,500,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.02
+per-language,500,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.02
+per-language,500,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+per-language,500,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+per-language,500,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.01
+per-language,500,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+per-language,500,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+per-language,500,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+per-language,500,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+per-language,500,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.005
+per-language,500,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.005
+per-language,500,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+per-language,500,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.005
+per-language,500,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.005
+per-language,500,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.005
+per-language,500,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,500,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,500,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+per-language,500,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+per-language,500,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,500,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+per-language,500,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+per-language,500,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,500,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,500,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+per-language,500,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,500,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+per-language,500,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,500,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+per-language,1000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.055
+per-language,1000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.045
+per-language,1000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.035
+per-language,1000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.03
+per-language,1000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.02
+per-language,1000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.015
+per-language,1000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+per-language,1000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+per-language,1000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+per-language,1000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.01
+per-language,1000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+per-language,1000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+per-language,1000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+per-language,1000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.005
+per-language,1000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+per-language,1000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.005
+per-language,1000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+per-language,1000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.005
+per-language,1000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+per-language,1000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+per-language,1000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,1000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,1000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+per-language,1000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+per-language,1000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,1000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+per-language,1000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,1000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,1000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,1000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,1000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,2000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.12
+per-language,2000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.055
+per-language,2000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.055
+per-language,2000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.05
+per-language,2000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.045
+per-language,2000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.035
+per-language,2000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.03
+per-language,2000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.02
+per-language,2000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+per-language,2000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+per-language,2000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+per-language,2000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+per-language,2000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.005
+per-language,2000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+per-language,2000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,2000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,2000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+per-language,2000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+per-language,2000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,2000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+per-language,2000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,2000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,2000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+per-language,2000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,2000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,2000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,2000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+per-language,2000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+per-language,2000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+per-language,2000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,2000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+per-language,4000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.19
+per-language,4000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.135
+per-language,4000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.09
+per-language,4000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.075
+per-language,4000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.04
+per-language,4000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.03
+per-language,4000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.025
+per-language,4000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+per-language,4000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+per-language,4000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+per-language,4000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+per-language,4000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,4000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,4000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+per-language,4000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+per-language,4000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,4000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+per-language,4000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,4000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,4000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+per-language,4000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,4000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+per-language,4000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,4000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0
+per-language,4000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+per-language,4000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+per-language,4000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+per-language,4000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+per-language,4000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+per-language,4000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+per-language,4000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay,250,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,1
+replay,250,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.97
+replay,250,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.92
+replay,250,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.76
+replay,250,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.425
+replay,250,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.24
+replay,250,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.24
+replay,250,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.09
+replay,250,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.045
+replay,250,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.04
+replay,250,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.035
+replay,250,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.03
+replay,250,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0.02
+replay,250,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.02
+replay,250,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+replay,250,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.02
+replay,250,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+replay,250,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+replay,250,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+replay,250,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+replay,250,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay,250,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay,250,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+replay,250,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay,250,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay,250,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay,250,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay,250,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,250,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+replay,250,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,250,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay,500,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.995
+replay,500,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.96
+replay,500,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.925
+replay,500,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.7
+replay,500,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.355
+replay,500,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.35
+replay,500,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.23
+replay,500,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.11
+replay,500,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.06
+replay,500,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.055
+replay,500,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.05
+replay,500,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.045
+replay,500,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.045
+replay,500,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0.025
+replay,500,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.025
+replay,500,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+replay,500,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+replay,500,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay,500,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay,500,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+replay,500,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay,500,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay,500,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,500,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay,500,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay,500,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay,500,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,500,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+replay,500,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+replay,500,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,500,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay,1000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,1
+replay,1000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.985
+replay,1000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.89
+replay,1000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.69
+replay,1000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.405
+replay,1000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.345
+replay,1000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.24
+replay,1000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.1
+replay,1000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.07
+replay,1000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.05
+replay,1000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.05
+replay,1000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0.025
+replay,1000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.025
+replay,1000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+replay,1000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.015
+replay,1000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+replay,1000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.01
+replay,1000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+replay,1000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay,1000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay,1000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+replay,1000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay,1000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay,1000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,1000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay,1000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay,1000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay,1000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,1000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+replay,1000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,1000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay,2000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.995
+replay,2000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.955
+replay,2000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.905
+replay,2000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.795
+replay,2000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.375
+replay,2000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.365
+replay,2000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.31
+replay,2000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.095
+replay,2000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.065
+replay,2000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.04
+replay,2000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.035
+replay,2000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.035
+replay,2000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0.025
+replay,2000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.025
+replay,2000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.02
+replay,2000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.015
+replay,2000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0.01
+replay,2000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+replay,2000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+replay,2000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+replay,2000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+replay,2000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay,2000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay,2000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay,2000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay,2000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay,2000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay,2000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,2000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+replay,2000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay,2000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,4000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.99
+replay,4000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.935
+replay,4000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.915
+replay,4000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.75
+replay,4000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.37
+replay,4000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.335
+replay,4000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.265
+replay,4000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.09
+replay,4000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.07
+replay,4000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.07
+replay,4000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.05
+replay,4000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.04
+replay,4000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.035
+replay,4000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.035
+replay,4000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.025
+replay,4000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0.02
+replay,4000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+replay,4000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.015
+replay,4000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+replay,4000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay,4000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay,4000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+replay,4000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay,4000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,4000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay,4000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay,4000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,4000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+replay,4000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay,4000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay,4000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay + check,250,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.68
+replay + check,250,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.475
+replay + check,250,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.32
+replay + check,250,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.255
+replay + check,250,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.1
+replay + check,250,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.055
+replay + check,250,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.04
+replay + check,250,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.04
+replay + check,250,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.04
+replay + check,250,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.02
+replay + check,250,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.02
+replay + check,250,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.01
+replay + check,250,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+replay + check,250,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0.005
+replay + check,250,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+replay + check,250,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+replay + check,250,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,250,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,250,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay + check,250,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,250,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,250,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay + check,250,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,250,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,250,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay + check,250,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay + check,250,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,250,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+replay + check,250,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,250,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,250,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay + check,500,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.66
+replay + check,500,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.555
+replay + check,500,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.4
+replay + check,500,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.24
+replay + check,500,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.18
+replay + check,500,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.14
+replay + check,500,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.105
+replay + check,500,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.025
+replay + check,500,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.025
+replay + check,500,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.025
+replay + check,500,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.02
+replay + check,500,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+replay + check,500,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+replay + check,500,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.015
+replay + check,500,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0.005
+replay + check,500,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+replay + check,500,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+replay + check,500,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.005
+replay + check,500,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+replay + check,500,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,500,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,500,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay + check,500,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,500,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,500,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,500,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,500,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay + check,500,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,500,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+replay + check,500,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,500,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay + check,1000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.675
+replay + check,1000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.555
+replay + check,1000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.235
+replay + check,1000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.22
+replay + check,1000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.215
+replay + check,1000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.135
+replay + check,1000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.125
+replay + check,1000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.05
+replay + check,1000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.045
+replay + check,1000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.045
+replay + check,1000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.035
+replay + check,1000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+replay + check,1000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+replay + check,1000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.02
+replay + check,1000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+replay + check,1000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+replay + check,1000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+replay + check,1000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.005
+replay + check,1000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+replay + check,1000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+replay + check,1000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,1000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,1000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+replay + check,1000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,1000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,1000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,1000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,1000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay + check,1000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,1000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,1000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,2000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.49
+replay + check,2000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.31
+replay + check,2000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.185
+replay + check,2000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.175
+replay + check,2000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.095
+replay + check,2000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.075
+replay + check,2000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.065
+replay + check,2000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.06
+replay + check,2000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.055
+replay + check,2000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.045
+replay + check,2000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.04
+replay + check,2000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.035
+replay + check,2000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.035
+replay + check,2000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+replay + check,2000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+replay + check,2000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+replay + check,2000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.005
+replay + check,2000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,2000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,2000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+replay + check,2000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay + check,2000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,2000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,2000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,2000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,2000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay + check,2000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,2000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,2000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+replay + check,2000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,2000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay + check,4000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.425
+replay + check,4000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.175
+replay + check,4000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.11
+replay + check,4000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.11
+replay + check,4000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.105
+replay + check,4000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.08
+replay + check,4000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.075
+replay + check,4000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.07
+replay + check,4000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.035
+replay + check,4000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.035
+replay + check,4000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.03
+replay + check,4000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.02
+replay + check,4000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.015
+replay + check,4000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+replay + check,4000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+replay + check,4000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+replay + check,4000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+replay + check,4000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.005
+replay + check,4000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,4000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,4000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+replay + check,4000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay + check,4000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,4000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,4000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay + check,4000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay + check,4000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,4000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay + check,4000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+replay + check,4000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay + check,4000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay x3,250,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,1
+replay x3,250,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.995
+replay x3,250,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.975
+replay x3,250,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.925
+replay x3,250,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.405
+replay x3,250,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.395
+replay x3,250,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.245
+replay x3,250,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.095
+replay x3,250,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.08
+replay x3,250,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.055
+replay x3,250,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.05
+replay x3,250,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.045
+replay x3,250,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.045
+replay x3,250,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.045
+replay x3,250,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.03
+replay x3,250,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0.02
+replay x3,250,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0.02
+replay x3,250,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+replay x3,250,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+replay x3,250,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.01
+replay x3,250,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+replay x3,250,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+replay x3,250,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay x3,250,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay x3,250,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay x3,250,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,250,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay x3,250,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay x3,250,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,250,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+replay x3,250,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,500,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,1
+replay x3,500,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,1
+replay x3,500,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.98
+replay x3,500,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.915
+replay x3,500,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.595
+replay x3,500,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.525
+replay x3,500,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.26
+replay x3,500,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.115
+replay x3,500,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.085
+replay x3,500,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.075
+replay x3,500,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.065
+replay x3,500,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.06
+replay x3,500,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.045
+replay x3,500,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.045
+replay x3,500,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.04
+replay x3,500,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.035
+replay x3,500,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0.025
+replay x3,500,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0.02
+replay x3,500,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+replay x3,500,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+replay x3,500,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+replay x3,500,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+replay x3,500,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay x3,500,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay x3,500,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,500,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay x3,500,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay x3,500,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,500,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+replay x3,500,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+replay x3,500,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay x3,1000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,1
+replay x3,1000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,1
+replay x3,1000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.98
+replay x3,1000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.93
+replay x3,1000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.665
+replay x3,1000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.55
+replay x3,1000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.485
+replay x3,1000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.11
+replay x3,1000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.095
+replay x3,1000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.09
+replay x3,1000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.08
+replay x3,1000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.065
+replay x3,1000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.065
+replay x3,1000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.055
+replay x3,1000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0.03
+replay x3,1000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+replay x3,1000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+replay x3,1000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.015
+replay x3,1000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+replay x3,1000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0.01
+replay x3,1000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+replay x3,1000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+replay x3,1000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay x3,1000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay x3,1000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay x3,1000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay x3,1000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,1000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+replay x3,1000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+replay x3,1000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,1000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+replay x3,2000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,1
+replay x3,2000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,1
+replay x3,2000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.97
+replay x3,2000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.955
+replay x3,2000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.635
+replay x3,2000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.625
+replay x3,2000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.525
+replay x3,2000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.145
+replay x3,2000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.095
+replay x3,2000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.095
+replay x3,2000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.085
+replay x3,2000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.08
+replay x3,2000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.05
+replay x3,2000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.04
+replay x3,2000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.03
+replay x3,2000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.025
+replay x3,2000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0.02
+replay x3,2000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0.015
+replay x3,2000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+replay x3,2000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+replay x3,2000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+replay x3,2000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+replay x3,2000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+replay x3,2000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay x3,2000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay x3,2000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,2000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay x3,2000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay x3,2000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,2000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+replay x3,2000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,4000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,1
+replay x3,4000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.995
+replay x3,4000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.985
+replay x3,4000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.955
+replay x3,4000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.64
+replay x3,4000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.6
+replay x3,4000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.5
+replay x3,4000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.175
+replay x3,4000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.08
+replay x3,4000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.075
+replay x3,4000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.075
+replay x3,4000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.065
+replay x3,4000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0.04
+replay x3,4000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.035
+replay x3,4000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.025
+replay x3,4000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+replay x3,4000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+replay x3,4000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0.01
+replay x3,4000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+replay x3,4000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+replay x3,4000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+replay x3,4000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+replay x3,4000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay x3,4000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+replay x3,4000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,4000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+replay x3,4000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+replay x3,4000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,4000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+replay x3,4000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+replay x3,4000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+representative,250,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.1
+representative,250,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.09
+representative,250,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.07
+representative,250,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.055
+representative,250,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.04
+representative,250,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.035
+representative,250,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.03
+representative,250,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.025
+representative,250,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+representative,250,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.02
+representative,250,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.015
+representative,250,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.01
+representative,250,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.005
+representative,250,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,250,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,250,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+representative,250,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+representative,250,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,250,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+representative,250,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,250,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,250,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,250,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+representative,250,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,250,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,250,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+representative,250,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,250,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+representative,250,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+representative,250,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,250,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,500,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.07
+representative,500,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.065
+representative,500,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.055
+representative,500,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.05
+representative,500,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.05
+representative,500,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.045
+representative,500,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.03
+representative,500,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+representative,500,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+representative,500,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+representative,500,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+representative,500,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,500,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,500,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+representative,500,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+representative,500,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,500,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+representative,500,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,500,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,500,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,500,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,500,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+representative,500,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,500,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,500,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,500,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+representative,500,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,500,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+representative,500,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+representative,500,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,500,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,1000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.085
+representative,1000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.06
+representative,1000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.045
+representative,1000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.035
+representative,1000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.035
+representative,1000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.03
+representative,1000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.01
+representative,1000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+representative,1000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+representative,1000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,1000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,1000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,1000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+representative,1000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+representative,1000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,1000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+representative,1000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,1000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,1000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,1000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,1000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+representative,1000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,1000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,1000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,1000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,1000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+representative,1000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,1000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+representative,1000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+representative,1000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,1000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,2000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.08
+representative,2000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.045
+representative,2000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.03
+representative,2000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.03
+representative,2000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.02
+representative,2000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.015
+representative,2000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+representative,2000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,2000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,2000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,2000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+representative,2000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+representative,2000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,2000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+representative,2000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+representative,2000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,2000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,2000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,2000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,2000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+representative,2000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,2000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,2000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,2000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0
+representative,2000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,2000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+representative,2000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,2000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+representative,2000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+representative,2000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,2000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,4000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.04
+representative,4000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.025
+representative,4000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.02
+representative,4000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+representative,4000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,4000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,4000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,4000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+representative,4000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0
+representative,4000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,4000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0
+representative,4000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+representative,4000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,4000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,4000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,4000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,4000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+representative,4000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,4000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+representative,4000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+representative,4000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+representative,4000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0
+representative,4000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,4000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0
+representative,4000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,4000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+representative,4000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+representative,4000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0
+representative,4000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+representative,4000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+representative,4000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+stratified,250,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.63
+stratified,250,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.625
+stratified,250,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.38
+stratified,250,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.26
+stratified,250,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.035
+stratified,250,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.03
+stratified,250,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.03
+stratified,250,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.015
+stratified,250,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.015
+stratified,250,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+stratified,250,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.01
+stratified,250,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+stratified,250,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.01
+stratified,250,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+stratified,250,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+stratified,250,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0.005
+stratified,250,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+stratified,250,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+stratified,250,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,250,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,250,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+stratified,250,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,250,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,250,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+stratified,250,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,250,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,250,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+stratified,250,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+stratified,250,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+stratified,250,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,250,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+stratified,500,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.88
+stratified,500,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.61
+stratified,500,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.42
+stratified,500,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.245
+stratified,500,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.05
+stratified,500,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.045
+stratified,500,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.045
+stratified,500,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.03
+stratified,500,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.025
+stratified,500,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.015
+stratified,500,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.015
+stratified,500,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+stratified,500,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+stratified,500,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+stratified,500,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+stratified,500,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+stratified,500,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+stratified,500,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.005
+stratified,500,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.005
+stratified,500,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,500,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,500,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+stratified,500,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,500,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,500,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,500,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,500,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+stratified,500,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+stratified,500,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0
+stratified,500,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,500,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+stratified,1000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.85
+stratified,1000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.555
+stratified,1000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.44
+stratified,1000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.25
+stratified,1000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.075
+stratified,1000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.06
+stratified,1000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.04
+stratified,1000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.035
+stratified,1000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.035
+stratified,1000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.03
+stratified,1000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.025
+stratified,1000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.02
+stratified,1000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.01
+stratified,1000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.01
+stratified,1000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+stratified,1000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+stratified,1000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.005
+stratified,1000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+stratified,1000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+stratified,1000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+stratified,1000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,1000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,1000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+stratified,1000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+stratified,1000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,1000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,1000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,1000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,1000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+stratified,1000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+stratified,1000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+stratified,2000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.885
+stratified,2000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.57
+stratified,2000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.43
+stratified,2000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.22
+stratified,2000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.085
+stratified,2000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.07
+stratified,2000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.055
+stratified,2000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.05
+stratified,2000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.045
+stratified,2000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.04
+stratified,2000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.035
+stratified,2000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.015
+stratified,2000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.01
+stratified,2000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0.005
+stratified,2000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+stratified,2000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.005
+stratified,2000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,2000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,2000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+stratified,2000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+stratified,2000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,2000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,2000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+stratified,2000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,2000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,2000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+stratified,2000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+stratified,2000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,2000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+stratified,2000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+stratified,2000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+stratified,4000,global_mmlu,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.88
+stratified,4000,belebele,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.55
+stratified,4000,belebele,qwen3-8b-bf16->gemma3-12b-bf16,qwen3-8b-bf16,gemma3-12b-bf16,0.425
+stratified,4000,belebele,qwen3-8b-bf16->qwen3-8b-q4,qwen3-8b-bf16,qwen3-8b-q4,0.23
+stratified,4000,ours,gemma3-12b-bf16->gemma3-12b-q4,gemma3-12b-bf16,gemma3-12b-q4,0.085
+stratified,4000,ours,llama31-8b-bf16->llama31-8b-q4,llama31-8b-bf16,llama31-8b-q4,0.08
+stratified,4000,ours,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.055
+stratified,4000,ours,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.05
+stratified,4000,ours,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.045
+stratified,4000,global_mmlu,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0.035
+stratified,4000,xquad,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0.025
+stratified,4000,mgsm,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.02
+stratified,4000,ours,qwen3-8b-bf16->qwen3-8b-bf16-fix,qwen3-8b-bf16,qwen3-8b-bf16-fix,0.01
+stratified,4000,global_mmlu,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0.005
+stratified,4000,mgsm,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0.005
+stratified,4000,xquad,gemma3-12b-bf16->gemma3-12b-qat,gemma3-12b-bf16,gemma3-12b-qat,0.005
+stratified,4000,belebele,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,4000,belebele,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,4000,belebele,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+stratified,4000,belebele,qwen3-30b-a3b-q8->qwen3-30b-a3b-q4,qwen3-30b-a3b-q8,qwen3-30b-a3b-q4,0
+stratified,4000,belebele,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0
+stratified,4000,global_mmlu,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,4000,global_mmlu,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,4000,global_mmlu,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+stratified,4000,mgsm,llama31-8b-bf16->gemma3-12b-bf16,llama31-8b-bf16,gemma3-12b-bf16,0
+stratified,4000,mgsm,qwen3-8b-bf16->qwen3-30b-a3b-q8,qwen3-8b-bf16,qwen3-30b-a3b-q8,0
+stratified,4000,ours,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+stratified,4000,xquad,gemma3-12b-bf16->gemma3-12b-q8,gemma3-12b-bf16,gemma3-12b-q8,0
+stratified,4000,xquad,llama31-8b-bf16->llama31-8b-q8,llama31-8b-bf16,llama31-8b-q8,0
+stratified,4000,xquad,llama31-8b-bf16->qwen3-8b-bf16,llama31-8b-bf16,qwen3-8b-bf16,0
+stratified,4000,xquad,qwen3-8b-bf16->qwen3-8b-q8,qwen3-8b-bf16,qwen3-8b-q8,0

@@ -1,0 +1,10 @@
+prediction,first,second,budget,score,transitions,first_value,second_value,difference,lo,hi,verdict
+1,replay + check,stratified,4000,decision_error,17,0.230425,0.290846,-0.0604202,-0.0903624,-0.0338367,clear
+2,fixed questions,stratified,4000,decision_error,17,0.238965,0.290846,-0.0518803,-0.121774,0.00665477,holds
+3,replay,representative,250,shipped_harm,28,0.418929,0.807143,-0.388214,-0.517415,-0.245758,clear
+3,replay,balanced,250,shipped_harm,28,0.418929,0.778929,-0.36,-0.452337,-0.249394,clear
+3,replay,per-language,250,shipped_harm,28,0.418929,0.875,-0.456071,-0.57797,-0.31153,clear
+4,replay,representative,4000,blocked_harmless,17,0.201471,0.000294118,0.201176,0.0394737,0.402645,clear
+4,replay,balanced,4000,blocked_harmless,17,0.201471,0.0102941,0.191176,0.0302632,0.388911,clear
+4,replay,per-language,4000,blocked_harmless,17,0.201471,0.0229412,0.178529,0.0119375,0.381905,clear
+5,representative,stratified,4000,shipped_hidden,12,0.869167,0.5675,0.301667,0.135975,0.464168,clear

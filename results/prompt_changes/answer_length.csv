@@ -1,0 +1,11 @@
+configuration,responses,failure_rate,more_than_twice,median_ratio
+qwen3-8b-bf16-english,4000,0.38,0.512,2.29032
+qwen3-8b-bf16-last,4000,0.4135,0.5995,3.5
+qwen3-8b-bf16-short,4000,0.2895,0.33625,1.05102
+gemma3-12b-qat-english,4000,0.4125,0.62625,3.6
+gemma3-12b-qat-last,4000,0.52725,0.75525,5.16667
+gemma3-12b-qat-short,4000,0.246,0.333,1
+llama31-8b-q8d,4000,0.35925,0.4865,1.94898
+llama31-8b-q8d-english,4000,0.39425,0.548,2.47368
+llama31-8b-q8d-last,4000,0.51375,0.608,3.25
+llama31-8b-q8d-short,4000,0.28625,0.34,1.16
